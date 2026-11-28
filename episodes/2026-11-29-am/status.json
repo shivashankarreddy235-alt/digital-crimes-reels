@@ -17,7 +17,9 @@
  "review_message_ids": [
   "1a2225e1f98e96d5"
  ],
- "handled_reply_ids": [],
+ "handled_reply_ids": [
+  "1a22301766f5f1c5"
+ ],
  "reminder_sent": false,
  "note": "Calendar row 13 planned 5 myths; cut to 3 to fit 35–45 s and one idea (dropped myths covered in EP03/EP05/EP12 or planned for EP27). Built in the 28 Nov evening run (6:40 PM IST). Review emailed about 7:08 PM IST, 28 Nov."
 }
