@@ -8,7 +8,7 @@
   },
   {
    "scene": "imei",
-   "text": "हर phone का एक पंद्रह अंकों का नंबर होता है, IMEI। SIM बदलो, IMEI नहीं बदलता।"
+   "text": "हर phone का पंद्रह अंकों का ID है: IMEI। SIM बदलो, ये नहीं बदलता।"
   },
   {
    "scene": "net",
@@ -16,19 +16,19 @@
   },
   {
    "scene": "trail",
-   "text": "कोई भी SIM डाले, details police तक पहुँचती हैं। चौदह लाख से ज़्यादा phone ऐसे लौटे हैं।"
+   "text": "कोई भी SIM डाले, details police को जाती हैं। चौदह लाख से ज़्यादा phone लौटे।"
   },
   {
    "scene": "law",
-   "text": "IMEI से छेड़छाड़ जुर्म है। तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है।"
+   "text": "IMEI से छेड़छाड़? तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है।"
   },
   {
    "scene": "block",
-   "text": "Phone खो गया? Police complaint कीजिए, फिर Sanchar Saathi पर IMEI block कीजिए।"
+   "text": "Phone खो गया? Police complaint, फिर Sanchar Saathi पर block।"
   },
   {
    "scene": "check",
-   "text": "अभी स्टार हैश ज़ीरो सिक्स हैश dial कीजिए, और IMEI कहीं लिखकर रखिए।"
+   "text": "अभी स्टार हैश ज़ीरो सिक्स हैश dial करके IMEI लिख लीजिए।"
   },
   {
    "scene": "shot",
