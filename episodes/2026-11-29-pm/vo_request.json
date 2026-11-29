@@ -8,7 +8,7 @@
   },
   {
    "scene": "ways",
-   "text": "तीन रास्ते: linked device, location sharing, या छुपा हुआ spy app।"
+   "text": "तीन रास्ते: linked device, location, spy app।"
   },
   {
    "scene": "wa",
@@ -16,15 +16,15 @@
   },
   {
    "scene": "loc",
-   "text": "फिर देखिए, आपकी live location किसके साथ share है। iPhone पर Safety Check।"
+   "text": "आपकी live location किसके साथ share है? iPhone पर Safety Check।"
   },
   {
    "scene": "spy",
-   "text": "Android में Accessibility और Device admin apps देखिए। अनजान app on है? सावधान।"
+   "text": "Android में Accessibility और Device admin apps देखिए। कोई अनजान app on है?"
   },
   {
    "scene": "found",
-   "text": "मिल गया? पहले delete मत कीजिए, वो सबूत है। Screenshot लीजिए, report कीजिए।"
+   "text": "मिल गया? पहले delete मत कीजिए, वो सबूत है। Screenshot लेकर report कीजिए।"
   },
   {
    "scene": "law",

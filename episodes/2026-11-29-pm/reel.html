@@ -538,7 +538,7 @@ function watchScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();
   // the live link between them
   const k=eOut(p(lt,0.35,0.4));if(k>0){const x0=pcx+150,y0=pcy-20,x1=sx-16,y1=sy+sh*0.5;ctx.save();ctx.globalAlpha*=k;stroke('rgba(255,51,88,0.8)',4);ctx.setLineDash([10,10]);ctx.lineDashOffset=-lt*60;lineSeg(x0,y0,lerp(x0,x1,k),lerp(y0,y1,k));ctx.setLineDash([]);
     for(let j=0;j<3;j++){const q=(lt*0.9+j/3)%1;coin(x0,y0,x1,y1,q,RED,6);}ctx.restore();}
-  stamp(sx+sw*0.5,sy+sh*0.55,'LIVE COPY',RED,p(lt,1.75,0.3),-0.1,46);
+  stamp(sx+sw*0.4,sy+sh*0.78,'LIVE COPY',RED,p(lt,1.75,0.3),-0.1,46);
   const vg=ctx.createRadialGradient(x+w/2,y+h/2,h*0.3,x+w/2,y+h/2,w*0.75);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,0.45)');ctx.fillStyle=vg;ctx.fillRect(x,y,w,h);
   ctx.restore();ctx.save();rr(x,y,w,h,30);stroke(RED,3);ctx.globalAlpha=0.55;ctx.shadowColor=RED;ctx.shadowBlur=24;ctx.stroke();ctx.restore();
   pill(x+w-24,y+40,'DRAMATISED',AMB,{size:18,ls:2,align:'right',fillA:'33'});}
@@ -580,7 +580,7 @@ function waScreen(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#0e151d',bott
     txt('Device status',X+40,Y+470,{size:30,weight:600,color:COL.dim});
     txt('Tap a device to log out.',X+40,Y+512,{size:30,weight:500,color:COL.dim});
     const gone=lt>=3.45,rk=gone?1-eOut(p(lt,3.45,0.3)):1;
-    if(rk>0){ctx.save();ctx.globalAlpha*=rk;const ry=Y+548;const flag=eOut(p(lt,2.0,0.25));
+    if(rk>0){ctx.save();ctx.globalAlpha*=rk;const ry=Y+590;const flag=eOut(p(lt,2.0,0.25));
       rr(X+24,ry,Wd-48,128,20);ctx.fillStyle=flag>0?`rgba(255,182,39,${0.12*flag})`:'rgba(255,255,255,0.04)';ctx.fill();if(flag>0){stroke(AMB,3);ctx.globalAlpha*=flag;ctx.stroke();ctx.globalAlpha/=flag;}
       ctx.fillStyle='rgba(25,224,200,0.18)';ctx.beginPath();ctx.arc(X+88,ry+64,40,0,7);ctx.fill();iLaptop(X+88,ry+64,26,SER);
       txt('Chrome (Windows)',X+148,ry+56,{size:fit('Chrome (Windows)',800,BODY,Wd-200,36),weight:800});txt('Linked device',X+148,ry+100,{size:30,weight:500,color:COL.dim});
@@ -591,8 +591,8 @@ function waScreen(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#0e151d',bott
       const sy=Y+Hd-300*sk;rr(X,sy,Wd,330,30);ctx.fillStyle='#1d2833';ctx.fill();txt('Chrome (Windows)',X+Wd/2,sy+70,{size:34,weight:800,align:'center'});
       rr(X+40,sy+110,Wd-80,84,42);ctx.fillStyle=RED;ctx.fill();txt('Log out',X+Wd/2,sy+164,{size:36,weight:900,align:'center',color:'#fff'});
       txt('Close',X+Wd/2,sy+250,{size:32,weight:600,align:'center',color:COL.dim});tap(lt,3.3,X+Wd/2,sy+152);}
-    const ok=eOut(p(lt,3.6,0.25));if(ok>0){ctx.save();ctx.globalAlpha*=ok;rr(X+60,Y+600,Wd-120,96,48);ctx.fillStyle='rgba(53,242,154,0.16)';ctx.fill();stroke(GRN,3);ctx.stroke();
-      iCheck(X+120,Y+648,24,GRN,ok);txt('Logged out',X+Wd/2+30,Y+660,{size:36,weight:800,align:'center',color:GRN});ctx.restore();}
+    const ok=eOut(p(lt,3.6,0.25));if(ok>0){ctx.save();ctx.globalAlpha*=ok;rr(X+60,Y+606,Wd-120,96,48);ctx.fillStyle='rgba(53,242,154,0.16)';ctx.fill();stroke(GRN,3);ctx.stroke();
+      iCheck(X+120,Y+654,24,GRN,ok);txt('Logged out',X+Wd/2+30,Y+666,{size:36,weight:800,align:'center',color:GRN});ctx.restore();}
     ctx.restore();}
   ctx.restore();}
 
@@ -600,7 +600,7 @@ function waScreen(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#0e151d',bott
 function settingsRow(X,y,Wd,name,note,on,flag,lt,flagT,flagLabel){const fk=flag?eOut(p(lt,flagT,0.25)):0;
   rr(X+24,y,Wd-48,124,20);ctx.fillStyle=fk>0?`rgba(255,182,39,${0.12*fk})`:'rgba(255,255,255,0.04)';ctx.fill();if(fk>0){ctx.save();ctx.globalAlpha*=fk;stroke(AMB,3);ctx.stroke();ctx.restore();}
   rr(X+50,y+30,64,64,16);ctx.fillStyle=flag?'#3b4766':'#2b3552';ctx.fill();if(flag)iEye(X+82,y+62,20,fk>0?AMB:'#9aa7c7',0.7);else{ctx.fillStyle='#9aa7c7';ctx.beginPath();ctx.arc(X+82,y+62,12,0,7);ctx.fill();}
-  txt(name,X+138,y+56,{size:fit(name,800,BODY,Wd-300,36),weight:800});txt(note,X+138,y+98,{size:30,weight:500,color:COL.dim});toggle(X+Wd-80,y+62,on);
+  txt(name,X+138,y+56,{size:fit(name,800,BODY,Wd-300,36),weight:800});txt(note,X+138,y+98,{size:fit(note,500,BODY,Wd-270,30),weight:500,color:COL.dim});toggle(X+Wd-80,y+62,on);
   if(fk>0){const e=eBack(clamp(p(lt,flagT,0.3)));ctx.save();ctx.translate(X+Wd-40,y-6);ctx.scale(e,e);pill(0,0,flagLabel,AMB,{size:24,ls:2,align:'right',fillA:'44',weight:900});ctx.restore();}}
 function spyScreen(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#161c30',bottom:'#0a0d18',time:'8:17'});const X=S.x,Y=S.y,Wd=S.w,Hd=S.h;
   ctx.save();rr(X,Y,Wd,Hd,40);ctx.clip();const pg=eInOut(p(lt,2.3,0.35));
@@ -608,13 +608,13 @@ function spyScreen(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#161c30',bot
     txt('←',X+30,Y+70,{size:40,weight:700});txt('Accessibility',X+90,Y+70,{size:42,weight:800});
     txt('DOWNLOADED APPS',X+40,Y+160,{size:30,weight:800,ls:2,color:SER});
     settingsRow(X,Y+190,Wd,'Screen Reader','Off',false,false,lt);
-    settingsRow(X,Y+340,Wd,'System Service','On · full control of screen',true,true,lt,1.1,'DON’T KNOW IT?');
+    settingsRow(X,Y+340,Wd,'System Service','On · sees your screen',true,true,lt,1.1,'DON’T KNOW IT?');
     ctx.restore();}
   if(pg>0){ctx.save();ctx.translate((1-pg)*Wd,0);ctx.fillStyle='#10152a';ctx.fillRect(X,Y,Wd,Hd);
     txt('←',X+30,Y+70,{size:40,weight:700});txt('Device admin apps',X+90,Y+70,{size:fit('Device admin apps',800,BODY,Wd-120,42),weight:800});
     txt('Settings → Security',X+40,Y+132,{size:30,weight:600,color:COL.dim});
     settingsRow(X,Y+190,Wd,'Phone Finder','On · you set this up',true,false,lt);
-    settingsRow(X,Y+340,Wd,'Sync Helper','On · can lock or wipe',true,true,lt,2.8,'UNKNOWN?');
+    settingsRow(X,Y+340,Wd,'Sync Helper','On · can lock, wipe',true,true,lt,2.8,'UNKNOWN?');
     ctx.restore();}
   txt('MOCK SCREEN · app names invented',X+Wd/2,Y+Hd-34,{size:24,weight:700,ls:1,align:'center',color:'rgba(154,167,199,0.8)'});
   ctx.restore();}
@@ -650,7 +650,7 @@ function foundTop(lt){const a=eOut(p(lt,0.05,0.3));if(a<=0)return;ctx.save();ctx
   txt('Not yet',740,770,{size:30,weight:800,align:'center',color:'#ffb3c0',alpha:eOut(p(lt,0.7,0.3))});ctx.restore();}
 
 // ---- screenshot card: every check in one card ----
-const CHECKS=[['1 · WHATSAPP','⋮ → Linked devices. Not yours? Log out.',SER],['2 · LOCATION','Who sees your live location? Stop it. iPhone: Safety Check',SER],
+const CHECKS=[['1 · WHATSAPP','⋮ → Linked devices. Not yours? Log out.',SER],['2 · LOCATION · iPHONE: SAFETY CHECK','Who sees your live location? Stop it.',SER],
   ['3 · ACCESSIBILITY','An app you don’t know, switched on?',SER],['4 · DEVICE ADMIN APPS','Settings → Security. Unknown app?',SER],
   ['FOUND ONE?','Don’t delete it first. Screenshot it.',AMB],['REPORT','cybercrime.gov.in · money lost? Call 1930',RED]];
 function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=1100;ctx.save();ctx.globalAlpha*=a;card(x,y,w,h,COL.white);
@@ -700,10 +700,10 @@ function sFound(lt){chapLabel(lt,'FOUND ONE?');head('Found one? Don’t delete i
   const f=p(lt,1.9,0.3);if(f>0&&f<1){ctx.fillStyle=`rgba(255,255,255,${0.35*(1-f)})`;ctx.fillRect(0,0,W,H);}}
 // 7 — the law: the one law card
 function sLaw(lt){chapLabel(lt,'THE LAW');
-  lawCard(90,430,900,600,'IT ACT 2000 · SECTIONS 43 & 66','Getting into someone’s phone',
+  lawCard(90,470,900,560,'IT ACT 2000 · SECTIONS 43 & 66','Getting into someone’s phone',
     [['Accessing a phone or copying its data ',false],['without the owner’s permission',true],[': liable to pay compensation. Done dishonestly or fraudulently: ',false],['up to 3 years in jail',true],['.',false]],
-    Math.max(0,(lt-0.35)*62),AMB,eOut(p(lt,0.1,0.3)),{size:40,lh:58});
-  evRow(90,1080,900,(x,y,s,c)=>iEye(x,y,s,c,0.7),'ALSO: STALKING','A man monitoring a woman’s online activity · BNS',p(lt,3.3,0.35),RED);
+    Math.max(0,(lt-0.35)*62),AMB,eOut(p(lt,0.1,0.3)),{size:46,lh:64});
+  evRow(90,1090,900,(x,y,s,c)=>iEye(x,y,s,c,0.7),'ALSO: STALKING','A man monitoring a woman’s online activity · BNS',p(lt,3.3,0.35),RED);
   kineticCaption(lt,[[2.9,'UP TO 3 YEARS',AMB]],{y:1486,hold:2.4});}
 // 8 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
@@ -730,15 +730,15 @@ window.EPISODE={
     {id:'hook',fn:sHook,dur:3.8,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.35,700,0.06],[0.95,620,0.06],[1.3,660,0.06]],impacts:[[0.05,0.85,14],[1.75,0.7,10]],risers:[0.0],chimes:[0.2],
      vo:'कोई आपका phone देख रहा हो सकता है। साठ second में check कीजिए।'},
     {id:'ways',fn:sWays,dur:4.2,min:3.8,stings:[0.02],pops:[[0.55,600],[1.3,680],[2.1,760]],impacts:[[2.15,0.6,8]],
-     vo:'तीन रास्ते: linked device, location sharing, या छुपा हुआ spy app।'},
+     vo:'तीन रास्ते: linked device, location, spy app।'},
     {id:'wa',fn:sWA,dur:5.0,min:4.6,stings:[0.02],pops:[[0.45,880,0.06],[0.92,880,0.06],[1.25,600],[2.0,700],[2.65,880,0.06],[3.3,880,0.06]],impacts:[[3.45,0.6,8]],chimes:[3.6],
      vo:'WhatsApp में Linked devices खोलिए। जो device आपका नहीं, उसे log out कीजिए।'},
     {id:'loc',fn:sLoc,dur:4.8,min:4.4,stings:[0.02],pops:[[0.05,520],[0.4,640],[0.7,600],[1.3,700],[2.2,880,0.06],[2.9,700]],impacts:[[2.45,0.6,8]],
-     vo:'फिर देखिए, आपकी live location किसके साथ share है। iPhone पर Safety Check।'},
+     vo:'आपकी live location किसके साथ share है? iPhone पर Safety Check।'},
     {id:'spy',fn:sSpy,dur:4.8,min:4.2,stings:[0.02],pops:[[0.05,520],[0.4,640],[1.1,720],[2.3,600],[2.8,720]],impacts:[[1.15,0.6,8],[2.85,0.6,8]],
-     vo:'Android में Accessibility और Device admin apps देखिए। अनजान app on है? सावधान।'},
+     vo:'Android में Accessibility और Device admin apps देखिए। कोई अनजान app on है?'},
     {id:'found',fn:sFound,dur:4.8,min:4.2,stings:[0.02],pops:[[0.05,520],[0.6,480],[1.9,700],[2.8,640],[3.2,560,0.05]],impacts:[[0.6,0.8,12]],
-     vo:'मिल गया? पहले delete मत कीजिए, वो सबूत है। Screenshot लीजिए, report कीजिए।'},
+     vo:'मिल गया? पहले delete मत कीजिए, वो सबूत है। Screenshot लेकर report कीजिए।'},
     {id:'law',fn:sLaw,dur:5.0,min:4.6,stings:[0.02],pops:[[0.1,500,0.06],[2.9,700],[3.3,560]],risers:[0.0],typing:[[0.35,2.9]],impacts:[[0.15,0.85,14]],
      vo:'बिना इजाज़त किसी के phone में झाँकना? IT Act में तीन साल तक की सज़ा हो सकती है।'},
     {id:'shot',fn:sShot,dur:4.4,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
