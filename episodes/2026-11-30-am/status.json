@@ -16,7 +16,8 @@
  "note": "New version (v2), 29 Nov 2026 evening: the owner replied CHANGES to the IMEI version (\"Change the topic, I don't want this topic. Change the topic and rebuild new topic.\", reply 1a2278188ea1c585, 7:02 PM IST), so EP15 was rebuilt on CNAP (pulled forward from calendar row 29). The IMEI version is in git history (a971f65) and back in the topic bank.",
  "review_thread_id": "1a2278042bc21169",
  "review_message_ids": [
-  "1a2278042bc21169"
+  "1a2278042bc21169",
+  "1a227d01be0d7b21"
  ],
  "handled_reply_ids": [
   "1a2278188ea1c585"
