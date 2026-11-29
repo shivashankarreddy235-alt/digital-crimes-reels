@@ -14,8 +14,10 @@
  "length_s": 43.7,
  "cover": "A: PHONE STOLEN? / A NEW SIM / WON'T HIDE IT. (matches frame 1; alternatives B and C rendered)",
  "note": "Calendar row 15; trend-scan peg: Mann Ki Baat, 29 Nov 2026 (14 lakh+ lost phones traced and returned through Sanchar Saathi).",
- "review_thread_id": null,
- "review_message_ids": [],
+ "review_thread_id": "1a2278042bc21169",
+ "review_message_ids": [
+  "1a2278042bc21169"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false
 }
