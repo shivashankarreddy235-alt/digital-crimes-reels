@@ -1,0 +1,21 @@
+{
+ "episode": 14,
+ "date": "2026-11-29",
+ "slot": "pm",
+ "topic": "Someone could be watching your phone. Check in 60 seconds — the 3 places a watcher shows up (WhatsApp linked device, live location sharing, a hidden app with Accessibility or Device admin access), every check on mock screens, and what to do if you find one (don't delete it first: screenshot, report); law card IT Act s.43 + s.66; BNS s.78 in plain words",
+ "series": "Tech Decoded",
+ "audience": "Everyone with a smartphone, above all women, couples and families (primary)",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 41.6,
+ "cover": "A: SOMEONE COULD BE / WATCHING YOUR PHONE. / CHECK IN 60 SECONDS. (owner's hook; matches frame 1; alternatives B and C rendered)",
+ "note": "Owner's instruction, 29 Nov 2026 (build session): replaces the skipped This Week roundup in the 8 PM slot; built on EP12's pattern.",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false
+}
