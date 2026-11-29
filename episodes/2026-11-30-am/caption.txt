@@ -1,11 +1,11 @@
-Phone stolen? A new SIM won't hide it.
+Call a stranger now. Your name shows up.
 ⚖️ For educational purposes only. Not legal advice.
 
-Every phone has a 15-digit IMEI that stays with it when the SIM changes. Report a lost or stolen phone to the police and on Sanchar Saathi, and its IMEI is blocked on every network in India; if any SIM goes in, the details reach the police. Tampering with an IMEI can mean up to 3 years in jail, a fine up to ₹50 lakh, or both (Telecommunications Act 2023, s.42(3)(c)); abetting it, the same (s.42(6)); cognizable and non-bailable (s.42(7)).
+Since 1 Nov 2026, telecom operators show the caller's registered name on 4G and 5G calls by default (CNAP, DoT circular of 13 Oct 2026). The name comes from the SIM's KYC record: it is the SIM owner's, not proof of who is talking. Getting a SIM through fraud, cheating or personation can mean up to 3 years in jail, a fine up to ₹50 lakh, or both (Telecommunications Act 2023, s.42(3)(e)); abetting it, the same (s.42(6)); cognizable and non-bailable (s.42(7)).
 
-Dial *#06# today and write your IMEI down outside the phone. Buying a used phone? SMS "KYM <IMEI>" to 14422.
+Never hand over a SIM in your name. Check the SIMs in your name on Sanchar Saathi; report any that aren't yours. Fraud call? 1930 or cybercrime.gov.in.
 
 Save this and send it to someone who needs it.
 Voiceover: AI-generated.
 
-#CyberSecurity #CyberSecurityAwareness #MobileTracking #CyberSafety #DigitalCrimes
+#Privacy #CyberSecurityAwareness #CallerID #CyberSafety #DigitalCrimes

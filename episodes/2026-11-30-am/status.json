@@ -1,25 +1,25 @@
 {
-  "episode": 15,
-  "date": "2026-11-30",
-  "slot": "am",
-  "topic": "Phone stolen? A new SIM won't hide it — your phone's 15-digit IMEI: why a new SIM doesn't change it, how a reported phone is blocked on every network and traced (CEIR / Sanchar Saathi), tampering with an IMEI is an offence (Telecommunications Act 2023, s.42(3)(c)), and the one-minute check: dial *#06# and write it down",
-  "series": "Tech Decoded",
-  "audience": "Everyone with a phone; phone-theft victims (primary)",
-  "language": "English text, Hindi voice",
-  "status": "pending",
-  "approved_at": null,
-  "posted_at": null,
-  "media_id": null,
-  "voice": "AI voice (ElevenLabs), Hindi",
-  "length_s": 43.7,
-  "cover": "A: PHONE STOLEN? / A NEW SIM / WON'T HIDE IT. (matches frame 1; alternatives B and C rendered)",
-  "note": "Calendar row 15; trend-scan peg: Mann Ki Baat, 29 Nov 2026 (14 lakh+ lost phones traced and returned through Sanchar Saathi).",
-  "review_thread_id": "1a2278042bc21169",
-  "review_message_ids": [
-    "1a2278042bc21169"
-  ],
-  "handled_reply_ids": [
-    "1a2278188ea1c585"
-  ],
-  "reminder_sent": false
+ "episode": 15,
+ "date": "2026-11-30",
+ "slot": "am",
+ "topic": "Call a stranger now. Your name shows up — CNAP caller-name display: since 1 Nov 2026 your SIM's KYC name shows on 4G/5G calls by default (DoT circular, 13 Oct 2026), so the name is the SIM owner's, not proof of who is talking; never hand over a SIM in your name (Telecommunications Act 2023, s.42(3)(e)); one-minute check: the SIMs in your name on Sanchar Saathi",
+ "series": "Tech Decoded",
+ "audience": "Everyone who makes calls; families sharing SIMs bought in one person's name (primary)",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 43.5,
+ "cover": "A: CALL A STRANGER NOW. / YOUR NAME / SHOWS UP. (matches frame 1; alternatives B and C rendered)",
+ "note": "New version (v2), 29 Nov 2026 evening: the owner replied CHANGES to the IMEI version (\"Change the topic, I don't want this topic. Change the topic and rebuild new topic.\", reply 1a2278188ea1c585, 7:02 PM IST), so EP15 was rebuilt on CNAP (pulled forward from calendar row 29). The IMEI version is in git history (a971f65) and back in the topic bank.",
+ "review_thread_id": "1a2278042bc21169",
+ "review_message_ids": [
+  "1a2278042bc21169"
+ ],
+ "handled_reply_ids": [
+  "1a2278188ea1c585"
+ ],
+ "reminder_sent": false
 }
