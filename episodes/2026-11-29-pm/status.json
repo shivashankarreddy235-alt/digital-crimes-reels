@@ -14,8 +14,10 @@
  "length_s": 41.6,
  "cover": "A: SOMEONE COULD BE / WATCHING YOUR PHONE. / CHECK IN 60 SECONDS. (owner's hook; matches frame 1; alternatives B and C rendered)",
  "note": "Owner's instruction, 29 Nov 2026 (build session): replaces the skipped This Week roundup in the 8 PM slot; built on EP12's pattern.",
- "review_thread_id": null,
- "review_message_ids": [],
+ "review_thread_id": "1a226e69fd3a5177",
+ "review_message_ids": [
+  "1a226e69fd3a5177"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false
 }
