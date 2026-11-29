@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Phone चोरी हो गया? नया SIM डालने से भी वो छुपेगा नहीं।"
+  },
+  {
+   "scene": "imei",
+   "text": "हर phone का एक पंद्रह अंकों का नंबर होता है, IMEI। SIM बदलो, IMEI नहीं बदलता।"
+  },
+  {
+   "scene": "net",
+   "text": "Sanchar Saathi पर block करें, तो ये IMEI हर network पर बंद हो जाता है।"
+  },
+  {
+   "scene": "trail",
+   "text": "कोई भी SIM डाले, details police तक पहुँचती हैं। चौदह लाख से ज़्यादा phone ऐसे लौटे हैं।"
+  },
+  {
+   "scene": "law",
+   "text": "IMEI से छेड़छाड़ जुर्म है। तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है।"
+  },
+  {
+   "scene": "block",
+   "text": "Phone खो गया? Police complaint कीजिए, फिर Sanchar Saathi पर IMEI block कीजिए।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी स्टार हैश ज़ीरो सिक्स हैश dial कीजिए, और IMEI कहीं लिखकर रखिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये checklist screenshot कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "जिसका phone खोया है, उसे ये video भेजिए।"
+  }
+ ]
+}
