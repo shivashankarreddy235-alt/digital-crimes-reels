@@ -6,10 +6,10 @@
  "series": "Tech Decoded",
  "audience": "Everyone with a smartphone, above all women, couples and families (primary)",
  "language": "English text, Hindi voice",
- "status": "approved",
+ "status": "posted",
  "approved_at": "2026-11-29T16:51:49+05:30",
- "posted_at": null,
- "media_id": null,
+ "posted_at": "2026-11-29T20:01:20+05:30",
+ "media_id": "18118249460583819",
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 41.6,
  "cover": "A: SOMEONE COULD BE / WATCHING YOUR PHONE. / CHECK IN 60 SECONDS. (owner's hook; matches frame 1; alternatives B and C rendered)",
@@ -22,5 +22,6 @@
  "handled_reply_ids": [
   "1a226e9b78c9859d"
  ],
- "reminder_sent": false
+ "reminder_sent": false,
+ "permalink": "https://www.instagram.com/reel/DgVDFCqwVo4/"
 }
