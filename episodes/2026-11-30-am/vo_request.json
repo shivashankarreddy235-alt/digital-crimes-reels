@@ -4,31 +4,31 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "Phone चोरी हो गया? नया SIM डालने से भी वो छुपेगा नहीं।"
+   "text": "किसी अनजान को call कीजिए, उसे आपका नाम दिखेगा।"
   },
   {
-   "scene": "imei",
-   "text": "हर phone का पंद्रह अंकों का ID है: IMEI। SIM बदलो, ये नहीं बदलता।"
+   "scene": "cnap",
+   "text": "पहली November से 4G, 5G पर CNAP अपने-आप चालू है।"
   },
   {
-   "scene": "net",
-   "text": "Sanchar Saathi पर block करें, तो ये IMEI हर network पर बंद हो जाता है।"
+   "scene": "how",
+   "text": "नाम आता है SIM के KYC से, app से नहीं।"
   },
   {
-   "scene": "trail",
-   "text": "कोई भी SIM डाले, details police को जाती हैं। चौदह लाख से ज़्यादा phone लौटे।"
+   "scene": "catch",
+   "text": "नाम SIM वाले का दिखता है, बोलने वाले का नहीं।"
+  },
+  {
+   "scene": "risk",
+   "text": "अपने नाम का SIM किसी को मत दीजिए; fraud हुआ, आप भी फँस सकते हैं।"
   },
   {
    "scene": "law",
-   "text": "IMEI से छेड़छाड़? तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है।"
-  },
-  {
-   "scene": "block",
-   "text": "Phone खो गया? Police complaint, फिर Sanchar Saathi पर block।"
+   "text": "धोखे से SIM लेना? तीन साल तक जेल हो सकती है।"
   },
   {
    "scene": "check",
-   "text": "अभी स्टार हैश ज़ीरो सिक्स हैश dial करके IMEI लिख लीजिए।"
+   "text": "अभी Sanchar Saathi पर देखिए, आपके नाम पर कितने SIM हैं।"
   },
   {
    "scene": "shot",
@@ -36,7 +36,7 @@
   },
   {
    "scene": "outro",
-   "text": "जिसका phone खोया है, उसे ये video भेजिए।"
+   "text": "किसी और के नाम का SIM चलाने वाले को ये भेजिए।"
   }
  ]
 }

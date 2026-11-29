@@ -456,16 +456,15 @@ function boot(){buildTimeline();const fonts=['900 100px "Inter Display"','800 10
   Promise.all([...fonts,person,ld(LOGO,base+'logo.png',()=>{LOGO_OK=true;}),ld(WORD,base+'wordmark.png',()=>{WORD_OK=true;})]).then(()=>{window.ready=true;});}
 
 /* =====================================================================================
-   EPISODE (rewrite per episode)  —  EP15 "Phone stolen? A new SIM won't hide it." (TECH DECODED)
-   Calendar row 15 (strategy doc, "Next 14 reels"): your phone's 15-digit fingerprint — IMEI, CEIR, and why changing it
-   is a crime. Peg (trend scan, 29 Nov 2026): Mann Ki Baat, 140th episode — 14 lakh+ lost phones traced and returned.
-   Built on the pattern of EP12 (situation + relief hook, moving dramatised scene under the hook from frame 1, the most
-   useful fact early, a screenshot card with every step, one check on the viewer's own phone).
-   One idea: the IMEI is the phone's own 15-digit ID; a new SIM doesn't change it, so a reported phone is blocked on every
-   network and traced; tampering with it is an offence; write yours down today (*#06#).
-   Explain, never enable: nothing on how IMEIs are changed. Masked digits only (never a real IMEI); generic networks
-   (no operator brands); no government or portal logos. DRAMATISED tag on the opening scene.
-   One law card (Telecommunications Act 2023, s.42(3)(c)); s.42(6) and (7) in the caption and the outro.
+   EPISODE (rewrite per episode)  —  EP15 v2 "Call a stranger now. Your name shows up." (TECH DECODED)
+   Rebuilt 29 Nov 2026 after the owner's CHANGES reply ("Change the topic, I don't want this topic") to the IMEI reel.
+   Topic: CNAP caller-name display (DoT circular, 13 Oct 2026; on by default on 4G/5G from 1 Nov 2026), pulled forward
+   from calendar row 29. Built on the EP12 pattern (situation + twist hook, moving dramatised scene under the hook from
+   frame 1, the most useful fact early, a screenshot card with every check, one check on the viewer's own phone).
+   One idea: your SIM's KYC name now shows on every 4G/5G call you make — so the name is the SIM owner's, not proof of who
+   is talking; never hand over a SIM in your name, and check the SIMs in your name.
+   Masked numbers only; invented names (DRAMATISED); generic mock screens; no operator, government or portal logos.
+   One law card (Telecommunications Act 2023, s.42(3)(e)); s.42(6) as one plain row; s.42(7) in the caption and outro.
    ===================================================================================== */
 const SER='#19e0c8',AMB=COL.amber,RED=COL.red,GRN=COL.green,CY=COL.cyan;
 function sub(s,y,a,o={}){if(a<=0)return;txt(s,540,y,{size:fit(s,o.weight||600,BODY,o.maxW||900,o.size||32),weight:o.weight||600,align:'center',color:o.color||COL.dim,alpha:a});}
@@ -483,128 +482,79 @@ function evRow(x,y,w,icon,title,body,k,c=SER){if(k<=0)return;const e=eOut(clamp(
   ctx.fillStyle=c+'26';ctx.beginPath();ctx.arc(x+76,y+69,46,0,7);ctx.fill();icon(x+76,y+69,26,c);
   txt(title,x+146,y+60,{size:fit(title,900,DISP,w-176,46),weight:900,font:DISP});
   txt(body,x+146,y+106,{size:fit(body,500,BODY,w-176,32),weight:500,color:'#c9d3ea'});ctx.restore();}
-// numbered step badge icon for evRow
-const iNum=n=>(cx,cy,s,c)=>txt(String(n),cx,cy+s*0.55,{size:s*1.6,weight:900,font:DISP,align:'center',color:c});
-// masked IMEI string (never a real number): groups 2 · 6 · 6 · 1
-const MASK='●● ●●●●●● ●●●●●● ●';
-// masked IMEI chip
-function imeiChip(cx,cy,a,o={}){if(a<=0)return;const c=o.c||SER,size=o.size||34;ctx.save();ctx.globalAlpha*=a;ctx.font=font(800,size,MONO);ctx.letterSpacing='2px';
-  const lab='IMEI',lw=ctx.measureText(lab).width,mw=ctx.measureText(MASK).width,w=lw+mw+size*2.2,h=size*1.9;
-  rr(cx-w/2,cy-h/2,w,h,h*0.3);ctx.fillStyle='rgba(3,5,11,0.88)';ctx.fill();stroke(c,3);ctx.shadowColor=c;ctx.shadowBlur=16;ctx.stroke();ctx.shadowBlur=0;
-  ctx.textBaseline='middle';ctx.fillStyle=c;ctx.fillText(lab,cx-w/2+size*0.7,cy+2);ctx.fillStyle='#eef2fa';ctx.fillText(MASK,cx-w/2+size*1.5+lw,cy+2);ctx.restore();}
 function tap(lt,t0,x,y,c='#ffffff'){const k=p(lt,t0,0.45);if(k<=0||k>=1)return;ctx.save();ctx.globalAlpha=(1-k)*0.8;ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,18+k*40,0,7);ctx.fill();ctx.restore();}
+// small icons for this episode
+function iSignal(cx,cy,s,c){ctx.save();ctx.fillStyle=c;for(let i=0;i<4;i++){const h=s*0.35*(i+1);ctx.fillRect(cx-s*0.9+i*s*0.5,cy+s*0.75-h,s*0.32,h);}ctx.restore();}
+function iCal(cx,cy,s,c){ctx.save();stroke(c,s*0.14);rr(cx-s*0.8,cy-s*0.65,s*1.6,s*1.45,s*0.2);ctx.stroke();ctx.fillStyle=c;ctx.fillRect(cx-s*0.8,cy-s*0.65,s*1.6,s*0.38);
+  ctx.fillRect(cx-s*0.45,cy-s*0.95,s*0.14,s*0.4);ctx.fillRect(cx+s*0.31,cy-s*0.95,s*0.14,s*0.4);txt('1',cx,cy+s*0.62,{size:s*0.9,weight:900,font:DISP,align:'center',color:c});ctx.restore();}
+function iPerson(cx,cy,s,c){avatar(cx,cy,s*1.05,c);}
+// masked numbers (never a real number)
+const NUM_YOU='+91 98●●● ●●●21',NUM_THEM='+91 63●●● ●●●47';
 
-// ---- dramatised opening: a phone taken from a café table; the SIM swapped; the IMEI stays ----
-// a dark sleeve + hand reaching in from the right edge to (hx,hy)
-function arm(hx,hy,x1,y1,s){ctx.save();ctx.fillStyle='#02040a';ctx.strokeStyle='#02040a';ctx.lineCap='round';ctx.shadowColor='rgba(255,51,88,0.9)';ctx.shadowBlur=26;
-  ctx.lineWidth=s*0.5;lineSeg(x1,y1,hx+s*0.35,hy-s*0.05);ctx.beginPath();ctx.ellipse(hx,hy,s*0.42,s*0.3,-0.25,0,7);ctx.fill();
-  ctx.lineWidth=s*0.12;for(let i=0;i<4;i++)lineSeg(hx-s*0.2,hy-s*0.18+i*s*0.12,hx-s*0.55,hy-s*0.12+i*s*0.13);ctx.restore();}
-function cafeBG(lt,x,y,w,h){const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'#0a1024');g.addColorStop(0.6,'#101935');g.addColorStop(1,'#05070f');ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
-  // window with night lights, a hanging lamp
-  const wx=x+w*0.06,wy=y+h*0.07,ww=w*0.5,wh=h*0.33;ctx.fillStyle='#04061a';ctx.fillRect(wx,wy,ww,wh);const r=rng(23);
-  for(let i=0;i<16;i++){ctx.save();ctx.globalAlpha*=0.3+0.5*Math.abs(Math.sin(lt*1.6+i));ctx.fillStyle=i%3?'rgba(255,214,140,0.85)':'rgba(220,230,255,0.85)';ctx.fillRect(wx+r()*ww,wy+r()*wh*0.85,3,3);ctx.restore();}
-  stroke('#222c4a',7);ctx.strokeRect(wx,wy,ww,wh);lineSeg(wx+ww/2,wy,wx+ww/2,wy+wh);
-  const lx=x+w*0.78;stroke('#2a3456',3);lineSeg(lx,y,lx,y+h*0.14);ctx.fillStyle='#1d2648';ctx.beginPath();ctx.moveTo(lx-40,y+h*0.2);ctx.lineTo(lx+40,y+h*0.2);ctx.lineTo(lx+18,y+h*0.14);ctx.lineTo(lx-18,y+h*0.14);ctx.closePath();ctx.fill();
-  const lg=ctx.createRadialGradient(lx,y+h*0.22,5,lx,y+h*0.5,h*0.55);lg.addColorStop(0,'rgba(255,214,140,0.28)');lg.addColorStop(1,'rgba(255,214,140,0)');ctx.fillStyle=lg;ctx.fillRect(x,y,w,h);}
-function theftScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();cafeBG(lt,x,y,w,h);
-  const cut=eInOut(p(lt,1.15,0.25));
-  // A: wide shot — phone on the table, a hand takes it
-  if(cut<1){ctx.save();ctx.globalAlpha*=1-cut;const tY=y+h*0.66;ctx.fillStyle='#141b36';ctx.beginPath();ctx.moveTo(x,tY);ctx.lineTo(x+w,tY-30);ctx.lineTo(x+w,y+h);ctx.lineTo(x,y+h);ctx.closePath();ctx.fill();
-    stroke('rgba(255,255,255,0.08)',3);lineSeg(x,tY,x+w,tY-30);
-    // coffee cup
-    const cx0=x+w*0.22,cy0=tY+20;ctx.fillStyle='#d9dde8';rr(cx0-46,cy0-70,92,86,14);ctx.fill();ctx.fillStyle='#b9c0d3';ctx.beginPath();ctx.ellipse(cx0,cy0+18,70,14,0,0,7);ctx.fill();
-    stroke('#d9dde8',8);ctx.beginPath();ctx.arc(cx0+50,cy0-30,18,-1.2,1.2);ctx.stroke();
-    for(let i=0;i<2;i++){ctx.save();ctx.globalAlpha*=0.35;stroke('#ffffff',3);const o=Math.sin(lt*3+i)*8;ctx.beginPath();ctx.moveTo(cx0-12+i*22,cy0-80);ctx.quadraticCurveTo(cx0+o+i*22,cy0-110,cx0-8+i*22,cy0-140);ctx.stroke();ctx.restore();}
-    // the phone, then the hand
-    const grab=eInOut(p(lt,0.15,0.5)),away=eInOut(p(lt,0.7,0.45));const px=lerp(x+w*0.52,x+w*1.15,away),py=tY+10-away*30;
-    ctx.save();ctx.translate(px,py);ctx.rotate(-0.08);rr(-70,-26,140,52,12);ctx.fillStyle='#0a0f1f';ctx.fill();stroke(SER,3);ctx.shadowColor=SER;ctx.shadowBlur=20*(0.6+0.4*Math.sin(lt*8));ctx.stroke();ctx.restore();
-    const hx=lerp(x+w*1.1,px+10,grab),hy=lerp(tY-120,py-10,grab);arm(hx,hy,x+w+40,tY-220+away*20,120);
-    ctx.restore();}
-  // B: close-up — the SIM tray pops, the old SIM out, a new SIM in; the IMEI chip stays the same
-  if(cut>0){ctx.save();ctx.globalAlpha*=cut;const pcx=x+w*0.44,pcy=y+h*0.5,pw=250,ph=470,push=1+0.04*p(lt,1.2,2.6);
-    ctx.translate(pcx,pcy);ctx.scale(push,push);ctx.translate(-pcx,-pcy);
-    const S=phoneFrame(pcx,pcy,pw,ph,{time:'9:42',glow:'rgba(25,224,200,0.35)'});
-    txt('9:42',pcx,S.y+S.h*0.3,{size:78,weight:300,align:'center',color:'#e8ecf6'});txt('Locked',pcx,S.y+S.h*0.3+46,{size:26,weight:600,align:'center',color:COL.dim});
-    iLock(pcx,S.y+S.h*0.62,34,'#e8ecf6');
-    // SIM tray on the right edge
-    const out=eOut(p(lt,1.35,0.25))*(1-eInOut(p(lt,2.35,0.25))),trX=pcx+pw/2-4+out*70,trY=pcy+60;
-    if(out>0.02){ctx.fillStyle='#8a93ad';rr(pcx+pw/2-14,trY-30,out*90,60,10);ctx.fill();}
-    // old SIM flies out
-    const fly=eOut(p(lt,1.6,0.45));if(fly<1&&lt>=1.35){const sx=lerp(trX+10,trX+170,fly),sy=lerp(trY,trY-200,fly);sim(sx,sy,58,RED,1-fly*0.3);if(fly>0.2){ctx.save();ctx.globalAlpha*=clamp((fly-0.2)*3)*(1-fly*0.3);iCross(sx,sy-80,30,RED);ctx.restore();}}
-    
-    // new SIM slides in
-    const inK=eInOut(p(lt,1.95,0.4));if(inK>0&&inK<1)sim(lerp(trX+180,trX+30,inK),lerp(trY+120,trY,inK),lerp(58,44,inK),AMB,1-eOut(p(lt,2.3,0.12)));
-    ctx.restore();
-    // the IMEI chip: unchanged
-    const ca=eOut(p(lt,1.25,0.3))*cut;imeiChip(x+w/2,y+h-78,ca,{size:30});
-    stamp(x+w*0.8,y+h*0.26,'SAME ID',SER,p(lt,2.6,0.3),-0.12,50);}
-  const vg=ctx.createRadialGradient(x+w/2,y+h/2,h*0.3,x+w/2,y+h/2,w*0.75);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,0.45)');ctx.fillStyle=vg;ctx.fillRect(x,y,w,h);
+// ---- dramatised opening: you call a stranger; your registered name lands on their screen ----
+function outgoing(cx,cy,w,h,lt,a){const S=phoneFrame(cx,cy,w,h,{alpha:a,top:'#141a2e',bottom:'#0a0d18',time:'7:01'});ctx.save();ctx.globalAlpha*=a;const fs=w*0.068;
+  txt('Calling…',cx,S.y+fs*1.6,{size:fs*0.8,weight:600,color:COL.dim,align:'center'});
+  const ay=S.y+S.h*0.3,ar=w*0.17;ctx.save();ctx.fillStyle='#2a3352';ctx.beginPath();ctx.arc(cx,ay,ar,0,7);ctx.fill();ctx.clip();avatar(cx,ay+ar*0.3,ar*1.15,'#8b95b8');ctx.restore();
+  txt('Unknown number',cx,ay+ar+fs*1.8,{size:fit('Unknown number',800,BODY,S.w-40,fs*1.0),weight:800,align:'center'});
+  txt(NUM_THEM,cx,ay+ar+fs*3.0,{size:fit(NUM_THEM,600,MONO,S.w-30,fs*0.72),weight:600,font:MONO,align:'center',color:COL.dim});
+  const by=S.y+S.h-fs*2.6;ctx.fillStyle=COL.red;ctx.beginPath();ctx.arc(cx,by,fs*1.2,0,7);ctx.fill();handset(cx,by+fs*0.1,fs*0.68,'#fff',2.36);ctx.restore();}
+function hookScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'#0a1024');g.addColorStop(1,'#05070f');ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
+  const lcx=x+w*0.25,rcx=x+w*0.75,cy=y+h*0.53,pw=300,ph=560;
+  // you: calling
+  const la=eOut(p(lt,0,0.25));ctx.save();ctx.translate(0,(1-la)*30);outgoing(lcx,cy,pw,ph,lt,la);ctx.restore();
+  pill(lcx,y+40,'YOU',SER,{size:24,ls:3,fillA:'33',alpha:la,weight:900});
+  // the call travels
+  const tk=eOut(p(lt,0.35,0.5));if(tk>0){ctx.save();stroke('rgba(25,224,200,0.85)',4);ctx.setLineDash([10,12]);ctx.lineDashOffset=-lt*80;lineSeg(lcx+pw/2+6,cy-60,lerp(lcx+pw/2+6,rcx-pw/2-6,tk),cy-60);ctx.restore();
+    if(tk<1){const bx=lerp(lcx+pw/2+6,rcx-pw/2-6,tk);ctx.save();ctx.fillStyle=SER;ctx.shadowColor=SER;ctx.shadowBlur=20;ctx.beginPath();ctx.arc(bx,cy-60,10,0,7);ctx.fill();ctx.restore();}}
+  // a stranger: ringing, your name on the screen
+  const ra=eOut(p(lt,0.75,0.3));if(ra>0){callScreen(rcx,cy,pw,ph,{lt,name:'RAVI SHARMA',number:NUM_YOU,alpha:ra,label:'Incoming call'});
+    pill(rcx,y+40,'A STRANGER',COL.dim,{size:24,ls:3,fillA:'22',alpha:ra,weight:900});
+    const hk=eOut(p(lt,1.3,0.3));if(hk>0){const fs=pw*0.068,ny=cy-ph/2+12+fs*2.4+(ph-24-fs*2.4)*0.3+pw*0.19+fs*1.9;ctx.save();ctx.globalAlpha*=hk*(0.75+0.25*Math.sin(lt*6));stroke(AMB,4);ctx.shadowColor=AMB;ctx.shadowBlur=18;rr(rcx-pw/2+16,ny-fs*1.25,pw-32,fs*1.75,14);ctx.stroke();ctx.restore();}}
+  stamp(rcx,y+h-70,'YOUR NAME',AMB,p(lt,1.9,0.3),-0.1,44);
   ctx.restore();ctx.save();rr(x,y,w,h,30);stroke(SER,3);ctx.globalAlpha=0.55;ctx.shadowColor=SER;ctx.shadowBlur=24;ctx.stroke();ctx.restore();
-  pill(x+w-24,y+40,'DRAMATISED',AMB,{size:18,ls:2,align:'right',fillA:'33'});}
+  pill(x+w/2,y+h-22,'DRAMATISED · invented name, masked numbers',AMB,{size:18,ls:2,fillA:'33'});}
 
-// ---- the 15 digits: 8 model + 6 this phone + 1 check ----
-function digitsRow(lt,t0,y){const n=15,bw=52,gap=8,x0=540-(n*bw+(n-1)*gap)/2;const grp=i=>i<8?0:i<14?1:2,GC=[SER,AMB,'#9b7bff'];
-  for(let i=0;i<n;i++){const k=eOut(p(lt,t0+i*0.06,0.2));if(k<=0)continue;const x=x0+i*(bw+gap),gk=eOut(p(lt,t0+1.1+grp(i)*0.45,0.3)),c=gk>0?GC[grp(i)]:'#9aa7c7';
-    ctx.save();ctx.globalAlpha*=k;ctx.translate(0,(1-k)*-24);rr(x,y,bw,74,10);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(c,3);ctx.stroke();
-    ctx.fillStyle=c;ctx.beginPath();ctx.arc(x+bw/2,y+37,9,0,7);ctx.fill();ctx.restore();}
-  [[0,8,'MODEL','8 digits'],[8,14,'THIS PHONE','6 digits'],[14,15,'CHECK','1']].forEach(([a,b,lab,sm],gi)=>{const gk=eOut(p(lt,t0+1.1+gi*0.45,0.3));if(gk<=0)return;
-    const xa=x0+a*(bw+gap),xb=x0+b*(bw+gap)-gap,c=GC[gi];ctx.save();ctx.globalAlpha*=gk;stroke(c,4);ctx.beginPath();ctx.moveTo(xa+4,y+92);ctx.lineTo(xa+4,y+108);ctx.lineTo(xb-4,y+108);ctx.lineTo(xb-4,y+92);ctx.stroke();
-    const al=gi===2?'right':'center',cx=gi===2?xb:(xa+xb)/2;txt(lab,cx,y+156,{size:gi===2?30:36,weight:900,font:DISP,align:al,color:c});txt(sm,cx,y+196,{size:30,weight:600,align:al,color:COL.dim});ctx.restore();});}
-function idCard(x,y,w,h,k,c,title,big,body,draw){if(k<=0)return;const e=eOut(clamp(k));ctx.save();ctx.globalAlpha*=clamp(k*2.5);ctx.translate(0,(1-e)*50);card(x,y,w,h,c);
-  draw(x+w/2,y+130);txt(title,x+w/2,y+250,{size:40,weight:900,font:DISP,align:'center',color:c,ls:2});txt(big,x+w/2,y+302,{size:fit(big,800,BODY,w-40,36),weight:800,align:'center'});
-  para(body,x+30,y+350,w-60,{size:30,weight:500,color:'#c9d3ea',lh:38});ctx.restore();}
-
-// ---- the network check: phone + new SIM → tower → block list → every network says no ----
-function netDiagram(lt){const tx=520,tyB=1290,th=440;
-  // block list
-  const bk=eOut(p(lt,0.3,0.3));if(bk>0){ctx.save();ctx.globalAlpha*=bk;card(150,500,780,150,RED);txt('BLOCK LIST · CEIR',190,546,{size:26,weight:900,ls:3,color:COL.dim});
-    ctx.font=font(800,34,MONO);ctx.fillStyle='#eef2fa';ctx.letterSpacing='2px';ctx.fillText(MASK,190,612);ctx.restore();stamp(800,592,'BLOCKED',RED,p(lt,0.75,0.3),-0.08,40);}
-  // phone + new SIM
-  const pa=eOut(p(lt,0.1,0.3));if(pa>0){ctx.save();ctx.globalAlpha*=pa;phone(200,1010,190,SER,0.9);sim(200,1010,64,AMB,1);txt('NEW SIM',200,1240,{size:30,weight:900,ls:2,align:'center',color:AMB});ctx.restore();}
-  // tower
-  tower(tx,tyB,th,CY,lt,eOut(p(lt,0.2,0.3)));
-  const sk=eOut(p(lt,1.3,0.4));if(sk>0){ctx.save();stroke('rgba(25,224,200,0.8)',4);ctx.setLineDash([10,10]);ctx.lineDashOffset=-lt*60;lineSeg(305,950,lerp(305,tx-50,sk),lerp(950,tyB-th+40,sk));ctx.restore();waves(tx,tyB-th,lt,CY,3,110,sk);}
-  // tower asks the block list
-  const ak=eOut(p(lt,1.6,0.3));if(ak>0){ctx.save();stroke('rgba(255,51,88,0.8)',4);ctx.setLineDash([8,10]);lineSeg(tx,tyB-th-10,tx,lerp(tyB-th-10,660,ak));ctx.restore();}
-  // three generic networks
-  ['NETWORK A','NETWORK B','NETWORK C'].forEach((nm,i)=>{const t0=2.0+i*0.35,k=eOut(p(lt,t0,0.3));if(k<=0)return;const y=770+i*185;
-    ctx.save();stroke('rgba(255,51,88,0.55)',3);lineSeg(tx+40,tyB-th+60,lerp(tx+40,745,k),lerp(tyB-th+60,y+65,k));ctx.restore();
-    ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*40,0);rr(745,y,240,130,22);ctx.fillStyle='rgba(14,22,46,0.95)';ctx.fill();stroke(RED,3);ctx.stroke();
-    txt(nm,865,y+56,{size:30,weight:800,align:'center'});const xk=eOut(p(lt,t0+0.2,0.25));if(xk>0){ctx.globalAlpha*=xk;txt('✗ BLOCKED',865,y+104,{size:30,weight:900,align:'center',color:RED});}ctx.restore();});}
-
-// ---- the trail: any SIM in → details recorded → shared with police ----
-function trailFlow(lt){const nodes=[[sim,['ANY SIM','GOES IN'],0.3],[iDoc,['DETAILS','RECORDED'],1.0],[iPin,['SHARED WITH','POLICE'],1.7]];
-  nodes.forEach(([ic,lab,t0],i)=>{const k=eOut(p(lt,t0,0.3));if(k<=0)return;const x=90+i*315,y=510,w=270,h=270;
-    if(i>0)arrowTo(x-42,y+h/2,x-8,y+h/2,SER,k,5);
-    ctx.save();ctx.globalAlpha*=k;ctx.translate(0,(1-k)*40);card(x,y,w,h,i===2?AMB:SER);const c=i===2?AMB:SER;
-    if(ic===sim)sim(x+w/2,y+88,60,AMB,1);else if(ic===iPin)iPin(x+w/2,y+118,34,c);else ic(x+w/2,y+88,40,c);
-    lab.forEach((l,j)=>txt(l,x+w/2,y+190+j*40,{size:fit(lab[0].length>lab[1].length?lab[0]:lab[1],900,DISP,w-28,34),weight:900,font:DISP,align:'center'}));ctx.restore();});}
-
-// ---- mock dialer: *#06# → the IMEI popup (masked) ----
-function dialer(cx,cy,w,h,lt,o){const a=o.alpha??1;if(a<=0)return;const S=phoneFrame(cx,cy,w,h,{alpha:a,top:'#141a2e',bottom:'#0a0d18',time:'7:01'});ctx.save();ctx.globalAlpha*=a;const fs=w*0.06;
-  const code='*#06#',n=Math.floor(code.length*clamp((lt-o.tNum)/1.2)+0.0001),shown=code.slice(0,Math.min(5,Math.max(0,n)));
-  txt(shown||' ',cx,S.y+fs*2.8,{size:fs*2.4,weight:800,font:MONO,align:'center',color:'#fff',ls:8});
-  const keys=['1','2','3','4','5','6','7','8','9','*','0','#'],kw=S.w/3,ky0=S.y+fs*4.6,kh=fs*2.45,last=shown.slice(-1),pressing=lt-o.tNum<1.25&&n>0&&lt>=o.tNum;
-  keys.forEach((k,i)=>{const X=S.x+kw*(i%3)+kw/2,Y=ky0+Math.floor(i/3)*kh+kh/2,hot=pressing&&k===last;ctx.fillStyle=hot?'rgba(25,224,200,0.45)':'rgba(255,255,255,0.07)';ctx.beginPath();ctx.arc(X,Y,fs*1.0,0,7);ctx.fill();
-    txt(k,X,Y+fs*0.4,{size:fs*1.1,weight:700,align:'center',color:'#fff'});});
-  const by=ky0+4*kh+fs*0.9;ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(cx,by,fs*1.05,0,7);ctx.fill();handset(cx,by+fs*0.05,fs*0.6,'#062414',0);
-  // popup
-  const e=eOut(p(lt,o.tPop,0.3));if(e>0){ctx.fillStyle=`rgba(0,0,0,${0.55*e})`;rr(S.x,S.y-fs*2.4,S.w,S.h+fs*2.4,40);ctx.fill();
-    ctx.save();ctx.globalAlpha*=e;const pw=S.w-fs*1.6,phh=fs*7.6,px=cx-pw/2,py=cy-phh/2;ctx.translate(cx,cy);ctx.scale(0.9+0.1*e,0.9+0.1*e);ctx.translate(-cx,-cy);
-    rr(px,py,pw,phh,fs*0.7);ctx.fillStyle='#232b45';ctx.fill();stroke('rgba(255,255,255,0.15)',2);ctx.stroke();
-    txt('IMEI',px+fs*1.0,py+fs*1.8,{size:fs*1.15,weight:800,color:'#fff'});
-    txt(MASK,px+fs*1.0,py+fs*3.7,{size:fit(MASK,800,MONO,pw-fs*2,fs*1.0),weight:800,font:MONO,color:SER,ls:1});
-    txt('OK',px+pw-fs*1.2,py+phh-fs*0.9,{size:fs*0.9,weight:800,align:'right',color:SER});ctx.restore();}
+// ---- flow of nodes (3 cards with arrows) ----
+function flow3(lt,y,nodes,c=SER){nodes.forEach(([draw,lab,t0,cc],i)=>{const k=eOut(p(lt,t0,0.3));if(k<=0)return;const x=90+i*315,w=270,h=270,col=cc||c;
+  if(i>0)arrowTo(x-42,y+h/2,x-8,y+h/2,col,k,5);
+  ctx.save();ctx.globalAlpha*=k;ctx.translate(0,(1-k)*40);card(x,y,w,h,col);draw(x+w/2,y+92,col);
+  const longest=lab.reduce((a,b)=>a.length>b.length?a:b);lab.forEach((l,j)=>txt(l,x+w/2,y+196+j*40,{size:fit(longest,900,DISP,w-28,34),weight:900,font:DISP,align:'center'}));ctx.restore();});}
+// operator's KYC record card (masked)
+function kycCard(lt,t0,x,y,w,h){const a=eOut(p(lt,t0,0.3));if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*30);card(x,y,w,h,AMB);
+  txt('OPERATOR’S KYC RECORD · from your SIM form',x+40,y+56,{size:fit('OPERATOR’S KYC RECORD · from your SIM form',800,BODY,w-80,26,2),weight:800,ls:2,color:AMB});
+  ctx.fillStyle=AMB+'55';ctx.fillRect(x+40,y+78,w-80,2);
+  const rows=[['NAME','RAVI SHARMA'],['NUMBER','98●●● ●●●21'],['ID PROOF','checked at purchase']];
+  rows.forEach(([k,v],i)=>{const rk=eOut(p(lt,t0+0.25+i*0.25,0.25));if(rk<=0)return;const yy=y+132+i*56;ctx.save();ctx.globalAlpha*=rk;
+    txt(k,x+40,yy,{size:28,weight:700,color:COL.dim,ls:2});txt(v,x+300,yy,{size:fit(v,800,i===1?MONO:BODY,w-340,36),weight:800,font:i===1?MONO:BODY,color:i===0?COL.white:'#c9d3ea'});ctx.restore();});
   ctx.restore();}
+// two-column comparison
+function vsCards(lt,t0,y){const L=[['CALLER-ID APPS','Names other users','saved for your number',COL.dim],['CNAP','The name on your','SIM’s KYC record',SER]];
+  L.forEach(([t,b1,b2,c],i)=>{const k=eOut(p(lt,t0+i*0.35,0.3));if(k<=0)return;const x=90+i*465,w=435,h=220;ctx.save();ctx.globalAlpha*=k;ctx.translate(0,(1-k)*30);card(x,y,w,h,c);
+    txt(t,x+w/2,y+64,{size:fit(t,900,DISP,w-40,40),weight:900,font:DISP,align:'center',color:c,ls:2});txt(b1,x+w/2,y+124,{size:32,weight:600,align:'center',color:'#c9d3ea'});txt(b2,x+w/2,y+168,{size:32,weight:800,align:'center'});ctx.restore();});}
 
-// ---- screenshot card: every step in one card ----
-const CHECKS=[['1 · DIAL *#06#','Write your IMEI down, outside the phone.',SER],['2 · PHONE LOST OR STOLEN?','Police complaint first. Keep a copy.',SER],
-  ['3 · DUPLICATE SIM','Your number back, for the OTP.',SER],['4 · SANCHAR SAATHI → BLOCK','IMEI + complaint + ID → keep the Request ID',SER],
-  ['5 · FOUND IT?','Tell the police, then unblock with the Request ID.',GRN],['6 · BUYING A USED PHONE?','SMS “KYM <IMEI>” to 14422 first.',AMB]];
+// ---- the check: a generic, masked "connections in your name" list ----
+function connScreen(cx,cy,w,h,lt,o){const a=o.alpha??1;if(a<=0)return;const S=phoneFrame(cx,cy,w,h,{alpha:a,top:'#141a2e',bottom:'#0a0d18',time:'7:02'});ctx.save();ctx.globalAlpha*=a;const fs=w*0.058;
+  txt('Mobile connections',S.x+fs*1.0,S.y+fs*1.6,{size:fs*1.2,weight:800,color:'#fff'});txt('in your name',S.x+fs*1.0,S.y+fs*2.9,{size:fs*1.2,weight:800,color:'#fff'});
+  const vk=eOut(p(lt,o.tOtp,0.3));if(vk>0){ctx.save();ctx.globalAlpha*=vk;iCheck(S.x+fs*1.5,S.y+fs*4.55,fs*0.7,GRN,vk);txt('Verified with OTP',S.x+fs*2.6,S.y+fs*4.85,{size:fs*0.8,weight:700,color:GRN});ctx.restore();}
+  const rows=[['98●●● ●●●21','This phone',GRN],['70●●● ●●●45','Yours',GRN],['63●●● ●●●08','Not yours?',RED]];
+  rows.forEach(([n,lab,c],i)=>{const k=eOut(p(lt,o.tList+i*0.3,0.3));if(k<=0)return;const ry=S.y+fs*6.2+i*fs*4.2;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*30,0);
+    rr(S.x+fs*0.6,ry,S.w-fs*1.2,fs*3.6,fs*0.5);ctx.fillStyle=i===2?'rgba(255,51,88,0.12)':'rgba(255,255,255,0.06)';ctx.fill();if(i===2){stroke(RED,2);ctx.stroke();}
+    txt(n,S.x+fs*1.3,ry+fs*1.55,{size:fs*1.05,weight:800,font:MONO,color:'#fff'});txt(lab,S.x+fs*1.3,ry+fs*2.85,{size:fs*0.8,weight:600,color:c});
+    if(i<2)iCheck(S.x+S.w-fs*1.9,ry+fs*1.8,fs*0.7,GRN,1);
+    else{const bx=S.x+S.w-fs*0.9,rep=lt>o.tTap+0.15;rr(bx-fs*5.2,ry+fs*1.05,fs*4.6,fs*1.5,fs*0.75);ctx.fillStyle=rep?'rgba(53,242,154,0.25)':RED;ctx.fill();
+      txt(rep?'Reported':'Not my number',bx-fs*2.9,ry+fs*2.05,{size:fit('Not my number',800,BODY,fs*4.2,fs*0.72),weight:800,align:'center',color:'#fff'});}
+    ctx.restore();});
+  ctx.restore();
+  const ry=cy-h/2+12+w*0.058*2.4+w*0.058*6.2+2*w*0.058*4.2;tap(lt,o.tTap,cx+w/2-12-w*0.058*3.8,ry+w*0.058*1.8,'#ffffff');}
+
+// ---- screenshot card: every check in one card ----
+const CHECKS=[['1 · YOUR NAME SHOWS ON YOUR CALLS','4G & 5G, since 1 Nov 2026. On by default.',SER],['2 · IT’S YOUR SIM’S KYC NAME','From your operator’s records. Not an app.',SER],
+  ['3 · A NAME IS NOT PROOF','It’s the SIM owner’s name, not the speaker’s.',AMB],['4 · NEVER HAND OVER A SIM IN YOUR NAME','If it’s used for fraud, it can come back to you.',RED],
+  ['5 · CHECK THE SIMS IN YOUR NAME','Sanchar Saathi → OTP → “Not my number”.',GRN],['6 · WRONG NAME SHOWING?','Complain to your operator.',GRN]];
 function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=1100;ctx.save();ctx.globalAlpha*=a;card(x,y,w,h,COL.white);
   const br=46;stroke(COL.white,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+74,{size:44,weight:900,font:DISP,align:'center',ls:4});
-  const t2='YOUR PHONE’S 15-DIGIT ID: SAVE IT · BLOCK IT · CHECK IT';txt(t2,x+w/2,y+124,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:SER});
+  const t2='CALLER NAME (CNAP): WHAT SHOWS · WHAT TO CHECK';txt(t2,x+w/2,y+124,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:SER});
   ctx.fillStyle=SER+'66';ctx.fillRect(x+48,y+150,w-96,2);
   const y0=y+236,st=150,lx=x+86;
   CHECKS.forEach(([lab,s,c],i)=>{const k=eOut(p(lt,t0+i*step,0.25));if(k<=0)return;const yy=y0+i*st;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-40,0);
@@ -615,89 +565,93 @@ function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=11
 
 // 1 — hook: frame 1 = the title over the dramatised scene; the voice starts with it
 function sHook(lt){const k=eOut(p(lt,0,0.3));
-  theftScene(lt,90,640,900,690);
-  ctx.save();ctx.translate(540,440);ctx.scale(1+0.05*(1-k),1+0.05*(1-k));txt('PHONE STOLEN?',0,0,{size:fit('PHONE STOLEN?',900,DISP,920,140),weight:900,font:DISP,align:'center'});ctx.restore();
-  txt('A NEW SIM WON’T HIDE IT.',540,575,{size:fit('A NEW SIM WON’T HIDE IT.',900,DISP,920,100),weight:900,font:DISP,align:'center',color:SER,glow:24});
-  sub('Your phone has a 15-digit ID.',1416,eOut(p(lt,2.0,0.35)),{color:COL.white,weight:800,size:42});}
-// 2 — what the IMEI is
-function sIMEI(lt){chapLabel(lt,'HOW IT WORKS');head('IMEI: your phone’s 15-digit ID',440,0.05,lt,{size:62});
-  digitsRow(lt,0.3,540);
-  idCard(90,860,430,410,p(lt,3.1,0.35),AMB,'SIM','YOUR NUMBER','Swap it any time.',(cx,cy)=>{const sw=eInOut(p(lt,3.9,0.5));if(sw<1)sim(cx-sw*120,cy-sw*40,70,RED,1-sw);sim(cx+(1-sw)*120,cy,70,AMB,sw);});
-  idCard(560,860,430,410,p(lt,3.3,0.35),SER,'IMEI','YOUR PHONE','Stays with the phone.',(cx,cy)=>{phone(cx,cy,64,SER,0.9);if(lt>4.2){ctx.save();ctx.globalAlpha*=eOut(p(lt,4.2,0.3));iCheck(cx+58,cy+40,34,GRN,eOut(p(lt,4.2,0.3)));ctx.restore();}});
-  kineticCaption(lt,[[4.1,'SIM ≠ IMEI',SER]],{y:1380,hold:2.4});}
-// 3 — reported: blocked on every network
-function sNet(lt){chapLabel(lt,'BLOCKED');head('Blocked? Every network says no.',440,0.05,lt,{size:62});
-  netDiagram(lt);
-  sub('Blocked across all networks in India.',1392,eOut(p(lt,3.1,0.3)),{size:40,color:COL.white,weight:800});
-  sub('Source: CEIR user manual (DoT)',1446,eOut(p(lt,3.2,0.3)),{size:30,weight:600});}
-// 4 — the trail: any SIM in → the police; 14 lakh+ returned
-function sTrail(lt){chapLabel(lt,'THE TRAIL');head('Any SIM goes in. Police get the details.',440,0.05,lt,{size:56});
-  trailFlow(lt);
-  dataCard(90,850,900,330,{num:14,suffix:' LAKH+',label:'lost phones traced and returned to their owners',c:AMB,k:p(lt,2.7,0.8),alpha:eOut(p(lt,2.6,0.3)),size:120,labelSize:38});
-  sub('Sanchar Saathi · Mann Ki Baat, 29 Nov 2026 (DD India)',1226,eOut(p(lt,2.8,0.3)),{size:30,weight:600});
-  sub('It starts when you report it.',1330,eOut(p(lt,4.0,0.3)),{size:42,color:COL.white,weight:800});}
-// 5 — the law: the one law card
+  hookScene(lt,90,640,900,720);
+  ctx.save();ctx.translate(540,440);ctx.scale(1+0.05*(1-k),1+0.05*(1-k));txt('CALL A STRANGER NOW.',0,0,{size:fit('CALL A STRANGER NOW.',900,DISP,920,130),weight:900,font:DISP,align:'center'});ctx.restore();
+  txt('YOUR NAME SHOWS UP.',540,575,{size:fit('YOUR NAME SHOWS UP.',900,DISP,920,110),weight:900,font:DISP,align:'center',color:SER,glow:24});
+  sub('Your SIM’s registered name, on their screen.',1430,eOut(p(lt,2.2,0.35)),{color:COL.white,weight:800,size:40});}
+// 2 — what CNAP is: the rule since 1 Nov 2026
+function sCnap(lt){chapLabel(lt,'HOW IT WORKS');head('CNAP: Calling Name Presentation',440,0.05,lt,{size:60});
+  evRow(90,530,900,iCal,'SINCE 1 NOV 2026','DoT order of 13 Oct 2026, across India.',p(lt,0.4,0.35),SER);
+  evRow(90,690,900,iSignal,'ON 4G & 5G CALLS','2G and 3G: to be decided separately.',p(lt,1.1,0.35),SER);
+  evRow(90,850,900,(cx,cy,s,c)=>iCheck(cx,cy,s,c,1),'ON BY DEFAULT','No request needed. No switch-off in the order.',p(lt,1.8,0.35),AMB);
+  stamp(540,1130,'ON FOR EVERYONE',AMB,p(lt,2.6,0.3),-0.06,52);
+  sub('Source: DoT circular, 13 Oct 2026 (via ThePrint, Business Standard, AIR)',1300,eOut(p(lt,2.9,0.3)),{size:28,weight:600});}
+// 3 — where the name comes from
+function sHow(lt){chapLabel(lt,'WHERE THE NAME COMES FROM');head('Where your name comes from',440,0.05,lt,{size:62});
+  flow3(lt,500,[[(cx,cy,c)=>phone(cx,cy,72,c,0.8),['YOUR','CALL'],0.2],[(cx,cy,c)=>iDoc(cx,cy,40,c),['OPERATOR’S','KYC RECORD'],0.7,AMB],[(cx,cy,c)=>phone(cx,cy,72,c,0.8),['THEIR','SCREEN'],1.2]]);
+  kycCard(lt,1.6,90,810,900,290);
+  vsCards(lt,2.6,1140);
+  kineticCaption(lt,[[3.0,'FROM YOUR KYC · NOT AN APP',SER]],{y:1440,hold:2.4});}
+// 4 — the catch: the name is the SIM owner's
+function sCatch(lt){chapLabel(lt,'THE CATCH',AMB);head('The name is the SIM owner’s.',440,0.05,lt,{size:66});
+  sub('Not proof of who is talking.',512,eOut(p(lt,0.3,0.3)),{size:40,color:AMB,weight:800});
+  evRow(90,580,900,iPerson,'SIM IN YOUR FATHER’S NAME?','His name shows when you call.',p(lt,0.6,0.35),SER);
+  evRow(90,740,900,iWarn,'YOUR SIM IN SOMEONE ELSE’S HAND?','Your name shows on their calls.',p(lt,1.4,0.35),RED);
+  const ca=eOut(p(lt,2.0,0.3));if(ca>0){callScreen(540,1150,280,420,{lt,name:'RAVI SHARMA',number:NUM_YOU,alpha:ca,label:'Incoming call'});}
+  const q=eOut(p(lt,2.4,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;avatar(830,1130,120,'#2a3352');txt('?',830,1150,{size:110,weight:900,font:DISP,align:'center',color:AMB});txt('WHO’S TALKING?',830,1260,{size:28,weight:900,align:'center',color:COL.dim,ls:2});ctx.restore();}
+  kineticCaption(lt,[[2.8,'NAME ≠ PROOF',AMB]],{y:1430,hold:2.6});}
+// 5 — the risk: a SIM in your name, given away
+function sRisk(lt){chapLabel(lt,'THE RISK',RED);head('Gave a SIM in your name away?',440,0.05,lt,{size:62});
+  flow3(lt,500,[[(cx,cy,c)=>sim(cx,cy,66,c,1),['SIM IN','YOUR NAME'],0.3,AMB],[(cx,cy,c)=>avatar(cx,cy+8,70,c),['SOMEONE','ELSE USES IT'],0.9,COL.dim],[(cx,cy,c)=>{phone(cx,cy,72,c,0.8);},['FRAUD CALL:','YOUR NAME'],1.5,RED]]);
+  stamp(540,860,'IT CAN COME BACK TO YOU',RED,p(lt,2.1,0.3),-0.05,46);
+  const ck=eOut(p(lt,2.6,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;ctx.translate(0,(1-ck)*30);card(90,960,900,280,RED);
+    para('Ministry of Communications: if a SIM someone took in their name and gave away is used for fraud, the original holder can become an offender too.',140,1030,800,{size:34,weight:700,lh:46});
+    txt('Statement, 4 Mar 2025 (The Tribune) · DoT caution, 21 Sep 2026 (Digit)',140,1210,{size:fit('Statement, 4 Mar 2025 (The Tribune) · DoT caution, 21 Sep 2026 (Digit)',500,BODY,800,26),weight:500,color:COL.dim});ctx.restore();}}
+// 6 — the law: the one law card
 function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
-  lawCard(90,450,900,480,'TELECOMMUNICATIONS ACT 2023','Section 42(3)(c) · tampering with identifiers',
-    [['Tampering with a telecom identifier, like your phone’s ',false],['IMEI',true],[': ',false],['up to 3 years in jail, a fine up to ₹50 lakh',true],[', or both.',false]],
+  lawCard(90,450,900,480,'TELECOMMUNICATIONS ACT 2023','Section 42(3)(e) · SIMs by fraud or personation',
+    [['Getting a ',false],['SIM',true],[' through fraud, cheating or personation: ',false],['up to 3 years in jail, a fine up to ₹50 lakh',true],[', or both.',false]],
     Math.max(0,(lt-0.35)*62),AMB,eOut(p(lt,0.1,0.3)),{size:46,lh:64});
-  evRow(90,980,900,iWarn,'HELPING SOMEONE DO IT?','Abetting it carries the same punishment.',p(lt,4.5,0.35),RED);
-  kineticCaption(lt,[[2.3,'UP TO 3 YEARS',AMB],[3.8,'FINE UP TO ₹50 LAKH',AMB]],{y:1250,hold:2.4});}
-// 6 — phone lost or stolen: the 3 steps
-function sBlock(lt){chapLabel(lt,'PHONE LOST?');head('Phone lost or stolen? Do this.',440,0.05,lt,{size:64});
-  evRow(90,540,900,iNum(1),'POLICE COMPLAINT','Keep a copy of it.',p(lt,0.9,0.35),SER);
-  evRow(90,700,900,iNum(2),'DUPLICATE SIM','Get your number back, for the OTP.',p(lt,1.6,0.35),SER);
-  evRow(90,860,900,iNum(3),'SANCHAR SAATHI → BLOCK','IMEI + complaint + ID → keep the Request ID.',p(lt,2.2,0.35),AMB);
-  const nk=eOut(p(lt,3.0,0.3));if(nk>0){ctx.save();ctx.globalAlpha*=nk;rr(90,1040,900,100,24);ctx.fillStyle='rgba(255,182,39,0.12)';ctx.fill();stroke(AMB,2);ctx.stroke();ctx.restore();
-    sub('New SIM? SMS starts after 24 hours. Then block.',1104,nk,{size:36,color:COL.white,weight:700,maxW:860});}
-  sub('Found it later? Tell the police, then unblock.',1206,eOut(p(lt,3.5,0.3)),{size:36,color:COL.dim,weight:700});}
+  evRow(90,980,900,iWarn,'HELPING SOMEONE DO IT?','Abetting it carries the same punishment.',p(lt,3.4,0.35),RED);
+  kineticCaption(lt,[[1.9,'UP TO 3 YEARS',AMB],[3.0,'FINE UP TO ₹50 LAKH',AMB]],{y:1250,hold:2.4});}
 // 7 — the one-minute check on your own phone
-function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Dial *#06#. Write it down.',440,0.05,lt,{size:70});
-  dialer(540,930,440,790,lt,{tNum:0.4,tPop:2.0,alpha:eOut(p(lt,0.05,0.3))});
-  pill(540,1356,'MOCK SCREEN · masked',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
-  sub('Notebook · email to yourself · it’s also on the box',1420,eOut(p(lt,2.9,0.3)),{size:36,color:COL.white,weight:700});
-  kineticCaption(lt,[[3.0,'OUTSIDE THE PHONE',GRN]],{y:1490,hold:2.0});}
+function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Check every SIM in your name.',440,0.05,lt,{size:66});
+  connScreen(540,920,440,760,lt,{tOtp:0.4,tList:0.8,tTap:2.3,alpha:eOut(p(lt,0.05,0.3))});
+  pill(540,1336,'MOCK SCREEN · masked',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
+  sub('Sanchar Saathi website or app · log in with OTP',1400,eOut(p(lt,1.2,0.3)),{size:36,color:COL.white,weight:700});
+  kineticCaption(lt,[[2.5,'NOT YOURS? REPORT IT',GRN]],{y:1480,hold:2.2});}
 // 8 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
 // 9 — outro: the send line (spoken + on screen), logo, disclaimer and laws visible at once
-function sOut(lt){sendLine(380,eOut(p(lt,0,0.25)),'Send this to someone who lost their phone.');
+function sOut(lt){sendLine(380,eOut(p(lt,0,0.25)),'Send this to anyone using someone else’s SIM.');
   const a=eOut(p(lt,0,0.3));logoMark(540,700,130,a);brand(540,925,WORD_OK?92:86,{align:'center',alpha:a,glow:20});
   txt('Cyber law · cyber forensics · tech, explained.',540,995,{size:fit('Cyber law · cyber forensics · tech, explained.',500,BODY,880,36),weight:500,color:COL.dim,align:'center',alpha:a});
   const da=eOut(p(lt,0.15,0.3));txt('Legal awareness only · Not legal advice',540,1120,{size:36,weight:700,color:COL.white,align:'center',alpha:da});
-  ['Laws cited: Telecommunications Act 2023 (s.42(3)(c), 42(6), 42(7))','Lost phone: sancharsaathi.gov.in · Fraud: 1930'].forEach((l,i)=>
+  ['Laws cited: Telecommunications Act 2023 (s.42(3)(e), 42(6), 42(7))','DoT CNAP circular, 13 Oct 2026 · SIMs in your name: sancharsaathi.gov.in · Fraud: 1930'].forEach((l,i)=>
     txt(l,540,1180+i*44,{size:fit(l,500,BODY,940,32),weight:500,color:COL.dim,align:'center',alpha:da}));}
 
 window.EPISODE={
-  title:'Phone stolen? A new SIM won’t hide it',
+  title:'Call a stranger now. Your name shows up.',
   voice:'Hindi',            // voiceover language; on-screen text is always English
   aiVoice:false,            // set by render.py when the AI voice track is used
   series:'Tech Decoded',ep:15,
-  laws:'Telecommunications Act 2023 (s.42(3)(c), 42(6), 42(7))',
+  laws:'Telecommunications Act 2023 (s.42(3)(e), 42(6), 42(7)); DoT CNAP circular, 13 Oct 2026',
   cover:[0,2.8],
-  coverSpec:{lines:[['PHONE STOLEN?',COL.white],['A NEW SIM',COL.white],['WON’T HIDE IT.',SER]],
-    person:'people/grey_blazer_tie.png',
+  coverSpec:{lines:[['CALL A STRANGER NOW.',COL.white],['YOUR NAME',COL.white],['SHOWS UP.',SER]],
+    person:'people/black_suit_glasses.png',
     personShift:120,
-    visual:P=>{const cx=P?280:540,cy=P?1240:1200,s=P?250:320;phone(cx,cy,s,SER,1);sim(cx,cy-s*0.15,s*0.42,AMB,1);
-      ctx.save();ctx.font=font(800,P?30:38,MONO);ctx.textAlign='center';ctx.fillStyle=SER;ctx.shadowColor=SER;ctx.shadowBlur=14;ctx.fillText('IMEI',cx,cy+s*0.55);ctx.restore();}},
+    visual:P=>{const cx=P?270:540,cy=P?1250:1200,s=P?230:300;phone(cx,cy,s,SER,1);
+      ctx.save();ctx.font=font(900,P?30:38,DISP);ctx.textAlign='center';ctx.fillStyle=AMB;ctx.shadowColor=AMB;ctx.shadowBlur=14;ctx.fillText('YOUR NAME',cx,cy+s*0.05);ctx.restore();
+      ctx.save();ctx.font=font(700,P?22:28,MONO);ctx.textAlign='center';ctx.fillStyle=COL.dim;ctx.fillText('+91 98●●● ●●●21',cx,cy+s*0.05+(P?40:50));ctx.restore();}},
   scenes:[
-    {id:'hook',fn:sHook,dur:3.8,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.65,480,0.08],[1.35,700,0.06],[1.6,820,0.06],[2.3,620,0.07]],impacts:[[0.05,0.85,14],[2.6,0.7,10]],risers:[0.0],
-     vo:'Phone चोरी हो गया? नया SIM डालने से भी वो छुपेगा नहीं।'},
-    {id:'imei',fn:sIMEI,dur:4.6,min:4.2,stings:[0.02],pops:[[0.3,600,0.04],[0.6,640,0.04],[0.9,680,0.04],[1.2,720,0.04],[1.4,600],[1.85,700],[2.3,800],[3.15,560],[3.35,620],[3.9,720,0.06]],impacts:[[4.15,0.6,8]],
-     vo:'हर phone का पंद्रह अंकों का ID है: IMEI। SIM बदलो, ये नहीं बदलता।'},
-    {id:'net',fn:sNet,dur:4.8,min:4.4,stings:[0.02],pops:[[0.1,520],[0.3,600],[1.3,700],[1.6,560],[2.0,640],[2.35,700],[2.7,760],[3.1,560,0.05]],impacts:[[0.8,0.8,12],[2.25,0.5,6],[2.6,0.5,6],[2.95,0.5,6]],
-     vo:'Sanchar Saathi पर block करें, तो ये IMEI हर network पर बंद हो जाता है।'},
-    {id:'trail',fn:sTrail,dur:4.8,min:4.4,stings:[0.02],pops:[[0.3,600],[1.0,680],[1.7,760],[4.0,560,0.05]],impacts:[[2.65,0.85,14]],risers:[1.8],
-     vo:'कोई भी SIM डाले, details police को जाती हैं। चौदह लाख से ज़्यादा phone लौटे।'},
-    {id:'law',fn:sLaw,dur:5.0,min:4.6,stings:[0.02],pops:[[0.1,500,0.06],[2.3,700],[3.8,700],[4.5,560]],risers:[0.0],typing:[[0.35,2.3]],impacts:[[0.15,0.85,14]],
-     vo:'IMEI से छेड़छाड़? तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है।'},
-    {id:'block',fn:sBlock,dur:4.8,min:4.4,stings:[0.02],pops:[[0.05,520],[0.9,600],[1.6,680],[2.2,760],[3.0,560,0.05],[3.5,560,0.05]],impacts:[[2.25,0.6,8]],
-     vo:'Phone खो गया? Police complaint, फिर Sanchar Saathi पर block।'},
-    {id:'check',fn:sCheck,dur:5.0,min:4.6,stings:[0.02],pops:[[0.4,880,0.06],[0.64,880,0.06],[0.88,880,0.06],[1.12,880,0.06],[1.36,880,0.06],[2.9,600],[3.0,700]],impacts:[[2.0,0.6,8]],chimes:[2.0],
-     vo:'अभी स्टार हैश ज़ीरो सिक्स हैश dial करके IMEI लिख लीजिए।'},
+    {id:'hook',fn:sHook,dur:3.8,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.4,640,0.06],[0.8,760,0.07],[1.3,880,0.06],[2.2,620,0.06]],impacts:[[0.05,0.85,14],[1.95,0.75,10]],risers:[0.0],ring:[[0.8,3.6]],
+     vo:'किसी अनजान को call कीजिए, उसे आपका नाम दिखेगा।'},
+    {id:'cnap',fn:sCnap,dur:4.4,min:4.0,stings:[0.02],pops:[[0.1,520,0.05],[0.4,600],[1.1,680],[1.8,760],[2.9,560,0.05]],impacts:[[2.65,0.7,10]],
+     vo:'पहली November से 4G, 5G पर CNAP अपने-आप चालू है।'},
+    {id:'how',fn:sHow,dur:4.8,min:4.4,stings:[0.02],pops:[[0.2,560],[0.7,640],[1.2,720],[1.6,600,0.05],[1.85,640,0.05],[2.1,680,0.05],[2.6,560],[2.95,620],[3.0,760,0.06]],impacts:[[1.65,0.6,8]],
+     vo:'नाम आता है SIM के KYC से, app से नहीं।'},
+    {id:'catch',fn:sCatch,dur:4.6,min:4.2,stings:[0.02],pops:[[0.3,600,0.05],[0.6,640],[1.4,720],[2.0,560],[2.4,800],[2.8,700,0.06]],impacts:[[2.85,0.75,12]],
+     vo:'नाम SIM वाले का दिखता है, बोलने वाले का नहीं।'},
+    {id:'risk',fn:sRisk,dur:4.8,min:4.4,stings:[0.02],pops:[[0.3,560],[0.9,640],[1.5,720],[2.6,560,0.05]],impacts:[[2.15,0.85,14]],risers:[1.2],
+     vo:'अपने नाम का SIM किसी को मत दीजिए; fraud हुआ, आप भी फँस सकते हैं।'},
+    {id:'law',fn:sLaw,dur:4.6,min:4.2,stings:[0.02],pops:[[0.1,500,0.06],[1.9,700],[3.0,700],[3.4,560]],risers:[0.0],typing:[[0.35,2.2]],impacts:[[0.15,0.85,14]],
+     vo:'धोखे से SIM लेना? तीन साल तक जेल हो सकती है।'},
+    {id:'check',fn:sCheck,dur:4.6,min:4.2,stings:[0.02],pops:[[0.4,700,0.05],[0.8,600],[1.1,660],[1.4,720],[2.3,880,0.07],[2.5,700]],impacts:[[2.4,0.55,6]],chimes:[0.4],
+     vo:'अभी Sanchar Saathi पर देखिए, आपके नाम पर कितने SIM हैं।'},
     {id:'shot',fn:sShot,dur:4.4,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
      vo:'ये checklist screenshot कीजिए।'},
     {id:'outro',fn:sOut,dur:3.0,min:3.0,voLead:0.1,pops:[[0.05,880,0.1]],impacts:[[0.1,0.5,6]],
-     vo:'जिसका phone खोया है, उसे ये video भेजिए।'},
+     vo:'किसी और के नाम का SIM चलाने वाले को ये भेजिए।'},
   ]};
 boot();
 </script></body></html>
