@@ -538,8 +538,8 @@ function protectScreen(cx,cy,w,h,lt,o={}){const a=o.alpha??1;if(a<=0)return;cons
     txt('Scan apps with',S.x+fs*1.3,y+fs*1.25,{size:fs*0.9,weight:800});txt('Play Protect',S.x+fs*1.3,y+fs*2.35,{size:fs*0.9,weight:800});
     const on=eInOut(p(lt,o.tOn,0.3)),tx=S.x+S.w-fs*3.4,ty=y+fs*1.5;rr(tx,ty-fs*0.6,fs*2.4,fs*1.2,fs*0.6);ctx.fillStyle=on>0.5?GRN:'#4a5470';ctx.fill();
     ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(tx+fs*0.6+on*fs*1.2,ty,fs*0.46,0,7);ctx.fill();
-    if(on>0.5)txt('ON',tx+fs*1.2,ty+fs*1.6,{size:fs*0.62,weight:900,align:'center',color:GRN,ls:2});ctx.restore();}
-  const nk=eOut(p(lt,o.tNote,0.3));if(nk>0){const y=S.y+fs*15.8;ctx.save();ctx.globalAlpha*=nk;iCheck(S.x+fs*1.5,y,fs*0.6,GRN,clamp(nk*1.4));
+    ctx.restore();}
+  const nk=eOut(p(lt,o.tNote,0.3));if(nk>0){const y=S.y+fs*16.6;ctx.save();ctx.globalAlpha*=nk;iCheck(S.x+fs*1.5,y,fs*0.6,GRN,clamp(nk*1.4));
     txt('Also checks apps from',S.x+fs*2.5,y-fs*0.15,{size:fs*0.78,weight:700,color:'#dff7e9'});txt('outside the Play Store',S.x+fs*2.5,y+fs*0.95,{size:fs*0.78,weight:700,color:'#dff7e9'});ctx.restore();}
   ctx.restore();}
 
@@ -567,7 +567,7 @@ function sTwo(lt){chapLabel(lt,'#2 · DELHI · REPORTED 27 NOV');
   const n=Math.floor(clamp(p(lt,1.1,2.0))*14+1e-4);
   for(let i=0;i<14;i++){if(i>=n)break;const col=i%2,row=Math.floor(i/2),x=x0+col*214,y=y0+26+row*72,e=eOut(p(lt,1.1+i*(2/14),0.15));ctx.save();ctx.globalAlpha*=e;
     rr(x,y,200,60,14);ctx.fillStyle='rgba(255,51,88,0.14)';ctx.fill();stroke(RED,2);ctx.stroke();txt('#'+(i+1),x+18,y+40,{size:28,weight:800,font:MONO,color:COL.dim});txt('PAID',x+184,y+40,{size:28,weight:900,align:'right',color:'#ffb3c0'});ctx.restore();}
-  const tk=p(lt,1.1,2.0);if(tk>0){txt('₹'+inr(n>=14?103973:103973*n/14),x0,1140,{size:fit('₹1,03,973',900,DISP,424,84),weight:900,font:DISP,color:AMB,glow:18});txt('in 14 payments',x0,1184,{size:32,weight:700,color:'#ffd7a0'});}
+  const tk=p(lt,1.1,2.0);if(n>0){txt('₹'+inr(n>=14?103973:103973*n/14),x0,1140,{size:fit('₹1,03,973',900,DISP,424,84),weight:900,font:DISP,color:AMB,glow:18});txt('in 14 payments',x0,1184,{size:32,weight:700,color:'#ffd7a0'});}
   kineticCaption(lt,[[1.2,'“OFFER VERIFICATION”',AMB],[2.3,'“REFUND ACTIVATION”',AMB],[3.6,'NEVER PAY TO GET A REFUND',RED]],{y:1250,hold:1.6});
   const bk=p(lt,3.3,0.4);if(bk>0){const e=eOut(bk);ctx.save();ctx.globalAlpha*=clamp(bk*2.5);ctx.translate(0,(1-e)*30);rr(90,1310,890,196,24);ctx.fillStyle='rgba(30,14,4,0.95)';ctx.fill();stroke(SER,3);ctx.shadowColor=SER;ctx.shadowBlur=18;ctx.stroke();ctx.shadowBlur=0;
     pill(126,1356,'BEHIND IT',SER,{size:24,ls:3,align:'left',fillA:'ff',weight:900,textColor:'#1a0c02'});txt('Reported: ANI, 27 Nov 2026',944,1364,{size:24,weight:500,color:COL.dim,align:'right'});
@@ -583,7 +583,8 @@ function sThree(lt){chapLabel(lt,'#3 · NOIDA · REPORTED 26 NOV');const z=eInOu
   dramatisedTag(540,1488,{alpha:eOut(p(lt,0.35,0.3))*(1-eOut(p(lt,1.6,0.3)))});
   stamp(540,470,'SCAM CENTRE',RED,p(lt,2.15,0.35),-0.06,60);
   dataCard(90,960,900,420,{num:164,k:p(lt,2.6,0.8),label:'young foreigners rescued: lured by fake jobs and, police say, forced to run fake profiles pushing trading apps',
-    source:'Reported: The Week, 26 Nov · AFP, 28 Nov 2026',c:SER,size:130,labelSize:34,alpha:eOut(p(lt,2.5,0.3))});}
+    source:'Reported: The Week, 26 Nov · AFP, 28 Nov 2026',c:SER,size:130,labelSize:34,alpha:eOut(p(lt,2.5,0.3))});
+  kineticCaption(lt,[[4.3,'POLICE SAY:',AMB],[5.3,'FORCED TO RUN FAKE PROFILES',RED]],{y:1462,hold:3.2,size:44});}
 // 5 — the law: the one law card (IT Act s.66D, cheating by personation)
 function sLaw(lt){chapLabel(lt,'THE LAW',AMB);head('All 3 pretended to be someone else.',452,0.05,lt,{size:62});
   lawCard(90,520,900,480,'IT ACT, 2000 · SECTION 66D','Cheating by personation using a computer resource',
@@ -625,7 +626,7 @@ window.EPISODE={
      vo:'पहला: दोस्त के नंबर से challan की file। पीछे था नकली app, जो OTP पढ़ लेता है।'},
     {id:'two',fn:sTwo,dur:5.0,min:4.8,stings:[0.02],ring:[[0.1,1.0]],pops:[[0.05,480],[0.9,560],...Array.from({length:14},(_,i)=>[1.1+i*(2/14),760+i*12,0.05]),[1.2,620,0.06],[2.3,640,0.06],[3.6,700,0.06]],impacts:[[3.3,0.75,10]],
      vo:'दूसरा: नकली delivery agent। offer verify करो, कहकर चौदह payments, एक लाख गए।'},
-    {id:'three',fn:sThree,dur:5.5,min:4.8,stings:[0.02],pops:[[0.05,480],[0.3,560,0.06],[0.95,600,0.06],[2.6,620]],chimes:[0.3,0.95],risers:[1.2],impacts:[[2.15,0.85,14],[2.65,0.6,8]],
+    {id:'three',fn:sThree,dur:5.5,min:4.8,stings:[0.02],pops:[[0.05,480],[0.3,560,0.06],[0.95,600,0.06],[2.6,620],[4.3,660,0.06],[5.3,700,0.08]],chimes:[0.3,0.95],risers:[1.2],impacts:[[2.15,0.85,14],[2.65,0.6,8]],
      vo:'तीसरा: नकली profile, Noida के scam centre से। Police के मुताबिक़, ये जबरन चलवाए जाते थे।'},
     {id:'law',fn:sLaw,dur:4.2,min:3.6,stings:[0.02],typing:[[0.8,2.1]],pops:[[0.05,480],[0.6,560],[2.6,620],[2.85,660],[3.1,700]],impacts:[[2.2,0.7,10]],
      vo:'तीनों में ठग कोई और बनकर आया। IT Act में इसकी सज़ा तीन साल तक।'},
