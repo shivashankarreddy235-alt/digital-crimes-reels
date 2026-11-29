@@ -1,51 +1,58 @@
-# EP15 — Phone stolen? A new SIM won't hide it.
+# EP15 (new version) — Call a stranger now. Your name shows up.
 
-**Series:** TECH DECODED (teal badge) · **Primary audience:** everyone with a phone, above all anyone who has lost one or
-just bought one (phone-theft victims). Send line: "Send this to someone who lost their phone."
+**New version, 29 Nov 2026 evening.** The owner replied CHANGES to the IMEI reel ("Change the topic, I don't want this
+topic. Change the topic and rebuild new topic.", 7:02 PM IST), so EP15 was rebuilt on a new topic. The IMEI version is
+in git history (commit a971f65) and back in the topic bank.
+
+**Series:** TECH DECODED (teal badge) · **Primary audience:** everyone who makes calls, above all families who use SIMs
+bought in one person's name. Send line: "Send this to anyone using someone else's SIM."
 Slot: 2026-11-30 am (7:00 AM IST, Mon) · on-screen text English · voice **Hindi** (AI voice: the ElevenLabs voice set in
-the owner's account) · calendar row 15; trend-scan peg: Mann Ki Baat, 29 Nov 2026 (14 lakh+ lost phones traced and
-returned through Sanchar Saathi).
-Format: **35–45 s** (43.7 s with the voice; the first voice take ran 46.8 s, so five lines were cut, never sped up). Frame 1 is the hook at full opacity over a moving dramatised scene; the voice starts at 0.1 s. Small
-corner labels with a sting; one law card (Telecommunications Act 2023, s.42(3)(c)); s.42(6) and (7) in the caption and
-outro only; the screenshot card holds 3 s; the send line is spoken and on screen in the outro.
-**One idea:** your phone has a 15-digit ID, the IMEI, that a new SIM can't change — that is what lets a stolen phone be
-blocked on every network and traced, and why tampering with it is a crime. Write yours down today (*#06#).
-**EP12 pattern used:** situation + relief hook ("Phone stolen? / A new SIM won't hide it."); motion from frame 1 (a phone
-taken from a café table, its SIM swapped, the IMEI staying the same); the most useful fact (IMEI ≠ SIM) by about 6 s; a
-screenshot card with every step (saves); the check on the viewer's own phone as a mock dialer.
+the owner's account) · topic pulled forward from calendar row 29 (Mon 7 Dec).
+Format: **35–45 s**. Frame 1 is the hook at full opacity over a moving dramatised scene; the voice starts at 0.1 s.
+Small corner labels with a sting; one law card (Telecommunications Act 2023, s.42(3)(e)); s.42(6) as one plain row;
+s.42(7) in the caption and outro only; the screenshot card holds 3 s; the send line is spoken and on screen.
+**One idea:** since 1 Nov 2026 your SIM's KYC name shows on every 4G/5G call you make — so the name on a call is the SIM
+owner's, not proof of who is talking. Never hand over a SIM in your name; check the SIMs in your name today.
+**EP12 pattern used:** situation + twist hook ("Call a stranger now. / Your name shows up."); motion from frame 1 (your
+phone calling, the call travelling, a stranger's phone ringing with your name); the most useful fact (it comes from
+your SIM's KYC, on by default) by about 9 s; a screenshot card with every check (saves); the check on the viewer's own
+phone as a mock screen.
 
-Five-part spine (35–45 s, Tech Decoded weights part 2): 01 the scenario (hook) · 02 how it works (the 15 digits; the
-network checks the IMEI → blocked on every network) · 03 the trail (any SIM → details to police; 14 lakh+ returned) ·
-04 the law (one law card) · 05 do this now (block steps, *#06# check, screenshot card) · outro.
+Five-part spine: 01 the scenario (hook) · 02 how it works (the rule; where the name comes from) · 03 the trail (the
+catch: the SIM owner's name; the risk: a SIM in your name given away) · 04 the law (one law card) · 05 do this now
+(check the SIMs in your name; screenshot card) · outro with the send line.
 
 | # | Scene | Length (with voice) | On screen | Voiceover (Hindi) |
 | --- | --- | --- | --- | --- |
-| 1 | hook | 3.7 s | From frame 1: "PHONE STOLEN?" / "A NEW SIM WON'T HIDE IT." (teal) over the dramatised scene: a phone on a café table at night; a silhouette's hand slides it away; the SIM tray pops, the old SIM flies out (✗), a new one goes in; the chip "IMEI ·· ······ ······ ·" stays, stamped SAME ID; DRAMATISED tag · line "Your phone has a 15-digit ID." | Phone चोरी हो गया? नया SIM डालने से भी वो छुपेगा नहीं। |
-| 2 | imei (HOW IT WORKS) | 6.7 s | "IMEI: your phone's 15-digit ID" · 15 digit boxes fill in (masked sample) and split: 8 MODEL (TAC) · 6 THIS PHONE (serial) · 1 CHECK · two cards: SIM → YOUR NUMBER (changes when you swap it) / IMEI → YOUR PHONE (stays with the phone) · caption SIM ≠ IMEI | हर phone का पंद्रह अंकों का ID है: IMEI। SIM बदलो, ये नहीं बदलता। |
-| 3 | net (BLOCKED) | 5.1 s | "Blocked? Every network says no." · phone + new SIM → tower → "IMEI on the block list?" → three generic networks A / B / C each ✗ BLOCKED · "Blocked across all networks in India" · source line CEIR user manual, DoT | Sanchar Saathi पर block करें, तो ये IMEI हर network पर बंद हो जाता है। |
-| 4 | trail (THE TRAIL) | 5.6 s | "Any SIM goes in → the details reach the police" (flow: SIM in → details recorded → shared with police for tracing, map pin) · data card **14 LAKH+** "lost phones traced and returned" · "Sanchar Saathi · Mann Ki Baat, 29 Nov 2026 (DD India)" | कोई भी SIM डाले, details police को जाती हैं। चौदह लाख से ज़्यादा phone लौटे। |
-| 5 | law (THE LAW) | 6.4 s | **law card** TELECOMMUNICATIONS ACT 2023 · SECTION 42(3)(c) / Tampering with a phone's IMEI — "Tampering with a telecom identifier, like your phone's **IMEI**: **up to 3 years in jail, a fine up to ₹50 lakh**, or both." · row HELPING SOMEONE DO IT? "Abetting it: the same punishment" · captions UP TO 3 YEARS · FINE UP TO ₹50 LAKH | IMEI से छेड़छाड़? तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है। |
-| 6 | block (PHONE LOST?) | 4.4 s | "Phone lost or stolen? Do this." · 1 POLICE COMPLAINT "Keep a copy" · 2 DUPLICATE SIM "Your number back, for the OTP" · 3 SANCHAR SAATHI "Block lost/stolen mobile → keep the Request ID" · note "New SIM? SMS starts after 24 hours. Then block." | Phone खो गया? Police complaint, फिर Sanchar Saathi पर block। |
-| 7 | check (DO THIS NOW) | 4.6 s | "Do this now: dial *#06#" · mock dialer types *#06# → popup "IMEI  ●● ●●●●●● ●●●●●● ●" (MOCK SCREEN · masked) · "Write it down outside the phone: notebook · email to yourself · also on the box" · caption WRITE IT DOWN | अभी स्टार हैश ज़ीरो सिक्स हैश dial करके IMEI लिख लीजिए। |
-| 8 | shot (screenshot card) | 4.2 s | SCREENSHOT THIS · YOUR PHONE'S 15-DIGIT ID: 1 · DIAL *#06# (Write your IMEI down, outside the phone.) · 2 · PHONE LOST OR STOLEN? (Police complaint first. Keep a copy.) · 3 · DUPLICATE SIM (Your number back, for the OTP.) · 4 · SANCHAR SAATHI → BLOCK (IMEI + complaint + ID → Request ID) · 5 · FOUND IT? (Tell the police, then unblock with the Request ID.) · 6 · BUYING A USED PHONE? (SMS KYM <IMEI> to 14422.) · camera flash at 3.0 s | ये checklist screenshot कीजिए। |
-| 9 | outro | 3.0 s | send line "Send this to someone who lost their phone." · logo + wordmark · "Legal awareness only · Not legal advice" · Laws cited: Telecommunications Act 2023 (s.42(3)(c), 42(6), 42(7)) · Lost phone: sancharsaathi.gov.in · Fraud: 1930 | जिसका phone खोया है, उसे ये video भेजिए। |
+| 1 | hook | ≈3.6 s | From frame 1: "CALL A STRANGER NOW." / "YOUR NAME SHOWS UP." (teal) over the dramatised scene: YOU — your phone "Calling… Unknown number +91 63●●● ●●●47"; the call travels (dotted line); A STRANGER — their phone rings: "RAVI SHARMA +91 98●●● ●●●21", the name ringed in amber, stamp YOUR NAME; DRAMATISED tag · line "Your SIM's registered name, on their screen." | किसी अनजान को call कीजिए, उसे आपका नाम दिखेगा। |
+| 2 | cnap (HOW IT WORKS) | ≈4.3 s | "CNAP: Calling Name Presentation" · SINCE 1 NOV 2026 (DoT order of 13 Oct 2026, across India) · ON 4G & 5G CALLS (2G and 3G: to be decided separately) · ON BY DEFAULT (No request needed. No switch-off in the order.) · stamp ON FOR EVERYONE · source line DoT circular, 13 Oct 2026 (via ThePrint, Business Standard, AIR) | पहली November से 4G, 5G पर CNAP अपने-आप चालू है। |
+| 3 | how (THE SOURCE) | ≈5 s | "Where your name comes from" · flow YOUR CALL → OPERATOR'S KYC RECORD → THEIR SCREEN · KYC record card (NAME RAVI SHARMA · NUMBER 98●●● ●●●21 · ID PROOF checked at purchase) · CALLER-ID APPS "Names other users saved for your number" vs CNAP "The name on your SIM's KYC record" · caption FROM YOUR KYC · NOT AN APP | नाम आता है आपके SIM के KYC record से — वही form, जो SIM लेते वक्त भरा था। किसी app से नहीं। |
+| 4 | catch (THE CATCH) | ≈4.5 s | "The name is the SIM owner's." / "Not proof of who is talking." · SIM IN YOUR FATHER'S NAME? "His name shows when you call." · YOUR SIM IN SOMEONE ELSE'S HAND? "Your name shows on their calls." · ringing phone RAVI SHARMA + silhouette "?" WHO'S TALKING? · caption NAME ≠ PROOF | नाम SIM वाले का दिखता है, बोलने वाले का नहीं। यानी नाम, सबूत नहीं। |
+| 5 | risk (THE RISK) | ≈4.4 s | "Gave a SIM in your name away?" · flow SIM IN YOUR NAME → SOMEONE ELSE USES IT → FRAUD CALL: YOUR NAME · stamp IT CAN COME BACK TO YOU · card "Ministry of Communications: if a SIM someone took in their name and gave away is used for fraud, the original holder can become an offender too." · Statement, 4 Mar 2025 (The Tribune) · DoT caution, 21 Sep 2026 (Digit) | अपने नाम का SIM किसी को मत दीजिए; fraud हुआ, आप भी फँस सकते हैं। |
+| 6 | law (THE LAW) | ≈5 s | **law card** TELECOMMUNICATIONS ACT 2023 · Section 42(3)(e) · SIMs by fraud or personation — "Getting a **SIM** through fraud, cheating or personation: **up to 3 years in jail, a fine up to ₹50 lakh**, or both." · row HELPING SOMEONE DO IT? "Abetting it carries the same punishment." · captions UP TO 3 YEARS · FINE UP TO ₹50 LAKH | धोखे से या किसी और बनकर SIM लेना? तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है। |
+| 7 | check (DO THIS NOW) | ≈4.2 s | "Check every SIM in your name." · mock screen (generic, masked): "Mobile connections in your name" · Verified with OTP · 98●●● ●●●21 This phone ✓ · 70●●● ●●●45 Yours ✓ · 63●●● ●●●08 Not yours? → tap "Not my number" → Reported · MOCK SCREEN · masked · "Sanchar Saathi website or app · log in with OTP" · caption NOT YOURS? REPORT IT | अभी Sanchar Saathi पर देखिए, आपके नाम पर कितने SIM हैं। |
+| 8 | shot (screenshot card) | 4.2 s | SCREENSHOT THIS · CALLER NAME (CNAP): WHAT SHOWS · WHAT TO CHECK: 1 YOUR NAME SHOWS ON YOUR CALLS (4G & 5G, since 1 Nov 2026. On by default.) · 2 IT'S YOUR SIM'S KYC NAME (From your operator's records. Not an app.) · 3 A NAME IS NOT PROOF (It's the SIM owner's name, not the speaker's.) · 4 NEVER HAND OVER A SIM IN YOUR NAME (If it's used for fraud, it can come back to you.) · 5 CHECK THE SIMS IN YOUR NAME (Sanchar Saathi → OTP → "Not my number".) · 6 WRONG NAME SHOWING? (Complain to your operator.) · camera flash at 3.0 s | ये checklist screenshot कीजिए। |
+| 9 | outro | ≈3.4 s | send line "Send this to anyone using someone else's SIM." · logo + wordmark · "Legal awareness only · Not legal advice" · Laws cited: Telecommunications Act 2023 (s.42(3)(e), 42(6), 42(7)) · Rule: DoT CNAP circular, 13 Oct 2026 · SIMs in your name: sancharsaathi.gov.in · Fraud: 1930 | किसी और के नाम का SIM चलाने वाले को ये भेजिए। |
 
-Studio elements: series badge (TECH DECODED, EP15) · frame-1 hook at full opacity over a moving dramatised scene (café
-table, silhouette hand, SIM swap, IMEI chip stamped SAME ID, DRAMATISED tag) · animated 15-digit IMEI diagram (8 + 6 + 1)
-with SIM vs IMEI cards · network diagram (tower, block list, 3 generic networks ✗) · trail flow (SIM in → details →
-police pin) · dataCard (14 lakh+, sourced and dated) · lawCard (one: s.42(3)(c)) · 3-step block flow · mock dialer *#06#
-with a masked IMEI popup · corner labels with stings · kineticCaptions · screenshot card (6 rows, camera flash) · send
-line in the outro · 3-second outro with disclaimer and laws.
+Studio elements: series badge (TECH DECODED, EP15) · frame-1 hook at full opacity over a moving dramatised call scene
+(your phone calling, the call travelling, a stranger's phone ringing with your name; DRAMATISED tag) · rule rows
+(date, networks, default) with a stamp and a source line · flow diagram (your call → operator's KYC record → their
+screen) with a masked KYC record card · apps vs CNAP comparison · "the catch" rows + ringing phone + WHO'S TALKING? ·
+risk flow (SIM in your name → someone else → fraud call shows your name) with a sourced Ministry card · lawCard (one:
+s.42(3)(e)) + abetment row · mock "connections in your name" screen with a tap on "Not my number" · corner labels with
+stings · kineticCaptions · screenshot card (6 rows, camera flash) · send line in the outro · outro with disclaimer and laws.
 
-Covers (5 written, 3 rendered): A "PHONE STOLEN? / A NEW SIM / WON'T HIDE IT." (matches frame 1) · B "YOUR PHONE HAS A /
-15-DIGIT ID. / WRITE IT DOWN." · C "14 LAKH LOST PHONES / CAME BACK. / HERE'S HOW." (real, sourced number) · not rendered:
-"CHANGED THE SIM? / THE IMEI REMEMBERS." (weaker for a victim), "DIAL *#06# / BEFORE YOUR PHONE IS GONE." (leads with fear).
-Person: owner's cut-out grey_blazer_tie.png (29 Nov used the two black-suit photos; light blazers stand out most).
+Covers (5 written, 3 rendered): A "CALL A STRANGER NOW. / YOUR NAME / SHOWS UP." (matches frame 1) · B "A NAME ON THE
+CALL / ISN'T PROOF." · C "WHOSE NAME IS / ON YOUR SIM?" · not rendered: "UNKNOWN CALLER? / NOW YOU SEE THE NAME." (about
+the other person, not "you"), "YOUR SIM / SPEAKS FOR YOU." (vague). Person: owner's cut-out black_suit_glasses.png (EP14
+used black_suit_front; explaining look).
 
-Accuracy notes: "a new SIM won't hide it" rests on the IMEI belonging to the device (RFC 7254: permanently assigned, not
-changed when ownership changes) and on CEIR blocking/tracing once the owner reports it (CEIR manual; the PM's words on
-29 Nov) — the block scene shows that the owner has to report it; the law card says "up to" and "or both", and the voice
-says "हो सकता है"; s.42(3)(c) is applied to the IMEI by PIB's own factsheet and s.2(r); the reel never says buying a
-tampered phone is itself an offence (no source says so) — it only tells a buyer to check with KYM; the 24-hour SMS wait
-after a duplicate SIM is PIB's (TRAI) note; no dual-SIM claim (no source opened); masked digits only, never a real
-IMEI; no Sanchar Saathi or government logo, no image of any official; no instructions on changing an IMEI.
+Accuracy notes: "on by default", "4G and 5G", "since 1 Nov 2026", "no switch-off in the order" rest on the 13 Oct 2026
+circular as reported by ThePrint, Business Standard, AIR and MediaNama (the PDF itself was not readable here); the name
+is the KYC / subscriber-record name (AIR, ThePrint, TRAI); "not proof of who is talking" follows from CNAP using the CAF
+name rather than the actual user's (Outlook Business; The Logical Indian on mule SIMs); "you can become an offender too"
+is the Ministry of Communications' own statement (4 Mar 2025), said as "फँस सकते हैं" (can), not "will"; the law card
+says "up to" and "or both", the voice says "हो सकता है"; the reel does not claim that every phone shows the name (handset
+support is not covered by the circular), nor how long the check takes; masked numbers and invented names only; no
+operator, government or portal logos; saved contacts show their saved name first (ThePrint), so the check is the
+Sanchar Saathi list, not "call a family member".

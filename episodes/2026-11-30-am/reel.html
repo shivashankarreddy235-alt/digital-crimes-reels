@@ -579,9 +579,9 @@ function sCnap(lt){chapLabel(lt,'HOW IT WORKS');head('CNAP: Calling Name Present
 // 3 — where the name comes from
 function sHow(lt){chapLabel(lt,'THE SOURCE');head('Where your name comes from',440,0.05,lt,{size:62});
   flow3(lt,500,[[(cx,cy,c)=>phone(cx,cy,72,c,0.8),['YOUR','CALL'],0.2],[(cx,cy,c)=>iDoc(cx,cy,40,c),['OPERATOR’S','KYC RECORD'],0.7,AMB],[(cx,cy,c)=>phone(cx,cy,72,c,0.8),['THEIR','SCREEN'],1.2]]);
-  kycCard(lt,1.6,90,810,900,290);
-  vsCards(lt,3.1,1140);
-  kineticCaption(lt,[[3.6,'FROM YOUR KYC · NOT AN APP',SER]],{y:1440,hold:2.4});}
+  kycCard(lt,2.0,90,810,900,290);
+  vsCards(lt,4.9,1140);
+  kineticCaption(lt,[[5.6,'FROM YOUR KYC · NOT AN APP',SER]],{y:1440,hold:2.6});}
 // 4 — the catch: the name is the SIM owner's
 function sCatch(lt){chapLabel(lt,'THE CATCH',AMB);head('The name is the SIM owner’s.',440,0.05,lt,{size:66});
   sub('Not proof of who is talking.',512,eOut(p(lt,0.3,0.3)),{size:40,color:AMB,weight:800});
@@ -589,7 +589,7 @@ function sCatch(lt){chapLabel(lt,'THE CATCH',AMB);head('The name is the SIM owne
   evRow(90,740,900,iWarn,'YOUR SIM IN SOMEONE ELSE’S HAND?','Your name shows on their calls.',p(lt,1.4,0.35),RED);
   const ca=eOut(p(lt,2.0,0.3));if(ca>0){callScreen(540,1150,280,420,{lt,name:'RAVI SHARMA',number:NUM_YOU,alpha:ca,label:'Incoming call'});}
   const q=eOut(p(lt,2.4,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;avatar(830,1130,120,'#2a3352');txt('?',830,1150,{size:110,weight:900,font:DISP,align:'center',color:AMB});txt('WHO’S TALKING?',830,1260,{size:30,weight:900,align:'center',color:COL.dim,ls:2});ctx.restore();}
-  kineticCaption(lt,[[3.0,'NAME ≠ PROOF',AMB]],{y:1430,hold:2.6});}
+  kineticCaption(lt,[[3.5,'NAME ≠ PROOF',AMB]],{y:1430,hold:2.6});}
 // 5 — the risk: a SIM in your name, given away
 function sRisk(lt){chapLabel(lt,'THE RISK',RED);head('Gave a SIM in your name away?',440,0.05,lt,{size:62});
   flow3(lt,500,[[(cx,cy,c)=>sim(cx,cy,66,c,1),['SIM IN','YOUR NAME'],0.3,AMB],[(cx,cy,c)=>avatar(cx,cy+8,70,c),['SOMEONE','ELSE USES IT'],0.9,COL.dim],[(cx,cy,c)=>{phone(cx,cy,72,c,0.8);},['FRAUD CALL:','YOUR NAME'],1.5,RED]]);
@@ -602,8 +602,8 @@ function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
   lawCard(90,450,900,480,'TELECOMMUNICATIONS ACT 2023','Section 42(3)(e) · SIMs by fraud or personation',
     [['Getting a ',false],['SIM',true],[' through fraud, cheating or personation: ',false],['up to 3 years in jail, a fine up to ₹50 lakh',true],[', or both.',false]],
     Math.max(0,(lt-0.35)*62),AMB,eOut(p(lt,0.1,0.3)),{size:46,lh:64});
-  evRow(90,980,900,iWarn,'HELPING SOMEONE DO IT?','Abetting it carries the same punishment.',p(lt,4.0,0.35),RED);
-  kineticCaption(lt,[[2.3,'UP TO 3 YEARS',AMB],[3.3,'FINE UP TO ₹50 LAKH',AMB]],{y:1250,hold:2.4});}
+  evRow(90,980,900,iWarn,'HELPING SOMEONE DO IT?','Abetting it carries the same punishment.',p(lt,4.6,0.35),RED);
+  kineticCaption(lt,[[2.6,'UP TO 3 YEARS',AMB],[3.7,'FINE UP TO ₹50 LAKH',AMB]],{y:1250,hold:2.4});}
 // 7 — the one-minute check on your own phone
 function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Check every SIM in your name.',440,0.05,lt,{size:66});
   connScreen(540,905,500,780,lt,{tOtp:0.4,tList:0.8,tTap:2.3,alpha:eOut(p(lt,0.05,0.3))});
@@ -638,13 +638,13 @@ window.EPISODE={
      vo:'किसी अनजान को call कीजिए, उसे आपका नाम दिखेगा।'},
     {id:'cnap',fn:sCnap,dur:4.4,min:4.0,stings:[0.02],pops:[[0.1,520,0.05],[0.4,600],[1.1,680],[1.8,760],[2.9,560,0.05]],impacts:[[2.65,0.7,10]],
      vo:'पहली November से 4G, 5G पर CNAP अपने-आप चालू है।'},
-    {id:'how',fn:sHow,dur:5.2,min:4.9,stings:[0.02],pops:[[0.2,560],[0.7,640],[1.2,720],[1.6,600,0.05],[1.85,640,0.05],[2.1,680,0.05],[3.1,560],[3.45,620],[3.6,760,0.06]],impacts:[[1.65,0.6,8]],
+    {id:'how',fn:sHow,dur:5.2,min:4.9,stings:[0.02],pops:[[0.2,560],[0.7,640],[1.2,720],[2.0,600,0.05],[2.25,640,0.05],[2.5,680,0.05],[4.9,560],[5.25,620],[5.6,760,0.06]],impacts:[[2.05,0.6,8]],
      vo:'नाम आता है आपके SIM के KYC record से — वही form, जो SIM लेते वक्त भरा था। किसी app से नहीं।'},
-    {id:'catch',fn:sCatch,dur:4.6,min:4.2,stings:[0.02],pops:[[0.3,600,0.05],[0.6,640],[1.4,720],[2.0,560],[2.4,800],[3.0,700,0.06]],impacts:[[3.05,0.75,12]],
+    {id:'catch',fn:sCatch,dur:4.6,min:4.2,stings:[0.02],pops:[[0.3,600,0.05],[0.6,640],[1.4,720],[2.0,560],[2.4,800],[3.5,700,0.06]],impacts:[[3.55,0.75,12]],
      vo:'नाम SIM वाले का दिखता है, बोलने वाले का नहीं। यानी नाम, सबूत नहीं।'},
     {id:'risk',fn:sRisk,dur:4.8,min:4.4,stings:[0.02],pops:[[0.3,560],[0.9,640],[1.5,720],[2.6,560,0.05]],impacts:[[2.15,0.85,14]],risers:[1.2],
      vo:'अपने नाम का SIM किसी को मत दीजिए; fraud हुआ, आप भी फँस सकते हैं।'},
-    {id:'law',fn:sLaw,dur:5.0,min:4.6,stings:[0.02],pops:[[0.1,500,0.06],[2.3,700],[3.3,700],[4.0,560]],risers:[0.0],typing:[[0.35,2.2]],impacts:[[0.15,0.85,14]],
+    {id:'law',fn:sLaw,dur:5.0,min:4.6,stings:[0.02],pops:[[0.1,500,0.06],[2.6,700],[3.7,700],[4.6,560]],risers:[0.0],typing:[[0.35,2.2]],impacts:[[0.15,0.85,14]],
      vo:'धोखे से या किसी और बनकर SIM लेना? तीन साल तक जेल, पचास लाख तक जुर्माना हो सकता है।'},
     {id:'check',fn:sCheck,dur:4.6,min:4.2,stings:[0.02],pops:[[0.4,700,0.05],[0.8,600],[1.1,660],[1.4,720],[2.3,880,0.07],[2.5,700]],impacts:[[2.4,0.55,6]],chimes:[0.4],
      vo:'अभी Sanchar Saathi पर देखिए, आपके नाम पर कितने SIM हैं।'},
