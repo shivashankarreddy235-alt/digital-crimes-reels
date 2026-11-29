@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "इस हफ़्ते के तीन scam। आपकी screen के पीछे असल में कौन था?"
+  },
+  {
+   "scene": "one",
+   "text": "पहला: दोस्त के WhatsApp से challan की file आई। पीछे था नकली app, जो आपके OTP पढ़ लेता है।"
+  },
+  {
+   "scene": "two",
+   "text": "दूसरा: नकली delivery agent। offer verify करो, कहकर चौदह payments, और एक लाख रुपये गए।"
+  },
+  {
+   "scene": "three",
+   "text": "तीसरा: Noida का scam centre। नौकरी के झांसे में लाए गए एक सौ चौंसठ विदेशी, police के मुताबिक़ जबरन नकली profiles चला रहे थे।"
+  },
+  {
+   "scene": "law",
+   "text": "तीनों में ठग कोई और बनकर आया। IT Act में इसकी सज़ा तीन साल तक।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी Play Store में Play Protect खोलिए, और Scan apps on रखिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये screenshot कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने family group में भेजिए।"
+  }
+ ]
+}
