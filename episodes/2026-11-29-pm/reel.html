@@ -553,12 +553,12 @@ function sHook(lt){const k=eOut(p(lt,0,0.3));
     txt(lab,x,1310,{size:fit(lab,800,BODY,300,30),weight:800,align:'center',color:lt>1.1+i*0.25?SER:COL.white});ctx.restore();});
   sub('This week’s top 3 · 23–29 Nov 2026',1420,eOut(p(lt,1.9,0.35)),{color:COL.white,weight:800,size:40});}
 // 2 — #1: a "challan" APK from a friend's WhatsApp → behind it, a fake app that reads your SMS and OTPs
-function sOne(lt){chapLabel(lt,'#1 · WHATSAPP · REPORTED 24 NOV');const m=eInOut(p(lt,2.5,0.5));
+function sOne(lt){chapLabel(lt,'#1 · WHATSAPP · REPORTED 24 NOV');const m=eInOut(p(lt,2.7,0.5));
   ctx.save();ctx.translate(lerp(0,-232,m),lerp(0,0,m));ctx.translate(540,920);const sc=lerp(1,0.7,m);ctx.scale(sc,sc);ctx.translate(-540,-920);
   chatThread(540,920,600,960,{name:'Amit (friend)',status:'online',lt,msgs:[{t:0.45,side:'in',text:'Bro, your vehicle has a pending challan. Pay here:',time:'8:02 PM'},
     {t:1.25,side:'in',file:'RTO_eChallan.apk',fileMeta:'APK file · 6.1 MB',time:'8:02 PM'}]});ctx.restore();
-  behindCard(548,520,432,800,lt,2.7,'A fake “challan” app',[[iSms,'Reads your SMS and OTPs'],[iShare,'Can send itself on to your contacts']],'Reported: Mangaluru, 24 Nov 2026');
-  kineticCaption(lt,[[3.8,'NEVER INSTALL AN APK FROM A CHAT',RED]],{y:1400,hold:3.0,size:44});
+  behindCard(548,520,432,800,lt,2.9,'A fake “challan” app',[[iSms,'Reads your SMS and OTPs'],[iShare,'Can send itself on to your contacts']],'Reported: Mangaluru, 24 Nov 2026');
+  kineticCaption(lt,[[4.1,'NEVER INSTALL AN APK FROM A CHAT',RED]],{y:1400,hold:3.0,size:44});
   dramatisedTag(540,1488,{alpha:eOut(p(lt,0.5,0.3))});}
 // 3 — #2: a fake "delivery agent" → 14 UPI payments for "offer verification"
 function sTwo(lt){chapLabel(lt,'#2 · DELHI · REPORTED 27 NOV');
@@ -621,12 +621,12 @@ window.EPISODE={
   scenes:[
     {id:'hook',fn:sHook,dur:3.6,min:3.4,voLead:0.1,pops:[[0.02,520,0.1],[0.08,700,0.06],[1.1,620,0.06],[1.35,660,0.06],[1.6,700,0.06],[1.9,600,0.06]],impacts:[[0.05,0.85,14],[1.1,0.5,6]],risers:[0.0],
      vo:'इस हफ़्ते के तीन scam। आपकी screen के पीछे असल में कौन था?'},
-    {id:'one',fn:sOne,dur:5.0,min:4.6,stings:[0.02],pops:[[0.05,480],[1.25,620,0.08],[3.15,640,0.06],[3.55,680,0.06],[3.8,720,0.06]],chimes:[0.45,1.25],impacts:[[2.7,0.75,10]],
-     vo:'पहला: दोस्त के WhatsApp से challan की file आई। पीछे था नकली app, जो आपके OTP पढ़ लेता है।'},
+    {id:'one',fn:sOne,dur:5.0,min:4.6,stings:[0.02],pops:[[0.05,480],[1.25,620,0.08],[3.35,640,0.06],[3.75,680,0.06],[4.1,720,0.06]],chimes:[0.45,1.25],impacts:[[2.9,0.75,10]],
+     vo:'पहला: दोस्त के नंबर से challan की file। पीछे था नकली app, जो OTP पढ़ लेता है।'},
     {id:'two',fn:sTwo,dur:5.0,min:4.8,stings:[0.02],ring:[[0.1,1.0]],pops:[[0.05,480],[0.9,560],...Array.from({length:14},(_,i)=>[1.1+i*(2/14),760+i*12,0.05]),[1.2,620,0.06],[2.3,640,0.06],[3.6,700,0.06]],impacts:[[3.3,0.75,10]],
-     vo:'दूसरा: नकली delivery agent। offer verify करो, कहकर चौदह payments, और एक लाख रुपये गए।'},
+     vo:'दूसरा: नकली delivery agent। offer verify करो, कहकर चौदह payments, एक लाख गए।'},
     {id:'three',fn:sThree,dur:5.5,min:4.8,stings:[0.02],pops:[[0.05,480],[0.3,560,0.06],[0.95,600,0.06],[2.6,620]],chimes:[0.3,0.95],risers:[1.2],impacts:[[2.15,0.85,14],[2.65,0.6,8]],
-     vo:'तीसरा: Noida का scam centre। नौकरी के झांसे में लाए गए एक सौ चौंसठ विदेशी, police के मुताबिक़ जबरन नकली profiles चला रहे थे।'},
+     vo:'तीसरा: नकली profile, Noida के scam centre से। Police के मुताबिक़, ये जबरन चलवाए जाते थे।'},
     {id:'law',fn:sLaw,dur:4.2,min:3.6,stings:[0.02],typing:[[0.8,2.1]],pops:[[0.05,480],[0.6,560],[2.6,620],[2.85,660],[3.1,700]],impacts:[[2.2,0.7,10]],
      vo:'तीनों में ठग कोई और बनकर आया। IT Act में इसकी सज़ा तीन साल तक।'},
     {id:'check',fn:sCheck,dur:4.2,min:3.4,stings:[0.02],pops:[[0.1,560],[0.5,620,0.06],[0.8,660,0.06],[1.1,700,0.06],[1.4,740,0.06],[1.75,600]],chimes:[2.2],impacts:[[2.25,0.5,6]],
