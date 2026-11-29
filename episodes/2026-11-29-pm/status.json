@@ -13,9 +13,11 @@
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 41.2,
  "cover": "A: 3 SCAMS THIS WEEK. / WHO WAS BEHIND YOUR SCREEN? (matches frame 1; alternatives B and C rendered)",
- "review_thread_id": null,
- "review_message_ids": [],
+ "review_thread_id": "1a22599408b51414",
+ "review_message_ids": [
+  "1a22599408b51414"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false,
- "note": "Sunday roundup built from the week's trend scans; verified items only. Built in the 29 Nov morning run (9:40 AM IST). Three pages from earlier runs could not be re-opened in this unattended run (fetch permission prompt unanswered): the #1 facts rest on the 26 Nov (EP08) verification. Mule-account ring (₹2 crore hold) checked and left out: one lesser-known source."
+ "note": "Sunday roundup built from the week's trend scans; verified items only. Built in the 29 Nov morning run (9:40 AM IST). Three pages from earlier runs could not be re-opened in this unattended run (fetch permission prompt unanswered): the #1 facts rest on the 26 Nov (EP08) verification. Mule-account ring (₹2 crore hold) checked and left out: one lesser-known source. Review emailed about 10:10 AM IST, 29 Nov."
 }
