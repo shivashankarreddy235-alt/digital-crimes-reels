@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "कोई आपका phone देख रहा हो सकता है। साठ second में check कीजिए।"
+  },
+  {
+   "scene": "ways",
+   "text": "तीन रास्ते: linked device, location sharing, या छुपा हुआ spy app।"
+  },
+  {
+   "scene": "wa",
+   "text": "WhatsApp में Linked devices खोलिए। जो device आपका नहीं, उसे log out कीजिए।"
+  },
+  {
+   "scene": "loc",
+   "text": "फिर देखिए, आपकी live location किसके साथ share है। iPhone पर Safety Check।"
+  },
+  {
+   "scene": "spy",
+   "text": "Android में Accessibility और Device admin apps देखिए। अनजान app on है? सावधान।"
+  },
+  {
+   "scene": "found",
+   "text": "मिल गया? पहले delete मत कीजिए, वो सबूत है। Screenshot लीजिए, report कीजिए।"
+  },
+  {
+   "scene": "law",
+   "text": "बिना इजाज़त किसी के phone में झाँकना? IT Act में तीन साल तक की सज़ा हो सकती है।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये checklist screenshot कीजिए, और आज ही check कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने family group में भेजिए।"
+  }
+ ]
+}
