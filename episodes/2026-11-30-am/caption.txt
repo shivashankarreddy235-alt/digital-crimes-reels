@@ -1,0 +1,11 @@
+Phone stolen? A new SIM won't hide it.
+⚖️ For educational purposes only. Not legal advice.
+
+Every phone has a 15-digit IMEI that stays with it when the SIM changes. Report a lost or stolen phone to the police and on Sanchar Saathi, and its IMEI is blocked on every network in India; if any SIM goes in, the details reach the police. Tampering with an IMEI can mean up to 3 years in jail, a fine up to ₹50 lakh, or both (Telecommunications Act 2023, s.42(3)(c)); abetting it, the same (s.42(6)); cognizable and non-bailable (s.42(7)).
+
+Dial *#06# today and write your IMEI down outside the phone. Buying a used phone? SMS "KYM <IMEI>" to 14422.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #CyberSecurityAwareness #MobileTracking #CyberSafety #DigitalCrimes

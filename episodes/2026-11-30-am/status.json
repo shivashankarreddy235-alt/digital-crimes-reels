@@ -1,0 +1,21 @@
+{
+ "episode": 15,
+ "date": "2026-11-30",
+ "slot": "am",
+ "topic": "Phone stolen? A new SIM won't hide it — your phone's 15-digit IMEI: why a new SIM doesn't change it, how a reported phone is blocked on every network and traced (CEIR / Sanchar Saathi), tampering with an IMEI is an offence (Telecommunications Act 2023, s.42(3)(c)), and the one-minute check: dial *#06# and write it down",
+ "series": "Tech Decoded",
+ "audience": "Everyone with a phone; phone-theft victims (primary)",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 43.7,
+ "cover": "A: PHONE STOLEN? / A NEW SIM / WON'T HIDE IT. (matches frame 1; alternatives B and C rendered)",
+ "note": "Calendar row 15; trend-scan peg: Mann Ki Baat, 29 Nov 2026 (14 lakh+ lost phones traced and returned through Sanchar Saathi).",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false
+}
