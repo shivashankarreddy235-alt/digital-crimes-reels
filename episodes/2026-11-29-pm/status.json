@@ -6,17 +6,18 @@
  "series": "Tech Decoded",
  "audience": "Everyone with a smartphone, above all women, couples and families (primary)",
  "language": "English text, Hindi voice",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-11-29T16:51:49+05:30",
  "posted_at": null,
  "media_id": null,
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 41.6,
  "cover": "A: SOMEONE COULD BE / WATCHING YOUR PHONE. / CHECK IN 60 SECONDS. (owner's hook; matches frame 1; alternatives B and C rendered)",
- "note": "Owner's instruction, 29 Nov 2026 (build session): replaces the skipped This Week roundup in the 8 PM slot; built on EP12's pattern.",
+ "note": "Owner's instruction, 29 Nov 2026 (build session): replaces the skipped This Week roundup in the 8 PM slot; built on EP12's pattern. Approved by the owner's email reply \"Post\" (16:16 IST, 29 Nov); goes live in the 8:00 PM slot on 29 Nov.",
  "review_thread_id": "1a226e69fd3a5177",
  "review_message_ids": [
-  "1a226e69fd3a5177"
+  "1a226e69fd3a5177",
+  "1a2270a17bd024dc"
  ],
  "handled_reply_ids": [
   "1a226e9b78c9859d"
