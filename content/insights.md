@@ -3,6 +3,17 @@
 Written by the Sunday 9:40 AM build run (strategy doc, trend scan step 7). Source: Windsor.ai `get_data`,
 connector `instagram`, account 17841412954133912. Newest week first.
 
+## Update, Sun 29 Nov 2026, 4:00 PM IST (owner's request: adopt the strategy of the reel that passed 500 views)
+
+Fresh pull (Windsor cache): **EP12 "Named in a cyber case? Arrest isn't automatic." — 599 views, 537 reach, 34.1% skip,
+11.9 s average watch, 9 likes, 6 saves** (the first reel past 500). EP13 now 228 views, 190 reach, 60.8% skip, 7.7 s. Other
+reels unchanged. What EP12 did that the others didn't, now the pattern for new reels (first used for EP14, 29 Nov 8 PM):
+1. Hook = the viewer's situation + a relief or a promise, 5–8 words ("Named in a cyber case? / Arrest isn't automatic.").
+2. Frame 1 is moving: a dramatised illustrated scene under the hook from 0 s (silhouettes, light, objects flying), not a still card.
+3. The most useful fact before 12 s; a new beat every 2–3 s.
+4. A screenshot card listing every check (EP12: 7 checks) — EP12 drew 6 saves, the week's most.
+5. One concrete check the viewer does on their own phone, shown as a mock screen.
+
 ## Week of 23–29 Nov 2026 (pulled Sun 29 Nov 2026, 9:50 AM IST)
 
 Windsor returned these from its cache (the plan has no on-demand refresh), so the newest reels are

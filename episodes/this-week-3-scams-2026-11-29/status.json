@@ -6,7 +6,7 @@
  "series": "This Week in Cyber Crime",
  "audience": "Everyone: everyday WhatsApp, UPI and shopping-app users; families (primary)",
  "language": "English text, Hindi voice",
- "status": "pending",
+ "status": "skipped",
  "approved_at": null,
  "posted_at": null,
  "media_id": null,
@@ -19,5 +19,5 @@
  ],
  "handled_reply_ids": [],
  "reminder_sent": false,
- "note": "Sunday roundup built from the week's trend scans; verified items only. Built in the 29 Nov morning run (9:40 AM IST). Three pages from earlier runs could not be re-opened in this unattended run (fetch permission prompt unanswered): the #1 facts rest on the 26 Nov (EP08) verification. Mule-account ring (₹2 crore hold) checked and left out: one lesser-known source. Review emailed about 10:10 AM IST, 29 Nov."
+ "note": "Skipped by the owner on 29 Nov 2026 (in the build session) and replaced in the 8 PM slot by 'Someone could be watching your phone'."
 }
