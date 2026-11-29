@@ -1,0 +1,21 @@
+{
+ "episode": 14,
+ "date": "2026-11-29",
+ "slot": "pm",
+ "topic": "This week's 3 scams: who was behind your screen? — (1) a 'challan' APK from a friend's WhatsApp: a fake app that reads SMS/OTPs (Mangaluru, reported 24 Nov); (2) a fake 'delivery agent' who took 14 UPI payments (₹1,03,973) for 'offer verification'; Delhi Police arrested two, ₹1.04 lakh recovered (ANI, 27 Nov); (3) a Noida scam centre where, police say, 164 young foreigners lured by fake jobs were forced to run fake profiles pushing trading apps (The Week 26 Nov, AFP 28 Nov); law card IT Act s.66D; one-minute check: Play Protect 'Scan apps' on",
+ "series": "This Week in Cyber Crime",
+ "audience": "Everyone: everyday WhatsApp, UPI and shopping-app users; families (primary)",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 41.2,
+ "cover": "A: 3 SCAMS THIS WEEK. / WHO WAS BEHIND YOUR SCREEN? (matches frame 1; alternatives B and C rendered)",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false,
+ "note": "Sunday roundup built from the week's trend scans; verified items only. Built in the 29 Nov morning run (9:40 AM IST). Three pages from earlier runs could not be re-opened in this unattended run (fetch permission prompt unanswered): the #1 facts rest on the 26 Nov (EP08) verification. Mule-account ring (₹2 crore hold) checked and left out: one lesser-known source."
+}
