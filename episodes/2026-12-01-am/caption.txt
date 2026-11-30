@@ -1,0 +1,11 @@
+Near a crime scene? Your number is on the list.
+⚖️ For educational purposes only. Not legal advice.
+
+A tower dump lists every phone active on the towers near a scene in a time window (number, IMEI, time, tower): thousands of numbers, mostly bystanders. The one number seen at every scene is a lead, not proof. Police get these records by a written order (BNSS 2023, s.94), and in court they need a certificate under BSA 2023, s.63. On 1 Oct 2026 the Supreme Court called not collecting tower location, in that case, "a serious investigational lapse" (2026 INSC 1074).
+
+Lock your SIM with a PIN: Settings → search "SIM PIN" or "SIM lock". Start with your operator's default PIN; never guess it.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberCrime #CyberSecurityAwareness #DigitalForensics #LawStudent #DigitalCrimes

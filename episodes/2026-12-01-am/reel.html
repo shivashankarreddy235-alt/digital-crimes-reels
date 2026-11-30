@@ -600,7 +600,7 @@ function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Lock your SIM with a P
   sub('The tower sees your number, not your face.',515,eOut(p(lt,0.3,0.3)),{size:38,color:AMB,weight:800});
   pinScreen(540,900,460,640,lt,{tTap:0.9,tPin:1.3,tDone:2.5,alpha:eOut(p(lt,0.05,0.3))});
   pill(540,1262,'MOCK SCREEN · generic',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
-  sub('Settings → search “SIM PIN” or “SIM lock” → turn it on',1335,eOut(p(lt,1.0,0.3)),{size:34,color:COL.white,weight:700});
+  sub('Settings → search “SIM PIN” or “SIM lock”',1335,eOut(p(lt,1.0,0.3)),{size:34,color:COL.white,weight:700,maxW:840});
   sub('First time? Use your operator’s default PIN.',1395,eOut(p(lt,1.8,0.3)),{size:34,color:AMB,weight:700});
   kineticCaption(lt,[[3.0,'NEVER GUESS THE PIN',AMB]],{y:1480,hold:2.4});}
 // 8 — screenshot card; holds for the screenshot
@@ -623,10 +623,11 @@ window.EPISODE={
   coverSpec:{lines:[['NEAR A CRIME SCENE?',COL.white],['YOUR NUMBER',COL.white],['IS ON THE LIST.',SER]],
     person:'people/grey_blazer_tie.png',
     personShift:120,
-    visual:P=>{const cx=P?250:540,cy=P?1330:1250,s=P?1:1.25;tower(cx-120*s,cy+150*s,230*s,SER,0.3,1);sector(cx-120*s,cy-30*s,330*s,-0.55*Math.PI,0.1*Math.PI,SER,0.2,1);
-      ctx.save();rr(cx-170*s,cy-10*s,330*s,150*s,18*s);ctx.fillStyle='rgba(6,12,26,0.94)';ctx.fill();stroke(SER,2);ctx.stroke();
-      [['02:09','98●●● ●●●14',COL.dim],['02:10','98●●● ●●●21',AMB]].forEach(([t,n,c],i)=>{ctx.font=font(700,24*s,MONO);ctx.fillStyle=c;ctx.fillText(t+'  '+n,cx-150*s,cy+(48+i*50)*s);});
-      stroke(AMB,3);rr(cx-162*s,cy+(64)*s,314*s,46*s,10*s);ctx.stroke();ctx.restore();}},
+    visual:P=>{const cx=P?250:540,cy=P?1250:1200,s=P?1:1.25;sector(cx-110*s,cy-150*s,360*s,-0.5*Math.PI,0.12*Math.PI,SER,0.22,1);tower(cx-110*s,cy+40*s,190*s,SER,0.3,1);
+      const r=rng(9);for(let k=0;k<14;k++){const a=lerp(-0.45*Math.PI,0.08*Math.PI,r()),d=(90+r()*240)*s;dot(cx-110*s+Math.cos(a)*d,cy-150*s+Math.sin(a)*d,6*s,'#cfe0ff',0.8,8);}
+      ctx.save();rr(cx-175*s,cy+70*s,350*s,140*s,18*s);ctx.fillStyle='rgba(6,12,26,0.94)';ctx.fill();stroke(SER,2);ctx.stroke();
+      [['02:09','98●●● ●●●14',COL.dim],['02:10','98●●● ●●●21',AMB]].forEach(([t,n,c],i)=>{ctx.font=font(700,24*s,MONO);ctx.fillStyle=c;ctx.fillText(t+'  '+n,cx-155*s,cy+(122+i*50)*s);});
+      stroke(AMB,3);rr(cx-165*s,cy+138*s,330*s,46*s,10*s);ctx.stroke();ctx.restore();}},
   scenes:[
     {id:'hook',fn:sHook,dur:3.8,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.2,640,0.06],[0.75,760,0.07],[1.15,600,0.05],[1.35,660,0.05],[1.6,700,0.05],[1.9,880,0.06],[2.2,620,0.06]],impacts:[[0.05,0.85,14],[1.95,0.7,10]],risers:[0.0],
      vo:'पास में crime हुआ? Police की list में आपका नंबर भी है।'},

@@ -1,0 +1,21 @@
+{
+ "episode": 17,
+ "date": "2026-12-01",
+ "slot": "am",
+ "topic": "Near a crime scene? Your number is on the list — tower dump: every phone active on the nearby towers in a time window is in it (thousands, mostly bystanders); investigators look for the one number at every scene, a lead, not proof; police get the records by a written order (BNSS s.94); Supreme Court, 1 Oct 2026: not collecting tower location was 'a serious investigational lapse'; one-minute check: lock your SIM with a PIN",
+ "series": "Forensics File",
+ "audience": "Law students and other learners (primary); everyone with a phone",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 43.0,
+ "cover": "A: NEAR A CRIME SCENE? / YOUR NUMBER / IS ON THE LIST. (matches frame 1; alternatives B and C rendered)",
+ "note": "Planned topic (strategy doc and calendar row 17), kept after the 30 Nov evening trend scan. First voice pass ran 46 s; the dump and law lines were shortened (never sped up) to 43.0 s. Breaking item noted for the next build: Supreme Court, 30 Nov 2026 — banks to release frozen cyber-fraud funds within 48 hours of a release order (one secondary report so far).",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false
+}
