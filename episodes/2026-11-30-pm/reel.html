@@ -511,7 +511,7 @@ function caller(cx,yB,s,glow,lt){ctx.save();ctx.fillStyle='#02040a';ctx.shadowCo
   ctx.shadowColor=glow;ctx.shadowBlur=40*fl;rr(-s*0.16,-s*0.31,s*0.32,s*0.62,s*0.05);ctx.fillStyle=glow;ctx.globalAlpha=0.75*fl;ctx.fill();ctx.restore();
   // hand
   ctx.save();ctx.fillStyle='#02040a';ctx.beginPath();ctx.ellipse(px-s*0.02,py+s*0.3,s*0.2,s*0.13,-0.3,0,7);ctx.fill();ctx.restore();}
-function inCall(lt,cx,cy,w,h,rec){const S=phoneFrame(cx,cy,w,h,{top:'#141824',bottom:'#0a0c14',time:'11:48',glow:rec?'rgba(255,51,88,0.45)':undefined});
+function inCall(lt,cx,cy,w,h,rec){const S=phoneFrame(cx,cy,w,h,{top:'#141824',bottom:'#0a0c14',time:'8:14',glow:rec?'rgba(255,51,88,0.45)':undefined});
   mosaic(S.x+10,S.y+10,S.w-20,S.h-150,lt,5);
   pill(S.x+S.w/2,S.y+50,'UNKNOWN CALLER',COL.white,{size:20,ls:2,fillA:'33'});
   // your small self-view (a dark silhouette only)
@@ -578,14 +578,13 @@ function waCalls(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#0e151d',botto
     tap(lt,0.85,X+Wd/2,Y+180+4*112-10,GRN);ctx.restore();}
   if(pg>0){ctx.save();ctx.translate((1-pg)*Wd,0);ctx.fillStyle='#0b1117';ctx.fillRect(X,Y,Wd,Hd);
     ctx.fillStyle='#18222d';ctx.fillRect(X,Y,Wd,104);txt('←',X+30,Y+66,{size:40,weight:700});txt('Calls',X+90,Y+66,{size:40,weight:800});
-    const ry=Y+170,on=p(lt,2.35,0.25),fk=eOut(p(lt,1.7,0.25));
-    rr(X+24,ry,Wd-48,150,20);ctx.fillStyle=fk>0?`rgba(53,242,154,${0.1*fk})`:'rgba(255,255,255,0.04)';ctx.fill();if(fk>0){ctx.save();ctx.globalAlpha*=fk;stroke(GRN,3);ctx.stroke();ctx.restore();}
-    iBell(X+84,ry+75,30,on>0.5?GRN:'#9aa7c7');
-    txt('Silence unknown callers',X+140,ry+66,{size:fit('Silence unknown callers',800,BODY,Wd-280,36),weight:800});
-    txt(on>0.5?'On':'Off',X+140,ry+112,{size:30,weight:600,color:on>0.5?GRN:COL.dim});toggle(X+Wd-84,ry+75,on);tap(lt,2.3,X+Wd-84,ry+75,GRN);
-    para('Calls from unknown numbers won’t ring. They still show in your Calls list.',X+40,ry+230,Wd-80,{size:31,weight:500,color:COL.dim,lh:42});
-    const ok=eOut(p(lt,2.75,0.25));if(ok>0){ctx.save();ctx.globalAlpha*=ok;rr(X+60,ry+400,Wd-120,96,48);ctx.fillStyle='rgba(53,242,154,0.16)';ctx.fill();stroke(GRN,3);ctx.stroke();
-      iCheck(X+120,ry+448,24,GRN,ok);txt('Silenced',X+Wd/2+30,ry+460,{size:36,weight:800,align:'center',color:GRN});ctx.restore();}
+    const ry=Y+150,on=p(lt,2.35,0.25),fk=eOut(p(lt,1.7,0.25));
+    rr(X+24,ry,Wd-48,180,20);ctx.fillStyle=fk>0?`rgba(53,242,154,${0.1*fk})`:'rgba(255,255,255,0.04)';ctx.fill();if(fk>0){ctx.save();ctx.globalAlpha*=fk;stroke(GRN,3);ctx.stroke();ctx.restore();}
+    txt('Silence unknown callers',X+50,ry+66,{size:fit('Silence unknown callers',800,BODY,Wd-100,40),weight:800});
+    iBell(X+72,ry+130,24,on>0.5?GRN:'#9aa7c7');txt(on>0.5?'On':'Off',X+112,ry+142,{size:34,weight:700,color:on>0.5?GRN:COL.dim});toggle(X+Wd-90,ry+130,on);tap(lt,2.3,X+Wd-90,ry+130,GRN);
+    para('Calls from unknown numbers won’t ring. They still show in your Calls list.',X+40,ry+250,Wd-80,{size:32,weight:500,color:'#c9d3ea',lh:44});
+    const ok=eOut(p(lt,2.75,0.25));if(ok>0){ctx.save();ctx.globalAlpha*=ok;rr(X+60,ry+420,Wd-120,96,48);ctx.fillStyle='rgba(53,242,154,0.16)';ctx.fill();stroke(GRN,3);ctx.stroke();
+      iCheck(X+120,ry+468,24,GRN,ok);txt('Silenced',X+Wd/2+30,ry+480,{size:36,weight:800,align:'center',color:GRN});ctx.restore();}
     ctx.restore();}
   txt('MOCK SCREEN',X+Wd/2,Y+Hd-34,{size:24,weight:700,ls:2,align:'center',color:'rgba(154,167,199,0.8)'});
   ctx.restore();}
@@ -593,7 +592,7 @@ function waCalls(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#0e151d',botto
 // ---- screenshot card: every step in one card ----
 const CHECKS=[['1 · DON’T PAY','Paying brings bigger demands.',RED],['2 · DON’T DELETE','Screenshot the chat, number and demands.',CY],
   ['3 · A “POLICE” CALL ASKING MONEY?','Same gang. Hang up.',AMB],['4 · REPORT','1930 · cybercrime.gov.in · local police',GRN],
-  ['5 · POSTED?','Complain to the platform: the 2-hour rule.',CY],['6 · CHECK NOW','WhatsApp → Privacy → Calls → Silence unknown callers',GRN]];
+  ['5 · POSTED?','Complain to the platform: the 2-hour rule.',CY],['6 · CHECK NOW · WHATSAPP','Privacy → Calls → Silence unknown callers',GRN]];
 function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=1100;ctx.save();ctx.globalAlpha*=a;card(x,y,w,h,COL.white);
   const br=46;stroke(COL.white,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+74,{size:44,weight:900,font:DISP,align:'center',ls:4});
@@ -620,16 +619,20 @@ function sTrap(lt){chapLabel(lt,'HOW THE TRAP WORKS');head('How the trap works',
   kineticCaption(lt,[[0.3,'UNKNOWN VIDEO CALL',AMB],[1.3,'RECORDED',RED],[2.4,'THE THREAT',RED]],{y:1486,hold:1.4});}
 // 3 — then the "police" call
 function sCop(lt){chapLabel(lt,'THEN THE “POLICE” CALL');head('Then a ‘police officer’ calls',430,0.05,lt,{size:62});
-  callScreen(540,880,420,720,{name:'‘Cyber Crime Officer’',number:'+91 •••••  ••318',label:'Incoming call',lt,note:'“Pay to delete the video”',noteColor:AMB,alpha:eOut(p(lt,0.1,0.3))});
-  stamp(540,800,'FAKE',RED,p(lt,1.5,0.3),-0.14,96);
-  sub('Also fake: ‘YouTube officers’, ‘advocates’, ‘judges’',1310,eOut(p(lt,2.1,0.3)),{size:36,color:COL.white,weight:700});
-  sub('Reported: The Tribune, 16 Oct 2026 · Meghalaya CID advisory',1366,eOut(p(lt,2.3,0.3)),{size:30});
+  callScreen(540,845,400,650,{name:'‘Cyber Crime Officer’',number:'+91 •••••  ••318',label:'Incoming call',lt,alpha:eOut(p(lt,0.1,0.3))});
+  const bk=eOut(p(lt,0.7,0.3));if(bk>0){ctx.save();ctx.globalAlpha*=bk;ctx.translate(0,(1-bk)*20);rr(120,1196,840,92,46);ctx.fillStyle='rgba(255,182,39,0.14)';ctx.fill();stroke(AMB,3);ctx.stroke();
+    ctx.fillStyle=AMB;ctx.beginPath();ctx.moveTo(520,1196);ctx.lineTo(540,1172);ctx.lineTo(560,1196);ctx.closePath();ctx.fill();
+    txt('“Pay a fee and we’ll delete the video.”',540,1255,{size:fit('“Pay a fee and we’ll delete the video.”',800,BODY,780,38),weight:800,align:'center'});ctx.restore();}
+  stamp(540,720,'FAKE',RED,p(lt,1.5,0.3),-0.14,96);
+  sub('Also fake: ‘YouTube officers’, ‘advocates’, ‘judges’',1345,eOut(p(lt,2.1,0.3)),{size:36,color:COL.white,weight:700});
+  sub('Reported: The Tribune, 16 Oct 2026 · Meghalaya CID advisory',1398,eOut(p(lt,2.3,0.3)),{size:30});
   kineticCaption(lt,[[2.7,'SAME GANG',RED]],{y:1486,hold:2.0});}
 // 4 — paying doesn't end it
 function sPay(lt){chapLabel(lt,'PAYING DOESN’T END IT');head('Paying doesn’t end it.',430,0.05,lt,{size:70});
   payFlow(lt);
-  dataCard(90,800,900,320,{num:1463999,prefix:'₹',label:'paid by one victim, in many transfers',source:'Reported: The Tribune, 16 Oct 2026 · Delhi Police case',c:AMB,k:p(lt,1.0,1.3),alpha:eOut(p(lt,0.9,0.3)),size:112});
-  evRow(90,1160,900,(x,y,s,c)=>iWarn(x,y,s,c),'PAID? THEY ASK FOR MORE','“More demands for higher amounts” · West Bengal govt',p(lt,2.6,0.35),RED);}
+  dataCard(90,800,900,320,{num:1463999,prefix:'₹',label:'paid by one victim, in many transfers',c:AMB,k:p(lt,1.0,1.3),alpha:eOut(p(lt,0.9,0.3)),size:112});
+  txt('Reported: The Tribune, 16 Oct 2026 · Delhi Police case',138,1082,{size:30,weight:600,color:COL.dim,alpha:eOut(p(lt,0.9,0.3))});
+  evRow(90,1160,900,(x,y,s,c)=>iWarn(x,y,s,c),'PAID? THEY ASK FOR MORE','Source: West Bengal govt advisory',p(lt,2.6,0.35),RED);}
 // 5 — the first hour
 function sFirst(lt){chapLabel(lt,'THE FIRST HOUR');head('The first hour: do this',430,0.05,lt,{size:66});
   evRow(90,510,900,(x,y,s,c)=>iCross(x,y,s*0.9,c),'DON’T PAY. DON’T REPLY.','Paying brings bigger demands.',p(lt,0.3,0.35),RED);
@@ -642,15 +645,15 @@ function sFirst(lt){chapLabel(lt,'THE FIRST HOUR');head('The first hour: do this
   const f=p(lt,1.5,0.3);if(f>0&&f<1){ctx.fillStyle=`rgba(255,255,255,${0.35*(1-f)})`;ctx.fillRect(0,0,W,H);}}
 // 6 — the law: the one law card
 function sLaw(lt){chapLabel(lt,'THE LAW · IF IT’S POSTED');
-  lawCard(90,470,900,560,'IT RULES 2021 · RULE 3(2)(b)','As amended · in force 20 Feb 2026',
+  lawCard(90,470,900,500,'IT RULES 2021 · RULE 3(2)(b)','As amended · in force 20 Feb 2026',
     [['Complain to the platform. For an intimate or morphed image of you, it ',false],['must act to remove it within 2 hours',true],[' of your complaint.',false]],
     Math.max(0,(lt-0.35)*62),AMB,eOut(p(lt,0.1,0.3)),{size:46,lh:64});
-  evRow(90,1090,900,(x,y,s,c)=>iWarn(x,y,s,c),'ALSO: EXTORTION','Threatening to leak it for money · up to 7 years · BNS',p(lt,3.2,0.35),RED);
+  evRow(90,1040,900,(x,y,s,c)=>iWarn(x,y,s,c),'ALSO: EXTORTION','Threatening to leak it for money · up to 7 years · BNS',p(lt,3.2,0.35),RED);
   kineticCaption(lt,[[2.5,'2 HOURS',AMB]],{y:1486,hold:2.4});}
 // 7 — the one-minute check
 function sCheck(lt){chapLabel(lt,'CHECK NOW · 30 SECONDS');head('WhatsApp → Settings → Privacy → Calls',412,0.05,lt,{size:54});
   sub('Android: ⋮ → Settings · iPhone: Settings tab',470,eOut(p(lt,0.3,0.3)),{size:32});
-  waCalls(lt,540,960,540,840);
+  waCalls(lt,540,960,620,840);
   kineticCaption(lt,[[0.6,'PRIVACY → CALLS',CY],[2.35,'SILENCE UNKNOWN CALLERS',GRN]],{y:1486,hold:1.6});}
 // 8 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
