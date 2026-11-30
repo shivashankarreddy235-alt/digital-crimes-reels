@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "पास में crime हुआ? Police की list में आपका नंबर भी है।"
+  },
+  {
+   "scene": "dump",
+   "text": "Tower dump यानी उस वक्त आस-पास के tower पर active हर phone का नंबर, IMEI और समय।"
+  },
+  {
+   "scene": "many",
+   "text": "हज़ारों नंबर, ज़्यादातर बेगुनाहों के। वहाँ होना, जुर्म नहीं।"
+  },
+  {
+   "scene": "match",
+   "text": "पर तीन जगह चोरी, तीन lists — और तीनों में एक ही नंबर? जाँच वहीं से शुरू होती है।"
+  },
+  {
+   "scene": "law",
+   "text": "BNSS Section 94: police लिखित order देकर, telecom company से ये records मँगवा सकती है।"
+  },
+  {
+   "scene": "court",
+   "text": "Supreme Court ने एक केस में कहा — tower location न जुटाना, जाँच की गंभीर चूक थी।"
+  },
+  {
+   "scene": "check",
+   "text": "Tower को नंबर दिखता है, चेहरा नहीं। अभी अपने सिम पर PIN lock लगाइए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "किसी law student को ये ज़रूर भेजिए।"
+  }
+ ]
+}
