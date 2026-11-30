@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Video call के बाद blackmail? पैसे मत दीजिए। ये कीजिए।"
+  },
+  {
+   "scene": "trap",
+   "text": "Unknown video call, सामने recorded clip, और आपका चेहरा record।"
+  },
+  {
+   "scene": "cop",
+   "text": "फिर 'police' का call: पैसे दो, video हटेगा। वो भी उसी gang का है।"
+  },
+  {
+   "scene": "pay",
+   "text": "पैसे देने से ये रुकता नहीं। एक case में चौदह लाख से ज़्यादा गए।"
+  },
+  {
+   "scene": "first",
+   "text": "Reply मत कीजिए, chat delete मत कीजिए। Screenshot लेकर one nine three zero पर report कीजिए।"
+  },
+  {
+   "scene": "law",
+   "text": "Video post हुआ? Platform को complaint कीजिए, उसे दो घंटे में action लेना होगा।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी WhatsApp में: Settings, Privacy, Calls, और Silence unknown callers on कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये screenshot कीजिए। घबराइए मत, आप अकेले नहीं हैं।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने दोस्तों के group में भेजिए।"
+  }
+ ]
+}
