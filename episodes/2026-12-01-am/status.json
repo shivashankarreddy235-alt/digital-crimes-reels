@@ -6,17 +6,18 @@
  "series": "Forensics File",
  "audience": "Law students and other learners (primary); everyone with a phone",
  "language": "English text, Hindi voice",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-11-30T22:51:51+05:30",
  "posted_at": null,
  "media_id": null,
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 43.0,
  "cover": "A: NEAR A CRIME SCENE? / YOUR NUMBER / IS ON THE LIST. (matches frame 1; alternatives B and C rendered)",
- "note": "Planned topic (strategy doc and calendar row 17), kept after the 30 Nov evening trend scan. First voice pass ran 46 s; the dump and law lines were shortened (never sped up) to 43.0 s. Breaking item noted for the next build: Supreme Court, 30 Nov 2026 — banks to release frozen cyber-fraud funds within 48 hours of a release order (one secondary report so far). Review emailed 30 Nov 2026, evening build.",
+ "note": "Planned topic (strategy doc and calendar row 17), kept after the 30 Nov evening trend scan. First voice pass ran 46 s; the dump and law lines were shortened (never sped up) to 43.0 s. Breaking item noted for the next build: Supreme Court, 30 Nov 2026 — banks to release frozen cyber-fraud funds within 48 hours of a release order (one secondary report so far). Review emailed 30 Nov 2026, evening build. | Approved by the owner's email reply 'Post' (msg 1a22d563001c382a, 30 Nov 2026 10:12 PM IST); handled by Run C.",
  "review_thread_id": "1a22cab33916dfc2",
  "review_message_ids": [
-  "1a22cab33916dfc2"
+  "1a22cab33916dfc2",
+  "1a22d7a3b557ce77"
  ],
  "handled_reply_ids": [
   "1a22d563001c382a"
