@@ -13,9 +13,11 @@
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 42.2,
  "cover": "A: BLACKMAILED AFTER / A VIDEO CALL? / DON'T PAY. DO THIS. (matches frame 1; alternatives B and C rendered)",
- "note": "Planned topic (calendar row 16, strategy doc). Morning build, 30 Nov 2026; trend scan kept the plan (trends.md).",
- "review_thread_id": null,
- "review_message_ids": [],
+ "note": "Planned topic (calendar row 16, strategy doc). Morning build, 30 Nov 2026; trend scan kept the plan (trends.md). Review emailed 30 Nov 2026, morning build.",
+ "review_thread_id": "1a22abcfea87f364",
+ "review_message_ids": [
+  "1a22abcfea87f364"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false
 }
