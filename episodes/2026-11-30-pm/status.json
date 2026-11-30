@@ -6,8 +6,8 @@
  "series": "Scam Alert",
  "audience": "Young men, students and job seekers who take video calls from unknown numbers (primary); women (morphed images)",
  "language": "English text, Hindi voice",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-11-30T15:51:51+05:30",
  "posted_at": null,
  "media_id": null,
  "voice": "AI voice (ElevenLabs), Hindi",
@@ -16,7 +16,8 @@
  "note": "Planned topic (calendar row 16, strategy doc). Morning build, 30 Nov 2026; trend scan kept the plan (trends.md). Review emailed 30 Nov 2026, morning build.",
  "review_thread_id": "1a22abcfea87f364",
  "review_message_ids": [
-  "1a22abcfea87f364"
+  "1a22abcfea87f364",
+  "1a22bf992cb161b5"
  ],
  "handled_reply_ids": [
   "1a22bc8b462f5da0"
