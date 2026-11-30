@@ -8,7 +8,7 @@
   },
   {
    "scene": "dump",
-   "text": "Tower dump यानी उस वक्त आस-पास के tower पर active हर phone का नंबर, IMEI और समय।"
+   "text": "Tower dump: उस वक्त tower पर active हर phone का नंबर, IMEI और समय।"
   },
   {
    "scene": "many",
@@ -20,7 +20,7 @@
   },
   {
    "scene": "law",
-   "text": "BNSS Section 94: police लिखित order देकर, telecom company से ये records मँगवा सकती है।"
+   "text": "BNSS Section 94: police लिखित order से ये records मँगवा सकती है।"
   },
   {
    "scene": "court",

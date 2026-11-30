@@ -465,7 +465,7 @@ function boot(){buildTimeline();const fonts=['900 100px "Inter Display"','800 10
    vehicles; no how-to for avoiding a tower dump.
    ===================================================================================== */
 const SER='#4d9bff',AMB=COL.amber,RED=COL.red,GRN=COL.green;
-function sub(s,y,a,o={}){if(a<=0)return;txt(s,540,y,{size:fit(s,o.weight||600,BODY,o.maxW||900,o.size||32),weight:o.weight||600,align:'center',color:o.color||COL.dim,alpha:a});}
+function sub(s,y,a,o={}){if(a<=0)return;txt(s,o.x||540,y,{size:fit(s,o.weight||600,BODY,o.maxW||900,o.size||32),weight:o.weight||600,align:'center',color:o.color||COL.dim,alpha:a});}
 // small top-corner label (no full-screen card in the short format); sting via the scene's stings:[0.02]
 function chapLabel(lt,str,c=SER){const e=eOut(p(lt,0,0.25));if(e<=0)return;ctx.save();ctx.translate((1-e)*-40,0);
   pill(90,330,str,c,{size:22,ls:3,align:'left',alpha:e,fillA:'33',weight:900});ctx.restore();}
@@ -486,20 +486,20 @@ function hookScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();const g=ctx.
   // tower + sector sweep
   const tx=x+150,ty=y+430;const sk=eOut(p(lt,0,0.8));sector(tx,ty-150,560,-0.62*Math.PI,0.12*Math.PI,SER,0.22,sk);tower(tx,ty,200,SER,lt,1);waves(tx,ty-200,lt,SER,3,110,0.9,-Math.PI*0.45,Math.PI*0.05);
   // crime pin
-  const pk=eBack(clamp(p(lt,0.15,0.35)));if(pk>0){ctx.save();ctx.translate(x+560,y+250);ctx.scale(pk,pk);iPin(0,0,30,RED);ctx.restore();
-    pill(x+560,y+290,'THEFT · 2:10 AM',RED,{size:22,ls:2,fillA:'33',weight:900,alpha:clamp(pk)});}
+  const pk=eBack(clamp(p(lt,0.15,0.35)));if(pk>0){ctx.save();ctx.translate(x+430,y+190);ctx.scale(pk,pk);iPin(0,0,30,RED);ctx.restore();
+    pill(x+430,y+230,'THEFT · 2:10 AM',RED,{size:22,ls:2,fillA:'33',weight:900,alpha:clamp(pk)});}
   // phones inside the sector light up
   const pr=rng(23);for(let i=0;i<34;i++){const ang=lerp(-0.58*Math.PI,0.08*Math.PI,pr()),rad=120+pr()*400,px=tx+Math.cos(ang)*rad,py=ty-150+Math.sin(ang)*rad,t0=0.25+pr()*1.1;
     if(py>y+455||py<y+20||px>x+w-20)continue;const a=eOut(p(lt,t0,0.25));dot(px,py,7,'#cfe0ff',a*0.85,a>0?10:0);}
   // you
-  const yk=eOut(p(lt,0.7,0.3));if(yk>0){const yx=x+700,yy=y+215;dot(yx,yy,12,SER,yk,24);ctx.save();ctx.globalAlpha*=yk*(0.5+0.5*Math.sin(lt*7));stroke(SER,3);ctx.beginPath();ctx.arc(yx,yy,26,0,7);ctx.stroke();ctx.restore();
+  const yk=eOut(p(lt,0.6,0.3));if(yk>0){const yx=x+640,yy=y+300;dot(yx,yy,12,SER,yk,24);ctx.save();ctx.globalAlpha*=yk*(0.5+0.5*Math.sin(lt*7));stroke(SER,3);ctx.beginPath();ctx.arc(yx,yy,26,0,7);ctx.stroke();ctx.restore();
     pill(yx,yy-52,'YOU',SER,{size:22,ls:3,fillA:'44',weight:900,alpha:yk});}
   // the list
-  const lk=eOut(p(lt,1.1,0.35));if(lk>0){ctx.save();ctx.globalAlpha*=lk;ctx.translate(0,(1-lk)*60);const ly=y+478;rr(x+30,ly,w-60,h-500,22);ctx.fillStyle='rgba(6,12,26,0.96)';ctx.fill();stroke(SER,2);ctx.stroke();
+  const lk=eOut(p(lt,0.75,0.35));if(lk>0){ctx.save();ctx.globalAlpha*=lk;ctx.translate(0,(1-lk)*60);const ly=y+478;rr(x+30,ly,w-60,h-500,22);ctx.fillStyle='rgba(6,12,26,0.96)';ctx.fill();stroke(SER,2);ctx.stroke();
     txt('TOWER DUMP · C-41 · 01:10–02:25',x+60,ly+44,{size:24,weight:800,ls:2,color:SER});
-    [['02:09','98●●● ●●●14'],['02:10','98●●● ●●●21'],['02:11','70●●● ●●●63']].forEach(([tm,n],i)=>{const rk=eOut(p(lt,1.3+i*0.22,0.2));if(rk<=0)return;const ry=ly+100+i*52;ctx.save();ctx.globalAlpha*=rk;
+    [['02:09','98●●● ●●●14'],['02:10','98●●● ●●●21'],['02:11','70●●● ●●●63']].forEach(([tm,n],i)=>{const rk=eOut(p(lt,0.95+i*0.2,0.2));if(rk<=0)return;const ry=ly+100+i*52;ctx.save();ctx.globalAlpha*=rk;
       txt(tm,x+60,ry,{size:30,weight:600,font:MONO,color:COL.dim});txt(n,x+220,ry,{size:30,weight:700,font:MONO,color:'#fff'});
-      if(i===1){const hk=eOut(p(lt,1.9,0.3));if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(AMB,3.5);ctx.shadowColor=AMB;ctx.shadowBlur=16;rr(x+44,ry-38,w-88,50,12);ctx.stroke();ctx.restore();pill(x+w-80,ry-13,'YOU',AMB,{size:22,ls:3,fillA:'44',weight:900,align:'right',alpha:hk});}}
+      if(i===1){const hk=eOut(p(lt,1.6,0.3));if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(AMB,3.5);ctx.shadowColor=AMB;ctx.shadowBlur=16;rr(x+44,ry-38,w-88,50,12);ctx.stroke();ctx.restore();pill(x+w-80,ry-13,'YOU',AMB,{size:22,ls:3,fillA:'44',weight:900,align:'right',alpha:hk});}}
       ctx.restore();});ctx.restore();}
   ctx.restore();ctx.save();rr(x,y,w,h,30);stroke(SER,3);ctx.globalAlpha=0.55;ctx.shadowColor=SER;ctx.shadowBlur=24;ctx.stroke();ctx.restore();
   pill(x+w-30,y+40,'DRAMATISED',AMB,{size:18,ls:2,fillA:'33',align:'right'});}
@@ -563,14 +563,14 @@ function sHook(lt){const k=eOut(p(lt,0,0.3));
 function sDump(lt){chapLabel(lt,'HOW IT WORKS');head('Tower dump',440,0.05,lt,{size:84,color:SER,glow:18});
   tower(190,840,250,SER,lt,eOut(p(lt,0.2,0.3)));waves(190,590,lt,SER,3,120,eOut(p(lt,0.3,0.3)),-Math.PI*0.45,Math.PI*0.05);
   windowBar(lt,0.5,370,660,600);
-  sub('The window police ask for — e.g. 1 hour before → 15 min after',770,eOut(p(lt,1.1,0.3)),{size:28,maxW:600,weight:600});
+  sub('The window police ask for:',770,eOut(p(lt,1.1,0.3)),{size:32,maxW:600,weight:700,color:COL.white,x:670});sub('e.g. 1 hour before → 15 min after',815,eOut(p(lt,1.2,0.3)),{size:32,maxW:600,weight:600,x:670});
   const tk=eOut(p(lt,1.4,0.3));if(tk>0){ctx.save();ctx.globalAlpha*=tk;card(70,880,940,380,SER);ctx.restore();
     dataTable(100,950,[['TIME',150],['NUMBER',300],['IMEI',330],['TOWER',120]],DUMP,Math.max(0,(lt-1.6)*2.6),66,{size:30,highlight:1,hk:eOut(p(lt,3.4,0.3))});}
   kineticCaption(lt,[[2.6,'NUMBER · IMEI · TIME',SER]],{y:1370,hold:3.0});
   sub('MOCK DATA · masked',1300,eOut(p(lt,1.6,0.3)),{size:24,weight:700});}
 // 3 — thousands of bystanders
 function sMany(lt){chapLabel(lt,'THE TRAIL');
-  dataCard(90,410,900,340,{value:'THOUSANDS',label:'of numbers in one tower dump. Most are bystanders.',source:'MediaNama, Nov 2023 · The Tribune, Dec 2019',c:SER,size:120,alpha:eOut(p(lt,0.05,0.3))});
+  dataCard(90,410,900,340,{value:'THOUSANDS',label:'of numbers in one tower dump. Most are bystanders.',source:'MediaNama, Nov 2023 · The Tribune, Dec 2019',c:SER,size:120,labelSize:36,alpha:eOut(p(lt,0.05,0.3))});
   const r=rng(77);for(let row=0;row<5;row++)for(let col=0;col<12;col++){const i=row*12+col,t0=0.3+r()*0.9,a=eOut(p(lt,t0,0.25));if(a<=0)continue;
     const x=150+col*71,y=830+row*78;ctx.save();ctx.globalAlpha*=a*0.75;phone(x,y,24,'#8fa6d8',0.2);ctx.restore();}
   stamp(540,1310,'BEING THERE ≠ A CRIME',AMB,p(lt,1.5,0.3),-0.05,58);}
@@ -584,16 +584,16 @@ function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
   lawCard(90,420,900,600,'BHARATIYA NAGARIK SURAKSHA SANHITA 2023','Section 94 · Summons to produce document or other thing',
     [['A court, or the officer in charge of a police station, can ',false],['order whoever holds a record',true],[' — like a telecom company — ',false],['to produce it.',true],[' The police order is in writing, on paper or electronic.',false]],
     Math.max(0,(lt-0.35)*64),AMB,eOut(p(lt,0.1,0.3)),{size:44,lh:62});
-  chip(lt,3.0,90,1090,270,'WRITTEN ORDER',(cx,cy,c)=>iDoc(cx,cy,30,c),AMB);arrowTo(372,1165,408,1165,AMB,eOut(p(lt,3.3,0.25)),5);
-  chip(lt,3.35,405,1090,270,'OPERATOR',(cx,cy,c)=>tower(cx,cy+34,74,c,lt,1),AMB);arrowTo(687,1165,723,1165,AMB,eOut(p(lt,3.65,0.25)),5);
-  chip(lt,3.7,720,1090,270,'RECORDS',(cx,cy,c)=>iDoc(cx,cy,30,c),SER);}
+  chip(lt,3.0,90,1090,250,'WRITTEN ORDER',(cx,cy,c)=>iDoc(cx,cy,30,c),AMB);arrowTo(352,1165,390,1165,AMB,eOut(p(lt,3.3,0.25)),5);
+  chip(lt,3.35,400,1090,250,'OPERATOR',(cx,cy,c)=>tower(cx,cy+34,74,c,lt,1),AMB);arrowTo(662,1165,700,1165,AMB,eOut(p(lt,3.65,0.25)),5);
+  chip(lt,3.7,710,1090,250,'RECORDS',(cx,cy,c)=>iDoc(cx,cy,30,c),SER);}
 // 6 — the Supreme Court line (a quote card, not a second law card)
 function sCourt(lt){chapLabel(lt,'IN COURT',SER);head('Tower data matters.',440,0.05,lt,{size:74});
   const a=eOut(p(lt,0.2,0.3));if(a>0){ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*30);card(90,520,900,470,AMB);
     txt('SUPREME COURT · 1 OCT 2026',140,590,{size:30,weight:900,ls:3,color:AMB});ctx.fillStyle=AMB+'55';ctx.fillRect(140,616,800,2);
     richType([['Not collecting the tower location of the phones was ',false],['“a serious investigational lapse”',true],[' in that case.',false]],140,690,800,46,64,Math.max(0,(lt-0.5)*70),{weight:700});
     txt('2026 INSC 1074 · judgment of 1 Oct 2026',140,950,{size:28,weight:600,color:COL.dim});ctx.restore();}
-  sub('Tower data can “corroborate or demolish” a case — same judgment',1060,eOut(p(lt,2.4,0.3)),{size:32,color:COL.white,weight:700});
+  sub('Tower data can “corroborate or demolish” a case.',1060,eOut(p(lt,2.4,0.3)),{size:34,color:COL.white,weight:700});sub('— the same judgment',1108,eOut(p(lt,2.5,0.3)),{size:30,weight:600});
   kineticCaption(lt,[[2.9,'COLLECT IT · PROVE IT',AMB]],{y:1200,hold:2.6});}
 // 7 — the one-minute check on your own phone
 function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Lock your SIM with a PIN.',440,0.05,lt,{size:74});
@@ -631,13 +631,13 @@ window.EPISODE={
     {id:'hook',fn:sHook,dur:3.8,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.2,640,0.06],[0.75,760,0.07],[1.15,600,0.05],[1.35,660,0.05],[1.6,700,0.05],[1.9,880,0.06],[2.2,620,0.06]],impacts:[[0.05,0.85,14],[1.95,0.7,10]],risers:[0.0],
      vo:'पास में crime हुआ? Police की list में आपका नंबर भी है।'},
     {id:'dump',fn:sDump,dur:5.0,min:4.6,stings:[0.02],pops:[[0.1,520,0.05],[0.25,600],[0.5,640],[1.1,560,0.05],[1.4,700],[2.6,760,0.06],[3.4,820,0.06]],typing:[[1.6,3.2]],impacts:[[1.25,0.5,6]],
-     vo:'Tower dump यानी उस वक्त आस-पास के tower पर active हर phone का नंबर, IMEI और समय।'},
+     vo:'Tower dump: उस वक्त tower पर active हर phone का नंबर, IMEI और समय।'},
     {id:'many',fn:sMany,dur:3.8,min:3.4,stings:[0.02],pops:[[0.05,600,0.06],[0.4,660,0.04],[0.7,700,0.04],[1.0,740,0.04]],impacts:[[1.55,0.8,12]],
      vo:'हज़ारों नंबर, ज़्यादातर बेगुनाहों के। वहाँ होना, जुर्म नहीं।'},
     {id:'match',fn:sMatch,dur:5.6,min:5.2,pops:[[0.1,560,0.05],[0.3,600],[0.7,660],[1.1,720],[2.2,880,0.07],[2.5,760]],impacts:[[2.25,0.75,12],[3.45,0.8,12]],risers:[1.2],
      vo:'पर तीन जगह चोरी, तीन lists — और तीनों में एक ही नंबर? जाँच वहीं से शुरू होती है।'},
     {id:'law',fn:sLaw,dur:5.2,min:4.6,stings:[0.02],pops:[[0.1,500,0.06],[3.0,640],[3.35,700],[3.7,760]],risers:[0.0],typing:[[0.35,3.0]],impacts:[[0.15,0.85,14]],
-     vo:'BNSS Section 94: police लिखित order देकर, telecom company से ये records मँगवा सकती है।'},
+     vo:'BNSS Section 94: police लिखित order से ये records मँगवा सकती है।'},
     {id:'court',fn:sCourt,dur:4.6,min:4.2,stings:[0.02],pops:[[0.1,560,0.05],[0.25,620],[2.4,700],[2.9,760,0.06]],typing:[[0.5,2.1]],impacts:[[1.4,0.6,8]],
      vo:'Supreme Court ने एक केस में कहा — tower location न जुटाना, जाँच की गंभीर चूक थी।'},
     {id:'check',fn:sCheck,dur:4.8,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.3,620],[0.9,880,0.07],[1.3,600],[1.5,640,0.04],[1.7,680,0.04],[1.9,720,0.04],[2.1,760,0.04],[2.5,820,0.06]],impacts:[[0.95,0.5,6]],chimes:[2.5],
