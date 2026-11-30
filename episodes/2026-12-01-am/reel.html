@@ -540,7 +540,7 @@ function pinScreen(cx,cy,w,h,lt,o){const a=o.alpha??1;if(a<=0)return;const S=pho
 // ---- 8: screenshot card ----
 const CHECKS=[['1 · WHAT IT IS','Every phone active on the nearby towers, in a time window.',SER],['2 · WHAT IT HOLDS','Number, IMEI, time, tower. Not what you said.',SER],
   ['3 · BEING THERE ≠ A CRIME','Most numbers in a dump are bystanders.',AMB],['4 · THE MATCH','One number at every scene: a lead, not proof.',AMB],
-  ['5 · THE LAW','Police need a written order to the operator. BNSS s.94.',AMB],['6 · YOUR CHECK','Lock your SIM with a PIN. Never guess it.',GRN]];
+  ['5 · THE LAW','A court summons or a written police order. BNSS s.94.',AMB],['6 · YOUR CHECK','Lock your SIM with a PIN. Never guess it.',GRN]];
 function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=1100;ctx.save();ctx.globalAlpha*=a;card(x,y,w,h,COL.white);
   const br=46;stroke(COL.white,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+74,{size:44,weight:900,font:DISP,align:'center',ls:4});
@@ -549,7 +549,7 @@ function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=11
   const y0=y+236,st=150,lx=x+86;
   CHECKS.forEach(([lab,s,c],i)=>{const k=eOut(p(lt,t0+i*step,0.25));if(k<=0)return;const yy=y0+i*st;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-40,0);
     ctx.fillStyle=c;ctx.shadowColor=c;ctx.shadowBlur=14;ctx.beginPath();ctx.arc(lx,yy-20,13,0,7);ctx.fill();ctx.shadowBlur=0;
-    txt(lab,lx+44,yy-12,{size:fit(lab,900,BODY,w-190,28,2),weight:900,ls:2,color:c});txt(s,lx+44,yy+36,{size:fit(s,700,BODY,w-190,36),weight:700});ctx.restore();});
+    txt(lab,lx+44,yy-12,{size:fit(lab,900,BODY,w-190,28,2),weight:900,ls:2,color:c});para(s,lx+44,yy+34,w-170,{size:33,weight:700,lh:40,color:COL.white});ctx.restore();});
   ctx.restore();
   const f=p(lt,flash,0.35);if(f>0&&f<1){ctx.fillStyle=`rgba(255,255,255,${0.55*(1-f)})`;ctx.fillRect(0,0,W,H);}}
 
@@ -601,8 +601,8 @@ function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Lock your SIM with a P
   pinScreen(540,900,460,640,lt,{tTap:0.9,tPin:1.3,tDone:2.5,alpha:eOut(p(lt,0.05,0.3))});
   pill(540,1262,'MOCK SCREEN · generic',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
   sub('Settings → search “SIM PIN” or “SIM lock” → turn it on',1335,eOut(p(lt,1.0,0.3)),{size:34,color:COL.white,weight:700});
-  sub('First time? Use your operator’s default PIN. Never guess it.',1395,eOut(p(lt,1.8,0.3)),{size:32,color:AMB,weight:700});
-  kineticCaption(lt,[[3.2,'YOUR SIM · YOUR NUMBER',GRN]],{y:1480,hold:2.2});}
+  sub('First time? Use your operator’s default PIN.',1395,eOut(p(lt,1.8,0.3)),{size:34,color:AMB,weight:700});
+  kineticCaption(lt,[[3.0,'NEVER GUESS THE PIN',AMB]],{y:1480,hold:2.4});}
 // 8 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
 // 9 — outro: the send line (spoken + on screen), logo, disclaimer and laws visible at once
