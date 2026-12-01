@@ -539,23 +539,23 @@ function mrmPanel(lt,x,y,w,h){const a=eOut(p(lt,2.3,0.35));if(a<=0)return;ctx.sa
 
 // ---- 6: mock UPI app (generic, no brand): History → payment details → transaction ID ----
 function upiHistory(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#141a2e',bottom:'#0a0d18',time:'8:21'});const X=S.x,Y=S.y,Wd=S.w,Hd=S.h;
-  ctx.save();rr(X,Y,Wd,Hd,40);ctx.clip();const pg=eInOut(p(lt,1.35,0.35));
+  ctx.save();rr(X,Y,Wd,Hd,40);ctx.clip();const pg=eInOut(p(lt,2.0,0.35));
   if(pg<1){ctx.save();ctx.translate(-pg*Wd*0.3,0);ctx.globalAlpha*=1-pg*0.6;
     ctx.fillStyle='#1a2138';ctx.fillRect(X,Y,Wd,104);txt('History',X+40,Y+68,{size:40,weight:800});
     const rows=[['R••••• K','−₹350','Today, 6:42 PM'],['M••• Store','−₹1,240','Yesterday'],['S•••••','+₹2,000','28 Nov'],['Electricity','−₹860','27 Nov']];
-    rows.forEach(([n,amt,d],i)=>{const ry=Y+170+i*130,hl=i===0?eOut(p(lt,0.8,0.2)):0;
+    rows.forEach(([n,amt,d],i)=>{const ry=Y+170+i*130,hl=i===0?eOut(p(lt,1.45,0.2)):0;
       if(hl>0){ctx.save();ctx.globalAlpha*=hl;ctx.fillStyle='rgba(46,230,255,0.14)';ctx.fillRect(X,ry-62,Wd,124);ctx.restore();}
       ctx.fillStyle=['#7b5cff','#2a9d8f','#e76f51','#457b9d'][i];ctx.beginPath();ctx.arc(X+70,ry,32,0,7);ctx.fill();txt(n[0],X+70,ry+12,{size:30,weight:800,align:'center'});
       txt(n,X+120,ry-6,{size:32,weight:700});txt(d,X+120,ry+34,{size:24,weight:500,color:COL.dim});
       txt(amt,X+Wd-36,ry+6,{size:32,weight:800,align:'right',color:amt[0]==='+'?GRN:COL.white});
       ctx.save();stroke('rgba(255,255,255,0.07)',2);lineSeg(X+120,ry+64,X+Wd-30,ry+64);ctx.restore();});
-    tap(lt,0.95,X+Wd/2,Y+170,CY);ctx.restore();}
+    tap(lt,1.6,X+Wd/2,Y+170,CY);ctx.restore();}
   if(pg>0){ctx.save();ctx.translate((1-pg)*Wd,0);ctx.fillStyle='#0b0f1c';ctx.fillRect(X,Y,Wd,Hd);
     ctx.fillStyle='#1a2138';ctx.fillRect(X,Y,Wd,104);txt('←',X+30,Y+66,{size:40,weight:700});txt('Payment details',X+90,Y+66,{size:38,weight:800});
     const cy0=Y+200;ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(X+Wd/2,cy0,40,0,7);ctx.fill();iCheck(X+Wd/2,cy0,34,'#062414',1);
     txt('₹350',X+Wd/2,cy0+112,{size:72,weight:900,font:DISP,align:'center'});txt('Paid to R••••• K',X+Wd/2,cy0+162,{size:30,weight:600,align:'center',color:COL.dim});
     txt('r•••••@upi · Today, 6:42 PM',X+Wd/2,cy0+204,{size:26,weight:600,font:MONO,align:'center',color:COL.dim});
-    const hy=cy0+262,hk=eOut(p(lt,2.25,0.3));
+    const hy=cy0+262,hk=eOut(p(lt,2.9,0.3));
     rr(X+30,hy,Wd-60,150,20);ctx.fillStyle=hk>0?`rgba(53,242,154,${0.12*hk})`:'rgba(255,255,255,0.04)';ctx.fill();if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(GRN,3.5);ctx.shadowColor=GRN;ctx.shadowBlur=18;ctx.stroke();ctx.restore();}
     txt('UPI transaction ID',X+60,hy+54,{size:30,weight:700,color:hk>0?GRN:COL.dim});txt('4123 •••• 7890',X+60,hy+110,{size:40,weight:700,font:MONO});
     pill(X+Wd-60,hy+96,'Copy',CY,{size:24,align:'right',fillA:'33'});
@@ -592,14 +592,14 @@ const GRAPH={nodes:[{id:'you',layer:0,x:0.5,label:'YOU',amt:40000,kind:'victim'}
   {id:'m1',layer:1,x:0.5,label:'A/c ••4821',amt:40000,kind:'mule',from:'you'},
   {id:'atm',layer:2,x:0.2,label:'CASHED OUT',kind:'atm',from:'m1'},
   {id:'m2',layer:2,x:0.8,label:'A/c ••0937',amt:25000,kind:'mule',from:'m1'}],
-  layerT:[0.15,0.55,0.95],layerNames:['','SCAMMER · LAYER 1','LAYER 2'],hold:{ids:['m2'],t:3.0,label:'HOLD'},boxW:250,boxH:100};
+  layerT:[0.15,0.55,0.95],layerNames:['','SCAMMER · LAYER 1','LAYER 2'],hold:{ids:['m2'],t:4.1,label:'HOLD'},boxW:250,boxH:100};
 function sHold(lt){chapLabel(lt,'HOW IT GETS HELD');head('Report fast. It gets held.',440,0.05,lt,{size:68});
   moneyGraph(150,560,780,480,GRAPH,lt);
   const ck=eOut(p(lt,0.45,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;ctx.translate((1-ck)*40,0);pill(990,800,'1930 · REPORTED',CY,{size:26,ls:2,align:'right',fillA:'33',weight:900});ctx.restore();}
-  const la=eOut(p(lt,3.4,0.3));sub('Already moved on or cashed out?',1196,la,{color:COL.white,weight:800,size:38});
+  const la=eOut(p(lt,4.4,0.3));sub('Already moved on or cashed out?',1196,la,{color:COL.white,weight:800,size:38});
   sub('That part can’t come back this way.',1250,la,{color:COL.white,weight:600,size:36});
-  sub('MHA SOP for NCRP-CFCFRMS, Jan 2026',1330,eOut(p(lt,3.6,0.3)),{size:30});
-  kineticCaption(lt,[[0.3,'1930 · AT ONCE',CY],[3.0,'HOLD',GRN]],{y:1486,hold:2.2});}
+  sub('MHA SOP for NCRP-CFCFRMS, Jan 2026',1330,eOut(p(lt,4.6,0.3)),{size:30});
+  kineticCaption(lt,[[0.3,'1930 · AT ONCE',CY],[4.1,'HOLD',GRN]],{y:1486,hold:2.2});}
 // 3 — where it ended up: the one number
 function sGap(lt){chapLabel(lt,'WHERE IT ENDED UP');head('Held money. Who got it back?',430,0.05,lt,{size:62});
   dataCard(90,490,900,330,{value:'2.18%',label:'of the money held for victims had reached them: ₹167 crore',source:'MHA SOP for NCRP-CFCFRMS, Jan 2026 · Apr 2021 – Nov 2025',c:AMB,alpha:eOut(p(lt,0.2,0.3)),size:120});
@@ -614,7 +614,7 @@ function sLaw(lt){chapLabel(lt,'THE LAW · NEW');
   clock48(lt,950);
   sub('The clock starts when the order reaches the bank.',1170,eOut(p(lt,3.0,0.3)),{color:COL.white,weight:700,size:34});
   sub('Reported: PTI (DT Next), Business Standard, 30 Nov 2026',1230,eOut(p(lt,3.2,0.3)),{size:30});
-  kineticCaption(lt,[[2.9,'48 HOURS',AMB]],{y:1486,hold:2.4});}
+  kineticCaption(lt,[[3.0,'48 HOURS',AMB]],{y:1486,hold:2.6});}
 // 5 — how to claim it
 function sRoute(lt){chapLabel(lt,'HOW TO CLAIM IT');head('How held money comes back',430,0.05,lt,{size:64});
   evRow(90,486,900,(x,y,s,c)=>iRupee(x,y-4,s*0.9,c),'BELOW ₹50,000','No court order. Police can release it.',p(lt,0.3,0.35),GRN);
@@ -622,13 +622,13 @@ function sRoute(lt){chapLabel(lt,'HOW TO CLAIM IT');head('How held money comes b
   mrmPanel(lt,90,820,900,350);
   sub('You sign a bond to produce it in court if asked.',1240,eOut(p(lt,4.0,0.3)),{color:COL.white,weight:700,size:34});
   sub('MHA SOP, Jan 2026 · BNSS s.106(3)',1300,eOut(p(lt,4.1,0.3)),{size:30});
-  kineticCaption(lt,[[0.3,'BELOW ₹50,000',GRN],[1.6,'NO COURT ORDER',GRN],[2.9,'COMPLAINT NUMBER',CY]],{y:1486,hold:1.6});}
+  kineticCaption(lt,[[0.3,'BELOW ₹50,000',GRN],[1.6,'NO COURT ORDER',GRN],[3.2,'COMPLAINT NUMBER',CY]],{y:1486,hold:2.4});}
 // 6 — the one-minute check
 function sCheck(lt){chapLabel(lt,'CHECK NOW · 30 SECONDS',GRN);head('Find your payment’s transaction ID',412,0.05,lt,{size:54});
   sub('UPI app → History → tap a payment',470,eOut(p(lt,0.3,0.3)),{size:34,color:COL.white,weight:700});
   upiHistory(lt,540,935,600,800);
-  sub('Apps call it transaction ID, UTR or UPI Ref. No.',1398,eOut(p(lt,2.6,0.3)),{size:30});
-  kineticCaption(lt,[[0.6,'HISTORY → TAP',CY],[2.25,'TRANSACTION ID',GRN],[3.9,'1930 ASKS FOR IT',AMB]],{y:1486,hold:1.6});}
+  sub('Apps call it transaction ID, UTR or UPI Ref. No.',1398,eOut(p(lt,3.3,0.3)),{size:30});
+  kineticCaption(lt,[[0.9,'HISTORY → TAP',CY],[2.9,'TRANSACTION ID',GRN],[4.3,'1930 ASKS FOR IT',AMB]],{y:1486,hold:2.2});}
 // 7 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
 // 8 — outro: the send line (spoken + on screen), logo, disclaimer and laws visible at once
@@ -650,13 +650,13 @@ window.EPISODE={
     person:'people/black_suit_front.png',
     personShift:120,
     visual:P=>{const cx=P?270:540,cy=P?1250:1200,s=P?250:320;phone(cx,cy,s,GRN,1);
-      txt('₹25,000',cx,cy-s*0.1,{size:s*0.26,weight:900,font:DISP,align:'center',color:COL.white});
+      txt('₹25,000',cx,cy-s*0.1,{size:s*0.2,weight:900,font:DISP,align:'center',color:COL.white});
       txt('A/c ••0937',cx,cy+s*0.12,{size:s*0.12,weight:700,font:MONO,align:'center',color:COL.dim});
       stamp(cx,cy+s*0.45,'HOLD',GRN,1,-0.12,s*0.2);}},
   scenes:[
     {id:'hook',fn:sHook,dur:3.9,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.55,660,0.06],[1.0,700,0.07],[1.4,760,0.07]],impacts:[[0.05,0.85,14],[1.5,0.6,8],[2.25,0.85,14]],risers:[0.0],chimes:[0.3],
      vo:'Scam में पैसा गया? उसका एक हिस्सा वापस आ सकता है।'},
-    {id:'hold',fn:sHold,dur:5.0,min:4.4,stings:[0.02],pops:[[0.15,560,0.06],[0.45,800],[0.55,620,0.06],[0.95,680,0.06],[3.4,560,0.05]],impacts:[[3.0,0.85,14]],
+    {id:'hold',fn:sHold,dur:5.0,min:4.4,stings:[0.02],pops:[[0.15,560,0.06],[0.45,800],[0.55,620,0.06],[0.95,680,0.06],[4.4,560,0.05]],impacts:[[4.1,0.85,14]],
      vo:'one nine three zero पर तुरंत report कीजिए — scammer के accounts में बचा पैसा hold हो जाता है।'},
     {id:'gap',fn:sGap,dur:4.6,min:4.2,stings:[0.02],pops:[[0.2,600],[0.9,520,0.05],[1.9,880,0.07],[3.1,640]],impacts:[[1.95,0.6,8]],
      vo:'पर hold हुए पैसे का सिर्फ दो प्रतिशत ही अब तक लोगों को लौटा था।'},
@@ -664,7 +664,7 @@ window.EPISODE={
      vo:'अब Supreme Court: refund order मिलने के अड़तालीस घंटे में bank को पैसा release करना होगा।'},
     {id:'route',fn:sRoute,dur:5.0,min:4.6,stings:[0.02],pops:[[0.3,560],[1.05,640],[2.3,520,0.06],[3.55,880,0.06],[4.0,600,0.05]],impacts:[[3.9,0.5,6]],chimes:[3.85],
      vo:'पचास हज़ार से कम? Court order ज़रूरी नहीं — complaint number से online refund माँगिए।'},
-    {id:'check',fn:sCheck,dur:5.2,min:4.6,stings:[0.02],pops:[[0.8,880,0.06],[0.95,880,0.06],[1.35,600],[2.25,720],[2.6,560,0.05]],impacts:[[2.3,0.5,6]],
+    {id:'check',fn:sCheck,dur:5.2,min:4.6,stings:[0.02],pops:[[1.45,880,0.06],[1.6,880,0.06],[2.0,600],[2.9,720],[3.3,560,0.05]],impacts:[[2.95,0.5,6]],
      vo:'अभी UPI app में अपनी आखिरी payment खोलिए, और transaction ID ढूँढिए — complaint में यही काम आता है।'},
     {id:'shot',fn:sShot,dur:4.4,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
      vo:'ये card screenshot कर लीजिए।'},
