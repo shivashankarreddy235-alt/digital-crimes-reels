@@ -52,3 +52,12 @@ https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf ; IT
 BNS s.319, https://devgan.in/bns/section/319/ ; CIBIL dispute pages, https://www.cibil.com/consumer-dispute-resolution ;
 news: Free Press Journal 31 Mar 2026, Medical Dialogues 2 Apr 2026, ThePrint/PTI 11 Jul and 24 Nov 2026, Business Today
 1 Jul 2026) is summarised in trends.md and the calendar's topic bank for the run that builds it.
+
+
+## Re-check, 1 Dec 2026 (moved to 2 Dec pm as EP20 by the owner's CHANGES email)
+
+Still current: no correction of the 48-hour direction, no further hearing on 1 Dec, no MHA/RBI change to the ₹50,000 rule or the Money Restoration Module. The written order is not yet on the Supreme Court site.
+- Bar & Bench, 30 Nov 2026 (Debayan Roy), https://www.barandbench.com/news/digital-arrest-scams-supreme-court-says-banks-should-release-frozen-funds-to-victims-within-48-hours-of-refund-orders — quotes the order: "...we direct the banks concerned to forthwith comply with such directions within 48 hours of communication of such order. Unless the bank would defer the release for specific reasons to be recorded in writing and communicated to the concerned authority." Same wording: LawChakra, India Legal. → caption now says "record specific reasons in writing and send them to that authority". Reports say only "competent authorities"; the reel still doesn't name one.
+- Free Press Journal (MRM, Jun 2026), https://www.freepressjournal.in/mumbai/relief-for-cyber-scam-victims-mha-launches-online-money-restoration-module-to-recover-frozen-funds — up to ₹50,000 no FIR or court order; above ₹50,000 in a single bank account an FIR is mandatory; indemnity bond under BNSS s.106(3).
+- ThePrint/PTI, 17 Jun 2026 — MRM live (portal mrm-ncrp.mha.gov.in).
+- RBI draft/new debit-hold rules (Inc42 14 Sep 2026; Pune Pulse 1 Dec 2026) concern holds on suspect accounts, not release to victims — not used.
