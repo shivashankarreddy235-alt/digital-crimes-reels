@@ -6,11 +6,11 @@
  "series": "Know Your Rights",
  "audience": "Everyone with a phone; law students; families (women, parents over 60)",
  "language": "English text, Hindi voice",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-12-01T16:18:56+05:30",
  "posted_at": null,
  "media_id": null,
- "note": "Owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): replaces the Supreme Court 48-hour reel (moved to 2 Dec pm as EP20). PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once built and checked; no POST reply needed. Build in progress.",
+ "note": "Owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): replaces the Supreme Court 48-hour reel (moved to 2 Dec pm as EP20). PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once built and checked; no POST reply needed. Built and checked (pre-post checklist passed) 2026-12-01T16:18 IST; approved under the owner's pre-approval.",
  "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026",
  "review_thread_id": "1a22fec36a6b9822",
  "review_message_ids": [
@@ -21,5 +21,8 @@
   "1a22ff39d99585c5",
   "1a2311de9970be92"
  ],
- "reminder_sent": false
+ "reminder_sent": false,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 42.8,
+ "cover": "A: YOUR NUMBER WAS / ON THE LIST. / NOW POLICE / ARE CALLING. (owner's line, matches frame 1; B and C rendered)"
 }
