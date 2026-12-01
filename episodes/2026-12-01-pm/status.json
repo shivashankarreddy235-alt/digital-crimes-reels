@@ -6,8 +6,8 @@
  "series": "Follow the Money",
  "audience": "Everyday UPI users and families: anyone who has lost money to a scam, or could",
  "language": "English text, Hindi voice",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-12-01T10:51:07+05:30",
  "posted_at": null,
  "media_id": null,
  "voice": "AI voice (ElevenLabs), Hindi",
@@ -16,7 +16,8 @@
  "note": "Topic swapped by the 1 Dec morning trend scan (trends.md): Supreme Court, 30 Nov 2026 (48-hour rule) scored 23/25 vs 21/25 for the planned 'loan in your name', which went to the topic bank with its research done. Morning build, 1 Dec 2026. Review emailed 1 Dec 2026, morning build.",
  "review_thread_id": "1a22fec36a6b9822",
  "review_message_ids": [
-  "1a22fec36a6b9822"
+  "1a22fec36a6b9822",
+  "1a2300c9882b9866"
  ],
  "handled_reply_ids": [
   "1a22ff39d99585c5"
