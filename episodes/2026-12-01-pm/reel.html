@@ -507,7 +507,7 @@ function hookScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();const g=ctx.
   pill(x+w-30,y+40,'DRAMATISED',AMB,{size:18,ls:2,fillA:'33',align:'right'});}
 
 // ---- 4: who can't be called away from home ----
-const WHO=[['WOMEN',0.3],['MEN OVER 60',0.9],['BOYS UNDER 15',1.6],['DISABLED',2.3],['ACUTELY ILL',2.7]];
+const WHO=[['WOMEN',0.4],['MEN OVER 60',1.2],['BOYS UNDER 15',2.2],['DISABLED',3.0],['ACUTELY ILL',3.4]];
 function whoChips(lt){const pos=[[300,560],[780,560],[300,700],[780,700],[540,840]];
   WHO.forEach(([lab,t0],i)=>{const k=eBack(clamp(p(lt,t0,0.3)));if(k<=0)return;const[cx,cy]=pos[i];ctx.save();ctx.translate(cx,cy);ctx.scale(k,k);ctx.globalAlpha*=clamp(k);
     const w=380;rr(-w/2,-46,w,92,46);ctx.fillStyle='rgba(53,242,154,0.12)';ctx.fill();stroke(SER,3);ctx.stroke();
@@ -578,11 +578,11 @@ function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
 // 4 — the provisos: only where they live
 function sHome(lt){chapLabel(lt,'YOUR RIGHT',SER);head('Can’t be called away from home',440,0.05,lt,{size:66});
   whoChips(lt);
-  const hk=eOut(p(lt,3.1,0.3));if(hk>0){ctx.save();ctx.globalAlpha*=hk;iHouse(540,1010,70,SER);ctx.restore();}
-  sub('Required to attend only where they live.',1150,eOut(p(lt,3.2,0.3)),{size:40,color:COL.white,weight:800});
-  sub('Willing? They may go to the station.',1210,eOut(p(lt,3.5,0.3)),{size:36,color:SER,weight:700});
-  sub('BNSS s.179(1), provisos',1270,eOut(p(lt,3.5,0.3)),{size:26,weight:600});
-  kineticCaption(lt,[[3.3,'AT HOME',SER]],{y:1390,hold:2.4});}
+  const hk=eOut(p(lt,4.3,0.3));if(hk>0){ctx.save();ctx.globalAlpha*=hk;iHouse(540,1010,70,SER);ctx.restore();}
+  sub('Required to attend only where they live.',1150,eOut(p(lt,4.4,0.3)),{size:40,color:COL.white,weight:800});
+  sub('Willing? They may go to the station.',1210,eOut(p(lt,4.9,0.3)),{size:36,color:SER,weight:700});
+  sub('BNSS s.179(1), provisos',1270,eOut(p(lt,4.9,0.3)),{size:26,weight:600});
+  kineticCaption(lt,[[4.6,'AT HOME',SER]],{y:1390,hold:2.6});}
 // 5 — your statement: three rights
 function sAnswer(lt){chapLabel(lt,'WHEN THEY ASK',SER);head('Your statement',440,0.05,lt,{size:80});
   rightRow(lt,0.2,520,SER,'ANSWER TRULY','s.180(2)','But you’re not bound to answer what could expose you to a criminal charge.');
@@ -591,10 +591,10 @@ function sAnswer(lt){chapLabel(lt,'WHEN THEY ASK',SER);head('Your statement',440
   kineticCaption(lt,[[1.9,'NOT BOUND TO SELF-INCRIMINATE',SER]],{y:1360,hold:1.6,size:40});}
 // 6 — fake police: video call, money
 function sFake(lt){chapLabel(lt,'WATCH OUT',RED);head('Not how police work.',440,0.05,lt,{size:80});
-  callScreen(540,820,330,560,{lt,video:true,name:'“Police Station”',number:'+91 ●●●●● ●●●48',label:'Incoming video call',alpha:eOut(p(lt,0.1,0.3)),ringing:lt<2.2});
-  stamp(540,820,'NOT POLICE',RED,p(lt,1.7,0.3),-0.1,64);
+  callScreen(540,820,330,560,{lt,video:true,name:'“Police Station”',number:'+91 ●●●●● ●●●48',label:'Incoming video call',alpha:eOut(p(lt,0.1,0.3)),ringing:lt<2.4});
+  stamp(540,820,'NOT POLICE',RED,p(lt,2.4,0.3),-0.1,64);
   sub('Real police don’t question you on a video call — or ask for money.',1170,eOut(p(lt,0.9,0.3)),{size:34,color:COL.white,weight:800,maxW:960});
-  const k=eOut(p(lt,2.4,0.3));if(k>0){txt('1930',540,1320,{size:110,weight:900,font:DISP,align:'center',color:RED,glow:26,alpha:k});
+  const k=eOut(p(lt,3.1,0.3));if(k>0){txt('1930',540,1320,{size:110,weight:900,font:DISP,align:'center',color:RED,glow:26,alpha:k});
     sub('or cybercrime.gov.in',1385,k,{size:34,color:COL.white,weight:700});}
   sub('MHA (PIB), Oct 2024 · DRAMATISED',1450,eOut(p(lt,0.5,0.3)),{size:24,weight:600});}
 // 7 — the one-minute check on your own phone
@@ -638,12 +638,12 @@ window.EPISODE={
      vo:'Dump के नंबर police एक-एक कर जाँचती है। Call, इल्ज़ाम नहीं।'},
     {id:'law',fn:sLaw,dur:4.8,min:4.4,stings:[0.02],pops:[[0.1,500,0.06],[1.2,700,0.05],[2.4,760,0.05],[2.6,640]],risers:[0.0],typing:[[0.3,2.2]],impacts:[[0.15,0.85,14]],
      vo:'बुलाने के लिए लिखित order चाहिए — lawful हो, तो जाना ज़रूरी है।'},
-    {id:'home',fn:sHome,dur:5.6,min:4.6,stings:[0.02],pops:[[0.1,560,0.05],[0.3,640],[0.9,680],[1.6,720],[2.3,760],[2.7,800],[3.1,880,0.06],[3.3,760,0.05]],impacts:[[3.15,0.6,8]],
+    {id:'home',fn:sHome,dur:6.0,min:5.6,stings:[0.02],pops:[[0.1,560,0.05],[0.4,640],[1.2,680],[2.2,720],[3.0,760],[3.4,800],[4.3,880,0.06],[4.6,760,0.05]],impacts:[[4.35,0.6,8]],
      vo:'महिलाएँ, साठ पार के पुरुष, पंद्रह से छोटे बच्चे, बीमार — इन्हें घर से बाहर नहीं बुलाया जा सकता।'},
     {id:'answer',fn:sAnswer,dur:4.8,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.2,640],[1.9,760,0.05],[2.9,700],[3.5,740]],impacts:[[0.25,0.5,6]],
      vo:'सच बोलिए; पर खुद पर आरोप लाने वाले सवाल का जवाब देना ज़रूरी नहीं।'},
-    {id:'fake',fn:sFake,dur:5.2,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.9,640,0.05],[2.4,820,0.07]],impacts:[[1.75,0.85,14]],
-     vo:'Video call पर पूछताछ, या पैसों की माँग? वो police नहीं — one nine three zero पर report कीजिए।'},
+    {id:'fake',fn:sFake,dur:5.2,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.9,640,0.05],[3.1,820,0.07]],impacts:[[2.45,0.85,14]],
+     vo:'Video call पर पूछताछ या पैसों की माँग? Police नहीं — one nine three zero.'},
     {id:'check',fn:sCheck,dur:4.6,min:4.2,stings:[0.02],pops:[[0.1,560,0.05],[0.3,620],[0.5,600,0.04],[1.2,640,0.04],[1.8,680,0.04],[2.6,880,0.07]],typing:[[0.5,1.8]],impacts:[[2.65,0.5,6]],chimes:[2.75],
      vo:'अभी state police की website से अपने थाने का नंबर save कर लीजिए।'},
     {id:'shot',fn:sShot,dur:4.2,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
