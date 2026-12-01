@@ -1,26 +1,27 @@
 {
- "episode": 18,
- "date": "2026-12-01",
- "slot": "pm",
- "topic": "Scammed? Some of it may come back — report at once and the money still in the scammer's accounts can be put on hold; only the held part comes back (MHA SOP: 2.18%, ₹167 crore, had reached victims, Apr 2021 – Nov 2025); below ₹50,000 the police can release it without a court order (BNSS s.106(3), indemnity bond), more needs an FIR; request it on NCRP's Money Restoration Module; law card: Supreme Court, 30 Nov 2026 — banks must act on a refund or release order within 48 hours; one-minute check: find your last payment's transaction ID",
- "series": "Follow the Money",
- "audience": "Everyday UPI users and families: anyone who has lost money to a scam, or could",
- "language": "English text, Hindi voice",
- "status": "approved",
- "approved_at": "2026-12-01T10:51:07+05:30",
- "posted_at": null,
- "media_id": null,
- "voice": "AI voice (ElevenLabs), Hindi",
- "length_s": 41.1,
- "cover": "A: SCAMMED? / SOME OF IT / MAY COME BACK. (matches frame 1; alternatives B and C rendered)",
- "note": "Topic swapped by the 1 Dec morning trend scan (trends.md): Supreme Court, 30 Nov 2026 (48-hour rule) scored 23/25 vs 21/25 for the planned 'loan in your name', which went to the topic bank with its research done. Morning build, 1 Dec 2026. Review emailed 1 Dec 2026, morning build.",
- "review_thread_id": "1a22fec36a6b9822",
- "review_message_ids": [
-  "1a22fec36a6b9822",
-  "1a2300c9882b9866"
- ],
- "handled_reply_ids": [
-  "1a22ff39d99585c5"
- ],
- "reminder_sent": false
+  "episode": 18,
+  "date": "2026-12-01",
+  "slot": "pm",
+  "topic": "Scammed? Some of it may come back — report at once and the money still in the scammer's accounts can be put on hold; only the held part comes back (MHA SOP: 2.18%, ₹167 crore, had reached victims, Apr 2021 – Nov 2025); below ₹50,000 the police can release it without a court order (BNSS s.106(3), indemnity bond), more needs an FIR; request it on NCRP's Money Restoration Module; law card: Supreme Court, 30 Nov 2026 — banks must act on a refund or release order within 48 hours; one-minute check: find your last payment's transaction ID",
+  "series": "Follow the Money",
+  "audience": "Everyday UPI users and families: anyone who has lost money to a scam, or could",
+  "language": "English text, Hindi voice",
+  "status": "approved",
+  "approved_at": "2026-12-01T10:51:07+05:30",
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 41.1,
+  "cover": "A: SCAMMED? / SOME OF IT / MAY COME BACK. (matches frame 1; alternatives B and C rendered)",
+  "note": "Topic swapped by the 1 Dec morning trend scan (trends.md): Supreme Court, 30 Nov 2026 (48-hour rule) scored 23/25 vs 21/25 for the planned 'loan in your name', which went to the topic bank with its research done. Morning build, 1 Dec 2026. Review emailed 1 Dec 2026, morning build.",
+  "review_thread_id": "1a22fec36a6b9822",
+  "review_message_ids": [
+    "1a22fec36a6b9822",
+    "1a2300c9882b9866"
+  ],
+  "handled_reply_ids": [
+    "1a22ff39d99585c5",
+    "1a2311de9970be92"
+  ],
+  "reminder_sent": false
 }
