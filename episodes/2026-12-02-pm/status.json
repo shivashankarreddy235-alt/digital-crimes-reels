@@ -13,9 +13,11 @@
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 41.1,
  "cover": "A: SCAMMED? / SOME OF IT / MAY COME BACK. (matches frame 1; alternatives B and C rendered)",
- "note": "Topic swapped by the 1 Dec morning trend scan (trends.md): Supreme Court, 30 Nov 2026 (48-hour rule) scored 23/25 vs 21/25 for the planned 'loan in your name', which went to the topic bank with its research done. Morning build, 1 Dec 2026. Review emailed 1 Dec 2026, morning build. | Moved from 1 Dec pm to 2 Dec pm as EP20 by the owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): rebadge as EP20, re-check facts; PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once rebuilt and checked; no POST reply needed. Earlier review thread (as EP18): 1a22fec36a6b9822. | Rebuilt as EP20 2026-12-01T16:06 IST (badge only; same voice and mix), facts re-checked (sources.md), caption exception wording tightened; approved under the owner's pre-approval.",
- "review_thread_id": null,
- "review_message_ids": [],
+ "note": "Topic swapped by the 1 Dec morning trend scan (trends.md): Supreme Court, 30 Nov 2026 (48-hour rule) scored 23/25 vs 21/25 for the planned 'loan in your name', which went to the topic bank with its research done. Morning build, 1 Dec 2026. Review emailed 1 Dec 2026, morning build. | Moved from 1 Dec pm to 2 Dec pm as EP20 by the owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): rebadge as EP20, re-check facts; PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once rebuilt and checked; no POST reply needed. Earlier review thread (as EP18): 1a22fec36a6b9822. | Rebuilt as EP20 2026-12-01T16:06 IST (badge only; same voice and mix), facts re-checked (sources.md), caption exception wording tightened; approved under the owner's pre-approval. Review emailed 1 Dec 2026 (pre-approved notice).",
+ "review_thread_id": "1a2312d83dc4e759",
+ "review_message_ids": [
+  "1a2312d83dc4e759"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false,
  "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026"
