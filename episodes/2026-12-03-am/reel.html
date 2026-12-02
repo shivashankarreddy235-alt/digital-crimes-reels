@@ -486,16 +486,16 @@ const HROWS=[['HOME LOAN','₹●●,●●,000','YOURS',false],['PERSONAL LOAN'
 function hookScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'#0b1322');g.addColorStop(1,'#04070e');ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
   const r=rng(5);for(let i=0;i<20;i++){const sp=12+r()*26,bx=x+((r()*w+lt*sp)%w),by=y+r()*h,br=10+r()*34;ctx.save();ctx.globalAlpha=0.05+0.06*r();ctx.fillStyle=i%3?'#9fb6ff':AMB;ctx.beginPath();ctx.arc(bx,by,br,0,7);ctx.fill();ctx.restore();}
   // the alert lands (phone buzz)
-  const nk=eOut(p(lt,0.05,0.35)),buzz=lt<0.7?Math.sin(lt*95)*5*(1-lt/0.7):0;
+  const nk=eOut(clamp(0.45+lt/0.3)),buzz=lt<0.7?Math.sin(lt*95)*5*(1-lt/0.7):0;
   ctx.save();ctx.translate(buzz,0);notificationBanner(x+40,y+34,w-80,{k:nk,app:'Credit bureau',time:'now',title:'A lender checked your credit report',body:'Enquiry: LENDER ●● · loan application',c:AMB,glyph:'warn',size:30});ctx.restore();
   // the report opens
-  const rk=eOut(p(lt,0.55,0.35));if(rk>0){ctx.save();ctx.globalAlpha*=rk;ctx.translate(0,(1-rk)*60);const ry=y+238,rh=h-268;rr(x+30,ry,w-60,rh,22);ctx.fillStyle='rgba(6,12,26,0.96)';ctx.fill();stroke(SER,2);ctx.stroke();
+  const rk=eOut(p(lt,0.35,0.35));if(rk>0){ctx.save();ctx.globalAlpha*=rk;ctx.translate(0,(1-rk)*60);const ry=y+238,rh=h-268;rr(x+30,ry,w-60,rh,22);ctx.fillStyle='rgba(6,12,26,0.96)';ctx.fill();stroke(SER,2);ctx.stroke();
     txt('YOUR CREDIT REPORT',x+60,ry+50,{size:26,weight:900,ls:3,color:SER});txt('PAN XXXXX0000X',x+w-60,ry+50,{size:26,weight:700,font:MONO,color:COL.dim,align:'right'});
     ctx.fillStyle=SER+'44';ctx.fillRect(x+60,ry+72,w-120,2);
-    HROWS.forEach(([t,a,who,bad],i)=>{const k=eOut(p(lt,0.8+i*0.2,0.2));if(k<=0)return;const yy=ry+128+i*92;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*30,0);
+    HROWS.forEach(([t,a,who,bad],i)=>{const k=eOut(p(lt,0.65+i*0.2,0.2));if(k<=0)return;const yy=ry+112+i*80;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*30,0);
       txt(t,x+70,yy,{size:30,weight:800,color:bad?'#fff':COL.dim});txt(a,x+70,yy+38,{size:26,weight:600,font:MONO,color:COL.dim});
       txt(who,x+500,yy+18,{size:26,weight:700,font:MONO,color:COL.dim});
-      if(bad){const hk=eOut(p(lt,1.65+(i-1)*0.12,0.25));if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(RED,3.5);ctx.shadowColor=RED;ctx.shadowBlur=16;rr(x+50,yy-40,w-100,88,14);ctx.stroke();ctx.restore();
+      if(bad){const hk=eOut(p(lt,1.65+(i-1)*0.12,0.25));if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(RED,3.5);ctx.shadowColor=RED;ctx.shadowBlur=16;rr(x+50,yy-36,w-100,76,14);ctx.stroke();ctx.restore();
         pill(x+w-70,yy+4,'NOT MINE',RED,{size:22,ls:2,fillA:'44',weight:900,align:'right',alpha:hk});}}
       else mark(x+w-110,yy+4,22,true,eOut(p(lt,1.4,0.3)));ctx.restore();});ctx.restore();}
   ctx.restore();ctx.save();rr(x,y,w,h,30);stroke(SER,3);ctx.globalAlpha=0.5;ctx.shadowColor=SER;ctx.shadowBlur=24;ctx.stroke();ctx.restore();
@@ -513,7 +513,7 @@ function reportScreen(cx,cy,w,h,lt,o){const a=o.alpha??1;if(a<=0)return;const S=
   txt('LOANS IN YOUR NAME',S.x+fs*0.9,S.y+fs*7.6,{size:fs*0.78,weight:900,ls:2,color:COL.dim});
   RROWS.forEach(([t,who,ok],i)=>{const k=eOut(p(lt,o.t0+i*0.25,0.25));if(k<=0)return;const ry=S.y+fs*8.2+i*fs*2.3;ctx.save();ctx.globalAlpha*=k;rr(S.x+fs*0.6,ry,S.w-fs*1.2,fs*1.95,fs*0.4);ctx.fillStyle=ok?'rgba(255,255,255,0.06)':'rgba(255,51,88,0.10)';ctx.fill();
     txt(t,S.x+fs*1.2,ry+fs*0.9,{size:fs*0.95,weight:800});txt(who,S.x+fs*1.2,ry+fs*1.65,{size:fs*0.72,weight:600,font:MONO,color:COL.dim});mark(S.x+S.w-fs*1.6,ry+fs*0.98,fs*0.62,ok,eOut(p(lt,o.tMark,0.3)));ctx.restore();});
-  const ek=eOut(p(lt,o.tEnq,0.3));if(ek>0){const ey=S.y+fs*15.6;ctx.save();ctx.globalAlpha*=ek;txt('ENQUIRIES',S.x+fs*0.9,ey,{size:fs*0.78,weight:900,ls:2,color:COL.dim});
+  const ek=eOut(p(lt,o.tEnq,0.3));if(ek>0){const ey=S.y+fs*16.3;ctx.save();ctx.globalAlpha*=ek;txt('ENQUIRIES',S.x+fs*0.9,ey,{size:fs*0.78,weight:900,ls:2,color:COL.dim});
     rr(S.x+fs*0.6,ey+fs*0.6,S.w-fs*1.2,fs*1.8,fs*0.4);ctx.fillStyle='rgba(255,182,39,0.12)';ctx.fill();stroke(AMB,3);ctx.shadowColor=AMB;ctx.shadowBlur=14;ctx.stroke();ctx.shadowBlur=0;
     txt('LENDER ●● · 14 Nov',S.x+fs*1.2,ey+fs*1.75,{size:fs*0.9,weight:700,font:MONO});txt('not you?',S.x+S.w-fs*1.2,ey+fs*1.75,{size:fs*0.85,weight:800,color:AMB,align:'right'});ctx.restore();}
   ctx.restore();}
@@ -581,11 +581,11 @@ function sReport(lt){chapLabel(lt,'WHERE IT SHOWS');head('Your credit report.',4
   pill(540,1440,'MOCK SCREEN · masked',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});}
 // 5 — the law: the one law card
 function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
-  lawCard(90,420,900,640,'INFORMATION TECHNOLOGY ACT, 2000','Section 66C · Punishment for identity theft',
+  lawCard(90,420,900,570,'INFORMATION TECHNOLOGY ACT, 2000','Section 66C · Punishment for identity theft',
     [['Fraudulently or dishonestly using ',false],['another person’s password, electronic signature or any other unique identification feature',true],[': up to ',false],['3 years in jail',true],[' and a ',false],['fine up to ₹1 lakh.',true]],
     Math.max(0,(lt-0.35)*64),AMB,eOut(p(lt,0.1,0.3)),{size:44,lh:62});
-  kineticCaption(lt,[[2.4,'IDENTITY THEFT IS A CRIME',AMB]],{y:1150,hold:3.0});
-  sub('Also: cheating by personation, BNS s.319 (up to 5 years)',1260,eOut(p(lt,3.0,0.3)),{size:34,color:COL.white,weight:700,maxW:900});}
+  kineticCaption(lt,[[2.4,'IDENTITY THEFT IS A CRIME',AMB]],{y:1090,hold:3.0});
+  sub('Also: cheating by personation, BNS s.319 (up to 5 years)',1200,eOut(p(lt,3.0,0.3)),{size:34,color:COL.white,weight:700,maxW:900});}
 // 6 — your rights (RBI rules): tiles, not a second law card
 function sRights(lt){chapLabel(lt,'YOUR RIGHTS');head('Your rights',420,0.05,lt,{size:80,color:SER,glow:18});
   rightTile(lt,0.3,0);rightTile(lt,1.2,1);rightTile(lt,2.1,2);
