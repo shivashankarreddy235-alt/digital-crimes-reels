@@ -10,14 +10,15 @@
  "approved_at": "2026-12-02T17:53:54+05:30",
  "posted_at": null,
  "media_id": null,
- "note": "Owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): replaces the Supreme Court 48-hour reel (moved to 2 Dec pm as EP20). PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once built and checked; no POST reply needed. Built and checked (pre-post checklist passed) 2026-12-01T16:18 IST; approved under the owner's pre-approval. New version emailed in the review thread 1 Dec 2026. | Not posted on 1 Dec: the 7:59 PM posting run (and the 6:40 PM build, the 2 Dec 6:59 AM and 9:40 AM runs) stopped at the account's usage limit before starting. Owner's reply 1a23209d4eb05a2d (1 Dec 8:07 PM IST): \"EP 18 not posted\". D has passed, so per Run C step 3 the 2 Dec 11:50 AM check replied in this thread (msg 1a2356cb7e4c128e) asking POST (post it now) or SKIP. An owner POST in this thread newer than 1a2356cb7e4c128e = the owner saying to post it on 2 Dec or later; SKIP = skipped. | Owner's CHANGES email 1a23692477b5237f (2 Dec 2026, 5:14 PM IST, his chat instruction relayed from his own account; counts as his POST for EP18): post EP18 at 8:00 PM IST Wed 2 Dec, not earlier. Folder moved from episodes/2026-12-01-pm to episodes/2026-12-02-pm (date 2026-12-02, slot pm) so the 7:59 PM posting run posts it; not rebuilt. Re-approved 2026-12-02T17:53:54+05:30.",
+ "note": "Owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): replaces the Supreme Court 48-hour reel (moved to 2 Dec pm as EP20). PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once built and checked; no POST reply needed. Built and checked (pre-post checklist passed) 2026-12-01T16:18 IST; approved under the owner's pre-approval. New version emailed in the review thread 1 Dec 2026. | Not posted on 1 Dec: the 7:59 PM posting run (and the 6:40 PM build, the 2 Dec 6:59 AM and 9:40 AM runs) stopped at the account's usage limit before starting. Owner's reply 1a23209d4eb05a2d (1 Dec 8:07 PM IST): \"EP 18 not posted\". D has passed, so per Run C step 3 the 2 Dec 11:50 AM check replied in this thread (msg 1a2356cb7e4c128e) asking POST (post it now) or SKIP. An owner POST in this thread newer than 1a2356cb7e4c128e = the owner saying to post it on 2 Dec or later; SKIP = skipped. | Owner's CHANGES email 1a23692477b5237f (2 Dec 2026, 5:14 PM IST, his chat instruction relayed from his own account; counts as his POST for EP18): post EP18 at 8:00 PM IST Wed 2 Dec, not earlier. Folder moved from episodes/2026-12-01-pm to episodes/2026-12-02-pm (date 2026-12-02, slot pm) so the 7:59 PM posting run posts it; not rebuilt. Re-approved 2026-12-02T17:53:54+05:30. Confirmation of the three times emailed in the thread (msg 1a236b840b2ad622).",
  "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026",
  "review_thread_id": "1a22fec36a6b9822",
  "review_message_ids": [
   "1a22fec36a6b9822",
   "1a2300c9882b9866",
   "1a231394ff32761b",
-  "1a2356cb7e4c128e"
+  "1a2356cb7e4c128e",
+  "1a236b840b2ad622"
  ],
  "handled_reply_ids": [
   "1a22ff39d99585c5",
