@@ -455,221 +455,201 @@ function boot(){buildTimeline();const fonts=['900 100px "Inter Display"','800 10
   const cs=window.EPISODE.coverSpec,person=cs&&cs.person?ld(PERSON,base+cs.person,()=>{PERSON_OK=true;}):Promise.resolve();
   Promise.all([...fonts,person,ld(LOGO,base+'logo.png',()=>{LOGO_OK=true;}),ld(WORD,base+'wordmark.png',()=>{WORD_OK=true;})]).then(()=>{window.ready=true;});}
 
+
 /* =====================================================================================
-   EPISODE (rewrite per episode)  —  EP20 (built 1 Dec as EP18; moved to 2 Dec pm by the owner) "Scammed? Some of it may come back." (FOLLOW THE MONEY)
-   Topic swapped by the 1 Dec trend scan (trends.md): Supreme Court, 30 Nov 2026 — a bank must act on a refund or release
-   order for frozen cyber-fraud money within 48 hours of receiving it. The planned "loan in your name" went to the topic bank.
-   Built on the EP12/EP16 pattern (situation + promise hook, a moving dramatised scene under the hook from frame 1,
-   a screenshot card with every step, one check on your own phone).
-   One idea: report at once and the money still in the scammer's accounts can be put on hold; the held part can come back
-   to you — below ₹50,000 the police can order its release without a court order (MHA SOP, BNSS s.106(3)), and a bank now
-   has 48 hours to act on a refund or release order. One law card (the Supreme Court direction); one data card (2.18%).
-   Dramatised; masked numbers; generic mock screens (no brand, emblem or government logo); no judge or officer shown.
+   EPISODE (rewrite per episode)  —  EP18 "Your number was on the list. Now police are calling." (KNOW YOUR RIGHTS)
+   PART 2 of EP17 (tower dump). Owner's CHANGES email, 1 Dec 2026 (replaced the Supreme Court 48-hour reel, now EP20).
+   One idea: your number was in a tower dump and now the police are calling — a call isn't an accusation; know what
+   the law says (BNSS s.179(1) and provisos, s.180(2), s.180(3), s.181(1)). One law card (s.179).
+   Never says anyone can ignore a lawful written order. Masked numbers only; dramatised scenes; no police logos,
+   uniforms, vehicles or real people; no how-to for avoiding investigation.
    ===================================================================================== */
-const SER='#ffb627',AMB=COL.amber,RED=COL.red,GRN=COL.green,CY=COL.cyan;
-function sub(s,y,a,o={}){if(a<=0)return;txt(s,540,y,{size:fit(s,o.weight||600,BODY,o.maxW||900,o.size||32),weight:o.weight||600,align:'center',color:o.color||COL.dim,alpha:a});}
+const SER=COL.green,BLU='#4d9bff',AMB=COL.amber,RED=COL.red,GRN=COL.green;
+function sub(s,y,a,o={}){if(a<=0)return;txt(s,o.x||540,y,{size:fit(s,o.weight||600,BODY,o.maxW||900,o.size||32),weight:o.weight||600,align:'center',color:o.color||COL.dim,alpha:a});}
 // small top-corner label (no full-screen card in the short format); sting via the scene's stings:[0.02]
 function chapLabel(lt,str,c=SER){const e=eOut(p(lt,0,0.25));if(e<=0)return;ctx.save();ctx.translate((1-e)*-40,0);
   pill(90,330,str,c,{size:22,ls:3,align:'left',alpha:e,fillA:'33',weight:900});ctx.restore();}
 // "send this" line (spoken and on screen)
-function sendLine(y,a,str){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*30);rr(90,y,900,104,52);ctx.fillStyle='rgba(255,182,39,0.14)';ctx.fill();stroke(SER,3);ctx.shadowColor=SER;ctx.shadowBlur=18;ctx.stroke();ctx.shadowBlur=0;
+function sendLine(y,a,str){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*30);rr(90,y,900,104,52);ctx.fillStyle='rgba(53,242,154,0.12)';ctx.fill();stroke(SER,3);ctx.shadowColor=SER;ctx.shadowBlur=18;ctx.stroke();ctx.shadowBlur=0;
   ctx.fillStyle=SER;ctx.beginPath();ctx.moveTo(140,y+52);ctx.lineTo(196,y+28);ctx.lineTo(176,y+80);ctx.lineTo(166,y+60);ctx.closePath();ctx.fill();
   txt(str,560,y+66,{size:fit(str,800,BODY,760,40),weight:800,align:'center'});ctx.restore();}
-function lineSeg(x0,y0,x1,y1){ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x1,y1);ctx.stroke();}
-// event row (k 0..1 slides in from the right) — from EP11/EP12/EP14/EP16
-function evRow(x,y,w,icon,title,body,k,c=CY){if(k<=0)return;const e=eOut(clamp(k));ctx.save();ctx.globalAlpha*=clamp(k*2.5);ctx.translate((1-e)*80,0);
-  rr(x,y,w,138,24);ctx.fillStyle='rgba(10,22,32,0.94)';ctx.fill();stroke(c,2.5);ctx.save();ctx.globalAlpha*=0.75;ctx.stroke();ctx.restore();
-  ctx.fillStyle=c+'26';ctx.beginPath();ctx.arc(x+76,y+69,46,0,7);ctx.fill();icon(x+76,y+69,26,c);
-  txt(title,x+146,y+60,{size:fit(title,900,DISP,w-176,46),weight:900,font:DISP});
-  txt(body,x+146,y+106,{size:fit(body,500,BODY,w-176,32),weight:500,color:'#c9d3ea'});ctx.restore();}
-// tap ripple at (x,y) starting at t0
 function tap(lt,t0,x,y,c='#ffffff'){const k=p(lt,t0,0.45);if(k<=0||k>=1)return;ctx.save();ctx.globalAlpha=(1-k)*0.8;ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,18+k*40,0,7);ctx.fill();ctx.restore();}
-function maskBar(x,y,w,h=20,c='rgba(185,192,211,0.45)'){ctx.fillStyle=c;rr(x,y-h+4,w,h,6);ctx.fill();}
-// node box used in the opening (masked account / cash-out)
-function nodeBox(cx,cy,w,h,c,a,draw){if(a<=0)return;ctx.save();ctx.globalAlpha*=clamp(a*2);const s=0.85+0.15*eOut(clamp(a));ctx.translate(cx,cy);ctx.scale(s,s);ctx.translate(-cx,-cy);
-  rr(cx-w/2,cy-h/2,w,h,20);ctx.fillStyle='rgba(14,22,46,0.96)';ctx.fill();stroke(c,3.5);ctx.shadowColor=c;ctx.shadowBlur=18;ctx.stroke();ctx.shadowBlur=0;draw();ctx.restore();}
+function dot(x,y,r,c,a=1,glow=0){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.fillStyle=c;if(glow){ctx.shadowColor=c;ctx.shadowBlur=glow;}ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.restore();}
+function iHouse(cx,cy,s,c){ctx.save();stroke(c,s*0.1);ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(cx-s,cy-s*0.05);ctx.lineTo(cx,cy-s*0.95);ctx.lineTo(cx+s,cy-s*0.05);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(cx-s*0.72,cy-s*0.3);ctx.lineTo(cx-s*0.72,cy+s*0.8);ctx.lineTo(cx+s*0.72,cy+s*0.8);ctx.lineTo(cx+s*0.72,cy-s*0.3);ctx.stroke();
+  rr(cx-s*0.2,cy+s*0.25,s*0.4,s*0.55,s*0.05);ctx.stroke();ctx.restore();}
+// masked sample data only (never a real number)
+const LIST=[['02:09','98●●● ●●●14'],['02:10','98●●● ●●●21'],['02:10','70●●● ●●●63'],['02:11','63●●● ●●●08'],['02:12','91●●● ●●●30']];
+const YOU=1;
+// the dump list (Part 1's list): rows, the YOU row ringed in amber; o={tRing, ticks:[t per row], rows}
+function dumpList(lt,x,y,w,o={}){const rows=o.rows||4,rh=o.rh||58,h=96+rows*rh;ctx.save();rr(x,y,w,h,22);ctx.fillStyle='rgba(6,12,26,0.96)';ctx.fill();stroke(BLU,2);ctx.stroke();
+  txt(o.title||'TOWER DUMP · C-41',x+30,y+50,{size:fit(o.title||'TOWER DUMP · C-41',800,BODY,w-60,26),weight:800,ls:2,color:BLU});
+  LIST.slice(0,rows).forEach(([tm,n],i)=>{const ry=y+110+i*rh;const fs=o.fs||30;
+    txt(tm,x+30,ry,{size:fs,weight:600,font:MONO,color:COL.dim});txt(n,x+30+fs*3.6,ry,{size:fs,weight:700,font:MONO,color:'#fff'});
+    if(o.ticks&&o.ticks[i]!=null){const k=eOut(p(lt,o.ticks[i],0.25));if(k>0){if(i===YOU){pill(x+w-30,ry-11,'CALL',AMB,{size:20,ls:2,fillA:'44',weight:900,align:'right',alpha:k});}
+      else{ctx.save();ctx.globalAlpha*=k;iCheck(x+w-56,ry-11,22,GRN,k);ctx.restore();}}}
+    if(i===YOU&&o.tRing!=null){const hk=eOut(p(lt,o.tRing,0.3));if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(AMB,3.5);ctx.shadowColor=AMB;ctx.shadowBlur=16;rr(x+14,ry-40,w-28,54,12);ctx.stroke();ctx.restore();
+      if(!o.ticks)pill(x+w-30,ry-13,'YOU',AMB,{size:20,ls:3,fillA:'44',weight:900,align:'right',alpha:hk});}}});
+  ctx.restore();return h;}
 
-// ---- 1: dramatised opening — ₹40,000 paid; part cashed out, part held ----
-function splitScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();
-  const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'#0a1026');g.addColorStop(1,'#05070f');ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
-  const r=rng(11);ctx.fillStyle='rgba(255,182,39,0.05)';for(let i=0;i<14;i++){ctx.beginPath();ctx.arc(x+r()*w,y+r()*h,30+r()*80,0,7);ctx.fill();}
-  const pcx=x+w*0.27,pcy=y+h*0.5;
-  upiScreen(pcx,pcy,300,560,{mode:'success',amount:40000,name:'‘Refund Desk’',vpa:'refund••••@upi',ref:'XXXXXXXX7316',time:'7:42 PM · just now',k:p(lt,0,0.5)});
-  const n1x=x+w*0.75,n1y=y+h*0.27,n2x=x+w*0.75,n2y=y+h*0.7,ox=pcx+160,oy=pcy-40;
-  // coins out of the payment, to both accounts
-  for(const[tx,ty,t0,c]of[[n1x-150,n1y,0.55,RED],[n2x-150,n2y,0.75,AMB]]){const k=p(lt,t0,0.5);if(k<=0)continue;ctx.save();stroke(c+'88',3);ctx.setLineDash([8,10]);ctx.lineDashOffset=-lt*60;lineSeg(ox,oy,lerp(ox,tx,eOut(k)),lerp(oy,ty,eOut(k)));ctx.restore();
-    if(k>=1&&lt<2.4)for(let j=0;j<3;j++)coin(ox,oy,tx,ty,(lt*1.2+j*0.33)%1,c,8);}
-  const a1=p(lt,1.0,0.35);nodeBox(n1x,n1y,320,150,RED,a1,()=>{iATM(n1x-118,n1y,26,RED);txt('CASHED OUT',n1x+28,n1y-8,{size:30,weight:900,font:DISP,align:'center',color:RED});
-    txt('₹15,000',n1x+28,n1y+36,{size:32,weight:800,align:'center',color:COL.white});});
-  if(a1>=1){ctx.save();stroke(RED,6);ctx.globalAlpha*=eOut(p(lt,1.5,0.25));lineSeg(n1x-140,n1y+52,n1x+140,n1y-52);ctx.restore();}
-  const a2=p(lt,1.4,0.35),held=lt>=2.25;nodeBox(n2x,n2y,300,150,held?GRN:AMB,a2,()=>{txt('A/c ••0937',n2x,n2y-12,{size:32,weight:700,font:MONO,align:'center'});
-    txt('₹25,000',n2x,n2y+36,{size:34,weight:900,align:'center',color:held?GRN:AMB});});
-  stamp(n2x+70,n2y-104,'HOLD',GRN,p(lt,2.25,0.3),-0.12,50);
-  ctx.restore();ctx.save();rr(x,y,w,h,30);stroke(SER,3);ctx.globalAlpha=0.5;ctx.shadowColor=SER;ctx.shadowBlur=24;ctx.stroke();ctx.restore();
-  pill(x,y+h+32,'DRAMATISED · based on reported cases',AMB,{size:18,ls:2,align:'left',fillA:'33'});}
+// ---- 1: dramatised opening — Part 1's list with your row ringed, then your phone rings ----
+function hookScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'#08101f');g.addColorStop(1,'#04070e');ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
+  const r=rng(11);ctx.fillStyle='rgba(120,150,210,0.06)';for(let i=0;i<18;i++)ctx.fillRect(x+r()*w,y+r()*h,40+r()*110,30+r()*80);
+  // the list (from frame 1), slowly drifting
+  const dl=lt*6;dumpList(lt,x+30,y+60-dl,520,{rows:5,tRing:0.25,fs:31,rh:76});
+  pill(x+280,y+h-60,'FROM PART 1',BLU,{size:20,ls:2,fillA:'2a',alpha:1-eOut(p(lt,1.0,0.3))*0.4});
+  // a line from your row to the phone
+  arrowTo(x+520,y+60-dl+110+76*YOU-12,x+600,y+260,AMB,eOut(p(lt,0.7,0.35)),4,[10,8]);
+  // the phone rings
+  const pk=eOut(p(lt,0.85,0.4));if(pk>0){ctx.save();ctx.translate(0,(1-pk)*260);
+    callScreen(x+750,y+380,270,560,{lt,name:'Unknown number',number:'+91 ●●●●● ●●●12',label:'Incoming call',alpha:pk});ctx.restore();}
+  ctx.restore();ctx.save();rr(x,y,w,h,30);stroke(SER,3);ctx.globalAlpha=0.55;ctx.shadowColor=SER;ctx.shadowBlur=24;ctx.stroke();ctx.restore();
+  pill(x+w-30,y+40,'DRAMATISED',AMB,{size:18,ls:2,fillA:'33',align:'right'});}
 
-// ---- 3: held vs returned bar ----
-function heldBar(lt,y){const a=eOut(p(lt,0.9,0.3));if(a<=0)return;const x=90,w=900,h=74,fk=eOut(p(lt,1.0,0.7));ctx.save();ctx.globalAlpha*=a;
-  txt('MONEY HELD FOR VICTIMS',x,y-22,{size:26,weight:900,ls:3,color:COL.dim});
-  rr(x,y,w,h,18);ctx.fillStyle='rgba(255,255,255,0.05)';ctx.fill();stroke('rgba(255,255,255,0.18)',2);ctx.stroke();
-  if(fk>0){rr(x,y,w*fk,h,18);ctx.fillStyle='rgba(154,167,199,0.30)';ctx.fill();}
-  const gk=eOut(p(lt,1.9,0.3));if(gk>0){const gw=Math.max(14,w*0.0218);rr(x,y,gw,h,[18,0,0,18]);ctx.fillStyle=GRN;ctx.shadowColor=GRN;ctx.shadowBlur=24*gk;ctx.globalAlpha*=gk;ctx.fill();ctx.shadowBlur=0;
-    stroke(GRN,3);lineSeg(x+gw/2,y+h+8,x+gw/2,y+h+44);txt('RETURNED: 2.18%',x,y+h+84,{size:34,weight:900,color:GRN});}
-  ctx.restore();}
+// ---- 4: who can't be called away from home ----
+const WHO=[['WOMEN',0.4],['MEN OVER 60',1.2],['BOYS UNDER 15',2.2],['DISABLED',3.0],['ACUTELY ILL',3.4]];
+function whoChips(lt){const pos=[[300,560],[780,560],[300,700],[780,700],[540,840]];
+  WHO.forEach(([lab,t0],i)=>{const k=eBack(clamp(p(lt,t0,0.3)));if(k<=0)return;const[cx,cy]=pos[i];ctx.save();ctx.translate(cx,cy);ctx.scale(k,k);ctx.globalAlpha*=clamp(k);
+    const w=380;rr(-w/2,-46,w,92,46);ctx.fillStyle='rgba(53,242,154,0.12)';ctx.fill();stroke(SER,3);ctx.stroke();
+    txt(lab,0,14,{size:fit(lab,900,DISP,w-50,40),weight:900,font:DISP,align:'center'});ctx.restore();});}
+// ---- 5: rights rows ----
+function rightRow(lt,t0,y,c,label,sec,body){const k=eOut(p(lt,t0,0.3));if(k<=0)return;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-50,0);
+  card(90,y,900,230,c);ctx.fillStyle=c;rr(90,y+24,8,182,4);ctx.fill();
+  txt(label,130,y+62,{size:fit(label,900,DISP,560,46),weight:900,font:DISP,color:c});pill(960,y+50,sec,c,{size:22,ls:2,fillA:'33',weight:900,align:'right'});
+  para(body,130,y+122,820,{size:36,weight:700,lh:46,color:COL.white});ctx.restore();}
+// ---- 7: the check: a generic, masked "save contact" screen ----
+function contactScreen(cx,cy,w,h,lt,o){const a=o.alpha??1;if(a<=0)return;const S=phoneFrame(cx,cy,w,h,{alpha:a,top:'#141a2e',bottom:'#0a0d18',time:'7:02',glow:'rgba(53,242,154,0.3)'});ctx.save();ctx.globalAlpha*=a;const fs=w*0.058;
+  txt('Cancel',S.x+fs*0.9,S.y+fs*1.3,{size:fs*0.85,weight:600,color:COL.dim});txt('New contact',S.x+S.w/2,S.y+fs*1.3,{size:fs*0.9,weight:800,align:'center'});
+  const saved=lt>o.tSave+0.1;txt(saved?'Saved':'Save',S.x+S.w-fs*0.9,S.y+fs*1.3,{size:fs*0.85,weight:800,align:'right',color:saved?GRN:SER});
+  ctx.fillStyle='#2a3352';ctx.beginPath();ctx.arc(S.x+S.w/2,S.y+fs*4.6,fs*1.9,0,7);ctx.fill();iHouse(S.x+S.w/2,S.y+fs*4.7,fs*1.0,'#cfe0ff');
+  const field=(yy,lab,val,t0,mono)=>{rr(S.x+fs*0.6,yy,S.w-fs*1.2,fs*2.5,fs*0.4);ctx.fillStyle='rgba(255,255,255,0.07)';ctx.fill();
+    txt(lab,S.x+fs*1.2,yy+fs*0.95,{size:fs*0.62,weight:700,color:COL.dim,ls:1});
+    const n=Math.floor(clamp((lt-t0)/0.6)*val.length);txt(val.slice(0,n),S.x+fs*1.2,yy+fs*2.0,{size:fit(val,700,mono?MONO:BODY,S.w-fs*2.4,fs*0.92),weight:700,font:mono?MONO:BODY,color:'#fff'});};
+  field(S.y+fs*7.4,'NAME','Police station (official)',o.tName,false);
+  field(S.y+fs*10.4,'PHONE','0●●●● ●●●●●●',o.tNum,true);
+  const nk=eOut(p(lt,o.tNum+0.5,0.3));if(nk>0){ctx.save();ctx.globalAlpha*=nk;txt('From: state police website',S.x+fs*1.2,S.y+fs*13.9,{size:fs*0.72,weight:600,color:SER});ctx.restore();}
+  const dk=eOut(p(lt,o.tSave+0.15,0.3));if(dk>0){const dy=S.y+fs*15.8;ctx.save();ctx.globalAlpha*=dk;iCheck(S.x+fs*1.6,dy,fs*0.8,GRN,dk);txt('Saved',S.x+fs*2.9,dy+fs*0.35,{size:fs*1.05,weight:800,color:GRN});ctx.restore();}
+  ctx.restore();tap(lt,o.tSave,S.x+S.w-fs*1.9,S.y+fs*1.0,'#ffffff');}
 
-// ---- 4: the bank's 48-hour clock ----
-function clock48(lt,y){const a=eOut(p(lt,2.6,0.3));if(a<=0)return;const el=Math.max(0,(lt-2.9))*1.0,s=48*3600-Math.floor(el*137);
-  const hh=Math.floor(s/3600),mm=Math.floor(s/60)%60,ss=s%60,str=[hh,mm,ss].map(v=>String(v).padStart(2,'0')).join(':');
-  ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);rr(240,y,600,150,30);ctx.fillStyle='rgba(255,182,39,0.10)';ctx.fill();stroke(AMB,3);ctx.shadowColor=AMB;ctx.shadowBlur=20;ctx.stroke();ctx.shadowBlur=0;
-  txt('THE BANK’S CLOCK',540,y+44,{size:24,weight:900,ls:4,align:'center',color:COL.dim});
-  txt(str,540,y+122,{size:76,weight:800,font:MONO,align:'center',color:AMB,glow:16});ctx.restore();}
-
-// ---- 5: mock Money Restoration Module panel (generic; no logo) ----
-function mrmPanel(lt,x,y,w,h){const a=eOut(p(lt,2.3,0.35));if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*30);
-  rr(x,y,w,h,26);ctx.fillStyle='rgba(12,18,36,0.97)';ctx.fill();stroke(CY,2.5);ctx.stroke();
-  ctx.save();rr(x,y,w,78,[26,26,0,0]);ctx.fillStyle='rgba(46,230,255,0.14)';ctx.fill();ctx.restore();
-  txt('MONEY RESTORATION MODULE · NCRP',x+40,y+50,{size:fit('MONEY RESTORATION MODULE · NCRP',900,BODY,w-80,26,2),weight:900,ls:2,color:CY});
-  txt('Complaint no.',x+40,y+136,{size:30,weight:600,color:COL.dim});txt('2•••••••••••4',x+w-40,y+136,{size:32,weight:700,font:MONO,align:'right'});
-  txt('Held amount',x+40,y+192,{size:30,weight:600,color:COL.dim});txt('₹25,000',x+w-40,y+192,{size:34,weight:900,align:'right',color:GRN});
-  const sent=lt>=3.85,bx=x+40,by=y+226,bw=w-80,bh=84;rr(bx,by,bw,bh,42);ctx.fillStyle=sent?'rgba(53,242,154,0.16)':GRN;ctx.fill();if(sent){stroke(GRN,3);ctx.stroke();}
-  if(!sent)txt('Request release',x+w/2,by+56,{size:36,weight:800,align:'center',color:'#062414'});
-  else{iCheck(x+w/2-250,by+42,22,GRN,clamp((lt-3.85)/0.3));txt('Sent to your police station',x+w/2+24,by+56,{size:fit('Sent to your police station',800,BODY,bw-160,34),weight:800,align:'center',color:GRN});}
-  tap(lt,3.55,x+w/2,by+42,'#ffffff');
-  txt('MOCK SCREEN',x+w-30,y+h-18,{size:22,weight:700,ls:2,align:'right',color:'rgba(154,167,199,0.8)'});ctx.restore();}
-
-// ---- 6: mock UPI app (generic, no brand): History → payment details → transaction ID ----
-function upiHistory(lt,cx,cy,w,h){const S=phoneFrame(cx,cy,w,h,{top:'#141a2e',bottom:'#0a0d18',time:'8:21'});const X=S.x,Y=S.y,Wd=S.w,Hd=S.h;
-  ctx.save();rr(X,Y,Wd,Hd,40);ctx.clip();const pg=eInOut(p(lt,2.0,0.35));
-  if(pg<1){ctx.save();ctx.translate(-pg*Wd*0.3,0);ctx.globalAlpha*=1-pg*0.6;
-    ctx.fillStyle='#1a2138';ctx.fillRect(X,Y,Wd,104);txt('History',X+40,Y+68,{size:40,weight:800});
-    const rows=[['R••••• K','−₹350','Today, 6:42 PM'],['M••• Store','−₹1,240','Yesterday'],['S•••••','+₹2,000','28 Nov'],['Electricity','−₹860','27 Nov']];
-    rows.forEach(([n,amt,d],i)=>{const ry=Y+170+i*130,hl=i===0?eOut(p(lt,1.45,0.2)):0;
-      if(hl>0){ctx.save();ctx.globalAlpha*=hl;ctx.fillStyle='rgba(46,230,255,0.14)';ctx.fillRect(X,ry-62,Wd,124);ctx.restore();}
-      ctx.fillStyle=['#7b5cff','#2a9d8f','#e76f51','#457b9d'][i];ctx.beginPath();ctx.arc(X+70,ry,32,0,7);ctx.fill();txt(n[0],X+70,ry+12,{size:30,weight:800,align:'center'});
-      txt(n,X+120,ry-6,{size:32,weight:700});txt(d,X+120,ry+34,{size:24,weight:500,color:COL.dim});
-      txt(amt,X+Wd-36,ry+6,{size:32,weight:800,align:'right',color:amt[0]==='+'?GRN:COL.white});
-      ctx.save();stroke('rgba(255,255,255,0.07)',2);lineSeg(X+120,ry+64,X+Wd-30,ry+64);ctx.restore();});
-    tap(lt,1.6,X+Wd/2,Y+170,CY);ctx.restore();}
-  if(pg>0){ctx.save();ctx.translate((1-pg)*Wd,0);ctx.fillStyle='#0b0f1c';ctx.fillRect(X,Y,Wd,Hd);
-    ctx.fillStyle='#1a2138';ctx.fillRect(X,Y,Wd,104);txt('←',X+30,Y+66,{size:40,weight:700});txt('Payment details',X+90,Y+66,{size:38,weight:800});
-    const cy0=Y+200;ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(X+Wd/2,cy0,40,0,7);ctx.fill();iCheck(X+Wd/2,cy0,34,'#062414',1);
-    txt('₹350',X+Wd/2,cy0+112,{size:72,weight:900,font:DISP,align:'center'});txt('Paid to R••••• K',X+Wd/2,cy0+162,{size:30,weight:600,align:'center',color:COL.dim});
-    txt('r•••••@upi · Today, 6:42 PM',X+Wd/2,cy0+204,{size:26,weight:600,font:MONO,align:'center',color:COL.dim});
-    const hy=cy0+262,hk=eOut(p(lt,2.9,0.3));
-    rr(X+30,hy,Wd-60,150,20);ctx.fillStyle=hk>0?`rgba(53,242,154,${0.12*hk})`:'rgba(255,255,255,0.04)';ctx.fill();if(hk>0){ctx.save();ctx.globalAlpha*=hk;stroke(GRN,3.5);ctx.shadowColor=GRN;ctx.shadowBlur=18;ctx.stroke();ctx.restore();}
-    txt('UPI transaction ID',X+60,hy+54,{size:30,weight:700,color:hk>0?GRN:COL.dim});txt('4123 •••• 7890',X+60,hy+110,{size:40,weight:700,font:MONO});
-    pill(X+Wd-60,hy+96,'Copy',CY,{size:24,align:'right',fillA:'33'});
-    ctx.restore();}
-  txt('MOCK SCREEN',X+Wd/2,Y+Hd-30,{size:22,weight:700,ls:2,align:'center',color:'rgba(154,167,199,0.8)'});
-  ctx.restore();}
-
-// ---- 7: screenshot card: every step in one card ----
-const CHECKS=[['1 · REPORT AT ONCE','1930 or cybercrime.gov.in, right away.',CY],['2 · KEEP YOUR NUMBER','The 14-digit acknowledgement number.',CY],
-  ['3 · ONLY HELD MONEY','Money that moved on can’t come back.',RED],['4 · BELOW ₹50,000','No court order. Police can release it.',GRN],
-  ['5 · ₹50,000 OR MORE','FIR first, then a release order.',AMB],['6 · 48 HOURS · SC, 30 NOV 2026','Bank’s deadline once the order reaches it.',AMB]];
-function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=1100;ctx.save();ctx.globalAlpha*=a;card(x,y,w,h,COL.white);
+// ---- 8: screenshot card ----
+const CHECKS=[['1 · A CALL ≠ AN ACCUSATION','Police check the people on a tower dump list.',BLU],
+  ['2 · WRITTEN ORDER','To make you come: an order in writing. If lawful, you must attend. s.179(1)',AMB],
+  ['3 · ONLY WHERE THEY LIVE','Women, men over 60, boys under 15, disabled or acutely ill. s.179(1)',SER],
+  ['4 · ANSWER TRULY','Not bound to answer what could expose you to a criminal charge. s.180(2)',SER],
+  ['5 · RECORDED, NOT SIGNED','May be audio-video recorded. You don’t sign it. s.180(3), s.181(1)',SER],
+  ['6 · VIDEO CALL? MONEY?','Not the police. Report: 1930 · cybercrime.gov.in',RED]];
+function shotCard(lt,t0,step,flash,a){if(a<=0)return;const x=70,y=372,w=940,h=1120;ctx.save();ctx.globalAlpha*=a;card(x,y,w,h,COL.white);
   const br=46;stroke(COL.white,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+74,{size:44,weight:900,font:DISP,align:'center',ls:4});
-  const t2='SCAMMED? GET THE HELD MONEY BACK';txt(t2,x+w/2,y+124,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:SER});
+  const t2='POLICE CALLED YOU? KNOW THE LAW';txt(t2,x+w/2,y+124,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:SER});
   ctx.fillStyle=SER+'66';ctx.fillRect(x+48,y+150,w-96,2);
-  const y0=y+236,st=150,lx=x+86;
+  const y0=y+226,st=152,lx=x+86;
   CHECKS.forEach(([lab,s,c],i)=>{const k=eOut(p(lt,t0+i*step,0.25));if(k<=0)return;const yy=y0+i*st;ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-40,0);
     ctx.fillStyle=c;ctx.shadowColor=c;ctx.shadowBlur=14;ctx.beginPath();ctx.arc(lx,yy-20,13,0,7);ctx.fill();ctx.shadowBlur=0;
-    txt(lab,lx+44,yy-12,{size:fit(lab,900,BODY,w-190,28,2),weight:900,ls:2,color:c});txt(s,lx+44,yy+36,{size:fit(s,700,BODY,w-190,36),weight:700});ctx.restore();});
+    txt(lab,lx+44,yy-12,{size:fit(lab,900,BODY,w-190,28,2),weight:900,ls:2,color:c});para(s,lx+44,yy+32,w-170,{size:31,weight:700,lh:38,color:COL.white});ctx.restore();});
   ctx.restore();
   const f=p(lt,flash,0.35);if(f>0&&f<1){ctx.fillStyle=`rgba(255,255,255,${0.55*(1-f)})`;ctx.fillRect(0,0,W,H);}}
 
 // 1 — hook: frame 1 = the title over the dramatised scene; the voice starts with it
 function sHook(lt){const k=eOut(p(lt,0,0.3));
-  pill(540,318,'UPDATE · SUPREME COURT · 30 NOV 2026',AMB,{size:24,ls:3,fillA:'2a',weight:900});
-  splitScene(lt,90,760,900,620);
-  ctx.save();ctx.translate(540,458);ctx.scale(1+0.05*(1-k),1+0.05*(1-k));txt('SCAMMED?',0,0,{size:fit('SCAMMED?',900,DISP,900,150),weight:900,font:DISP,align:'center'});ctx.restore();
-  txt('SOME OF IT',540,580,{size:fit('SOME OF IT',900,DISP,900,112),weight:900,font:DISP,align:'center'});
-  txt('MAY COME BACK.',540,690,{size:fit('MAY COME BACK.',900,DISP,900,100),weight:900,font:DISP,align:'center',color:SER,glow:24});
-  sub('Held in time? · How to claim it · 48-hour rule',1480,eOut(p(lt,2.5,0.35)),{color:COL.white,weight:800,size:34});}
-// 2 — how it gets held
-const GRAPH={nodes:[{id:'you',layer:0,x:0.5,label:'YOU',amt:40000,kind:'victim'},
-  {id:'m1',layer:1,x:0.5,label:'A/c ••4821',amt:40000,kind:'mule',from:'you'},
-  {id:'atm',layer:2,x:0.2,label:'CASHED OUT',kind:'atm',from:'m1'},
-  {id:'m2',layer:2,x:0.8,label:'A/c ••0937',amt:25000,kind:'mule',from:'m1'}],
-  layerT:[0.15,0.55,0.95],layerNames:['','SCAMMER · LAYER 1','LAYER 2'],hold:{ids:['m2'],t:4.1,label:'HOLD'},boxW:250,boxH:100};
-function sHold(lt){chapLabel(lt,'HOW IT GETS HELD');head('Report fast. It gets held.',440,0.05,lt,{size:68});
-  moneyGraph(150,560,780,480,GRAPH,lt);
-  const ck=eOut(p(lt,0.45,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;ctx.translate((1-ck)*40,0);pill(990,800,'1930 · REPORTED',CY,{size:26,ls:2,align:'right',fillA:'33',weight:900});ctx.restore();}
-  const la=eOut(p(lt,4.4,0.3));sub('Already moved on or cashed out?',1196,la,{color:COL.white,weight:800,size:38});
-  sub('That part can’t come back this way.',1250,la,{color:COL.white,weight:600,size:36});
-  sub('MHA SOP for NCRP-CFCFRMS, Jan 2026',1330,eOut(p(lt,4.6,0.3)),{size:30});
-  kineticCaption(lt,[[0.3,'1930 · AT ONCE',CY],[4.1,'HOLD',GRN]],{y:1486,hold:2.2});}
-// 3 — where it ended up: the one number
-function sGap(lt){chapLabel(lt,'WHERE IT ENDED UP');head('Held money. Who got it back?',430,0.05,lt,{size:62});
-  dataCard(90,490,900,330,{value:'2.18%',label:'of the money held for victims had reached them: ₹167 crore',source:'MHA SOP for NCRP-CFCFRMS, Jan 2026 · Apr 2021 – Nov 2025',c:AMB,alpha:eOut(p(lt,0.2,0.3)),size:120});
-  heldBar(lt,950);
-  const na=eOut(p(lt,3.1,0.3));if(na>0)txt('Now there’s a deadline.',540,1290+(1-na)*20,{size:58,weight:900,font:DISP,align:'center',alpha:na,color:COL.white});
-  kineticCaption(lt,[[0.5,'ONLY 2%',RED]],{y:1486,hold:2.4});}
-// 4 — the law: the one law card
-function sLaw(lt){chapLabel(lt,'THE LAW · NEW');
-  lawCard(90,460,900,440,'SUPREME COURT · 30 NOV 2026','Suo motu case on digital-arrest scams',
-    [['Once a ',false],['refund or release order',true],[' reaches the bank, it must comply ',false],['within 48 hours',true],[' — unless it records specific reasons in writing.',false]],
-    Math.max(0,(lt-0.35)*60),AMB,eOut(p(lt,0.1,0.3)),{size:46,lh:62});
-  clock48(lt,950);
-  sub('The clock starts when the order reaches the bank.',1170,eOut(p(lt,3.0,0.3)),{color:COL.white,weight:700,size:34});
-  sub('Reported: PTI (DT Next), Business Standard, 30 Nov 2026',1230,eOut(p(lt,3.2,0.3)),{size:30});
-  kineticCaption(lt,[[3.0,'48 HOURS',AMB]],{y:1486,hold:2.6});}
-// 5 — how to claim it
-function sRoute(lt){chapLabel(lt,'HOW TO CLAIM IT');head('How held money comes back',430,0.05,lt,{size:64});
-  evRow(90,486,900,(x,y,s,c)=>iRupee(x,y-4,s*0.9,c),'BELOW ₹50,000','No court order. Police can release it.',p(lt,0.3,0.35),GRN);
-  evRow(90,640,900,(x,y,s,c)=>iDoc(x,y,s*0.9,c),'₹50,000 OR MORE','FIR first, then a release order.',p(lt,1.05,0.35),AMB);
-  mrmPanel(lt,90,820,900,350);
-  sub('You sign a bond to produce it in court if asked.',1240,eOut(p(lt,4.0,0.3)),{color:COL.white,weight:700,size:34});
-  sub('MHA SOP, Jan 2026 · BNSS s.106(3)',1300,eOut(p(lt,4.1,0.3)),{size:30});
-  kineticCaption(lt,[[0.3,'BELOW ₹50,000',GRN],[1.6,'NO COURT ORDER',GRN],[3.2,'COMPLAINT NUMBER',CY]],{y:1486,hold:2.4});}
-// 6 — the one-minute check
-function sCheck(lt){chapLabel(lt,'CHECK NOW · 30 SECONDS',GRN);head('Find your payment’s transaction ID',412,0.05,lt,{size:54});
-  sub('UPI app → History → tap a payment',470,eOut(p(lt,0.3,0.3)),{size:34,color:COL.white,weight:700});
-  upiHistory(lt,540,935,600,800);
-  sub('Apps call it transaction ID, UTR or UPI Ref. No.',1398,eOut(p(lt,3.3,0.3)),{size:30});
-  kineticCaption(lt,[[0.9,'HISTORY → TAP',CY],[2.9,'TRANSACTION ID',GRN],[4.3,'1930 ASKS FOR IT',AMB]],{y:1486,hold:2.2});}
-// 7 — screenshot card; holds for the screenshot
+  pill(540,326,'PART 2',BLU,{size:24,ls:4,fillA:'2a',weight:900});
+  hookScene(lt,90,640,900,720);
+  ctx.save();ctx.translate(540,450);ctx.scale(1+0.05*(1-k),1+0.05*(1-k));txt('YOUR NUMBER WAS ON THE LIST.',0,0,{size:fit('YOUR NUMBER WAS ON THE LIST.',900,DISP,940,120),weight:900,font:DISP,align:'center'});ctx.restore();
+  txt('NOW POLICE ARE CALLING.',540,585,{size:fit('NOW POLICE ARE CALLING.',900,DISP,940,118),weight:900,font:DISP,align:'center',color:SER,glow:24});
+  sub('Know what the law says.',1440,eOut(p(lt,2.3,0.35)),{color:COL.white,weight:800,size:42});}
+// 2 — why the call: police check the people on the list
+function sTrail(lt){chapLabel(lt,'WHY THE CALL',BLU);head('Police check the list.',440,0.05,lt,{size:84,color:COL.white});
+  const a=eOut(p(lt,0.05,0.3));if(a>0){ctx.save();ctx.globalAlpha*=a;dumpList(lt,140,520,800,{rows:5,tRing:0.2,ticks:[0.35,1.25,0.6,0.85,1.05],fs:34,rh:72,title:'TOWER DUMP · C-41 · CHECKING ONE BY ONE'});ctx.restore();}
+  stamp(540,1080,'A CALL ≠ AN ACCUSATION',AMB,p(lt,1.9,0.3),-0.05,56);
+  sub('One 2018 probe: 4,000+ people asked to verify their details.',1220,eOut(p(lt,2.3,0.3)),{size:34,color:COL.white,weight:700,maxW:940});
+  sub('Hindustan Times, Jul 2018 · The Tribune, Dec 2019',1272,eOut(p(lt,2.4,0.3)),{size:26,weight:600});
+  sub('MOCK DATA · masked',1330,eOut(p(lt,0.4,0.3)),{size:24,weight:700});}
+// 3 — the law: the one law card (s.179)
+function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
+  lawCard(90,420,900,440,'BHARATIYA NAGARIK SURAKSHA SANHITA 2023','Section 179(1) · Power to require attendance of witnesses',
+    [['To make you come, police need an ',false],['order in writing.',true],[' If the order is lawful, ',false],['you must attend.',true]],
+    Math.max(0,(lt-0.3)*60),AMB,eOut(p(lt,0.1,0.3)),{size:48,lh:66});
+  const ck=eOut(p(lt,2.6,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;ctx.translate(0,(1-ck)*24);card(90,910,900,190,BLU);
+    txt('GUJARAT HIGH COURT · 19 NOV 2026',130,966,{size:26,weight:900,ls:2,color:BLU});
+    para('Summon by “written notice” — not “orally or via phone call”.',130,1020,820,{size:36,weight:700,lh:44,color:COL.white});
+    ctx.restore();}
+  sub('Reported: LiveLaw, 19 Nov 2026',1142,eOut(p(lt,2.8,0.3)),{size:26,weight:600});
+  kineticCaption(lt,[[1.2,'IN WRITING',AMB],[2.4,'LAWFUL ORDER = ATTEND',AMB]],{y:1290,hold:2.2});}
+// 4 — the provisos: only where they live
+function sHome(lt){chapLabel(lt,'YOUR RIGHT',SER);head('Can’t be called away from home',440,0.05,lt,{size:66});
+  whoChips(lt);
+  const hk=eOut(p(lt,4.3,0.3));if(hk>0){ctx.save();ctx.globalAlpha*=hk;iHouse(540,1010,70,SER);ctx.restore();}
+  sub('Required to attend only where they live.',1150,eOut(p(lt,4.4,0.3)),{size:40,color:COL.white,weight:800});
+  sub('Willing? They may go to the station.',1210,eOut(p(lt,4.9,0.3)),{size:36,color:SER,weight:700});
+  sub('BNSS s.179(1), provisos',1270,eOut(p(lt,4.9,0.3)),{size:26,weight:600});
+  kineticCaption(lt,[[4.6,'AT HOME',SER]],{y:1390,hold:2.6});}
+// 5 — your statement: three rights
+function sAnswer(lt){chapLabel(lt,'WHEN THEY ASK',SER);head('Your statement',440,0.05,lt,{size:80});
+  rightRow(lt,0.2,520,SER,'ANSWER TRULY','s.180(2)','But you’re not bound to answer what could expose you to a criminal charge.');
+  rightRow(lt,2.9,780,BLU,'IT MAY BE RECORDED','s.180(3)','Police may record it on audio-video.');
+  rightRow(lt,3.5,1040,AMB,'YOU DON’T SIGN IT','s.181(1)','If police write it down, it isn’t signed by you.');
+  kineticCaption(lt,[[1.9,'NOT BOUND TO SELF-INCRIMINATE',SER]],{y:1360,hold:1.6,size:40});}
+// 6 — fake police: video call, money
+function sFake(lt){chapLabel(lt,'WATCH OUT',RED);head('Not how police work.',440,0.05,lt,{size:80});
+  callScreen(540,820,330,560,{lt,video:true,name:'“Police Station”',number:'+91 ●●●●● ●●●48',label:'Incoming video call',alpha:eOut(p(lt,0.1,0.3)),ringing:lt<2.4});
+  stamp(540,820,'NOT POLICE',RED,p(lt,2.4,0.3),-0.1,64);
+  sub('Real police don’t question you on a video call — or ask for money.',1170,eOut(p(lt,0.9,0.3)),{size:34,color:COL.white,weight:800,maxW:960});
+  const k=eOut(p(lt,3.1,0.3));if(k>0){txt('1930',540,1320,{size:110,weight:900,font:DISP,align:'center',color:RED,glow:26,alpha:k});
+    sub('or cybercrime.gov.in',1385,k,{size:34,color:COL.white,weight:700});}
+  sub('MHA (PIB), Oct 2024 · DRAMATISED',1450,eOut(p(lt,0.5,0.3)),{size:24,weight:600});}
+// 7 — the one-minute check on your own phone
+function sCheck(lt){chapLabel(lt,'DO THIS NOW',GRN);head('Save your police station’s number.',440,0.05,lt,{size:66});
+  sub('Get it from your state police website.',515,eOut(p(lt,0.3,0.3)),{size:38,color:AMB,weight:800});
+  contactScreen(540,900,460,640,lt,{tName:0.5,tNum:1.2,tSave:2.6,alpha:eOut(p(lt,0.05,0.3))});
+  pill(540,1262,'MOCK SCREEN · generic',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
+  sub('Look for “Police stations” or “Know your police station”.',1335,eOut(p(lt,1.0,0.3)),{size:32,color:COL.white,weight:700,maxW:900});
+  sub('Emergency? Dial 112.',1395,eOut(p(lt,1.8,0.3)),{size:34,color:AMB,weight:700});}
+// 8 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
-// 8 — outro: the send line (spoken + on screen), logo, disclaimer and laws visible at once
-function sOut(lt){sendLine(380,eOut(p(lt,0,0.25)),'Send this to someone who lost money to a scam.');
+// 9 — outro: the send line (spoken + on screen), logo, disclaimer and laws visible at once
+function sOut(lt){sendLine(380,eOut(p(lt,0,0.25)),'Send this to a law student you know.');
   const a=eOut(p(lt,0,0.3));logoMark(540,700,130,a);brand(540,925,WORD_OK?92:86,{align:'center',alpha:a,glow:20});
   txt('Cyber law · cyber forensics · tech, explained.',540,995,{size:fit('Cyber law · cyber forensics · tech, explained.',500,BODY,880,36),weight:500,color:COL.dim,align:'center',alpha:a});
   const da=eOut(p(lt,0.15,0.3));txt('Legal awareness only · Not legal advice',540,1120,{size:36,weight:700,color:COL.white,align:'center',alpha:da});
-  ['Laws cited: BNSS 2023 (s.106(3)) · MHA SOP for NCRP-CFCFRMS (Jan 2026)','Supreme Court, 30 Nov 2026 (suo motu, digital-arrest scams)','Report: 1930 · cybercrime.gov.in'].forEach((l,i)=>
+  ['Laws cited: BNSS 2023 (s.179, s.180, s.181)','Gujarat HC, 19 Nov 2026 (reported, LiveLaw)','Cyber fraud: 1930 · cybercrime.gov.in · Emergency: 112'].forEach((l,i)=>
     txt(l,540,1180+i*44,{size:fit(l,500,BODY,940,32),weight:500,color:COL.dim,align:'center',alpha:da}));}
 
 window.EPISODE={
-  title:'Scammed? Some of it may come back.',
+  title:'Your number was on the list. Now police are calling.',
   voice:'Hindi',            // voiceover language; on-screen text is always English
   aiVoice:false,            // set by render.py when the AI voice track is used
-  series:'Follow the Money',ep:20,
-  laws:'BNSS 2023 (s.106(3)) · MHA SOP for NCRP-CFCFRMS (Jan 2026) · Supreme Court, 30 Nov 2026',
-  cover:[0,2.6],
-  coverSpec:{lines:[['SCAMMED?',COL.white],['SOME OF IT',COL.white],['MAY COME BACK.',SER]],
-    person:'people/black_suit_front.png',
+  series:'Know Your Rights',ep:18,
+  laws:'BNSS 2023 (s.179(1) and provisos, s.180(2), s.180(3), s.181(1)); Gujarat HC, 19 Nov 2026 (reported)',
+  cover:[0,2.8],
+  coverSpec:{lines:[['YOUR NUMBER WAS',COL.white],['ON THE LIST.',COL.white],['NOW POLICE',SER],['ARE CALLING.',SER]],
+    person:'people/black_suit_side.png',
     personShift:120,
-    visual:P=>{const cx=P?270:540,cy=P?1250:1200,s=P?250:320;phone(cx,cy,s,GRN,1);
-      txt('₹25,000',cx,cy-s*0.1,{size:s*0.2,weight:900,font:DISP,align:'center',color:COL.white});
-      txt('A/c ••0937',cx,cy+s*0.12,{size:s*0.12,weight:700,font:MONO,align:'center',color:COL.dim});
-      stamp(cx,cy+s*0.45,'HOLD',GRN,1,-0.12,s*0.2);}},
+    visual:P=>{const cx=P?250:540,cy=P?1330:1250,s=P?1:1.25;
+      ctx.save();rr(cx-200*s,cy-150*s,400*s,250*s,20*s);ctx.fillStyle='rgba(6,12,26,0.94)';ctx.fill();stroke(BLU,2);ctx.stroke();
+      ctx.font=font(800,20*s,BODY);ctx.fillStyle=BLU;ctx.fillText('TOWER DUMP · C-41',cx-178*s,cy-112*s);
+      [['02:09','98●●● ●●●14',COL.dim],['02:10','98●●● ●●●21',AMB],['02:11','70●●● ●●●63',COL.dim]].forEach(([t,n,c],i)=>{ctx.font=font(700,24*s,MONO);ctx.fillStyle=c;ctx.fillText(t+'  '+n,cx-178*s,cy+(-58+i*56)*s);});
+      stroke(AMB,3);rr(cx-188*s,cy-30*s,376*s,46*s,10*s);ctx.stroke();ctx.restore();
+      const px=cx+40*s,py=cy-250*s;ctx.save();ctx.fillStyle=GRN;ctx.shadowColor=GRN;ctx.shadowBlur=30;ctx.beginPath();ctx.arc(px,py,44*s,0,7);ctx.fill();ctx.restore();handset(px,py+4*s,26*s,'#06140c',0);
+      for(let k=1;k<=2;k++){ctx.save();ctx.globalAlpha=0.6/k;stroke(GRN,3);ctx.beginPath();ctx.arc(px,py,44*s+k*22*s,0,7);ctx.stroke();ctx.restore();}}},
   scenes:[
-    {id:'hook',fn:sHook,dur:3.9,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.55,660,0.06],[1.0,700,0.07],[1.4,760,0.07]],impacts:[[0.05,0.85,14],[1.5,0.6,8],[2.25,0.85,14]],risers:[0.0],chimes:[0.3],
-     vo:'Scam में पैसा गया? उसका एक हिस्सा वापस आ सकता है।'},
-    {id:'hold',fn:sHold,dur:5.0,min:4.4,stings:[0.02],pops:[[0.15,560,0.06],[0.45,800],[0.55,620,0.06],[0.95,680,0.06],[4.4,560,0.05]],impacts:[[4.1,0.85,14]],
-     vo:'one nine three zero पर तुरंत report कीजिए — scammer के accounts में बचा पैसा hold हो जाता है।'},
-    {id:'gap',fn:sGap,dur:4.6,min:4.2,stings:[0.02],pops:[[0.2,600],[0.9,520,0.05],[1.9,880,0.07],[3.1,640]],impacts:[[1.95,0.6,8]],
-     vo:'पर hold हुए पैसे का सिर्फ दो प्रतिशत ही अब तक लोगों को लौटा था।'},
-    {id:'law',fn:sLaw,dur:5.2,min:4.6,stings:[0.02],pops:[[0.1,500,0.06],[2.6,700],[3.0,560,0.05]],risers:[0.0],typing:[[0.35,2.6]],impacts:[[0.15,0.85,14],[2.9,0.6,8]],
-     vo:'अब Supreme Court: refund order मिलने के अड़तालीस घंटे में bank को पैसा release करना होगा।'},
-    {id:'route',fn:sRoute,dur:5.0,min:4.6,stings:[0.02],pops:[[0.3,560],[1.05,640],[2.3,520,0.06],[3.55,880,0.06],[4.0,600,0.05]],impacts:[[3.9,0.5,6]],chimes:[3.85],
-     vo:'पचास हज़ार से कम? Court order ज़रूरी नहीं — complaint number से online refund माँगिए।'},
-    {id:'check',fn:sCheck,dur:5.2,min:4.6,stings:[0.02],pops:[[1.45,880,0.06],[1.6,880,0.06],[2.0,600],[2.9,720],[3.3,560,0.05]],impacts:[[2.95,0.5,6]],
-     vo:'अभी UPI app में अपनी आखिरी payment खोलिए, और transaction ID ढूँढिए — complaint में यही काम आता है।'},
-    {id:'shot',fn:sShot,dur:4.4,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
-     vo:'ये card screenshot कर लीजिए।'},
-    {id:'outro',fn:sOut,dur:3.2,min:3.0,voLead:0.1,pops:[[0.05,880,0.1]],impacts:[[0.1,0.5,6]],
-     vo:'जिसका पैसा scam में गया हो, उसे ये ज़रूर भेजिए।'},
+    {id:'hook',fn:sHook,dur:3.9,min:3.6,voLead:0.1,pops:[[0.02,520,0.1],[0.25,700,0.06],[0.7,600,0.05],[0.9,820,0.07],[2.3,620,0.05]],impacts:[[0.05,0.85,14],[0.95,0.7,10]],risers:[0.0],
+     vo:'List में आपका नंबर था। अब police का call आया है।'},
+    {id:'trail',fn:sTrail,dur:4.4,min:3.9,stings:[0.02],pops:[[0.1,520,0.05],[0.35,700,0.04],[0.6,720,0.04],[0.85,740,0.04],[1.05,760,0.04],[1.25,820,0.06],[2.3,600,0.05]],impacts:[[1.95,0.8,12]],
+     vo:'Dump के नंबर police एक-एक कर जाँचती है। Call, इल्ज़ाम नहीं।'},
+    {id:'law',fn:sLaw,dur:4.8,min:4.4,stings:[0.02],pops:[[0.1,500,0.06],[1.2,700,0.05],[2.4,760,0.05],[2.6,640]],risers:[0.0],typing:[[0.3,2.2]],impacts:[[0.15,0.85,14]],
+     vo:'बुलाने के लिए लिखित order चाहिए — lawful हो, तो जाना ज़रूरी है।'},
+    {id:'home',fn:sHome,dur:6.0,min:5.6,stings:[0.02],pops:[[0.1,560,0.05],[0.4,640],[1.2,680],[2.2,720],[3.0,760],[3.4,800],[4.3,880,0.06],[4.6,760,0.05]],impacts:[[4.35,0.6,8]],
+     vo:'महिलाएँ, साठ पार के पुरुष, पंद्रह से छोटे बच्चे, बीमार — इन्हें घर से बाहर नहीं बुलाया जा सकता।'},
+    {id:'answer',fn:sAnswer,dur:4.8,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.2,640],[1.9,760,0.05],[2.9,700],[3.5,740]],impacts:[[0.25,0.5,6]],
+     vo:'सच बोलिए; पर खुद पर आरोप लाने वाले सवाल का जवाब देना ज़रूरी नहीं।'},
+    {id:'fake',fn:sFake,dur:5.2,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.9,640,0.05],[3.1,820,0.07]],impacts:[[2.45,0.85,14]],
+     vo:'Video call पर पूछताछ या पैसों की माँग? Police नहीं — one nine three zero.'},
+    {id:'check',fn:sCheck,dur:4.6,min:4.2,stings:[0.02],pops:[[0.1,560,0.05],[0.3,620],[0.5,600,0.04],[1.2,640,0.04],[1.8,680,0.04],[2.6,880,0.07]],typing:[[0.5,1.8]],impacts:[[2.65,0.5,6]],chimes:[2.75],
+     vo:'अभी state police की website से अपने थाने का नंबर save कर लीजिए।'},
+    {id:'shot',fn:sShot,dur:4.2,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
+     vo:'Screenshot ले लीजिए।'},
+    {id:'outro',fn:sOut,dur:3.0,min:3.0,voLead:0.1,pops:[[0.05,880,0.1]],impacts:[[0.1,0.5,6]],
+     vo:'किसी law student को ये ज़रूर भेजिए।'},
   ]};
 boot();
 </script></body></html>

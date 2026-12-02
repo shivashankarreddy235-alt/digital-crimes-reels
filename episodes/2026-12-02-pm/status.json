@@ -1,24 +1,32 @@
 {
- "episode": 20,
+ "episode": 18,
  "date": "2026-12-02",
  "slot": "pm",
- "topic": "Scammed? Some of it may come back — report at once and the money still in the scammer's accounts can be put on hold; only the held part comes back (MHA SOP: 2.18%, ₹167 crore, had reached victims, Apr 2021 – Nov 2025); below ₹50,000 the police can release it without a court order (BNSS s.106(3), indemnity bond), more needs an FIR; request it on NCRP's Money Restoration Module; law card: Supreme Court, 30 Nov 2026 — banks must act on a refund or release order within 48 hours; one-minute check: find your last payment's transaction ID",
- "series": "Follow the Money",
- "audience": "Everyday UPI users and families: anyone who has lost money to a scam, or could",
+ "topic": "Part 2 of EP17 (tower dump): your number was on the list and now police are calling — a call isn't an accusation; know what the law says (BNSS s.179–181)",
+ "series": "Know Your Rights",
+ "audience": "Everyone with a phone; law students; families (women, parents over 60)",
  "language": "English text, Hindi voice",
  "status": "approved",
- "approved_at": "2026-12-01T16:06:11+05:30",
+ "approved_at": "2026-12-02T17:53:54+05:30",
  "posted_at": null,
  "media_id": null,
- "voice": "AI voice (ElevenLabs), Hindi",
- "length_s": 41.1,
- "cover": "A: SCAMMED? / SOME OF IT / MAY COME BACK. (matches frame 1; alternatives B and C rendered)",
- "note": "Topic swapped by the 1 Dec morning trend scan (trends.md): Supreme Court, 30 Nov 2026 (48-hour rule) scored 23/25 vs 21/25 for the planned 'loan in your name', which went to the topic bank with its research done. Morning build, 1 Dec 2026. Review emailed 1 Dec 2026, morning build. | Moved from 1 Dec pm to 2 Dec pm as EP20 by the owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): rebadge as EP20, re-check facts; PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once rebuilt and checked; no POST reply needed. Earlier review thread (as EP18): 1a22fec36a6b9822. | Rebuilt as EP20 2026-12-01T16:06 IST (badge only; same voice and mix), facts re-checked (sources.md), caption exception wording tightened; approved under the owner's pre-approval. Review emailed 1 Dec 2026 (pre-approved notice). | 2 Dec 11:50 AM check: open question in EP18's thread 1a22fec36a6b9822 — the owner was asked (msg 1a2356cb7e4c128e) whether to post EP18 now or skip it; Run C checks should read that thread too until he answers (see episodes/2026-12-01-pm/status.json).",
- "review_thread_id": "1a2312d83dc4e759",
+ "note": "Owner's CHANGES email (msg 1a2311de9970be92, 1 Dec 2026 3:49 PM IST): replaces the Supreme Court 48-hour reel (moved to 2 Dec pm as EP20). PRE-APPROVED by the owner (email, 1 Dec 2026): set status approved once built and checked; no POST reply needed. Built and checked (pre-post checklist passed) 2026-12-01T16:18 IST; approved under the owner's pre-approval. New version emailed in the review thread 1 Dec 2026. | Not posted on 1 Dec: the 7:59 PM posting run (and the 6:40 PM build, the 2 Dec 6:59 AM and 9:40 AM runs) stopped at the account's usage limit before starting. Owner's reply 1a23209d4eb05a2d (1 Dec 8:07 PM IST): \"EP 18 not posted\". D has passed, so per Run C step 3 the 2 Dec 11:50 AM check replied in this thread (msg 1a2356cb7e4c128e) asking POST (post it now) or SKIP. An owner POST in this thread newer than 1a2356cb7e4c128e = the owner saying to post it on 2 Dec or later; SKIP = skipped. | Owner's CHANGES email 1a23692477b5237f (2 Dec 2026, 5:14 PM IST, his chat instruction relayed from his own account; counts as his POST for EP18): post EP18 at 8:00 PM IST Wed 2 Dec, not earlier. Folder moved from episodes/2026-12-01-pm to episodes/2026-12-02-pm (date 2026-12-02, slot pm) so the 7:59 PM posting run posts it; not rebuilt. Re-approved 2026-12-02T17:53:54+05:30.",
+ "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026",
+ "review_thread_id": "1a22fec36a6b9822",
  "review_message_ids": [
-  "1a2312d83dc4e759"
+  "1a22fec36a6b9822",
+  "1a2300c9882b9866",
+  "1a231394ff32761b",
+  "1a2356cb7e4c128e"
  ],
- "handled_reply_ids": [],
+ "handled_reply_ids": [
+  "1a22ff39d99585c5",
+  "1a2311de9970be92",
+  "1a23209d4eb05a2d",
+  "1a23692477b5237f"
+ ],
  "reminder_sent": false,
- "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026"
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 42.8,
+ "cover": "A: YOUR NUMBER WAS / ON THE LIST. / NOW POLICE / ARE CALLING. (owner's line, matches frame 1; B and C rendered)"
 }

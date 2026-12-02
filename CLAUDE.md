@@ -93,6 +93,18 @@ voice and English on-screen text (owner's instruction, 23 Nov 2026, until he say
    - Every hook and cover line speaks to "you", and the reel ends with one check the viewer can do on
      their own phone in under a minute.
    The legal rules, the disclaimer and the outro still apply in full.
+   **EP17 template (owner's instruction, 2 Dec 2026 — his CHANGES email 1a23692477b5237f in EP18's review
+   thread; for EP19 and every reel after it).** EP17 (tower dump, `episodes/2026-12-01-am/`) is the best reel by
+   far (2 Dec: 15,087 views, 408 saves, 266 shares, 47% skip; earlier reels about 100–300 views). Build on it:
+   - Frame 1: an on-screen hook that speaks to "you/your" about an ordinary person pulled into a police or
+     forensic process, over a moving dramatised scene (DRAMATISED tag); the Hindi voice starts at 0.1 s.
+   - One idea only, with a masked mock data screen, one data card and one law card.
+   - A court quote card only where a real, verified one exists (quoted with commentary, never a headnote).
+   - A mock phone settings screen for the one-minute check; the screenshot card held for 3 s.
+   - A send line in the last 3 s that names a specific person (EP19: "Send this to your parents").
+   - Length 40–43 s. Caption in the EP17 shape (the caption format below).
+   - Verify every legal point again before approving; drop anything that can't be verified.
+   The legal rules still win (no fear beyond the facts, no real people, masked sample data only).
    Hindi-voice episodes: write the `vo` lines in **Hindi (Devanagari)**, natural spoken Hindi; keep
    technical/legal terms in English where people say them that way (CDR, IMEI, Section 94, BNSS).
 4. **Build the reel.** Copy `engine/reel_template.html` to `E/reel.html`. Keep the ENGINE

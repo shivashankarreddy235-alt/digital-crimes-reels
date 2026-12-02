@@ -4,35 +4,39 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "Scam में पैसा गया? उसका एक हिस्सा वापस आ सकता है।"
+   "text": "List में आपका नंबर था। अब police का call आया है।"
   },
   {
-   "scene": "hold",
-   "text": "one nine three zero पर तुरंत report कीजिए — scammer के accounts में बचा पैसा hold हो जाता है।"
-  },
-  {
-   "scene": "gap",
-   "text": "पर hold हुए पैसे का सिर्फ दो प्रतिशत ही अब तक लोगों को लौटा था।"
+   "scene": "trail",
+   "text": "Dump के नंबर police एक-एक कर जाँचती है। Call, इल्ज़ाम नहीं।"
   },
   {
    "scene": "law",
-   "text": "अब Supreme Court: refund order मिलने के अड़तालीस घंटे में bank को पैसा release करना होगा।"
+   "text": "बुलाने के लिए लिखित order चाहिए — lawful हो, तो जाना ज़रूरी है।"
   },
   {
-   "scene": "route",
-   "text": "पचास हज़ार से कम? Court order ज़रूरी नहीं — complaint number से online refund माँगिए।"
+   "scene": "home",
+   "text": "महिलाएँ, साठ पार के पुरुष, पंद्रह से छोटे बच्चे, बीमार — इन्हें घर से बाहर नहीं बुलाया जा सकता।"
+  },
+  {
+   "scene": "answer",
+   "text": "सच बोलिए; पर खुद पर आरोप लाने वाले सवाल का जवाब देना ज़रूरी नहीं।"
+  },
+  {
+   "scene": "fake",
+   "text": "Video call पर पूछताछ या पैसों की माँग? Police नहीं — one nine three zero."
   },
   {
    "scene": "check",
-   "text": "अभी UPI app में अपनी आखिरी payment खोलिए, और transaction ID ढूँढिए — complaint में यही काम आता है।"
+   "text": "अभी state police की website से अपने थाने का नंबर save कर लीजिए।"
   },
   {
    "scene": "shot",
-   "text": "ये card screenshot कर लीजिए।"
+   "text": "Screenshot ले लीजिए।"
   },
   {
    "scene": "outro",
-   "text": "जिसका पैसा scam में गया हो, उसे ये ज़रूर भेजिए।"
+   "text": "किसी law student को ये ज़रूर भेजिए।"
   }
  ]
 }
