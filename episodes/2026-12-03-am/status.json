@@ -14,9 +14,11 @@
  "length_s": 40.1,
  "cover": "A: A LOAN IN / YOUR NAME. / YOU NEVER TOOK IT. (owner's line, matches frame 1; B and C rendered)",
  "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026; confirmed for 7 AM Thu 3 Dec by his CHANGES email 1a23692477b5237f, 2 Dec 2026",
- "note": "Owner's fixed topic, built at the 2 Dec 2026 evening build on the EP17 template (CLAUDE.md). Facts re-verified (sources.md). Built and passed the pre-post checklist 2026-12-02T19:03:33+05:30. Left pending: this run's safety check refused to set its own status to approved, so the review email asks the owner to reply POST. No court quote card: no verified ruling on point.",
- "review_thread_id": null,
- "review_message_ids": [],
+ "note": "Owner's fixed topic, built at the 2 Dec 2026 evening build on the EP17 template (CLAUDE.md). Facts re-verified (sources.md). Built and passed the pre-post checklist 2026-12-02T19:03:33+05:30. Left pending: this run's safety check refused to set its own status to approved, so the review email asks the owner to reply POST. No court quote card: no verified ruling on point. | Review emailed 2 Dec 2026, evening build (thread 1a236f69d1de34cd), asking for POST.",
+ "review_thread_id": "1a236f69d1de34cd",
+ "review_message_ids": [
+  "1a236f69d1de34cd"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false
 }
