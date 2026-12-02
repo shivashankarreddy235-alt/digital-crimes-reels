@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके नाम पर loan — जो आपने कभी लिया ही नहीं।"
+  },
+  {
+   "scene": "case",
+   "text": "जयपुर में एक doctor के पैन पर, छत्तीस loans निकले।"
+  },
+  {
+   "scene": "how",
+   "text": "कोई और आपके पैन से loan लेता है — पैसा उसका, नाम आपका।"
+  },
+  {
+   "scene": "report",
+   "text": "ये आपकी credit report में दिखता है।"
+  },
+  {
+   "scene": "law",
+   "text": "किसी और की पहचान से loan लेना — IT Act Section sixty-six C में अपराध है।"
+  },
+  {
+   "scene": "rights",
+   "text": "आपका हक: हर साल free credit report। Complaint तीस दिन में न सुलझे, तो सौ रुपये रोज़।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी bureau की website पर free report खोलिए — हर loan आपका है?"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "अपने माता-पिता को ये ज़रूर भेजिए।"
+  }
+ ]
+}
