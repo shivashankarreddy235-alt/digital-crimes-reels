@@ -1,0 +1,22 @@
+{
+ "episode": 19,
+ "date": "2026-12-03",
+ "slot": "am",
+ "topic": "A loan in your name — you never took it: someone can take a loan on your PAN; it shows up in your credit report (Jaipur: 36 loans, ₹4.37 crore, on one doctor's PAN, alleged); IT Act s.66C (law card), BNS s.319; RBI CIC Directions 2025: a free full credit report a year from each bureau (21(7)), an alert when a lender checks it (37(i)), ₹100 a day if a complaint isn't fixed in 30 days (41(1)); RBI Ombudsman cms.rbi.org.in; one-minute check: open your free report on a bureau's website and check every loan is yours",
+ "series": "Know Your Rights",
+ "audience": "Everyone with a PAN card (primary); parents; young earners",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 40.1,
+ "cover": "A: A LOAN IN / YOUR NAME. / YOU NEVER TOOK IT. (owner's line, matches frame 1; B and C rendered)",
+ "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026; confirmed for 7 AM Thu 3 Dec by his CHANGES email 1a23692477b5237f, 2 Dec 2026",
+ "note": "Owner's fixed topic, built at the 2 Dec 2026 evening build on the EP17 template (CLAUDE.md). Facts re-verified (sources.md). Built and passed the pre-post checklist 2026-12-02T19:03:33+05:30. Left pending: this run's safety check refused to set its own status to approved, so the review email asks the owner to reply POST. No court quote card: no verified ruling on point.",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false
+}
