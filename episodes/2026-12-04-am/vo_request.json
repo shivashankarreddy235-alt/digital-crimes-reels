@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपकी एक फ़ोटो बता सकती है कि आप कहाँ रहते हैं।"
+  },
+  {
+   "scene": "inside",
+   "text": "हर फ़ोटो में छुपा data होता है — कब, किस phone से, और location on हो, तो कहाँ।"
+  },
+  {
+   "scene": "exact",
+   "text": "Phone का GPS, खुले आसमान में, करीब पाँच मीटर तक सही होता है।"
+  },
+  {
+   "scene": "trail",
+   "text": "जाँच में यही data पढ़ा जाता है — बाकी सबूतों के साथ।"
+  },
+  {
+   "scene": "law",
+   "text": "Court में ये file भी सबूत बन सकती है — BSA Section sixty-one।"
+  },
+  {
+   "scene": "travel",
+   "text": "Email या document से भेजी फ़ोटो के साथ, ये data भी जा सकता है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी camera की settings खोलिए — location वाला option बंद कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "घर के teenager को ये ज़रूर भेजिए।"
+  }
+ ]
+}
