@@ -6,17 +6,18 @@
  "series": "Forensics File",
  "audience": "Everyone with a phone camera (primary); parents of teens",
  "language": "English text, Hindi voice",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-12-03T20:51:45+05:30",
  "posted_at": null,
  "media_id": null,
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 40.7,
  "cover": "A: THIS PHOTO KNOWS / WHERE YOU LIVE. (planned hook, matches frame 1; B and C rendered)",
- "note": "Planned topic (strategy doc row 23 = calendar row 21), kept after the 3 Dec trend scan; built at the 3 Dec 2026 evening build on the EP17 template. Facts verified (sources.md). No court quote card (the only verified one on point was used in EP09). Built and passed the pre-post checklist 2026-12-03T19:05:29+05:30. | Review emailed 3 Dec 2026, evening build (thread 1a23c1f1b6ee357f), asking for POST.",
+ "note": "Planned topic (strategy doc row 23 = calendar row 21), kept after the 3 Dec trend scan; built at the 3 Dec 2026 evening build on the EP17 template. Facts verified (sources.md). No court quote card (the only verified one on point was used in EP09). Built and passed the pre-post checklist 2026-12-03T19:05:29+05:30. | Review emailed 3 Dec 2026, evening build (thread 1a23c1f1b6ee357f), asking for POST. | Owner replied POST by email (3 Dec 2026, 8:08 PM IST); approved, confirmation sent in the thread.",
  "review_thread_id": "1a23c1f1b6ee357f",
  "review_message_ids": [
-  "1a23c1f1b6ee357f"
+  "1a23c1f1b6ee357f",
+  "1a23c7f35fcc2e6b"
  ],
  "handled_reply_ids": [
   "1a23c574ab81fcb3"
