@@ -473,7 +473,7 @@ function chapLabel(lt,str,c=SER){const e=eOut(p(lt,0,0.25));if(e<=0)return;ctx.s
 // "send this" line (spoken and on screen)
 function sendLine(y,a,str){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*30);rr(90,y,900,104,52);ctx.fillStyle='rgba(77,155,255,0.16)';ctx.fill();stroke(SER,3);ctx.shadowColor=SER;ctx.shadowBlur=18;ctx.stroke();ctx.shadowBlur=0;
   ctx.fillStyle=SER;ctx.beginPath();ctx.moveTo(140,y+52);ctx.lineTo(196,y+28);ctx.lineTo(176,y+80);ctx.lineTo(166,y+60);ctx.closePath();ctx.fill();
-  txt(str,560,y+66,{size:fit(str,800,BODY,760,40),weight:800,align:'center'});ctx.restore();}
+  txt(str,585,y+66,{size:fit(str,800,BODY,700,40),weight:800,align:'center'});ctx.restore();}
 function tap(lt,t0,x,y,c='#ffffff'){const k=p(lt,t0,0.45);if(k<=0||k>=1)return;ctx.save();ctx.globalAlpha=(1-k)*0.8;ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,18+k*40,0,7);ctx.fill();ctx.restore();}
 function iClock(cx,cy,s,c){ctx.save();stroke(c,s*0.16);ctx.beginPath();ctx.arc(cx,cy,s*0.8,0,7);ctx.stroke();ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx,cy-s*0.5);ctx.moveTo(cx,cy);ctx.lineTo(cx+s*0.4,cy+s*0.12);ctx.stroke();ctx.restore();}
 function iMail(cx,cy,s,c){ctx.save();stroke(c,s*0.11);rr(cx-s*0.85,cy-s*0.55,s*1.7,s*1.1,s*0.12);ctx.stroke();ctx.beginPath();ctx.moveTo(cx-s*0.8,cy-s*0.48);ctx.lineTo(cx,cy+s*0.1);ctx.lineTo(cx+s*0.8,cy-s*0.48);ctx.stroke();ctx.restore();}
@@ -515,7 +515,7 @@ function hookScene(lt,x,y,w,h){ctx.save();rr(x,y,w,h,30);ctx.clip();const g=ctx.
   const zs=1+0.05*clamp(lt/3.4),pcx=x+40+180,pcy=y+40+165;ctx.save();ctx.translate(pcx,pcy);ctx.scale(zs,zs);ctx.translate(-pcx,-pcy);photoArt(x+40,y+40,360,330);ctx.restore();
   const sk=p(lt,0.05,0.85);if(sk>0&&sk<1){const sy=y+40+330*sk;ctx.save();ctx.fillStyle=SER;ctx.shadowColor=SER;ctx.shadowBlur=26;ctx.fillRect(x+40,sy-3,360,6);ctx.globalAlpha=0.16;ctx.fillRect(x+40,y+40,360,sy-(y+40));ctx.restore();}
   txt('PHOTO DATA',x+430,y+78,{size:24,weight:900,ls:3,color:SER,alpha:eOut(p(lt,0.05,0.2))});ctx.save();ctx.globalAlpha*=eOut(p(lt,0.05,0.2));ctx.fillStyle=SER+'55';ctx.fillRect(x+430,y+94,430,2);ctx.restore();
-  metaRow(lt,0.25,x+430,y+160,440,0,{size:28});metaRow(lt,0.5,x+430,y+258,440,1,{size:28});metaRow(lt,0.75,x+430,y+356,440,2,{size:28});
+  metaRow(lt,0.12,x+430,y+160,440,0,{size:28});metaRow(lt,0.4,x+430,y+258,440,1,{size:28});metaRow(lt,0.68,x+430,y+356,440,2,{size:28});
   const mx=x+40,my=y+410,mw=w-80,mh=250,mk=eOut(p(lt,1.0,0.3));roofMap(mx,my,mw,mh,mk,[5,1]);
   if(mk>0){const [px,py]=roofXY(mx,my,5,1);
     const lk=eOut(p(lt,1.15,0.35));if(lk>0){ctx.save();stroke(RED,3);ctx.setLineDash([10,9]);ctx.lineDashOffset=-lt*40;ctx.globalAlpha=0.85;ctx.beginPath();ctx.moveTo(x+455,y+384);ctx.lineTo(lerp(x+455,px,lk),lerp(y+384,py-58,lk));ctx.stroke();ctx.restore();}
@@ -601,11 +601,11 @@ function sTrail(lt){chapLabel(lt,'THE TRAIL');head('Investigators read it.',440,
   sub('How examiners work: SWGDE, Best Practices for Image Authentication (2025)',1415,eOut(p(lt,0.8,0.3)),{size:26,weight:600});}
 // 5 — the law: the one law card
 function sLaw(lt){chapLabel(lt,'THE LAW',AMB);
-  lawCard(90,420,900,560,'BHARATIYA SAKSHYA ADHINIYAM, 2023','Section 61 · Electronic or digital record',
+  lawCard(90,420,900,480,'BHARATIYA SAKSHYA ADHINIYAM, 2023','Section 61 · Electronic or digital record',
     [['An electronic or digital record — ',false],['like your photo file',true],[' — ',false],['can’t be refused as evidence just because it is digital.',true],[' It has the same legal effect as other documents, subject to section 63.',false]],
     Math.max(0,(lt-0.3)*66),AMB,eOut(p(lt,0.1,0.3)),{size:42,lh:58});
-  kineticCaption(lt,[[2.6,'A PHOTO FILE CAN BE EVIDENCE',AMB]],{y:1090,hold:3.0});
-  sub('“Document” includes electronic and digital records: BSA s.2(1)(d)',1200,eOut(p(lt,3.0,0.3)),{size:32,color:COL.white,weight:700,maxW:900});}
+  kineticCaption(lt,[[2.6,'A PHOTO FILE CAN BE EVIDENCE',AMB]],{y:1010,hold:3.0});
+  sub('“Document” includes electronic and digital records: BSA s.2(1)(d)',1110,eOut(p(lt,3.0,0.3)),{size:32,color:COL.white,weight:700,maxW:900});}
 // 6 — how it travels: the original file carries the data
 function sTravel(lt){chapLabel(lt,'HOW IT TRAVELS',RED);head('The original file carries it.',440,0.05,lt,{size:72});
   const a=eOut(p(lt,0.05,0.3));if(a>0){ctx.save();ctx.globalAlpha*=a;photoArt(110,560,330,280);ctx.restore();}
@@ -619,11 +619,11 @@ function sTravel(lt){chapLabel(lt,'HOW IT TRAVELS',RED);head('The original file 
   sub('Apple Personal Safety Guide · Google Photos Help',1360,eOut(p(lt,2.9,0.3)),{size:26,weight:600});}
 // 7 — the check on your own phone
 function sCheck(lt){chapLabel(lt,'DO THIS NOW',COL.green);head('Turn off camera location.',440,0.05,lt,{size:72});
-  settingsScreen(540,840,520,640,lt,{t0:0.35,tRing:1.5,tTap:2.3,alpha:eOut(p(lt,0.05,0.3))});
-  pill(540,1195,'MOCK SCREEN · generic',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
+  settingsScreen(540,800,520,540,lt,{t0:0.35,tRing:1.5,tTap:2.3,alpha:eOut(p(lt,0.05,0.3))});
+  pill(540,1105,'MOCK SCREEN · generic',COL.dim,{size:22,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
   const k1=eOut(p(lt,1.0,0.3)),k2=eOut(p(lt,1.4,0.3));
-  if(k1>0)para('Android: camera settings → “Save location” or “Location tags” → off',540,1265,900,{size:30,weight:700,lh:38,align:'center',alpha:k1});
-  if(k2>0)para('iPhone: Settings → Privacy & Security → Location Services → Camera → Never',540,1365,900,{size:30,weight:700,lh:38,align:'center',color:COL.dim,alpha:k2});}
+  ['Android: camera settings → “Save location”','(on some phones “Location tags”) → off'].forEach((l,i)=>sub(l,1190+i*42,k1,{size:32,color:COL.white,weight:700}));
+  ['iPhone: Settings → Privacy & Security →','Location Services → Camera → Never'].forEach((l,i)=>sub(l,1310+i*42,k2,{size:32,color:COL.white,weight:700}));}
 // 8 — screenshot card; holds for the screenshot
 function sShot(lt){shotCard(lt,0.2,0.16,3.0,eOut(p(lt,0.05,0.3)));}
 // 9 — outro: the send line (spoken + on screen), logo, disclaimer and laws visible at once
