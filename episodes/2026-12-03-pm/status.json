@@ -6,10 +6,10 @@
  "series": "Follow the Money",
  "audience": "Everyday UPI users and families: anyone who has lost money to a scam, or could",
  "language": "English text, Hindi voice",
- "status": "approved",
+ "status": "posted",
  "approved_at": "2026-12-01T16:06:11+05:30",
- "posted_at": null,
- "media_id": null,
+ "posted_at": "2026-12-03T20:02:02+05:30",
+ "media_id": "18664175896057968",
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 41.1,
  "cover": "A: SCAMMED? / SOME OF IT / MAY COME BACK. (matches frame 1; alternatives B and C rendered)",
@@ -20,5 +20,6 @@
  ],
  "handled_reply_ids": [],
  "reminder_sent": false,
- "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026"
+ "pre_approved": "owner's email 1a2311de9970be92, 1 Dec 2026",
+ "permalink": "https://www.instagram.com/reel/DgfWQ-Bx9Fz/"
 }
