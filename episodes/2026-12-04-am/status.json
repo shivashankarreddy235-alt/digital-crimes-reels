@@ -13,9 +13,11 @@
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 40.7,
  "cover": "A: THIS PHOTO KNOWS / WHERE YOU LIVE. (planned hook, matches frame 1; B and C rendered)",
- "note": "Planned topic (strategy doc row 23 = calendar row 21), kept after the 3 Dec trend scan; built at the 3 Dec 2026 evening build on the EP17 template. Facts verified (sources.md). No court quote card (the only verified one on point was used in EP09). Built and passed the pre-post checklist 2026-12-03T19:05:29+05:30.",
- "review_thread_id": null,
- "review_message_ids": [],
+ "note": "Planned topic (strategy doc row 23 = calendar row 21), kept after the 3 Dec trend scan; built at the 3 Dec 2026 evening build on the EP17 template. Facts verified (sources.md). No court quote card (the only verified one on point was used in EP09). Built and passed the pre-post checklist 2026-12-03T19:05:29+05:30. | Review emailed 3 Dec 2026, evening build (thread 1a23c1f1b6ee357f), asking for POST.",
+ "review_thread_id": "1a23c1f1b6ee357f",
+ "review_message_ids": [
+  "1a23c1f1b6ee357f"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false
 }
