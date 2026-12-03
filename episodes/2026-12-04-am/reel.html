@@ -578,10 +578,10 @@ function sInside(lt){chapLabel(lt,'HOW IT WORKS');head('Inside every photo file'
   const a=eOut(p(lt,0.05,0.3));if(a>0){ctx.save();ctx.globalAlpha*=a;card(110,500,860,740,SER);photoArt(150,540,230,190);
     txt('IMG_●●●●.jpg',420,600,{size:34,weight:800,font:MONO});pill(420,660,'EXIF DATA',SER,{size:24,ls:3,align:'left',fillA:'33',weight:900});
     txt('stored inside the file',420,725,{size:30,weight:600,color:COL.dim});ctx.fillStyle=SER+'55';ctx.fillRect(150,770,780,2);ctx.restore();}
-  metaRow(lt,1.3,150,860,780,0,{size:36});metaRow(lt,2.1,150,990,780,1,{size:36});metaRow(lt,3.1,150,1120,780,2,{size:36});
-  pill(540,1200,'only if camera location is ON',RED,{size:24,ls:1,fillA:'2a',weight:800,alpha:eOut(p(lt,3.5,0.3))});
+  metaRow(lt,2.2,150,860,780,0,{size:36});metaRow(lt,2.9,150,990,780,1,{size:36});metaRow(lt,4.3,150,1120,780,2,{size:36});
+  pill(540,1200,'only if camera location is ON',RED,{size:24,ls:1,fillA:'2a',weight:800,alpha:eOut(p(lt,4.7,0.3))});
   sub('Exif standard (CIPA DC-008): date & time, make, model, GPS tags',1300,eOut(p(lt,0.6,0.3)),{size:28,weight:600});
-  kineticCaption(lt,[[3.8,'WHEN · WHICH PHONE · WHERE',SER]],{y:1420,hold:2.4});}
+  kineticCaption(lt,[[4.9,'WHEN · WHICH PHONE · WHERE',SER]],{y:1420,hold:2.4});}
 // 3 — how exact: one data card
 function sExact(lt){chapLabel(lt,'HOW EXACT');head('About 5 metres.',440,0.05,lt,{size:84,color:SER,glow:18});
   dataCard(90,500,900,330,{value:'≈ 5 m',label:'Phone GPS, typically, under open sky. Less exact near buildings and trees.',source:'Source: GPS.gov (U.S. government), “GPS Accuracy”',c:SER,size:120,labelSize:34,alpha:eOut(p(lt,0.05,0.3))});
@@ -648,21 +648,21 @@ window.EPISODE={
       ctx.save();rr(cx-170*s,cy+92*s,340*s,48*s,24*s);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(RED,2);ctx.stroke();iPin(cx-140*s,cy+130*s,13*s,RED);
       ctx.font=font(800,24*s,MONO);ctx.fillStyle='#fff';ctx.fillText('GPS 1●.●●●●° N',cx-115*s,cy+125*s);ctx.restore();}},
   scenes:[
-    {id:'hook',fn:sHook,dur:3.6,min:3.4,voLead:0.1,pops:[[0.05,520,0.1],[0.25,640,0.06],[0.5,680,0.06],[0.75,720,0.06],[1.0,600,0.05],[1.65,760,0.06],[2.0,620,0.05]],impacts:[[0.05,0.85,14],[1.55,0.8,12]],risers:[0.0],typing:[[0.35,1.3]],
+    {id:'hook',fn:sHook,dur:3.7,min:3.6,voLead:0.1,pops:[[0.05,520,0.1],[0.25,640,0.06],[0.5,680,0.06],[0.75,720,0.06],[1.0,600,0.05],[1.65,760,0.06],[2.0,620,0.05]],impacts:[[0.05,0.85,14],[1.55,0.8,12]],risers:[0.0],typing:[[0.35,1.3]],
      vo:'आपकी एक फ़ोटो बता सकती है कि आप कहाँ रहते हैं।'},
-    {id:'inside',fn:sInside,dur:4.8,min:4.4,stings:[0.02],pops:[[0.05,600,0.06],[1.3,660],[2.1,700],[3.1,760,0.06],[3.5,820,0.05]],typing:[[1.4,3.7]],impacts:[[3.15,0.6,8]],
+    {id:'inside',fn:sInside,dur:5.6,min:5.4,stings:[0.02],pops:[[0.05,600,0.06],[2.2,660],[2.9,700],[4.3,760,0.06],[4.7,820,0.05]],typing:[[2.3,4.9]],impacts:[[4.35,0.6,8]],
      vo:'हर फ़ोटो में छुपा data होता है — कब, किस phone से, और location on हो, तो कहाँ।'},
     {id:'exact',fn:sExact,dur:4.2,min:4.0,stings:[0.02],pops:[[0.05,600,0.06],[0.35,640],[1.3,760],[1.8,700]],impacts:[[1.1,0.8,12]],
      vo:'Phone का GPS, खुले आसमान में, करीब पाँच मीटर तक सही होता है।'},
-    {id:'trail',fn:sTrail,dur:4.6,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.45,600],[0.73,640],[1.01,680],[1.29,720],[1.57,760],[2.8,700],[3.2,740]],typing:[[0.45,2.0]],impacts:[[2.45,0.6,8]],
+    {id:'trail',fn:sTrail,dur:4.9,min:4.8,stings:[0.02],pops:[[0.1,560,0.05],[0.45,600],[0.73,640],[1.01,680],[1.29,720],[1.57,760],[2.8,700],[3.2,740]],typing:[[0.45,2.0]],impacts:[[2.45,0.6,8]],
      vo:'जाँच में यही data पढ़ा जाता है — बाकी सबूतों के साथ।'},
     {id:'law',fn:sLaw,dur:4.6,min:4.4,stings:[0.02],pops:[[0.1,500,0.06],[2.6,700,0.06],[3.0,640]],risers:[0.0],typing:[[0.3,3.3]],impacts:[[0.15,0.85,14]],
      vo:'Court में ये file भी सबूत बन सकती है — BSA Section sixty-one।'},
-    {id:'travel',fn:sTravel,dur:4.6,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.3,620],[0.6,680],[1.3,720],[2.8,640]],impacts:[[2.25,0.7,10]],chimes:[2.2],
+    {id:'travel',fn:sTravel,dur:4.9,min:4.8,stings:[0.02],pops:[[0.1,560,0.05],[0.3,620],[0.6,680],[1.3,720],[2.8,640]],impacts:[[2.25,0.7,10]],chimes:[2.2],
      vo:'Email या document से भेजी फ़ोटो के साथ, ये data भी जा सकता है।'},
-    {id:'check',fn:sCheck,dur:4.6,min:4.4,stings:[0.02],pops:[[0.1,560,0.05],[0.35,600],[0.5,640],[0.65,680],[1.0,700],[1.5,760,0.06],[2.3,880,0.07]],impacts:[[2.35,0.5,6]],chimes:[2.6],
+    {id:'check',fn:sCheck,dur:4.9,min:4.8,stings:[0.02],pops:[[0.1,560,0.05],[0.35,600],[0.5,640],[0.65,680],[1.0,700],[1.5,760,0.06],[2.3,880,0.07]],impacts:[[2.35,0.5,6]],chimes:[2.6],
      vo:'अभी camera की settings खोलिए — location वाला option बंद कीजिए।'},
-    {id:'shot',fn:sShot,dur:4.4,min:4.2,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
+    {id:'shot',fn:sShot,dur:4.5,min:4.4,pops:[[0.20,520,0.05],[0.36,560,0.05],[0.52,600,0.05],[0.68,640,0.05],[0.84,680,0.05],[1.00,720,0.05]],impacts:[[3.0,0.4,4]],
      vo:'ये card screenshot कर लीजिए।'},
     {id:'outro',fn:sOut,dur:3.0,min:3.0,voLead:0.1,pops:[[0.05,880,0.1]],impacts:[[0.1,0.5,6]],
      vo:'घर के teenager को ये ज़रूर भेजिए।'},
