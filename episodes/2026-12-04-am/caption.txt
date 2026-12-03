@@ -1,0 +1,11 @@
+This photo knows where you live.
+⚖️ For educational purposes only. Not legal advice.
+
+A photo file can carry hidden EXIF data: date and time, the phone's make and model and, if camera location is on, GPS coordinates. Phone GPS is typically accurate to about 5 metres under open sky (GPS.gov). Investigators read it with the rest of the evidence, and a photo file can't be refused as evidence just because it is digital (BSA 2023 s.61, s.2(1)(d); certificate under s.63). Sent by email or as a "document", the original file can carry it too.
+
+Check now: camera settings → turn off "Save location" or "Location tags". iPhone: Settings → Privacy & Security → Location Services → Camera → Never.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#Privacy #CyberSecurityAwareness #DigitalForensics #OnlineSafety #DigitalCrimes

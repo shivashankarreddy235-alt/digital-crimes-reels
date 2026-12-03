@@ -1,0 +1,21 @@
+{
+ "episode": 21,
+ "date": "2026-12-04",
+ "slot": "am",
+ "topic": "This photo knows where you live — photo metadata (EXIF): a photo file carries when, which phone and, if camera location is on, where; phone GPS typically within about 5 m under open sky (GPS.gov); investigators read it with the rest of the evidence (SWGDE 2025); a photo file can be evidence (BSA 2023 s.61 law card; s.2(1)(d), s.63); the original file (email, 'document') can carry it; one-minute check: turn off location in the camera settings",
+ "series": "Forensics File",
+ "audience": "Everyone with a phone camera (primary); parents of teens",
+ "language": "English text, Hindi voice",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 40.7,
+ "cover": "A: THIS PHOTO KNOWS / WHERE YOU LIVE. (planned hook, matches frame 1; B and C rendered)",
+ "note": "Planned topic (strategy doc row 23 = calendar row 21), kept after the 3 Dec trend scan; built at the 3 Dec 2026 evening build on the EP17 template. Facts verified (sources.md). No court quote card (the only verified one on point was used in EP09). Built and passed the pre-post checklist 2026-12-03T19:05:29+05:30.",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false
+}
