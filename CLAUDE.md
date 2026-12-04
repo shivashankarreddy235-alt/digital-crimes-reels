@@ -110,6 +110,12 @@ voice and English on-screen text (owner's instruction, 23 Nov 2026, until he say
    cover in the style of a sample reel he shared (dark motion-graphics explainer; that creator's
    script, branding and visuals are never copied). Caption, hashtags and tags stay in the EP17 shape.
    Goal: reach and new followers.
+   **ONLY the look changes (owner, 4 Dec 2026, 9:07 AM: "don't change anything").** Everything else stays
+   exactly as before: the owner's ElevenLabs Hindi voice, the engine's own background music and sound
+   effects under the voice (`engine/audio.py`), English on-screen text, the script rules, review by
+   email, captions, hashtags, tags and all the legal rules. Always build with this engine (Run A).
+   Never make a reel with HyperFrames or any other tool that brings its own voice or music: the 4 Dec
+   9 AM HyperFrames reel lost his voice and the background sound, and he rejected that.
    - Flat near-black background (#131417); no photos of people in the reel.
    - Top centre, every scene: the owner's wordmark (`assets/wordmark.png`), small.
    - Under it: a big bold title for the section (2–3 words, about 90 px), white with ONE keyword in the
@@ -117,12 +123,13 @@ voice and English on-screen text (owner's instruction, 23 Nov 2026, until he say
    - Centre: one clean dark-mode UI mockup per beat that animates (phone screen, SMS/UPI screen, masked
      spreadsheet or record, flow diagram with glowing lines, tower or network diagram, timeline,
      checklist). Rows highlight, lines draw on, slow push-in.
-   - Bottom third: word-by-word karaoke captions of the voice (Hindi voice → Roman-script Hinglish
-     captions): spoken words white, the key word red, unspoken words dim grey; 2 lines max.
+   - Bottom third: the beat's English on-screen line, revealed word by word while the voice speaks
+     (spoken words white, the key word red, words still to come dim grey; 2 lines max). On-screen text
+     stays English.
    - The hook title and the voice start together at 0 s; the send line, outro, disclaimer and the
      legal rules apply as before.
-   - Tools: Canva (connected) for stills and covers; HyperFrames by HeyGen (connected) can render this
-     style, but uses its own AI voice, not the owner's ElevenLabs voice.
+   - The engine draws this look (`engine/reel_template.html`, "dark format"); covers come from
+     `render.py cover` in the same look. Canva may be used for extra stills only.
    Hindi-voice episodes: write the `vo` lines in **Hindi (Devanagari)**, natural spoken Hindi; keep
    technical/legal terms in English where people say them that way (CDR, IMEI, Section 94, BNSS).
 4. **Build the reel.** Copy `engine/reel_template.html` to `E/reel.html`. Keep the ENGINE
