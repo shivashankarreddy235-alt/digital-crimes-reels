@@ -7,14 +7,14 @@
  "audience": "Women, students and public-facing professionals (primary); everyone who posts photos",
  "language": "English text, Hindi voice",
  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
- "status": "pending",
- "approved_at": null,
+ "status": "approved",
+ "approved_at": "2026-12-04T22:51:36+05:30",
  "posted_at": null,
  "media_id": null,
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 40.6,
  "cover": "A: A VIDEO OF YOU. / YOU NEVER MADE IT. (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
- "note": "Planned topic (strategy doc row 25 = calendar row 23), kept after the 4 Dec evening trend scan (why today: the MEA called a viral video 'AI Generated' on 3 Dec). Facts verified (sources.md); IT Act s.66E left out (source not opened this run). No court quote card (none verified on point). Built and passed the pre-post checklist 2026-12-04T19:01:20+05:30. | Review emailed 4 Dec 2026, evening build (thread 1a2414199a11a99a), asking for POST.",
+ "note": "Planned topic (strategy doc row 25 = calendar row 23), kept after the 4 Dec evening trend scan (why today: the MEA called a viral video 'AI Generated' on 3 Dec). Facts verified (sources.md); IT Act s.66E left out (source not opened this run). No court quote card (none verified on point). Built and passed the pre-post checklist 2026-12-04T19:01:20+05:30. | Review emailed 4 Dec 2026, evening build (thread 1a2414199a11a99a), asking for POST. | Owner replied POST (msg 1a241f04d80d9aaf, 4 Dec 2026 10:13 PM IST): approved 2026-12-04T22:51:36+05:30 for 7:00 AM Sat 5 Dec.",
  "review_thread_id": "1a2414199a11a99a",
  "review_message_ids": [
   "1a2414199a11a99a"
