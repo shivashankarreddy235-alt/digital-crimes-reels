@@ -128,8 +128,11 @@ voice and English on-screen text (owner's instruction, 23 Nov 2026, until he say
      stays English.
    - The hook title and the voice start together at 0 s; the send line, outro, disclaimer and the
      legal rules apply as before.
-   - The engine draws this look (`engine/reel_template.html`, "dark format"); covers come from
-     `render.py cover` in the same look. Canva may be used for extra stills only.
+   - The engine draws this look (`engine/reel_template.html`, "dark format", updated 4 Dec 2026): give
+     each scene `title`/`key` and `cap`/`capKey` (see the engine's header comment) and draw only the
+     mockup between y≈430 and y≈1360. Covers come from `render.py cover` in the same look (wordmark top
+     centre, owner's photo with a soft red glow, second hook line in COL.red). Canva may be used for
+     extra stills only.
    Hindi-voice episodes: write the `vo` lines in **Hindi (Devanagari)**, natural spoken Hindi; keep
    technical/legal terms in English where people say them that way (CDR, IMEI, Section 94, BNSS).
 4. **Build the reel.** Copy `engine/reel_template.html` to `E/reel.html`. Keep the ENGINE
