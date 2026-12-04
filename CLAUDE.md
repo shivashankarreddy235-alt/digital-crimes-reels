@@ -105,6 +105,24 @@ voice and English on-screen text (owner's instruction, 23 Nov 2026, until he say
    - Length 40–43 s. Caption in the EP17 shape (the caption format below).
    - Verify every legal point again before approving; drop anything that can't be verified.
    The legal rules still win (no fear beyond the facts, no real people, masked sample data only).
+   **Visual format (owner's instruction, 4 Dec 2026, for every reel from now on; wins over the visual
+   parts of the EP17 template and the engine defaults).** The owner wants every reel, its images and
+   cover in the style of a sample reel he shared (dark motion-graphics explainer; that creator's
+   script, branding and visuals are never copied). Caption, hashtags and tags stay in the EP17 shape.
+   Goal: reach and new followers.
+   - Flat near-black background (#131417); no photos of people in the reel.
+   - Top centre, every scene: the owner's wordmark (`assets/wordmark.png`), small.
+   - Under it: a big bold title for the section (2–3 words, about 90 px), white with ONE keyword in the
+     accent red (#FF3B4E), held for the whole section.
+   - Centre: one clean dark-mode UI mockup per beat that animates (phone screen, SMS/UPI screen, masked
+     spreadsheet or record, flow diagram with glowing lines, tower or network diagram, timeline,
+     checklist). Rows highlight, lines draw on, slow push-in.
+   - Bottom third: word-by-word karaoke captions of the voice (Hindi voice → Roman-script Hinglish
+     captions): spoken words white, the key word red, unspoken words dim grey; 2 lines max.
+   - The hook title and the voice start together at 0 s; the send line, outro, disclaimer and the
+     legal rules apply as before.
+   - Tools: Canva (connected) for stills and covers; HyperFrames by HeyGen (connected) can render this
+     style, but uses its own AI voice, not the owner's ElevenLabs voice.
    Hindi-voice episodes: write the `vo` lines in **Hindi (Devanagari)**, natural spoken Hindi; keep
    technical/legal terms in English where people say them that way (CDR, IMEI, Section 94, BNSS).
 4. **Build the reel.** Copy `engine/reel_template.html` to `E/reel.html`. Keep the ENGINE
