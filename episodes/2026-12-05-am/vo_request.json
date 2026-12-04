@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "एक video, जिसमें आप हैं — पर आपने वो कभी बनाया ही नहीं।"
+  },
+  {
+   "scene": "how",
+   "text": "आपकी public photos से, AI ऐसी नकली video बना सकता है।"
+  },
+  {
+   "scene": "rules",
+   "text": "फ़रवरी 2026 से नए rules हैं — AI से बनी video पर साफ़ label ज़रूरी है।"
+  },
+  {
+   "scene": "law",
+   "text": "आपकी नकल वाली video की शिकायत पर, platform को दो घंटे में action लेना होगा।"
+  },
+  {
+   "scene": "report",
+   "text": "पहले screenshot और link save कीजिए, फिर उसे impersonation बताकर report कीजिए।"
+  },
+  {
+   "scene": "complain",
+   "text": "साथ में 1930 या cybercrime.gov.in पर भी शिकायत कीजिए।"
+  },
+  {
+   "scene": "check",
+   "text": "और अभी WhatsApp में profile photo को My contacts पर कर दीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए — काम आएगा।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने best friend को भेजिए।"
+  }
+ ]
+}
