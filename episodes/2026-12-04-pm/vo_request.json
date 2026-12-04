@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "हो सकता है, अभी कोई और आपका WhatsApp पढ़ रहा हो।"
+  },
+  {
+   "scene": "lure",
+   "text": "किसी जानने वाले का message — Hi, check this photo। खोलते ही, आपका number माँगा जाता है।"
+  },
+  {
+   "scene": "code",
+   "text": "फिर एक code, WhatsApp में डालने को — और ठग का browser आपके account से जुड़ गया।"
+  },
+  {
+   "scene": "access",
+   "text": "अब वो office chats पढ़ता है, और आपके नाम से message भेज सकता है।"
+  },
+  {
+   "scene": "data",
+   "text": "CERT-In ने इसे high severity बताया — न password, न SIM swap।"
+  },
+  {
+   "scene": "law",
+   "text": "बिना इजाज़त, बेईमानी से account में घुसना — तीन साल तक की जेल हो सकती है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी Linked devices खोलिए — जो device आपका नहीं, उसे log out कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "WhatsApp का linking code, सिर्फ़ अपने computer के लिए। ये card screenshot कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपनी accounts team को भेजिए।"
+  }
+ ]
+}
