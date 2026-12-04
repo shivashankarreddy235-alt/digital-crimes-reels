@@ -489,7 +489,7 @@ function laptop(x,y,w,h,o={}){ctx.save();ctx.globalAlpha*=(o.alpha??1);rr(x-12,y
 function linkLine(x0,y0,x1,y1,lt,k=1,c=RED){if(k<=0)return;const x=lerp(x0,x1,k),y=lerp(y0,y1,k);ctx.save();stroke(c,4);ctx.setLineDash([12,10]);ctx.lineDashOffset=-lt*50;ctx.shadowColor=c;ctx.shadowBlur=16;
   ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x,y);ctx.stroke();ctx.setLineDash([]);if(k>=1)for(let j=0;j<3;j++){const q=(lt*0.9+j/3)%1;ctx.fillStyle=c;ctx.beginPath();ctx.arc(lerp(x0,x1,q),lerp(y0,y1,q),6,0,7);ctx.fill();}ctx.restore();}
 // invented chats (no real people or companies)
-const CHATS=[['Accounts Team','Vendor payment list attached','7:38'],['Directors','Board call moved to 4 PM','7:31'],['Vendor · Payments','Updated bank details','7:12'],['HR · Payroll','Salary sheet, final','6:55']];
+const CHATS=[['Accounts Team','Payment list attached','7:38'],['Directors','Board call at 4 PM','7:31'],['Vendor · Payments','New bank details','7:12'],['HR · Payroll','Salary sheet, final','6:55']];
 function chatRow(x,y,w,s,row,o={}){const [n,m,tm]=row;if((o.alpha??1)<=0)return;ctx.save();ctx.globalAlpha*=(o.alpha??1);
   ctx.fillStyle='#3a3f4b';ctx.beginPath();ctx.arc(x+s*0.9,y,s*0.9,0,7);ctx.fill();ctx.save();ctx.beginPath();ctx.arc(x+s*0.9,y,s*0.9,0,7);ctx.clip();avatar(x+s*0.9,y+s*0.3,s*1.1,'#8b93a6');ctx.restore();
   const nW=w-s*2.2-(o.noTime?s*0.2:s*1.7),mW=w-s*2.2-(o.badge!=null||o.eye!=null?s*1.2:s*0.2);
@@ -681,12 +681,12 @@ window.EPISODE={
     {id:'lure',fn:sLure,dur:4.6,min:4.2,title:'The Photo Trap',key:'Trap',
      cap:'“Hi, check this photo.” Open it, and it asks for your number.',capKey:'number',
      stings:[0.02],chimes:[0.55],pops:[[1.7,700,0.06],[1.95,560],[2.3,760,0.06],[3.45,820,0.06]],typing:[[2.45,3.25]],
-     vo:'किसी जानने वाले का message — Hi, check this photo। खोलते ही, आपका number माँगा जाता है।'},
+     vo:'जानने वाले का message — Hi, check this photo। खोलते ही, number माँगा जाता है।'},
     {id:'code',fn:sCode,dur:5.0,min:4.6,title:'One Wrong Code',key:'Code',
      cap:'Then a code to type into WhatsApp — and their browser is in.',capKey:'code',
      stings:[0.02],pops:[[0.05,560,0.05],[0.6,620],[0.9,660]],typing:[[0.95,2.15]],risers:[1.9],impacts:[[2.85,0.85,14]],
      vo:'फिर एक code, WhatsApp में डालने को — और ठग का browser आपके account से जुड़ गया।'},
-    {id:'access',fn:sAccess,dur:4.8,min:4.6,title:'Your Office Chats',key:'Office',
+    {id:'access',fn:sAccess,dur:4.8,min:4.3,title:'Your Office Chats',key:'Office',
      cap:'They read your office chats — and can message as you.',capKey:'office',
      stings:[0.02],pops:[[0.35,600],[0.65,640],[0.95,680],[1.25,720],[3.1,760,0.06],[3.35,800,0.06]],typing:[[1.6,2.6]],impacts:[[2.75,0.8,12]],
      vo:'अब वो office chats पढ़ता है, और आपके नाम से message भेज सकता है।'},
