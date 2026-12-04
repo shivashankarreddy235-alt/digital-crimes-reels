@@ -1,24 +1,25 @@
 {
- "episode": 22,
- "date": "2026-12-04",
- "slot": "pm",
- "topic": "Who's in your WhatsApp? GhostPairing: a 'Hi, check this photo' link from a known contact → a fake page asks for your number → a code to type into WhatsApp links the scammer's browser as a hidden device (CERT-In, high severity, Dec 2025; no password or SIM swap) → office chats read, messages sent as you; law card IT Act s.66 r/w s.43 (s.66C, 66D in the caption); one-minute check: Linked devices → log out what isn't yours; rule: a WhatsApp linking code is only for linking your own computer",
- "series": "Corporate Cyber Brief",
- "audience": "Directors, accounts and admin teams (primary); everyone who uses WhatsApp on a computer",
- "language": "English text, Hindi voice",
- "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
- "status": "pending",
- "approved_at": null,
- "posted_at": null,
- "media_id": null,
- "voice": "AI voice (ElevenLabs), Hindi",
- "length_s": 42.6,
- "cover": "A: WHO'S IN YOUR / WHATSAPP? (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
- "note": "Planned topic (strategy doc row 24 = calendar row 22), kept after the 4 Dec trend scan. Facts verified (sources.md). No court quote card (none verified on point). First reel in the dark format. Voice run 1 hung installing ffmpeg on GitHub Actions and was cancelled; retried by bumping attempt. Built and passed the pre-post checklist 2026-12-04T10:19:01+05:30. | Review emailed 4 Dec 2026, morning build (thread 1a23f63e6e40f5cf), asking for POST.",
- "review_thread_id": "1a23f63e6e40f5cf",
- "review_message_ids": [
-  "1a23f63e6e40f5cf"
- ],
- "handled_reply_ids": [],
- "reminder_sent": false
+  "episode": 22,
+  "date": "2026-12-04",
+  "slot": "pm",
+  "topic": "Who's in your WhatsApp? GhostPairing: a 'Hi, check this photo' link from a known contact → a fake page asks for your number → a code to type into WhatsApp links the scammer's browser as a hidden device (CERT-In, high severity, Dec 2025; no password or SIM swap) → office chats read, messages sent as you; law card IT Act s.66 r/w s.43 (s.66C, 66D in the caption); one-minute check: Linked devices → log out what isn't yours; rule: a WhatsApp linking code is only for linking your own computer",
+  "series": "Corporate Cyber Brief",
+  "audience": "Directors, accounts and admin teams (primary); everyone who uses WhatsApp on a computer",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 42.6,
+  "cover": "A: WHO'S IN YOUR / WHATSAPP? (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Planned topic (strategy doc row 24 = calendar row 22), kept after the 4 Dec trend scan. Facts verified (sources.md). No court quote card (none verified on point). First reel in the dark format. Voice run 1 hung installing ffmpeg on GitHub Actions and was cancelled; retried by bumping attempt. Built and passed the pre-post checklist 2026-12-04T10:19:01+05:30. | Review emailed 4 Dec 2026, morning build (thread 1a23f63e6e40f5cf), asking for POST.",
+  "review_thread_id": "1a23f63e6e40f5cf",
+  "review_message_ids": [
+    "1a23f63e6e40f5cf",
+    "1a2416e65d4e5c63"
+  ],
+  "handled_reply_ids": [],
+  "reminder_sent": true
 }
