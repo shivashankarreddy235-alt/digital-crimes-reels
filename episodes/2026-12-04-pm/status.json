@@ -14,11 +14,12 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 42.6,
   "cover": "A: WHO'S IN YOUR / WHATSAPP? (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Planned topic (strategy doc row 24 = calendar row 22), kept after the 4 Dec trend scan. Facts verified (sources.md). No court quote card (none verified on point). First reel in the dark format. Voice run 1 hung installing ffmpeg on GitHub Actions and was cancelled; retried by bumping attempt. Built and passed the pre-post checklist 2026-12-04T10:19:01+05:30. | Review emailed 4 Dec 2026, morning build (thread 1a23f63e6e40f5cf), asking for POST. | Owner replied \"Post now\" (msg 1a241effc84f093f, 4 Dec 2026 10:12 PM IST, after the 8:00 PM slot): approved 2026-12-04T22:51:36+05:30; publishing now (Run C). | Posted 10:52 PM IST Fri 4 Dec (media 18063093800558553) by Run C.",
+  "note": "Planned topic (strategy doc row 24 = calendar row 22), kept after the 4 Dec trend scan. Facts verified (sources.md). No court quote card (none verified on point). First reel in the dark format. Voice run 1 hung installing ffmpeg on GitHub Actions and was cancelled; retried by bumping attempt. Built and passed the pre-post checklist 2026-12-04T10:19:01+05:30. | Review emailed 4 Dec 2026, morning build (thread 1a23f63e6e40f5cf), asking for POST. | Owner replied \"Post now\" (msg 1a241effc84f093f, 4 Dec 2026 10:12 PM IST, after the 8:00 PM slot): approved 2026-12-04T22:51:36+05:30; publishing now (Run C). | Posted 10:52 PM IST Fri 4 Dec (media 18063093800558553) by Run C. Live confirmation sent in the thread (msg 1a24214ad28e6210).",
   "review_thread_id": "1a23f63e6e40f5cf",
   "review_message_ids": [
     "1a23f63e6e40f5cf",
-    "1a2416e65d4e5c63"
+    "1a2416e65d4e5c63",
+    "1a24214ad28e6210"
   ],
   "handled_reply_ids": [
     "1a241effc84f093f"
