@@ -1,0 +1,11 @@
+Who's in your WhatsApp?
+⚖️ For educational purposes only. Not legal advice.
+
+CERT-In rated "GhostPairing" high severity: a "Hi, check this photo" message from someone you know leads to a fake page that asks for your number, then for a code to type into WhatsApp. That code links the scammer's browser to your account, with no password or SIM swap, so they read your chats and can message your team as you. Getting into someone's account without permission, dishonestly or fraudulently, can mean up to 3 years in jail (IT Act s.66 with s.43); s.66C and s.66D may also apply.
+
+Check now: ⋮ or Settings → Linked devices. Not yours? Log out. A WhatsApp linking code is only for linking your own computer. Report: cybercrime.gov.in · 1930.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #InfoSec #WhatsAppScam #DataProtection #DigitalCrimes
