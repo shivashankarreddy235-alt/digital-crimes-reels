@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "छुपाने को कुछ नहीं? ये तीन privacy myths सुन लीजिए।"
+  },
+  {
+   "scene": "incog",
+   "text": "Myth एक: Incognito में कोई नहीं देखता। सच: website और internet provider देख सकते हैं।"
+  },
+  {
+   "scene": "trail",
+   "text": "Provider को ये records कम से कम दो साल रखने होते हैं।"
+  },
+  {
+   "scene": "deleted",
+   "text": "Myth दो: delete किया तो खत्म। सच: भेजी हुई photo उनके phone में रह सकती है।"
+  },
+  {
+   "scene": "contacts",
+   "text": "Myth तीन: apps contacts नहीं देखते। सच: एक Allow, और app पूरी list पढ़ सकता है।"
+  },
+  {
+   "scene": "law",
+   "text": "Privacy छुपाने की बात नहीं — Supreme Court ने इसे मौलिक अधिकार माना है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी Permission manager में Contacts खोलिए, और फालतू apps की permission हटाइए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए, जो कहता है — छुपाने को कुछ नहीं।"
+  }
+ ]
+}
