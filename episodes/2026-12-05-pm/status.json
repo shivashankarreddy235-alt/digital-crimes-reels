@@ -14,11 +14,12 @@
  "voice": "AI voice (ElevenLabs), Hindi",
  "length_s": 42.2,
  "cover": "A: NO OTP. NO CALL. / YOUR MONEY'S GONE. (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
- "note": "Planned topic (strategy doc row 26 = calendar row 24), kept after the 5 Dec morning trend scan (why today: the Islampur AePS conviction's appeal dismissal was reported on 1 Dec 2026). Facts verified (sources.md); the appeal result rests on one report (The420) and is on screen as 'reported', not spoken; fine and seizure counts left out; Karnataka CID lead not used (page not reachable). No court quote card. Built and passed the pre-post checklist. | Review emailed 5 Dec 2026, morning build (thread 1a2447977f9f4326), asking for POST.",
+ "note": "Planned topic (strategy doc row 26 = calendar row 24), kept after the 5 Dec morning trend scan (why today: the Islampur AePS conviction's appeal dismissal was reported on 1 Dec 2026). Facts verified (sources.md); the appeal result rests on one report (The420) and is on screen as 'reported', not spoken; fine and seizure counts left out; Karnataka CID lead not used (page not reachable). No court quote card. Built and passed the pre-post checklist. | Review emailed 5 Dec 2026, morning build (thread 1a2447977f9f4326), asking for POST. | Reminder sent in the thread 5 Dec 2026 7:51 PM IST (msg 1a2469459c346223): goes out at 8:00 PM only on POST.",
  "review_thread_id": "1a2447977f9f4326",
  "review_message_ids": [
-  "1a2447977f9f4326"
+  "1a2447977f9f4326",
+  "1a2469459c346223"
  ],
  "handled_reply_ids": [],
- "reminder_sent": false
+ "reminder_sent": true
 }
