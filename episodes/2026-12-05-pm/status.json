@@ -1,25 +1,27 @@
 {
- "episode": 24,
- "date": "2026-12-05",
- "slot": "pm",
- "topic": "No OTP. No call. Your money's gone. — AePS fingerprint cloning, told through the Islampur (West Bengal) case: AePS needs only Aadhaar number + bank + fingerprint; fake fingerprints made from thumb impressions on land deeds posted online; CID Fingerprint Bureau match; 5 years for two men (2024; appeal reported dismissed 1 Dec 2026) (data card); IT Act s.66C identity theft (law card); one-minute check: lock Aadhaar biometrics on myAadhaar / mAadhaar",
- "series": "Real Case Breakdown",
- "audience": "Everyone with an Aadhaar-linked bank account; elderly parents and rural account holders (reached through their children)",
- "language": "English text, Hindi voice",
- "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
- "status": "pending",
- "approved_at": null,
- "posted_at": null,
- "media_id": null,
- "voice": "AI voice (ElevenLabs), Hindi",
- "length_s": 42.2,
- "cover": "A: NO OTP. NO CALL. / YOUR MONEY'S GONE. (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
- "note": "Planned topic (strategy doc row 26 = calendar row 24), kept after the 5 Dec morning trend scan (why today: the Islampur AePS conviction's appeal dismissal was reported on 1 Dec 2026). Facts verified (sources.md); the appeal result rests on one report (The420) and is on screen as 'reported', not spoken; fine and seizure counts left out; Karnataka CID lead not used (page not reachable). No court quote card. Built and passed the pre-post checklist. | Review emailed 5 Dec 2026, morning build (thread 1a2447977f9f4326), asking for POST. | Reminder sent in the thread 5 Dec 2026 7:51 PM IST (msg 1a2469459c346223): goes out at 8:00 PM only on POST.",
- "review_thread_id": "1a2447977f9f4326",
- "review_message_ids": [
-  "1a2447977f9f4326",
-  "1a2469459c346223"
- ],
- "handled_reply_ids": [],
- "reminder_sent": true
+  "episode": 24,
+  "date": "2026-12-05",
+  "slot": "pm",
+  "topic": "No OTP. No call. Your money's gone. — AePS fingerprint cloning, told through the Islampur (West Bengal) case: AePS needs only Aadhaar number + bank + fingerprint; fake fingerprints made from thumb impressions on land deeds posted online; CID Fingerprint Bureau match; 5 years for two men (2024; appeal reported dismissed 1 Dec 2026) (data card); IT Act s.66C identity theft (law card); one-minute check: lock Aadhaar biometrics on myAadhaar / mAadhaar",
+  "series": "Real Case Breakdown",
+  "audience": "Everyone with an Aadhaar-linked bank account; elderly parents and rural account holders (reached through their children)",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 42.2,
+  "cover": "A: NO OTP. NO CALL. / YOUR MONEY'S GONE. (matches frame 1); B and C rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Planned topic (strategy doc row 26 = calendar row 24), kept after the 5 Dec morning trend scan (why today: the Islampur AePS conviction's appeal dismissal was reported on 1 Dec 2026). Facts verified (sources.md); the appeal result rests on one report (The420) and is on screen as 'reported', not spoken; fine and seizure counts left out; Karnataka CID lead not used (page not reachable). No court quote card. Built and passed the pre-post checklist. | Review emailed 5 Dec 2026, morning build (thread 1a2447977f9f4326), asking for POST. | Reminder sent in the thread 5 Dec 2026 7:51 PM IST (msg 1a2469459c346223): goes out at 8:00 PM only on POST.",
+  "review_thread_id": "1a2447977f9f4326",
+  "review_message_ids": [
+    "1a2447977f9f4326",
+    "1a2469459c346223"
+  ],
+  "handled_reply_ids": [
+    "1a246b109f38bd8c"
+  ],
+  "reminder_sent": true
 }
