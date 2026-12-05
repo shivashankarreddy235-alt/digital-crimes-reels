@@ -1,0 +1,22 @@
+{
+ "episode": 25,
+ "date": "2026-12-06",
+ "slot": "am",
+ "topic": "Nothing to hide? 3 privacy myths: Incognito (websites and your internet provider may still see; providers keep CDR/IPDR at least 2 years — data card), 'Delete for me' (their copy stays), one tap on Allow (the app can read your contact list); law card: privacy is a fundamental right (Art. 21, K.S. Puttaswamy, SC, 2017); one-minute check: Permission manager → Contacts",
+ "series": "Myth vs Fact",
+ "audience": "Everyone, and parents (reached through their children); send line: the friend who says 'nothing to hide'",
+ "language": "English text, Hindi voice",
+ "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+ "status": "pending",
+ "approved_at": null,
+ "posted_at": null,
+ "media_id": null,
+ "voice": "AI voice (ElevenLabs), Hindi",
+ "length_s": 40.3,
+ "cover": "A: “NOTHING TO HIDE”? / YOUR PHONE DISAGREES. (matches frame 1); B INCOGNITO / ISN'T INVISIBLE. and C ONE TAP ON “ALLOW”. / YOUR CONTACTS: READ. rendered (cover_B.jpg, cover_C.jpg)",
+ "note": "Planned topic (strategy doc row 27 = calendar row 25), kept after the 5 Dec evening trend scan; cut from 5 myths to 3 (one idea). Facts verified (sources.md); 'only rich people get targeted' dropped (no clean primary source); the Puttaswamy law card paraphrases the holding from Supreme Court Observer + Columbia GFoE because the judgment PDF could not be opened this run (nothing quoted; no court quote card); loan apps / RBI rules left for EP28. Built and passed the pre-post checklist 2026-12-05T19:01:15+05:30.",
+ "review_thread_id": null,
+ "review_message_ids": [],
+ "handled_reply_ids": [],
+ "reminder_sent": false
+}

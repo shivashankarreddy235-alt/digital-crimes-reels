@@ -1,0 +1,11 @@
+Nothing to hide? Hear these 3 privacy myths.
+⚖️ For educational purposes only. Not legal advice.
+
+Incognito only stops your phone saving history: Google says websites, your office network and your internet provider may still see your activity, and DoT's licence rules make providers keep internet session records (CDR/IPDR) for at least two years. On WhatsApp, "Delete for me" removes only your copy, and any app you allow into Contacts can read your contact list. In K.S. Puttaswamy v. Union of India (2017), nine Supreme Court judges unanimously held privacy to be a fundamental right under Article 21.
+
+Check now: Settings → Security & privacy → Privacy → Permission manager → Contacts, and remove apps that don't need it. Cyber fraud? Call 1930 or report on cybercrime.gov.in.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#Privacy #DataProtection #DataPrivacy #CyberSafety #DigitalCrimes
