@@ -8,7 +8,7 @@
   },
   {
    "scene": "incog",
-   "text": "Myth एक: Incognito में कोई नहीं देखता। सच: website और internet provider देख सकते हैं।"
+   "text": "Incognito में भी website और internet provider आपको देख सकते हैं।"
   },
   {
    "scene": "trail",
@@ -16,11 +16,11 @@
   },
   {
    "scene": "deleted",
-   "text": "Myth दो: delete किया तो खत्म। सच: भेजी हुई photo उनके phone में रह सकती है।"
+   "text": "Delete किया? भेजी हुई photo उनके phone में रह सकती है।"
   },
   {
    "scene": "contacts",
-   "text": "Myth तीन: apps contacts नहीं देखते। सच: एक Allow, और app पूरी list पढ़ सकता है।"
+   "text": "एक बार Allow किया, तो app आपकी पूरी contact list पढ़ सकता है।"
   },
   {
    "scene": "law",
@@ -28,7 +28,7 @@
   },
   {
    "scene": "check",
-   "text": "अभी Permission manager में Contacts खोलिए, और फालतू apps की permission हटाइए।"
+   "text": "अभी Permission manager में Contacts खोलिए, फालतू permission हटाइए।"
   },
   {
    "scene": "shot",
