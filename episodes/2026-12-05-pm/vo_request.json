@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "न OTP आया, न कोई call — फिर भी आपके account से पैसे निकल गए।"
+  },
+  {
+   "scene": "how",
+   "text": "AePS में बस Aadhaar number, bank और fingerprint से पैसे निकल जाते हैं।"
+  },
+  {
+   "scene": "case",
+   "text": "Bengal के एक case में, online पड़े ज़मीन के कागज़ों से अंगूठे की नकली copy बनाई गई।"
+  },
+  {
+   "scene": "trail",
+   "text": "Police ने नकली fingerprints पकड़े — और एक, victim के अंगूठे से match हो गया।"
+  },
+  {
+   "scene": "verdict",
+   "text": "दो लोगों को पाँच साल की सज़ा हुई।"
+  },
+  {
+   "scene": "law",
+   "text": "किसी का fingerprint धोखे से इस्तेमाल करना, IT Act की धारा 66C में अपराध है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी myAadhaar या mAadhaar app में अपने biometrics lock कर दीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए — काम आएगा।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने parents को भेजिए।"
+  }
+ ]
+}
