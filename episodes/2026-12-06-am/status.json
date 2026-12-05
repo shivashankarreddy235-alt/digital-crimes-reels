@@ -7,14 +7,14 @@
   "audience": "Everyone, and parents (reached through their children); send line: the friend who says 'nothing to hide'",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
-  "status": "pending",
-  "approved_at": null,
+  "status": "approved",
+  "approved_at": "2026-12-05T20:22:24+05:30",
   "posted_at": null,
   "media_id": null,
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.3,
   "cover": "A: “NOTHING TO HIDE”? / YOUR PHONE DISAGREES. (matches frame 1); B INCOGNITO / ISN'T INVISIBLE. and C ONE TAP ON “ALLOW”. / YOUR CONTACTS: READ. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Planned topic (strategy doc row 27 = calendar row 25), kept after the 5 Dec evening trend scan; cut from 5 myths to 3 (one idea). Facts verified (sources.md); 'only rich people get targeted' dropped (no clean primary source); the Puttaswamy law card paraphrases the holding from Supreme Court Observer + Columbia GFoE because the judgment PDF could not be opened this run (nothing quoted; no court quote card); loan apps / RBI rules left for EP28. Built and passed the pre-post checklist 2026-12-05T19:01:15+05:30. | Review emailed 5 Dec 2026, evening build (thread 1a2466785bc5e29d), asking for POST.",
+  "note": "Planned topic (strategy doc row 27 = calendar row 25), kept after the 5 Dec evening trend scan; cut from 5 myths to 3 (one idea). Facts verified (sources.md); 'only rich people get targeted' dropped (no clean primary source); the Puttaswamy law card paraphrases the holding from Supreme Court Observer + Columbia GFoE because the judgment PDF could not be opened this run (nothing quoted; no court quote card); loan apps / RBI rules left for EP28. Built and passed the pre-post checklist 2026-12-05T19:01:15+05:30. | Review emailed 5 Dec 2026, evening build (thread 1a2466785bc5e29d), asking for POST. | Owner replied POST by email 5 Dec 2026 8:22 PM IST (msg 1a246b1275ed1882): approved for 7:00 AM Sun 6 Dec.",
   "review_thread_id": "1a2466785bc5e29d",
   "review_message_ids": [
     "1a2466785bc5e29d"
