@@ -522,8 +522,8 @@ function sHook(lt,D){ctx.save();push(lt,D,0.045);
   const S=phoneFrame(540,880,520,840,{time:'10:47',top:'#1a1d25',bottom:'#0f1116'});
   txt('Saturday, 5 December',540,S.y+52,{size:24,weight:600,color:DIM,align:'center'});
   txt('10:47',540,S.y+150,{size:96,weight:300,font:DISP,align:'center'});
-  DEBITS.forEach(([t1,b,tm],i)=>{const k=i===0?1:p(lt,0.55+i*0.6,0.35);notificationBanner(S.x+14,S.y+210+i*150,S.w-28,{app:'Your bank',title:t1,body:b,time:tm,c:RED,glyph:'rupee',k,size:28});});
-  noChip(420,S.y+680,'No OTP',eOut(p(lt,1.9,0.3)),{size:28});noChip(662,S.y+680,'No call',eOut(p(lt,2.1,0.3)),{size:28});
+  DEBITS.forEach(([t1,b,tm],i)=>{const k=i===0?1:p(lt,1.0+i*0.6,0.35);notificationBanner(S.x+14,S.y+210+i*150,S.w-28,{app:'Your bank',title:t1,body:b,time:tm,c:RED,glyph:'rupee',k,size:28});});
+  noChip(420,S.y+680,'No OTP',eOut(p(lt,0.4,0.3)),{size:28});noChip(662,S.y+680,'No call',eOut(p(lt,0.85,0.3)),{size:28});
   ctx.restore();dram(540,1322,{alpha:1});}
 
 // ---- 2: how — AePS needs only Aadhaar number + bank + fingerprint ----
@@ -532,15 +532,15 @@ function inCard(x,y,label,val,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*
   txt(val,x+(o.fp?112:28),y+92,{size:fit(val,800,o.mono?MONO:BODY,o.fp?260:350,34),weight:800,font:o.mono?MONO:BODY});ctx.restore();}
 function sHow(lt,D){ctx.save();push(lt,D);
   pill(540,478,'AePS · Aadhaar-enabled payment system',WH,{size:24,ls:2,fillA:'22',weight:800,alpha:eOut(p(lt,0.0,0.3))});
-  inCard(90,560,'AADHAAR NO.','XXXX XXXX ●●21',eOut(p(lt,0.15,0.3)),{mono:true});
-  inCard(90,700,'BANK','Your bank',eOut(p(lt,0.45,0.3)));
-  inCard(90,840,'FINGERPRINT','Your thumb',eOut(p(lt,0.75,0.3)),{fp:true});
-  [619,759,899].forEach((y,i)=>linkLine(492,y,700,780,lt,eOut(p(lt,1.0+i*0.08,0.4)),i===2?RED:WH));
-  microATM(800,790,250,lt,{alpha:eOut(p(lt,0.9,0.3)),screen:['AePS','Cash withdrawal'],pad:eOut(p(lt,1.5,0.4))});
-  arrowTo(800,995,800,1045,RED,eOut(p(lt,1.9,0.25)),5);cash(800,1100,150,eOut(p(lt,2.05,0.3)));
+  inCard(90,560,'AADHAAR NO.','XXXX XXXX ●●21',eOut(p(lt,0.3,0.3)),{mono:true});
+  inCard(90,700,'BANK','Your bank',eOut(p(lt,0.9,0.3)));
+  inCard(90,840,'FINGERPRINT','Your thumb',eOut(p(lt,1.4,0.3)),{fp:true});
+  [619,759,899].forEach((y,i)=>linkLine(492,y,700,780,lt,eOut(p(lt,1.7+i*0.08,0.4)),i===2?RED:WH));
+  microATM(800,790,250,lt,{alpha:eOut(p(lt,1.5,0.3)),screen:['AePS','Cash withdrawal'],pad:eOut(p(lt,2.1,0.4))});
+  arrowTo(800,995,800,1045,RED,eOut(p(lt,2.5,0.25)),5);cash(800,1100,150,eOut(p(lt,2.65,0.3)));
   const xs=[[250,'No OTP'],[540,'No PIN'],[830,'No card']];
-  xs.forEach(([x,l],i)=>noChip(x,1230,l,eOut(p(lt,2.3+i*0.18,0.3)),{size:28}));
-  sub('Inputs for an AePS transaction: bank, Aadhaar number, fingerprint (NPCI)',1318,eOut(p(lt,2.6,0.3)),{size:22,maxW:900});
+  xs.forEach(([x,l],i)=>noChip(x,1230,l,eOut(p(lt,2.95+i*0.18,0.3)),{size:28}));
+  sub('Inputs for an AePS transaction: bank, Aadhaar number, fingerprint (NPCI)',1318,eOut(p(lt,3.3,0.3)),{size:22,maxW:900});
   ctx.restore();}
 
 // ---- 3: the case — thumb impressions copied from land deeds posted online ----
@@ -561,14 +561,14 @@ function sCase(lt,D){ctx.save();push(lt,D,0.03);
     for(let i=0;i<3;i++){const bx=160+i*160;rr(bx,1016,130,170,6);stroke('#8d8676',2);ctx.stroke();fprint(bx+65,1101,44,62,'#5b5347',21+i,{n:12,lw:2});}
     ctx.restore();}
   // highlights: the Aadhaar number and the first thumb impression
-  const h1=eOut(p(lt,1.0,0.3));if(h1>0){ctx.save();ctx.globalAlpha*=h1;stroke(RED,4);ctx.shadowColor=RED;ctx.shadowBlur=16;rr(150,860,420,44,10);ctx.stroke();rr(152,1008,146,186,10);ctx.stroke();ctx.restore();}
+  const h1=eOut(p(lt,1.8,0.3));if(h1>0){ctx.save();ctx.globalAlpha*=h1;stroke(RED,4);ctx.shadowColor=RED;ctx.shadowBlur=16;rr(150,860,420,44,10);ctx.stroke();rr(152,1008,146,186,10);ctx.stroke();ctx.restore();}
   // a copy flies out to the fake
-  const fk=p(lt,1.7,0.8);if(fk>0){const q=eInOut(fk),x=lerp(225,850,q),y=lerp(1100,760,q)-Math.sin(q*Math.PI)*80;
+  const fk=p(lt,2.6,0.8);if(fk>0){const q=eInOut(fk),x=lerp(225,850,q),y=lerp(1100,760,q)-Math.sin(q*Math.PI)*80;
     ctx.save();ctx.globalAlpha*=0.9;fprint(x,y,44*(1+q*0.5),62*(1+q*0.5),RED,21,{n:12,lw:2.4,glow:12});ctx.restore();}
-  const fa=eOut(p(lt,2.4,0.35));if(fa>0){ctx.save();ctx.globalAlpha*=fa;rr(745,640,210,250,40);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();stroke(RED,3);ctx.stroke();
+  const fa=eOut(p(lt,3.3,0.35));if(fa>0){ctx.save();ctx.globalAlpha*=fa;rr(745,640,210,250,40);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();stroke(RED,3);ctx.stroke();
     fprint(850,760,66,93,RED,21,{n:12,lw:2.6,glow:14});txt('FAKE',850,930,{size:30,weight:900,ls:3,color:RED,align:'center'});txt('FINGERPRINT',850,964,{size:22,weight:800,ls:2,color:RED,align:'center'});ctx.restore();}
-  arrowTo(850,990,850,1050,RED,eOut(p(lt,3.0,0.25)),5);
-  microATM(850,1150,120,lt,{alpha:eOut(p(lt,3.15,0.3)),screen:['AePS','₹ withdrawn'],pad:eOut(p(lt,3.3,0.3))});
+  arrowTo(850,990,850,1050,RED,eOut(p(lt,3.9,0.25)),5);
+  microATM(850,1150,120,lt,{alpha:eOut(p(lt,4.05,0.3)),screen:['AePS','₹ withdrawn'],pad:eOut(p(lt,4.2,0.3))});
   pill(540,1318,'MOCK DOCUMENT · reported pattern',DIM,{size:20,ls:2,fillA:'22',alpha:eOut(p(lt,0.3,0.3))});
   ctx.restore();}
 
@@ -592,15 +592,15 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.03);
     txt('VICTIM’S THUMB',Rt[0],1150,{size:24,weight:900,ls:3,color:WH,align:'center'});
     txt('IMPRESSION',Rt[0],1182,{size:22,weight:800,ls:3,color:DIM,align:'center'});ctx.restore();}
   // scan sweep
-  const sw=p(lt,1.4,1.0);if(sw>0&&sw<1){const y=lerp(L[1]-ry,L[1]+ry,sw);ctx.save();ctx.fillStyle='rgba(255,255,255,0.10)';ctx.fillRect(L[0]-rx,y-10,Rt[0]+rx-(L[0]-rx),20);
+  const sw=p(lt,1.6,1.0);if(sw>0&&sw<1){const y=lerp(L[1]-ry,L[1]+ry,sw);ctx.save();ctx.fillStyle='rgba(255,255,255,0.10)';ctx.fillRect(L[0]-rx,y-10,Rt[0]+rx-(L[0]-rx),20);
     stroke('rgba(255,255,255,0.6)',2);ctx.beginPath();ctx.moveTo(L[0]-rx,y);ctx.lineTo(Rt[0]+rx,y);ctx.stroke();ctx.restore();}
   // matching points, joined pair by pair
   const PL=minutiae(L[0],L[1],rx,ry,seed),PR=minutiae(Rt[0],Rt[1],rx,ry,seed);
-  PL.forEach((q,i)=>{const k=eOut(p(lt,1.7+i*0.16,0.25));if(k<=0)return;ctx.save();ctx.globalAlpha*=k;
+  PL.forEach((q,i)=>{const k=eOut(p(lt,2.2+i*0.17,0.25));if(k<=0)return;ctx.save();ctx.globalAlpha*=k;
     stroke('rgba(255,255,255,0.35)',2);ctx.beginPath();ctx.moveTo(q[0],q[1]);ctx.lineTo(lerp(q[0],PR[i][0],k),lerp(q[1],PR[i][1],k));ctx.stroke();
     for(const [x,y] of [q,PR[i]]){ctx.fillStyle=RED;ctx.shadowColor=RED;ctx.shadowBlur=14;ctx.beginPath();ctx.arc(x,y,9,0,7);ctx.fill();ctx.shadowBlur=0;stroke(WH,2);ctx.beginPath();ctx.arc(x,y,15,0,7);ctx.stroke();}ctx.restore();});
-  stamp(540,900,'MATCH',RED,p(lt,3.2,0.35),-0.1,72);
-  sub('Compared by the CID Fingerprint Bureau (reported)',1240,eOut(p(lt,3.4,0.3)),{size:26,color:WH,weight:700});
+  stamp(540,900,'MATCH',RED,p(lt,3.9,0.35),-0.1,72);
+  sub('Compared by the CID Fingerprint Bureau (reported)',1240,eOut(p(lt,4.1,0.3)),{size:26,color:WH,weight:700});
   pill(540,1318,'ILLUSTRATION · not real fingerprints',DIM,{size:20,ls:2,fillA:'22',alpha:eOut(p(lt,0.8,0.3))});
   ctx.restore();}
 
@@ -710,20 +710,20 @@ window.EPISODE={
   scenes:[
     {id:'hook',fn:sHook,dur:3.8,min:3.6,voLead:0.1,title:'Money Gone',key:'Gone',
      cap:'No OTP. No call. Yet money left your account.',capKey:'money',
-     pops:[[0.05,520,0.1],[1.15,700,0.06],[1.75,760,0.06],[2.1,640,0.06]],impacts:[[0.05,0.85,14],[1.9,0.6,8]],risers:[0.0],chimes:[1.15,1.75],
+     pops:[[0.05,520,0.1],[0.4,640,0.06],[0.85,680,0.06],[1.6,700,0.06],[2.2,760,0.06]],impacts:[[0.05,0.85,14],[2.25,0.6,8]],risers:[0.0],chimes:[1.6,2.2],
      vo:'न OTP आया, न कोई call — फिर भी आपके account से पैसे निकल गए।'},
-    {id:'how',fn:sHow,dur:4.4,min:3.9,title:'Just A Thumb',key:'Thumb',
+    {id:'how',fn:sHow,dur:4.4,min:4.2,title:'Just A Thumb',key:'Thumb',
      cap:'AePS needs only an Aadhaar number, the bank and a fingerprint.',capKey:'fingerprint',
-     stings:[0.02],pops:[[0.15,600],[0.45,660],[0.75,720],[0.9,560,0.06],[1.5,820,0.06],[2.3,640],[2.48,680],[2.66,720]],risers:[1.0],impacts:[[2.05,0.6,8]],
+     stings:[0.02],pops:[[0.3,600],[0.9,660],[1.4,720],[1.5,560,0.06],[2.1,820,0.06],[2.95,640],[3.13,680],[3.31,720]],risers:[1.7],impacts:[[2.65,0.6,8]],
      vo:'AePS में बस Aadhaar number, bank और fingerprint से पैसे निकल जाते हैं।'},
-    {id:'case',fn:sCase,dur:5.0,min:4.0,title:'The Land Deed',key:'Deed',
+    {id:'case',fn:sCase,dur:5.0,min:4.6,title:'The Land Deed',key:'Deed',
      cap:'In a Bengal case, fake thumbprints were copied from land deeds online.',capKey:'deeds',
-     stings:[0.02],pops:[[0.15,560],[1.0,760,0.06],[2.4,820,0.07],[3.15,600]],risers:[1.6],impacts:[[2.45,0.65,10]],
+     stings:[0.02],pops:[[0.15,560],[1.8,760,0.06],[3.3,820,0.07],[4.05,600]],risers:[2.5],impacts:[[3.35,0.65,10]],
      vo:'Bengal के एक case में, online पड़े ज़मीन के कागज़ों से अंगूठे की नकली copy बनाई गई।'},
-    {id:'trail',fn:sTrail,dur:4.8,min:4.0,title:'Caught By A Match',key:'Match',
+    {id:'trail',fn:sTrail,dur:4.8,min:4.5,title:'Caught By A Match',key:'Match',
      cap:'Police seized the fakes. One matched a victim’s thumb.',capKey:'matched',
-     stings:[0.02],pops:[[0.1,600],[0.28,640],[0.46,680],[1.7,760,0.05],[1.86,780,0.05],[2.02,800,0.05],[2.18,820,0.05],[2.34,840,0.05],[2.5,860,0.05],[2.66,880,0.05],[2.82,900,0.05]],
-     risers:[1.4],impacts:[[3.2,0.85,14]],
+     stings:[0.02],pops:[[0.1,600],[0.28,640],[0.46,680],[2.2,760,0.05],[2.37,780,0.05],[2.54,800,0.05],[2.71,820,0.05],[2.88,840,0.05],[3.05,860,0.05],[3.22,880,0.05],[3.39,900,0.05]],
+     risers:[1.6],impacts:[[3.9,0.85,14]],
      vo:'Police ने नकली fingerprints पकड़े — और एक, victim के अंगूठे से match हो गया।'},
     {id:'verdict',fn:sVerdict,dur:3.8,min:3.4,title:'The Verdict',key:'Verdict',
      cap:'Two men got 5 years in jail.',capKey:'5',
