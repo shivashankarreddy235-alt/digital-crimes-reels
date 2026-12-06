@@ -1,0 +1,22 @@
+{
+  "episode": 27,
+  "date": "2026-12-07",
+  "slot": "am",
+  "topic": "No network? Someone may have your number. — SIM swap / e-SIM swap: your number works on one active SIM; a replacement SIM or e-SIM got with fake KYC or by posing as you switches yours to 'No service' and your OTPs go to them; reported Nagpur case (₹9.88 crore moved in 3 days, no OTP shared, no link clicked, ₹4.21 crore frozen, SIM swap suspected); law card Telecommunications Act 2023 s.42(3)(e); act fast from another phone (telecom, bank, 1930); one-minute check: e-mail alerts on in your bank app",
+  "series": "Tech Decoded",
+  "audience": "Everyone with a bank account linked to their mobile number; families (send line: whoever runs the family bank account)",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 41.7,
+  "cover": "A: NO NETWORK? / SOMEONE MAY HAVE YOUR NUMBER. (matches frame 1; cover.jpg); B YOUR NUMBER. / SOMEONE ELSE’S PHONE. and C NO OTP SHARED. / ₹9.88 CRORE MOVED OUT. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 6 Dec 2026 (6:40 PM run). Calendar row 27 was open (Tech Decoded); trend scan picked SIM swap from the strategy doc's topic bank (21/25). Facts verified (sources.md); IMSI/key details and TRAI's porting bar left out (sources not opened); RBI 3-day zero-liability rule left out (conditions). Built and passed the pre-post checklist 2026-12-06T19:00:20+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
