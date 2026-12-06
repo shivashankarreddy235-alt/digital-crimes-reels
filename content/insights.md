@@ -3,6 +3,60 @@
 Written by the Sunday 9:40 AM build run (strategy doc, trend scan step 7). Source: Windsor.ai `get_data`,
 connector `instagram`, account 17841412954133912. Newest week first.
 
+## Week of 30 Nov – 6 Dec 2026 (pulled Sun 6 Dec 2026, 9:50 AM IST)
+
+Windsor returned live data (no cache age). EP25 was about 3 hours old when pulled, so it is undercounted.
+Targets (Reach fixes, 25 Nov): skip rate under 50%, average watch over 15 s. "Dark" = the dark motion-graphics
+look the owner asked for on 4 Dec (EP22 onwards, same engine, voice and music).
+
+| EP | Posted | Slot | Series | Look | Reach | Views | Skip rate (first 3 s) | Avg watch | Likes | Saves | Shares | Hook (first line) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 | Mon 30, 7:01 AM | am | Tech Decoded | engine | 546 | 661 | **47.7%** | 13.7 s | 9 | 6 | 9 | Call a stranger now. Your name shows up. |
+| 16 | Mon 30, 8:01 PM | pm | Scam Alert | engine | 575 | 699 | 52.0% | 11.3 s | 9 | 9 | 1 | Blackmailed after a video call? Don't pay. Do this. |
+| 17 | Tue 1, 7:01 AM | am | Forensics File | engine | **78,769** | **102,109** | 52.1% | **15.8 s** | **2,049** | **1,809** | **1,496** | Near a crime scene? Your number is on the list. |
+| 18 | Wed 2, 8:01 PM | pm | Know Your Rights (EP17 part 2) | engine | 633 | 770 | 52.6% | 13.1 s | 12 | 9 | 1 | Your number was on the list. Now police are calling. |
+| 19 | Thu 3, 8:53 AM | am | Know Your Rights | engine | 693 | 809 | 55.3% | 9.2 s | 10 | 11 | 8 | A loan in your name. You never took it. |
+| 20 | Thu 3, 8:02 PM | pm | Follow the Money | engine | 775 | 948 | 52.6% | 11.3 s | 14 | 14 | 6 | Scammed? Some of it may come back. |
+| — | Fri 4, 9:07 AM | extra | (HyperFrames, owner's one-off) | HyperFrames | 1,621 | 1,875 | 64.3% | 8.8 s | 20 | 9 | 7 | Got money from a stranger? Your account can be frozen. |
+| 21 | Fri 4, 1:02 PM | am | Forensics File | engine | 1,782 | 2,154 | 54.3% | 10.0 s | 59 | 44 | 56 | This photo knows where you live. |
+| 22 | Fri 4, 10:52 PM | pm | Corporate Cyber Brief | dark | 499 | 626 | **47.2%** | 10.8 s | 6 | 8 | 5 | Who's in your WhatsApp? |
+| 23 | Sat 5, 7:01 AM | am | Know Your Rights | dark | 406 | 523 | **49.5%** | 9.3 s | 6 | 9 | 1 | A video of you. You never made it. |
+| 24 | Sat 5, 8:52 PM | pm | Real Case Breakdown | dark | 353 | 414 | 62.9% | 7.5 s | 7 | 2 | 2 | No OTP. No call. Your money's gone. |
+| 25 | Sun 6, 7:00 AM | am | Myth vs Fact | dark | 396 | 550 | 61.9% | 8.6 s | 7 | 6 | 2 | Nothing to hide? Hear these 3 privacy myths. |
+
+Account: profile reach by day 2,060 (30 Nov), 8,757, 10,452, 19,695, 35,783 (4 Dec), 6,185 (5 Dec); new followers by day
+12, 176, 277, 634, 964, 0 (5 Dec, may be incomplete); **2,263 followers on 6 Dec** (11 on 29 Nov). Older reels kept
+growing: EP12 now 1,394 reach, EP14 775 reach with 25 saves and 23 shares, EP07 557 reach.
+
+### What it says (small numbers apart from EP17: read as direction, not proof)
+
+- **EP17 (tower dump, Forensics File) broke out**: 78.8k reach, 1,809 saves, 1,496 shares, and it brought almost all
+  of the week's 2,000+ new followers. It is the only reel to meet the 15 s average-watch target. Its pattern is now the
+  EP17 template in CLAUDE.md (an ordinary person pulled into a police or forensic process, "your number").
+- **Best series this week: Forensics File** (EP17; EP21 photo metadata 1,782 reach, 56 shares). Second: privacy of
+  "your phone" (EP15 CNAP 47.7% skip, 9 shares; EP14 still growing).
+- **Lowest skip rates:** "Who's in your WhatsApp?" (47.2%), "Call a stranger now. Your name shows up." (47.7%),
+  "A video of you. You never made it." (49.5%): short, about "you", a surprise about your own phone or face.
+  Highest: "Got money from a stranger? Your account can be frozen." (64.3%), "No OTP. No call. Your money's gone." (62.9%),
+  "Nothing to hide? Hear these 3 privacy myths." (61.9%, still early).
+- **Dark look (EP22–24) vs the earlier engine look (EP15–21 without EP17):** reach 419 vs 834, skip 53.2% vs 52.4%,
+  average watch 9.2 s vs 11.4 s, saves 6.3 vs 15.5. The dark reels went out after the EP17 wave had faded (account
+  reach fell from 35.8k on 4 Dec to 6.2k on 5 Dec), so this does not yet show the look itself is weaker; watch the
+  average watch time over the next week.
+- **Slots (without EP17):** 7 AM (EP15, 19, 21, 23) averaged 857 reach, 51.7% skip, 10.6 s; 8 PM (EP16, 18, 20, 22, 24)
+  567 reach, 53.5% skip, 10.8 s. 7 AM led on reach this week (EP21's 1,782 at 1 PM lifts it); skip and watch are level.
+  The 13 Dec slot check in the strategy doc still stands.
+- **Average watch over 15 s:** only EP17. Most reels sit at 9–13 s of 40–43 s.
+
+### For next week
+
+- Flexible 8 PM slots (Scam Alert, Follow the Money, This Week): when the trend scan allows, lean to the Forensics File
+  angle that won this week: what investigators can see about "your phone / your number", told through an ordinary
+  person pulled into the process.
+- Hooks: a surprise about the viewer's own phone, number or face in 4–7 words ("Who's in your WhatsApp?"); avoid
+  list-style hooks ("3 privacy myths") and bare loss warnings.
+- Watch time: keep the reveal the hook promises for the 8–15 s window, so viewers stay past the average drop-off.
+
 ## Update, Sun 29 Nov 2026, 4:00 PM IST (owner's request: adopt the strategy of the reel that passed 500 views)
 
 Fresh pull (Windsor cache): **EP12 "Named in a cyber case? Arrest isn't automatic." — 599 views, 537 reach, 34.1% skip,
