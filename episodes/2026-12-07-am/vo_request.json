@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "फ़ोन में network गायब? आपका number किसी और के पास हो सकता है।"
+  },
+  {
+   "scene": "how",
+   "text": "एक number, एक SIM: नई SIM चालू, तो आपकी बंद।"
+  },
+  {
+   "scene": "swap",
+   "text": "ठग नकली KYC से नई SIM या e-SIM निकलवा लेते हैं।"
+  },
+  {
+   "scene": "otp",
+   "text": "फिर आपके OTP उनके फ़ोन पर आते हैं।"
+  },
+  {
+   "scene": "case",
+   "text": "नागपुर में न OTP दिया, न link खोला; फिर भी क़रीब 10 करोड़ निकल गए।"
+  },
+  {
+   "scene": "law",
+   "text": "धोखे से SIM लेना अपराध है: तीन साल तक की सज़ा।"
+  },
+  {
+   "scene": "act",
+   "text": "network देर तक गायब? दूसरे फ़ोन से telecom और bank को call कीजिए।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी bank app में email alerts चालू कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उसे भेजिए, जो घर का bank account संभालता है।"
+  }
+ ]
+}
