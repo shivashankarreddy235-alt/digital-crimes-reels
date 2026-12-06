@@ -17,7 +17,8 @@
   "note": "Trend scan (6 Dec morning) swapped the planned 3-story privacy roundup for this week's top story (SIM binding, 22/25); roundup back to the topic bank; Ideas inbox item 'SIM binding' used and ticked in the strategy doc. Facts verified (sources.md); the 6-hour web-logout figure left out (disputed); PIB release and the Reuters copy could not be opened this run (facts taken from AIR's broadcast of the Ministry statement and from Business Today, Beebom and Communications Today). Built and passed the pre-post checklist 2026-12-06T10:03:37+05:30. | Review emailed 6 Dec 2026, morning build (thread 1a249a1f19dc42f0), asking for POST. | Approved: owner replied POST by email 6:06 PM Sun 6 Dec (reply 1a24b5b5fb0c7117); goes live at 8:00 PM Sun 6 Dec.",
   "review_thread_id": "1a249a1f19dc42f0",
   "review_message_ids": [
-    "1a249a1f19dc42f0"
+    "1a249a1f19dc42f0",
+    "1a24b8460fde2f81"
   ],
   "handled_reply_ids": [
     "1a24b5b5fb0c7117"
