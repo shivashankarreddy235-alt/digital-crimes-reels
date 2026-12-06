@@ -1,0 +1,22 @@
+{
+  "episode": 26,
+  "date": "2026-12-06",
+  "slot": "pm",
+  "topic": "No SIM? No WhatsApp. — DoT's SIM-binding order: chat apps (WhatsApp + 7 others) due to work only while the registered SIM is active in the same phone from 1 Jan 2027 (apps' deadline 31 Dec 2026); web sessions logged out from time to time; why (accounts ran on Indian numbers with the SIM gone → bound to a live, KYC SIM); this week: WhatsApp's 'high-risk users only' ask rejected by a government panel; who is affected (second phone, abroad without the Indian SIM); one-minute check: WhatsApp Settings › your name › Phone vs the SIM in the phone",
+  "series": "This Week in Cyber Crime",
+  "audience": "Everyone who uses WhatsApp or another chat app, especially people with WhatsApp on a second phone and Indians abroad on an Indian number; send line: your relative abroad",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 40.7,
+  "cover": "A: NO SIM? NO WHATSAPP. / FROM 1 JANUARY. (matches frame 1; cover.jpg); B YOUR WHATSAPP / WILL NEED YOUR SIM. and C WHATSAPP ON 2 PHONES? / ONE MAY STOP. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Trend scan (6 Dec morning) swapped the planned 3-story privacy roundup for this week's top story (SIM binding, 22/25); roundup back to the topic bank; Ideas inbox item 'SIM binding' used and ticked in the strategy doc. Facts verified (sources.md); the 6-hour web-logout figure left out (disputed); PIB release and the Reuters copy could not be opened this run (facts taken from AIR's broadcast of the Ministry statement and from Business Today, Beebom and Communications Today). Built and passed the pre-post checklist 2026-12-06T10:03:37+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
