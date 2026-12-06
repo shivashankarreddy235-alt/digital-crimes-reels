@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "1 जनवरी से: फ़ोन में SIM नहीं, तो WhatsApp नहीं।"
+  },
+  {
+   "scene": "rule",
+   "text": "आदेश: chat app तभी चलेगा, जब register वाला SIM उसी फ़ोन में हो।"
+  },
+  {
+   "scene": "why",
+   "text": "वजह: ठग बिना SIM के भारतीय numbers चलाते थे। अब account, चालू SIM से बंधेगा।"
+  },
+  {
+   "scene": "week",
+   "text": "इस हफ़्ते: WhatsApp ने छूट माँगी; सरकारी panel ने मना कर दिया।"
+  },
+  {
+   "scene": "law",
+   "text": "ये DoT का आदेश है; deadline 31 दिसंबर।"
+  },
+  {
+   "scene": "who",
+   "text": "दूसरे फ़ोन पर, या विदेश में बिना Indian SIM? WhatsApp रुक सकता है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी Settings में number देखिए: उसका SIM इसी फ़ोन में है?"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने उस रिश्तेदार को भेजिए, जो विदेश में है।"
+  }
+ ]
+}
