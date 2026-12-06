@@ -515,8 +515,9 @@ const CHATS=[['Maa','Khana kha liya?','22:31'],['Office group','Meeting at 10','
 function sHook(lt,D){ctx.save();push(lt,D,0.045);
   const S=phoneFrame(470,880,500,820,{time:'22:41',top:'#1a1d25',bottom:'#0f1116'});
   txt('Chats',S.x+30,S.y+62,{size:44,weight:800});
+  const hideK=eOut(p(lt,1.15,0.35));ctx.save();ctx.globalAlpha*=1-hideK*0.95;
   CHATS.forEach(([n,m,t],i)=>{const y=S.y+100+i*124;ctx.fillStyle='rgba(255,255,255,0.10)';ctx.beginPath();ctx.arc(S.x+66,y+56,38,0,7);ctx.fill();avatar(S.x+66,y+66,40,'#8b95b8');
-    txt(n,S.x+122,y+48,{size:fit(n,700,BODY,S.w-250,30),weight:700});txt(m,S.x+122,y+90,{size:25,weight:500,color:DIM});txt(t,S.x+S.w-24,y+48,{size:20,weight:600,color:DIM,align:'right'});});
+    txt(n,S.x+122,y+48,{size:fit(n,700,BODY,S.w-250,30),weight:700});txt(m,S.x+122,y+90,{size:25,weight:500,color:DIM});txt(t,S.x+S.w-24,y+48,{size:20,weight:600,color:DIM,align:'right'});});ctx.restore();
   // SIM tray slides out of the phone's edge
   const tk=eOut(p(lt,0.2,0.6)),tx=lerp(S.x+S.w-90,S.x+S.w+150,tk),ty=640;
   ctx.save();ctx.beginPath();ctx.rect(S.x+S.w+12,0,420,H);ctx.clip();rr(tx-90,ty-34,180,68,30);ctx.fillStyle='#2b2e36';ctx.fill();stroke('rgba(255,255,255,0.4)',2);ctx.stroke();
@@ -569,12 +570,12 @@ function sWhy(lt,D){ctx.save();push(lt,D,0.03);
   const ba=eOut(p(lt,0.35,0.3));if(ba>0){ctx.save();ctx.globalAlpha*=ba;iTrash(930,600,44,DIM);ctx.restore();}
   sub('SIM removed, deactivated or moved abroad',884,eOut(p(lt,1.4,0.3)),{size:26,color:'#d7dbe6',weight:700});
   // after: bound to a live SIM, traceable
-  const pa=eOut(p(lt,2.5,0.3));if(pa>0){ctx.save();ctx.globalAlpha*=pa;panel(70,940,940,300,{edge:'rgba(255,59,78,0.5)',fill:'rgba(255,59,78,0.06)'});
+  const pa=eOut(p(lt,3.0,0.3));if(pa>0){ctx.save();ctx.globalAlpha*=pa;panel(70,940,940,300,{edge:'rgba(255,59,78,0.5)',fill:'rgba(255,59,78,0.06)'});
     txt('FROM 1 JAN 2027',110,996,{size:24,weight:900,ls:3,color:RED});ctx.restore();
-    const c1=eOut(p(lt,2.65,0.3));chip(250,1100,'Account',c1,{size:32});
-    const c2=eOut(p(lt,2.85,0.3));chip(700,1100,'Live, KYC-verified SIM',c2,{size:32,c:RED,fillA:'22'});
-    linkLine(338,1100,492,1100,lt,eOut(p(lt,2.95,0.3)));if(lt>3.25){ctx.save();ctx.fillStyle='#1a1416';ctx.beginPath();ctx.arc(415,1100,28,0,7);ctx.fill();ctx.restore();iLock(415,1102,24,RED);}
-    stamp(540,1188,'TRACEABLE',RED,p(lt,3.4,0.35),-0.05,44);}
+    const c1=eOut(p(lt,3.15,0.3));chip(250,1100,'Account',c1,{size:32});
+    const c2=eOut(p(lt,3.35,0.3));chip(700,1100,'Live, KYC-verified SIM',c2,{size:32,c:RED,fillA:'22'});
+    linkLine(338,1100,492,1100,lt,eOut(p(lt,3.45,0.3)));if(lt>3.75){ctx.save();ctx.fillStyle='#1a1416';ctx.beginPath();ctx.arc(415,1100,28,0,7);ctx.fill();ctx.restore();iLock(415,1102,24,RED);}
+    stamp(540,1188,'TRACEABLE',RED,p(lt,3.9,0.35),-0.05,44);}
   sub('Ministry of Communications statement, 1 Dec 2025 (All India Radio)',1292,eOut(p(lt,2.9,0.3)),{size:23});
   ctx.restore();}
 
@@ -625,7 +626,7 @@ function sWho(lt,D){ctx.save();push(lt,D,0.025);
 // ---- 7: the check on your own phone — Settings › your name › Phone (generic mock) ----
 const SETROWS=['Account','Privacy','Chats','Notifications','Storage and data'];
 function sCheck(lt,D){ctx.save();push(lt,D,0.03);
-  const S=phoneFrame(360,860,460,760,{time:'22:47'});const sw=eOut(p(lt,1.0,0.3));
+  const S=phoneFrame(360,838,460,740,{time:'22:47'});const sw=eOut(p(lt,1.0,0.3));
   ctx.save();ctx.beginPath();ctx.rect(S.x,S.y,S.w,S.h);ctx.clip();
   ctx.save();ctx.translate(-S.w*sw,0);
   txt('Settings',S.x+30,S.y+60,{size:38,weight:800});
@@ -678,7 +679,7 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   logoMark(540,720,110,a);
   txt('Cyber law · cyber forensics · tech, explained.',540,890,{size:fit('Cyber law · cyber forensics · tech, explained.',500,BODY,880,34),weight:500,color:DIM,align:'center',alpha:a});
   const da=eOut(p(lt,0.1,0.3));txt('Legal awareness only · Not legal advice',540,1000,{size:38,weight:700,color:WH,align:'center',alpha:da});
-  ['Rule cited: DoT directions, 28 Nov 2025','(Telecom Cyber Security Rules, 2024, amended 2025; Telecommunications Act, 2023)','Sources: All India Radio · Business Today · Communications Today','Cyber fraud: cybercrime.gov.in · 1930'].forEach((l,i)=>
+  ['Rule cited: DoT directions, 28 Nov 2025, under the','Telecom Cyber Security Rules, 2024 (amended 2025)','Sources: All India Radio · Business Today · Communications Today','Cyber fraud: cybercrime.gov.in · 1930'].forEach((l,i)=>
     txt(l,540,1068+i*48,{size:fit(l,500,BODY,920,30),weight:500,color:DIM,align:'center',alpha:da}));}
 
 window.EPISODE={
@@ -704,7 +705,7 @@ window.EPISODE={
      vo:'आदेश: chat app तभी चलेगा, जब register वाला SIM उसी फ़ोन में हो।'},
     {id:'why',fn:sWhy,dur:5.0,min:4.6,title:'The Loophole',key:'Loophole',
      cap:'Scammers kept using Indian numbers without the SIM. Now each account stays tied to a live SIM.',capKey:'without|live',
-     stings:[0.02],pops:[[0.0,600],[0.4,520,0.06],[1.0,700],[1.35,740],[2.5,600],[2.65,640],[2.85,700]],risers:[2.3],impacts:[[1.15,0.5,6],[3.45,0.85,12]],
+     stings:[0.02],pops:[[0.0,600],[0.4,520,0.06],[1.0,700],[1.35,740],[3.0,600],[3.15,640],[3.35,700]],risers:[2.8],impacts:[[1.15,0.5,6],[3.95,0.85,12]],
      vo:'वजह: ठग बिना SIM के भारतीय numbers चलाते थे। अब account, चालू SIM से बंधेगा।'},
     {id:'week',fn:sWeek,dur:4.6,min:4.4,title:'This Week',key:'Week',
      cap:'Reported this week: WhatsApp wanted it only for high-risk users. A government panel said no.',capKey:'high-risk|no.',
