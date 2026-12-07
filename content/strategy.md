@@ -174,6 +174,6 @@ When the planned rows run out, runs pick from here by series, freshest angle fir
 Add a line any time: a topic, a news link, a type of question people ask (no client details), or a hook. The next run whose slot fits uses it and ticks it.
 - [x] UPI fraud: money moved on to many different accounts (scheduled as EP04)
 - [x] Extortion and phishing, told as real-life scenarios (scheduled as EP08, EP10, EP16)
-- [ ] SIM binding: WhatsApp and other messaging apps may stop working without their registered SIM from 1 Jan 2027 (DoT; verify the date) — Tech Decoded, last week of December ([Beebom explainer](https://gadgets.beebom.com/guides/sim-binding-in-india-explained))
+- [x] SIM binding: WhatsApp and other messaging apps may stop working without their registered SIM from 1 Jan 2027 (DoT; verify the date) — Tech Decoded, last week of December ([Beebom explainer](https://gadgets.beebom.com/guides/sim-binding-in-india-explained))
 - [ ] SBI dark-web data leak, Oct 2026: is your bank data out there, and what to do — reported facts only ([The Hacker News](https://thehackernews.com/2026/10/state-bank-of-india-confirms-data-leak.html))
 - [ ] Add your next idea here
