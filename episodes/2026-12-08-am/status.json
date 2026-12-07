@@ -1,0 +1,22 @@
+{
+  "episode": 29,
+  "date": "2026-12-08",
+  "slot": "am",
+  "topic": "Can police read your WhatsApp? — what investigators can and cannot get: messages are end-to-end encrypted; delivered messages are deleted from WhatsApp's servers, undelivered ones kept encrypted up to 30 days (data card, WhatsApp Privacy Policy); under legal process WhatsApp may share account and log information (number, profile, last seen, IP address), not chats (masked mock record); the chats live on the phones — yours and the other person's; law card BNSS s.105 (search and seizure recorded on audio-video, list signed by witnesses, sent to a Magistrate); in court a certificate with the hash value (BSA s.63(4)); one-minute check: open a chat › tap the name › Encryption; send line \"Send this to your family WhatsApp group.\"",
+  "series": "Forensics File",
+  "audience": "Everyone who uses WhatsApp (second: law students); send line: your family WhatsApp group",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 42.0,
+  "cover": "A: CAN POLICE READ / YOUR WHATSAPP? (cover.jpg); B NOT EVEN WHATSAPP / CAN READ YOUR CHATS. and C WHATSAPP DOESN’T KEEP YOUR CHATS. / YOUR PHONE DOES. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 7 Dec 2026 (6:40 PM run). Calendar row 29 (planned Forensics File) kept after the trend scan (22/25; no big breaking news; Kerala HC s.94 BNSS ruling of 24 Nov noted, not used). Facts verified (sources.md); BNSS s.94 left out (bare text not reachable this run + Kerala HC ruling); WhatsApp's law-enforcement FAQ not reachable, so the reel relies on its privacy policy and EFF. Voice ok on the first take (42.0 s). Built and passed the pre-post checklist 2026-12-07T19:02:17+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}

@@ -1,0 +1,11 @@
+Police have your phone. Can they read your WhatsApp?
+⚖️ For educational purposes only. Not legal advice.
+
+WhatsApp chats are end-to-end encrypted. Its privacy policy says delivered messages are deleted from its servers, and undelivered ones are kept, encrypted, for up to 30 days. Under legal process it may share account and log information (your number, profile, last seen, IP address), not your messages. The chats live on the phones. A search or seizure under BNSS Chapter VII must be recorded on audio-video, with the seizure list signed by witnesses, and sent to a Magistrate without delay (BNSS s.105). In court, an electronic record needs a certificate with its hash value (BSA s.63(4)).
+
+Check it yourself: open any chat › tap the name › Encryption.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#Privacy #CyberSecurityAwareness #DigitalForensics #CyberSafety #DigitalCrimes
