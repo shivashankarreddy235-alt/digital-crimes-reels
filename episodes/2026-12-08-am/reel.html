@@ -544,19 +544,19 @@ function sHook(lt,D){
   bubble(S.x+16,S.y+328,'OK',false,1,{size:24});
   ctx.restore();
   // the evidence bag slides down over the phone (already a third of the way at frame 1)
-  const bk=lerp(0.35,1,eOut(p(lt,0,0.8)));const top=lerp(140,470,bk);ctx.save();ctx.globalAlpha*=0.9;rr(290,top,420,760,26);ctx.fillStyle='rgba(220,230,255,0.07)';ctx.fill();stroke('rgba(220,230,255,0.45)',3);ctx.stroke();
+  const bk=lerp(0.3,1,eOut(p(lt,0,0.8)));const top=lerp(1000,470,bk),bh=1215-top;ctx.save();ctx.globalAlpha*=0.9;rr(290,top,420,bh,26);ctx.fillStyle='rgba(220,230,255,0.07)';ctx.fill();stroke('rgba(220,230,255,0.45)',3);ctx.stroke();
   ctx.fillStyle='rgba(255,59,78,0.85)';ctx.fillRect(290,top+26,420,14);for(let i=0;i<8;i++){ctx.fillStyle='rgba(255,255,255,0.75)';ctx.fillRect(300+i*52,top+29,26,8);}
-  const gl=ctx.createLinearGradient(290,top,710,top+760);gl.addColorStop(0,'rgba(255,255,255,0.10)');gl.addColorStop(0.5,'rgba(255,255,255,0)');gl.addColorStop(1,'rgba(255,255,255,0.06)');ctx.fillStyle=gl;rr(290,top,420,760,26);ctx.fill();ctx.restore();
+  const gl=ctx.createLinearGradient(290,top,710,top+bh);gl.addColorStop(0,'rgba(255,255,255,0.10)');gl.addColorStop(0.5,'rgba(255,255,255,0)');gl.addColorStop(1,'rgba(255,255,255,0.06)');ctx.fillStyle=gl;rr(290,top,420,bh,26);ctx.fill();ctx.restore();
   // the tag swings in
   const tk=eOut(p(lt,0.55,0.45));if(tk>0){ctx.save();ctx.translate(720,1010);ctx.rotate(0.18*(1-tk)+Math.sin(lt*2.2)*0.03);ctx.globalAlpha*=tk;stroke('rgba(255,255,255,0.4)',2);ctx.beginPath();ctx.moveTo(-20,-110);ctx.lineTo(10,0);ctx.stroke();
-    rr(10,-10,250,150,14);ctx.fillStyle='#f1ead8';ctx.fill();txt('SEIZED',30,30,{size:30,weight:900,color:'#b3192b',ls:3});txt('ITEM 01 · mobile phone',30,72,{size:20,weight:700,color:'#3a3a3a'});txt('Case no. ••/2026',30,108,{size:20,weight:600,color:'#3a3a3a',font:MONO});ctx.restore();}
+    rr(10,-10,280,150,14);ctx.fillStyle='#f1ead8';ctx.fill();txt('SEIZED',30,30,{size:30,weight:900,color:'#b3192b',ls:3});txt('ITEM 01 · mobile phone',30,72,{size:20,weight:700,color:'#3a3a3a'});txt('Case no. ••/2026',30,108,{size:20,weight:600,color:'#3a3a3a',font:MONO});ctx.restore();}
   ctx.restore();
   dram(540,1355,{label:'DRAMATISED · mock screens · masked'});}
 
 // ---- 2: how it works — locked on your phone, unlocked only on theirs; the server sees scrambled data ----
 function sLock(lt,D){ctx.save();push(lt,D,0.03);
   const L=phoneFrame(190,960,250,460,{time:'8:14'}),R=phoneFrame(890,960,250,460,{time:'8:14'});
-  txt('YOUR PHONE',190,700,{size:22,weight:900,ls:3,color:DIM,align:'center'});txt('THEIR PHONE',890,700,{size:22,weight:900,ls:3,color:DIM,align:'center'});
+  txt('YOUR PHONE',190,1228,{size:24,weight:900,ls:3,color:DIM,align:'center'});txt('THEIR PHONE',890,1228,{size:24,weight:900,ls:3,color:DIM,align:'center'});
   bubble(L.x+L.w-14,L.y+40,'Meet at 7?',true,1,{size:24,maxW:L.w-28});
   // lock closes on your phone
   const lk=eOut(p(lt,0.25,0.35));lockGlyph(190,L.y+190,46,lk>0.5?RED:WH,1-lk);keyGlyph(190,L.y+290,40,WH);txt('key',190,L.y+340,{size:20,weight:700,color:DIM,align:'center'});
@@ -573,7 +573,7 @@ function sLock(lt,D){ctx.save();push(lt,D,0.03);
   const uk=eOut(p(lt,2.3,0.35));lockGlyph(890,R.y+190,46,uk>0?COL.green:WH,uk);keyGlyph(890,R.y+290,40,WH);txt('key',890,R.y+340,{size:20,weight:700,color:DIM,align:'center'});
   if(uk>0)bubble(R.x+14,R.y+40,'Meet at 7?',false,uk,{size:24,maxW:R.w-28});
   ctx.restore();
-  sub('“Nobody – not even WhatsApp – has access to those private keys.” — Meta Engineering',1300,eOut(p(lt,1.6,0.3)),{size:24});}
+  sub('“Nobody – not even WhatsApp – has access to those private keys.”',1290,eOut(p(lt,1.6,0.3)),{size:30,color:WH,weight:700});sub('— Meta Engineering (WhatsApp’s key transparency, 2023)',1336,eOut(p(lt,1.6,0.3)),{size:22});}
 
 // ---- 3: not stored — delivered messages deleted from the servers; the one data card (30 days) ----
 function sServer(lt,D){ctx.save();push(lt,D,0.025);
@@ -600,9 +600,9 @@ function sRecord(lt,D){ctx.save();push(lt,D,0.03);
   REC.forEach(([k,v,ok],i)=>{const t0=0.35+i*0.3,e=eOut(p(lt,t0,0.25));if(e<=0)return;const y=616+i*104;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*-30,0);
     const hot=!ok;rr(110,y,860,88,14);ctx.fillStyle=hot?'rgba(255,59,78,0.14)':'rgba(255,255,255,0.05)';ctx.fill();if(hot){stroke(RED,3);ctx.stroke();}
     txt(k,140,y+56,{size:30,weight:700,color:hot?RED:WH});
-    const n=Math.floor(clamp((lt-t0)/0.35)*v.length);txt(v.slice(0,n),640,y+56,{size:30,weight:700,font:MONO,color:hot?RED:'#d7dbe6'});
+    const n=Math.floor(clamp((lt-t0)/0.35)*v.length);txt(v.slice(0,n),580,y+56,{size:28,weight:700,font:MONO,color:hot?RED:'#d7dbe6'});
     if(ok)iCheck(925,y+44,22,COL.green,clamp((lt-t0-0.2)/0.25));else iCross(925,y+44,22,RED);ctx.restore();});
-  const ra=eOut(p(lt,2.4,0.3));if(ra>0)stamp(770,1250,'NO CHATS',RED,p(lt,2.4,0.35),-0.08,44);
+  const ra=eOut(p(lt,2.4,0.3));if(ra>0)stamp(790,1262,'NO CHATS',RED,p(lt,2.4,0.35),-0.08,44);
   ctx.restore();
   sub('Mock record · invented values · categories from WhatsApp’s privacy policy',1345,eOut(p(lt,0.4,0.3)),{size:22});}
 
@@ -610,11 +610,11 @@ function sRecord(lt,D){ctx.save();push(lt,D,0.03);
 const MSGS=[{t:-1,side:'in',text:'Meet at 7?',time:'6:02 PM'},{t:-1,side:'out',text:'OK, see you there.',time:'6:03 PM'},{t:-1,side:'in',text:'Bring the papers.',time:'6:05 PM'}];
 const MSGS2=[{t:-1,side:'out',text:'Meet at 7?',time:'6:02 PM'},{t:-1,side:'in',text:'OK, see you there.',time:'6:03 PM'},{t:-1,side:'out',text:'Bring the papers.',time:'6:05 PM'}];
 function sPhones(lt,D){ctx.save();push(lt,D,0.03);
-  txt('YOUR PHONE',290,488,{size:22,weight:900,ls:3,color:DIM,align:'center'});txt('THE OTHER PERSON’S',790,488,{size:22,weight:900,ls:2,color:DIM,align:'center'});
+  txt('YOUR PHONE',290,488,{size:22,weight:900,ls:3,color:DIM,align:'center'});txt('THEIR PHONE',790,488,{size:22,weight:900,ls:3,color:DIM,align:'center'});
   const g=eOut(p(lt,0.9,0.4));
   for(const[cx,name,m]of[[290,'A••••',MSGS],[790,'You (on their phone)',MSGS2]]){if(g>0){ctx.save();ctx.globalAlpha*=g;ctx.shadowColor=RED;ctx.shadowBlur=40;rr(cx-205,525,410,720,46);stroke(RED,4);ctx.stroke();ctx.restore();}
     chatThread(cx,885,390,700,{name,status:'end-to-end encrypted',lt:lt+2,avatarColor:'#7f879c',msgs:m});}
-  const ca=eOut(p(lt,1.4,0.3));if(ca>0){ctx.save();ctx.globalAlpha*=ca;rr(370,1180,340,84,42);ctx.fillStyle='rgba(30,12,16,0.95)';ctx.fill();stroke(RED,3);ctx.stroke();iMag(420,1222,26,RED);txt('THE CHATS ARE HERE',455,1232,{size:fit('THE CHATS ARE HERE',900,BODY,240,26,2),weight:900,ls:2,color:WH});ctx.restore();}
+  const ca=eOut(p(lt,1.4,0.3));if(ca>0){ctx.save();ctx.globalAlpha*=ca;rr(330,1180,420,84,42);ctx.fillStyle='rgba(30,12,16,0.95)';ctx.fill();stroke(RED,3);ctx.stroke();iMag(382,1222,26,RED);txt('THE CHATS ARE HERE',420,1232,{size:fit('THE CHATS ARE HERE',900,BODY,300,26,2),weight:900,ls:2,color:WH});ctx.restore();}
   ctx.restore();
   sub('Anyone in a chat can also screenshot it.',1320,eOut(p(lt,2.1,0.3)),{size:30,color:WH,weight:700});}
 
@@ -652,7 +652,7 @@ function sCourt(lt,D){ctx.save();push(lt,D,0.03);
     txt('= the data’s fingerprint. One change, a different hash.',160,1120,{size:fit('= the data’s fingerprint. One change, a different hash.',600,BODY,760,28),weight:600,color:'#55565c'});
     txt('MOCK · invented hash',920,1190,{size:18,weight:800,color:'#7a7a7a',align:'right',ls:2});ctx.restore();}
   ctx.restore();
-  sub('Supreme Court, 22 May 2026: a hash value is “synonymous with an electronic fingerprint”',1300,eOut(p(lt,2.2,0.3)),{size:24});}
+  sub('Supreme Court, 22 May 2026: a hash value is “synonymous with an electronic fingerprint”',1300,eOut(p(lt,2.2,0.3)),{size:26});}
 
 // ---- 8: the one-minute check — chat › tap the name › Encryption (generic mock, no logo) ----
 const CODE=['41027 88316 05592 73148','90265 13874 66209 35781','28450 71936 04418 59362'];
@@ -666,7 +666,7 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
     ctx.save();ctx.fillStyle='#3a4560';ctx.beginPath();ctx.arc(S.x+S.w/2,S.y+90,58,0,7);ctx.fill();ctx.clip();avatar(S.x+S.w/2,S.y+108,66,'#9aa7c7');ctx.restore();
     txt('Riya',S.x+S.w/2,S.y+196,{size:36,weight:800,align:'center'});txt('+91 98XXX XXX40',S.x+S.w/2,S.y+236,{size:24,weight:600,font:MONO,color:DIM,align:'center'});
     [['Media, links and docs',0],['Notifications',0],['Encryption',1]].forEach(([l,hot],i)=>{const y=S.y+280+i*112;rr(S.x+20,y,S.w-40,96,16);ctx.fillStyle=hot?'rgba(255,59,78,0.14)':'rgba(255,255,255,0.05)';ctx.fill();if(hot){stroke(RED,3);ctx.stroke();lockGlyph(S.x+64,y+44,22,RED);}
-      txt(l,S.x+(hot?100:44),y+(hot?42:58),{size:30,weight:700,color:hot?WH:'#d7dbe6'});if(hot)txt('Messages and calls are end-to-end encrypted. Tap to verify.',S.x+100,y+76,{size:fit('Messages and calls are end-to-end encrypted. Tap to verify.',500,BODY,S.w-140,19),weight:500,color:DIM});});
+      txt(l,S.x+(hot?100:44),y+(hot?42:58),{size:30,weight:700,color:hot?WH:'#d7dbe6'});if(hot)txt('End-to-end encrypted. Tap to verify.',S.x+100,y+78,{size:fit('End-to-end encrypted. Tap to verify.',500,BODY,S.w-140,22),weight:500,color:DIM});});
     ctx.restore();tap(lt,1.55,S.x+S.w/2,S.y+280+2*112+48);}
   else{const k=eOut(p(lt,2.0,0.25));ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*60,0);
     txt('Verify Encryption',S.x+S.w/2,S.y+60,{size:34,weight:800,align:'center'});
