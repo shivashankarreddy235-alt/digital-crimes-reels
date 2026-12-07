@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका phone पुलिस के पास है। क्या वो आपकी WhatsApp chats पढ़ सकती है?"
+  },
+  {
+   "scene": "lock",
+   "text": "message आपके phone पर lock होता है, सामने वाले के phone पर ही खुलता है।"
+  },
+  {
+   "scene": "server",
+   "text": "deliver होते ही message WhatsApp के server से delete हो जाता है।"
+  },
+  {
+   "scene": "record",
+   "text": "कानूनी प्रक्रिया में account details और logs मिल सकते हैं, chats नहीं।"
+  },
+  {
+   "scene": "phones",
+   "text": "chats तो phones में रहती हैं — आपके, और सामने वाले के।"
+  },
+  {
+   "scene": "law",
+   "text": "search और seizure का video बनाकर, Magistrate को भेजना ज़रूरी है।"
+  },
+  {
+   "scene": "court",
+   "text": "और court में chat के साथ, hash value वाला certificate लगता है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी देखिए: chat खोलिए, नाम पर tap, फिर Encryption।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये reel अपने family WhatsApp group में भेजिए।"
+  }
+ ]
+}
