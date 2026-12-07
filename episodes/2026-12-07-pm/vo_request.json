@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "app से तीन हज़ार का loan, और अब messages आपकी माँ को?"
+  },
+  {
+   "scene": "allow",
+   "text": "install करते वक़्त एक Allow, और contacts, photos उनके पास।"
+  },
+  {
+   "scene": "threat",
+   "text": "फिर धमकी: और पैसे दो, वरना edited photos सबको जाएँगी।"
+  },
+  {
+   "scene": "case",
+   "text": "इंदौर की एक शिकायत: चालीस हज़ार के loan पर, साढ़े चार लाख भरने पड़े।"
+  },
+  {
+   "scene": "law",
+   "text": "RBI का नियम: lending app आपके contacts, call logs, photos नहीं ले सकता।"
+  },
+  {
+   "scene": "flag",
+   "text": "contacts माँगने वाला app: या नियम तोड़ रहा है, या regulated ही नहीं।"
+  },
+  {
+   "scene": "act",
+   "text": "धमकी मिले? screenshots रखिए, 1930 पर report कीजिए।"
+  },
+  {
+   "scene": "check",
+   "text": "loan से पहले, RBI की list में app का नाम खोजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये card screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए, जो app से loan ले रहा है।"
+  }
+ ]
+}
