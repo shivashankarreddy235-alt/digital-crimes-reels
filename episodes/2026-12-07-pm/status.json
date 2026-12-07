@@ -1,0 +1,22 @@
+{
+  "episode": 28,
+  "date": "2026-12-07",
+  "slot": "pm",
+  "topic": "Your contacts? A loan app isn't allowed to touch them. — loan-app harassment: a small app loan, one tap on Allow at install copies your contacts and photos, then threats to send edited photos to your family; reported Indore case (₹40,000 seven-day loan, nearly ₹4.5 lakh paid in six months per the complaint, edited photos still sent); law card RBI (Digital Lending) Directions, 2025, para 12(i) (no access to contacts, call logs, files or media; camera, mic, location one-time for KYC with consent); an app that asks is breaking RBI's rules or isn't from a regulated lender; threatened: screenshots, 1930; one-minute check: search the app on RBI's list (Citizen's Corner › DLAs deployed by Regulated Entities)",
+  "series": "Scam Alert",
+  "audience": "Students and young earners who take small app loans, and their families (send line: the friend who's taking a loan from an app)",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 41.1,
+  "cover": "A: LOAN APP READ YOUR CONTACTS? / RBI’S RULES SAY NO. (cover.jpg); B ₹3,000 LOAN APP. / NOW YOUR MOTHER GETS MESSAGES. and C BEFORE YOU BORROW, / CHECK RBI’S LIST. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Morning build 7 Dec 2026 (9:40 AM run). Calendar row 28 (planned loan-app Scam Alert) kept after the trend scan (21/25; no fresh story reached 20 with a verifiable source). Facts verified (sources.md); BNS s.308 dropped (bare-Act text not reachable); interest-rate figures dropped (blog sources only). First voice take ran 45.2 s, so three lines were cut and regenerated (41.1 s). Built and passed the pre-post checklist 2026-12-07T09:59:09+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
