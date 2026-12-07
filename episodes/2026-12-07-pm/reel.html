@@ -637,7 +637,7 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
   txt(n>0?q.slice(0,n):'Search',S.x+96,S.y+310,{size:28,weight:n>0?700:500,color:n>0?WH:DIM});
   // the list (masked) → then the result
   const res=eOut(p(lt,1.2,0.3));
-  txt('APP',S.x+40,S.y+384,{size:18,weight:900,ls:3,color:DIM});txt('LENDER (RBI-REGULATED)',S.x+S.w/2-10,S.y+384,{size:18,weight:900,ls:3,color:DIM});
+  txt('APP',S.x+40,S.y+384,{size:18,weight:900,ls:3,color:DIM});txt('LENDER',S.x+S.w/2-10,S.y+384,{size:18,weight:900,ls:3,color:DIM});
   LIST.forEach(([a1,b1],i)=>{const y=S.y+404+i*80;ctx.save();ctx.globalAlpha*=1-0.65*res;rr(S.x+18,y,S.w-36,68,12);ctx.fillStyle='rgba(255,255,255,0.05)';ctx.fill();
     txt(a1,S.x+40,y+44,{size:26,weight:700,font:MONO});txt(b1,S.x+S.w/2-10,y+44,{size:24,weight:600,font:MONO,color:DIM});ctx.restore();});
   if(res>0){ctx.save();ctx.globalAlpha*=res;ctx.translate(0,(1-res)*20);rr(S.x+18,S.y+400,S.w-36,140,18);ctx.fillStyle='rgba(40,20,24,0.97)';ctx.fill();stroke(RED,3);ctx.stroke();
