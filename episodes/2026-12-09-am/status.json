@@ -1,0 +1,22 @@
+{
+  "episode": 31,
+  "date": "2026-12-09",
+  "slot": "am",
+  "topic": "Arrested on a video call? No such arrest exists. — digital arrest, told as a dramatised video call from a \"police officer\" (day 11, \"your Aadhaar is in a money-laundering case\", \"stay on camera, tell no one\", \"move your money for verification\"; masked mock statement); data card: three cases reported 7–8 Dec (Chandigarh 11 days, ₹1.98 crore; Prayagraj 13 days, ₹25 lakh; Jalna ₹22 lakh); law card BNSS s.43(1) (an arrest is made in person: the officer actually touches or confines the body, unless the person submits to custody); I4C advisory: CBI/police/customs/ED/judges do not arrest on video call; one-minute check: WhatsApp › Settings › Privacy › Calls › Silence unknown callers; send line \"Send this to your parents.\"",
+  "series": "Know Your Rights",
+  "audience": "Parents and senior citizens, reached through their children (second: everyone with WhatsApp); send line: your parents",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 41.5,
+  "cover": "A: “DIGITAL ARREST”? / NO SUCH ARREST EXISTS. (cover.jpg); B “YOU’RE UNDER DIGITAL ARREST.” / HANG UP. and C ARREST ON A VIDEO CALL? / IT’S A SCAM. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 8 Dec 2026 (6:40 PM run). No planned row for 9 Dec 7 AM (Know Your Rights); the trend scan picked digital arrest (24/25) from three cases reported 7–8 Dec (trends.md). Facts verified (sources.md); the Chandigarh figure has one source (The North News) and is shown as 'Reported'. Voice ok on the first take (41.5 s). Built and passed the pre-post checklist 2026-12-08T19:06:26+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
