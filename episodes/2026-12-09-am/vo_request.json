@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Video call पर arrest? ऐसा कोई arrest होता ही नहीं।"
+  },
+  {
+   "scene": "script",
+   "text": "Call आता है: आपका Aadhaar money laundering में है, camera on रखिए।"
+  },
+  {
+   "scene": "days",
+   "text": "फिर कई दिन camera के सामने, और किसी को बताना मना।"
+  },
+  {
+   "scene": "transfer",
+   "text": "फिर verification के नाम पर, पैसा transfer करवाते हैं।"
+  },
+  {
+   "scene": "week",
+   "text": "इसी हफ़्ते, ग्यारह दिन ऐसे call पर, एक करोड़ अट्ठानवे लाख गए।"
+  },
+  {
+   "scene": "law",
+   "text": "कानून में arrest आमने-सामने होता है, screen पर नहीं।"
+  },
+  {
+   "scene": "official",
+   "text": "CBI, police, ED, judge — कोई video call पर arrest नहीं करता।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी WhatsApp में Silence unknown callers on कर लीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "call काटिए, घरवालों को बताइए, one nine three zero मिलाइए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने parents को ज़रूर भेजिए।"
+  }
+ ]
+}
