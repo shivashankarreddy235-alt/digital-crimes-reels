@@ -540,10 +540,10 @@ function sHook(lt,D){lights(lt);ctx.save();push(lt,D,0.05);
 // ---- 2: the script — Aadhaar "in a case", a fake warrant, "stay on camera, tell no one" ----
 const SCRIPT=[{t:0.35,side:'in',text:'Your Aadhaar is linked to a money-laundering case.',time:'11:49 PM'},
   {t:1.3,side:'in',file:'Arrest_Warrant.pdf',fileMeta:'PDF · 1 page',fileExt:'PDF',time:'11:49 PM'},
-  {t:2.3,side:'in',text:'Stay on camera. Tell no one.',time:'11:50 PM'}];
+  {t:3.0,side:'in',text:'Stay on camera. Tell no one.',time:'11:50 PM'}];
 function sScript(lt,D){lights(lt,0.6);ctx.save();push(lt,D,0.03);
   chatThread(540,880,560,840,{name:'“Police Officer”',status:'on video call · +91 9XXXX XXX17',lt,msgs:SCRIPT,fileColor:RED,avatarColor:'#6f7891'});
-  stamp(700,878,'FAKE',RED,p(lt,1.9,0.35),-0.14,52);
+  stamp(735,890,'FAKE',RED,p(lt,1.9,0.35),-0.14,52);
   ctx.restore();dram(540,1350,{label:'DRAMATISED · masked number'});}
 
 // ---- 3: days on camera — the phone on a stand, "you" in a chair, day counter 1 → 11 ----
@@ -594,7 +594,7 @@ function sWeek(lt,D){ctx.save();push(lt,D,0.025);
   dataCard(80,510,920,430,{value:'11 DAYS',label:'on video calls. A couple in Chandigarh lost ₹1.98 crore in four transfers.',source:'Reported: The North News, 7 Dec 2026',c:RED,size:130,labelSize:36,alpha:eOut(p(lt,0.1,0.3))});
   [['13 DAYS · ₹25 LAKH','A retired bank employee, Prayagraj','Reported: The420, 8 Dec 2026'],['₹22 LAKH','A retired teacher, Jalna: “returned after an inquiry”','Reported: Free Press Journal, 7 Dec 2026']].forEach(([v,l,s],i)=>{
     const e=eOut(p(lt,1.3+i*0.45,0.3));if(e<=0)return;const y=975+i*170;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*40,0);panel(80,y,920,150,{edge:'rgba(255,59,78,0.4)'});
-    txt(v,120,y+60,{size:fit(v,900,DISP,800,46),weight:900,font:DISP,color:RED});txt(l,120,y+102,{size:fit(l,700,BODY,820,28),weight:700});txt(s,120,y+134,{size:20,weight:500,color:DIM});ctx.restore();});
+    txt(v,120,y+60,{size:fit(v,900,DISP,800,46),weight:900,font:DISP,color:RED});txt(l,120,y+104,{size:fit(l,700,BODY,820,30),weight:700});txt(s,120,y+136,{size:22,weight:500,color:DIM});ctx.restore();});
   ctx.restore();}
 
 // ---- 6: the one law card — BNSS s.43(1), arrest how made ----
@@ -650,16 +650,16 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
 // ---- 9: screenshot card (holds 3 s) ----
 const FLAGS=['A video call from “police”, “CBI” or a “judge”','“Stay on camera. Tell no one.”','“Move your money to verify it.”'];
 const ACTS=['Cut the call.','Tell your family.','Report: 1930 · cybercrime.gov.in'];
-function sShot(lt,D){const a=eOut(p(lt,0.0,0.3));if(a<=0)return;const x=70,y=430,w=940,h=940;ctx.save();ctx.globalAlpha*=a;panel(x,y,w,h,{fill:'#191b20',edge:'rgba(255,255,255,0.35)'});
+function sShot(lt,D){const a=eOut(p(lt,0.0,0.3));if(a<=0)return;const x=70,y=430,w=940,h=900;ctx.save();ctx.globalAlpha*=a;panel(x,y,w,h,{fill:'#191b20',edge:'rgba(255,255,255,0.35)'});
   const br=44;stroke(WH,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+72,{size:44,weight:900,font:DISP,align:'center',ls:4});
   const t2='“DIGITAL ARREST”? IT’S A SCAM.';txt(t2,x+w/2,y+120,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:RED});
   ctx.fillStyle='rgba(255,255,255,0.18)';ctx.fillRect(x+48,y+146,w-96,2);
-  let yy=y+214;const sec=(label,items,c,icon,base)=>{const e=eOut(p(lt,base-0.15,0.25));txt(label,x+60,yy,{size:26,weight:900,ls:4,color:c,alpha:e});yy+=62;
-    items.forEach((it,i)=>{const k=eOut(p(lt,base+i*0.16,0.25));const L=wrap(it,w-190,font(700,33));if(k>0){ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-40,0);
+  let yy=y+226;const sec=(label,items,c,icon,base)=>{const e=eOut(p(lt,base-0.15,0.25));txt(label,x+60,yy,{size:26,weight:900,ls:4,color:c,alpha:e});yy+=62;
+    items.forEach((it,i)=>{const k=eOut(p(lt,base+i*0.12,0.22));const L=wrap(it,w-190,font(700,37));if(k>0){ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-40,0);
       ctx.fillStyle=c+'33';ctx.beginPath();ctx.arc(x+92,yy-11,24,0,7);ctx.fill();if(icon==='x')iCross(x+92,yy-11,20,c);else iCheck(x+92,yy-11,22,c,clamp(k*1.5));
-      L.forEach((l,j)=>txt(l,x+136,yy+j*42,{size:33,weight:700}));ctx.restore();}yy+=Math.max(70,L.length*42+30);});yy+=26;};
-  sec('RED FLAGS',FLAGS,RED,'x',0.25);sec('DO THIS NOW',ACTS,GRN,'check',0.95);
+      L.forEach((l,j)=>txt(l,x+136,yy+j*46,{size:37,weight:700}));ctx.restore();}yy+=Math.max(82,L.length*46+36);});yy+=34;};
+  sec('RED FLAGS',FLAGS,RED,'x',0.2);sec('DO THIS NOW',ACTS,GRN,'check',0.7);
   ctx.restore();const f=p(lt,3.0,0.35);if(f>0&&f<1){ctx.fillStyle=`rgba(255,255,255,${0.5*(1-f)})`;ctx.fillRect(0,0,W,H);}}
 
 // ---- 10: outro — send line (spoken + caption + title), logo, disclaimer, laws cited ----
@@ -690,9 +690,9 @@ window.EPISODE={
      cap:'Arrested on a video call? No such arrest exists.',capKey:'no|exists.',
      pops:[[0.05,520,0.1],[0.6,700,0.07]],impacts:[[0.05,0.85,14],[0.6,0.6,8]],risers:[0.0],
      vo:'Video call पर arrest? ऐसा कोई arrest होता ही नहीं।'},
-    {id:'script',fn:sScript,dur:4.2,min:3.4,title:'The Script',key:'Script',
+    {id:'script',fn:sScript,dur:4.2,min:3.6,title:'The Script',key:'Script',
      cap:'“Your Aadhaar is in a money-laundering case. Stay on camera.”',capKey:'camera.”',
-     stings:[0.02],pops:[[0.35,620],[1.3,700],[2.3,620]],impacts:[[1.9,0.7,10]],typing:[[0.0,0.35],[0.6,1.3],[1.6,2.3]],chimes:[0.35],
+     stings:[0.02],pops:[[0.35,620],[1.3,700],[3.0,620]],impacts:[[1.9,0.7,10]],typing:[[0.0,0.35],[0.6,1.3],[2.3,3.0]],chimes:[0.35],
      vo:'Call आता है: आपका Aadhaar money laundering में है, camera on रखिए।'},
     {id:'days',fn:sDays,dur:4.0,min:3.0,title:'Days on Camera',key:'Camera',
      cap:'Then days on camera, and you’re told to tell no one.',capKey:'days|no',
@@ -720,7 +720,7 @@ window.EPISODE={
      vo:'अभी WhatsApp में Silence unknown callers on कर लीजिए।'},
     {id:'shot',fn:sShot,dur:4.0,min:4.0,title:'Your Checklist',key:'Checklist',
      cap:'Cut the call. Tell your family. Call 1930.',capKey:'1930.',
-     pops:[[0.25,520,0.05],[0.41,560,0.05],[0.57,600,0.05],[0.95,640,0.05],[1.11,680,0.05],[1.27,720,0.05]],impacts:[[3.0,0.4,4]],
+     pops:[[0.2,520,0.05],[0.32,560,0.05],[0.44,600,0.05],[0.7,640,0.05],[0.82,680,0.05],[0.94,720,0.05]],impacts:[[3.0,0.4,4]],
      vo:'call काटिए, घरवालों को बताइए, one nine three zero मिलाइए।'},
     {id:'outro',fn:sOut,dur:3.0,min:3.0,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
