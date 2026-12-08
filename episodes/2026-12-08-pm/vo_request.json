@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "चार हज़ार में bank account किराए पर दिया? जाँच सीधे आपके नाम तक आएगी।"
+  },
+  {
+   "scene": "ask",
+   "text": "वो passbook, card, SIM और password ले लेते हैं। account उनका, नाम आपका।"
+  },
+  {
+   "scene": "layers",
+   "text": "ठगी का पैसा पहले आपके account में आता है, फिर आगे बँट जाता है।"
+  },
+  {
+   "scene": "trail",
+   "text": "scammer छिपा रहता है। account पर नाम, पता, phone, सब आपका।"
+  },
+  {
+   "scene": "data",
+   "text": "इंदौर में पुलिस ने ऐसे करीब एक सौ बीस account holders पकड़े, ज़्यादातर बीस से तीस साल के।"
+  },
+  {
+   "scene": "law",
+   "text": "ठगी का पैसा कानून में stolen property है। जानते-बूझते लिया, तो case आप पर भी बन सकता है।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी bank app में Cards देखिए। जो card पास नहीं, उसे block कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये list screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये reel अपने छोटे भाई या बहन को भेजिए।"
+  }
+ ]
+}
