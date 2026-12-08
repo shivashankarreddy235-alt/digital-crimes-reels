@@ -14,9 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.8,
   "cover": "A: ₹4,000 FOR YOUR ACCOUNT? / THE TRAIL ENDS AT YOUR NAME. (cover.jpg); B RENTED OUT YOUR ACCOUNT? / POLICE FIND YOUR NAME FIRST. and C THEIR SCAM. / YOUR NAME ON THE ACCOUNT. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Morning build 8 Dec 2026 (9:40 AM run). No planned row for 8 Dec 8 PM (the strategy doc's 14-reel table ended at EP29); the trend scan picked the Tuesday 8 PM Follow the Money topic from the topic banks with a fresh peg (21/25: Ahmedabad ₹4,000 account, 6 Dec; mule-account arrests in several states, 30 Nov – 2 Dec; Indore Operation Matrix). Facts verified (sources.md); PMLA exposure left out (not verified). First voice take ran 45.4 s, so three lines were shortened and regenerated (40.8 s). Built and passed the pre-post checklist 2026-12-08T10:06:02+05:30.",
-  "review_thread_id": null,
-  "review_message_ids": [],
+  "note": "Morning build 8 Dec 2026 (9:40 AM run). No planned row for 8 Dec 8 PM (the strategy doc's 14-reel table ended at EP29); the trend scan picked the Tuesday 8 PM Follow the Money topic from the topic banks with a fresh peg (21/25: Ahmedabad ₹4,000 account, 6 Dec; mule-account arrests in several states, 30 Nov – 2 Dec; Indore Operation Matrix). Facts verified (sources.md); PMLA exposure left out (not verified). First voice take ran 45.4 s, so three lines were shortened and regenerated (40.8 s). Built and passed the pre-post checklist 2026-12-08T10:06:02+05:30. | Review emailed 8 Dec 2026, morning build (thread 1a253f11bfeda9bd), asking for POST.",
+  "review_thread_id": "1a253f11bfeda9bd",
+  "review_message_ids": [
+    "1a253f11bfeda9bd"
+  ],
   "handled_reply_ids": [],
   "reminder_sent": false
 }
