@@ -8,7 +8,7 @@
   },
   {
    "scene": "ask",
-   "text": "वो passbook, card, SIM और password ले लेते हैं। account उनका, नाम आपका।"
+   "text": "passbook, card, SIM और password, सब उनके पास। पर नाम आपका।"
   },
   {
    "scene": "layers",
@@ -20,7 +20,7 @@
   },
   {
    "scene": "data",
-   "text": "इंदौर में पुलिस ने ऐसे करीब एक सौ बीस account holders पकड़े, ज़्यादातर बीस से तीस साल के।"
+   "text": "इंदौर में पकड़े गए ऐसे लोगों में, ज़्यादातर बीस से तीस साल के थे।"
   },
   {
    "scene": "law",
@@ -28,7 +28,7 @@
   },
   {
    "scene": "check",
-   "text": "अभी bank app में Cards देखिए। जो card पास नहीं, उसे block कीजिए।"
+   "text": "bank app में Cards देखिए। जो card पास नहीं, उसे block कीजिए।"
   },
   {
    "scene": "shot",
