@@ -14,11 +14,12 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 41.1,
   "cover": "A: LOAN APP READ YOUR CONTACTS? / RBI’S RULES SAY NO. (cover.jpg); B ₹3,000 LOAN APP. / NOW YOUR MOTHER GETS MESSAGES. and C BEFORE YOU BORROW, / CHECK RBI’S LIST. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Morning build 7 Dec 2026 (9:40 AM run). Calendar row 28 (planned loan-app Scam Alert) kept after the trend scan (21/25; no fresh story reached 20 with a verifiable source). Facts verified (sources.md); BNS s.308 dropped (bare-Act text not reachable); interest-rate figures dropped (blog sources only). First voice take ran 45.2 s, so three lines were cut and regenerated (41.1 s). Built and passed the pre-post checklist 2026-12-07T09:59:09+05:30. | Review emailed 7 Dec 2026, morning build (thread 1a24ec7ab23be6d7), asking for POST. | Reminder sent in the thread 7:51 PM Mon 7 Dec (msg 1a250e14508bbc18): no reply yet; goes out only on POST.",
+  "note": "Morning build 7 Dec 2026 (9:40 AM run). Calendar row 28 (planned loan-app Scam Alert) kept after the trend scan (21/25; no fresh story reached 20 with a verifiable source). Facts verified (sources.md); BNS s.308 dropped (bare-Act text not reachable); interest-rate figures dropped (blog sources only). First voice take ran 45.2 s, so three lines were cut and regenerated (41.1 s). Built and passed the pre-post checklist 2026-12-07T09:59:09+05:30. | Review emailed 7 Dec 2026, morning build (thread 1a24ec7ab23be6d7), asking for POST. | Reminder sent in the thread 7:51 PM Mon 7 Dec (msg 1a250e14508bbc18): no reply yet; goes out only on POST. | Owner replied POST by email at 1:44 AM IST, 8 Dec (msg 1a252246a00c80ab), after the 8:00 PM 7 Dec slot and after the reel's date. Not posted (no posting on a later date without the owner saying so). 6:50 AM 8 Dec review check asked in the thread (msg 1a2533e20e738366) whether to post it now or skip it; status stays pending until he answers.",
   "review_thread_id": "1a24ec7ab23be6d7",
   "review_message_ids": [
     "1a24ec7ab23be6d7",
-    "1a250e14508bbc18"
+    "1a250e14508bbc18",
+    "1a2533e20e738366"
   ],
   "handled_reply_ids": [
     "1a252246a00c80ab"

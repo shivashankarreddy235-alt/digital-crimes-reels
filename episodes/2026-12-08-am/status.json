@@ -14,10 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 42.0,
   "cover": "A: CAN POLICE READ / YOUR WHATSAPP? (cover.jpg); B NOT EVEN WHATSAPP / CAN READ YOUR CHATS. and C WHATSAPP DOESN’T KEEP YOUR CHATS. / YOUR PHONE DOES. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Evening build 7 Dec 2026 (6:40 PM run). Calendar row 29 (planned Forensics File) kept after the trend scan (22/25; no big breaking news; Kerala HC s.94 BNSS ruling of 24 Nov noted, not used). Facts verified (sources.md); BNSS s.94 left out (bare text not reachable this run + Kerala HC ruling); WhatsApp's law-enforcement FAQ not reachable, so the reel relies on its privacy policy and EFF. Voice ok on the first take (42.0 s). Built and passed the pre-post checklist 2026-12-07T19:02:17+05:30. | Review emailed 7 Dec 2026, evening build (thread 1a250b5279886c4a), asking for POST. | Owner replied POST by email at 1:44 AM IST, 8 Dec (msg 1a252249c0aab710); approved 2026-12-08T06:51:22+05:30 by the 6:50 AM review-check run; Run B posts it at 7:00 AM.",
+  "note": "Evening build 7 Dec 2026 (6:40 PM run). Calendar row 29 (planned Forensics File) kept after the trend scan (22/25; no big breaking news; Kerala HC s.94 BNSS ruling of 24 Nov noted, not used). Facts verified (sources.md); BNSS s.94 left out (bare text not reachable this run + Kerala HC ruling); WhatsApp's law-enforcement FAQ not reachable, so the reel relies on its privacy policy and EFF. Voice ok on the first take (42.0 s). Built and passed the pre-post checklist 2026-12-07T19:02:17+05:30. | Review emailed 7 Dec 2026, evening build (thread 1a250b5279886c4a), asking for POST. | Owner replied POST by email at 1:44 AM IST, 8 Dec (msg 1a252249c0aab710); approved 2026-12-08T06:51:22+05:30 by the 6:50 AM review-check run; Run B posts it at 7:00 AM. Confirmation sent in the thread (msg 1a2533dccf3778d9).",
   "review_thread_id": "1a250b5279886c4a",
   "review_message_ids": [
-    "1a250b5279886c4a"
+    "1a250b5279886c4a",
+    "1a2533dccf3778d9"
   ],
   "handled_reply_ids": [
     "1a252249c0aab710"
