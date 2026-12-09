@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके नाम पर एक SIM, जो आपने कभी ली ही नहीं।"
+  },
+  {
+   "scene": "scan",
+   "text": "Free SIM या Aadhaar update के नाम पर, दुकान पर आपका अंगूठा scan होता है।"
+  },
+  {
+   "scene": "how",
+   "text": "उसी scan से आपके नाम पर SIM चालू होती है, फिर एक और।"
+  },
+  {
+   "scene": "away",
+   "text": "ये extra SIMs दूसरे राज्य के cyber criminals तक पहुँचती हैं।"
+  },
+  {
+   "scene": "trail",
+   "text": "Scam call trace हो, तो SIM के record में नाम आपका निकलता है।"
+  },
+  {
+   "scene": "week",
+   "text": "इस हफ़्ते की खबर: Karnataka में ऐसी चार सौ छब्बीस SIMs, उनतालीस लोगों के नाम पर।"
+  },
+  {
+   "scene": "law",
+   "text": "कानून: धोखे से SIM लेना अपराध है, तीन साल तक जेल या पचास लाख जुर्माना।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी Sanchar Saathi पर अपने नाम के नंबर देखिए, अनजान नंबर report कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "अंगूठा सिर्फ़ अपनी SIM के लिए दीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने parents को ज़रूर भेजिए।"
+  }
+ ]
+}
