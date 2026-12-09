@@ -515,13 +515,13 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);
   pill(540,742,'REGISTERED TO:  YOU',WH,{size:30,ls:3,fillA:'1c',weight:900});
   // the call log of that SIM — somewhere else
   panel(110,800,860,500,{fill:'#16181d',edge:'rgba(255,59,78,0.45)'});
-  txt('CALL LOG · SIM +91 9XXXX XX317',150,858,{size:fit('CALL LOG · SIM +91 9XXXX XX317',800,BODY,560,26),weight:800,ls:2});
-  const lo='📍 Another state';pill(930,846,'USED IN: ANOTHER STATE',RED,{size:18,ls:2,align:'right',fillA:'2a',weight:900});
+  txt('CALL LOG · +91 9XXXX XX317',150,858,{size:fit('CALL LOG · +91 9XXXX XX317',800,BODY,420,26,2),weight:800,ls:2});
+  pill(930,846,'USED IN: ANOTHER STATE',RED,{size:18,ls:2,align:'right',fillA:'2a',weight:900});
   ctx.fillStyle='rgba(255,255,255,0.15)';ctx.fillRect(150,880,780,2);
   const n=Math.min(CALLS.length,2+Math.floor(lt/0.55));
-  for(let i=0;i<n;i++){const [no,du,tm]=CALLS[i];const e=i<2?1:eOut(p(lt,(i-1)*0.55,0.25));const y=920+i*72;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*-30,0);
+  for(let i=0;i<n;i++){const [no,du,tm]=CALLS[i];const e=i<2?1:eOut(p(lt,(i-1)*0.55,0.25));const y=905+i*64;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*-30,0);
     txt(no,150,y+34,{size:30,weight:700,font:MONO});txt(du,760,y+34,{size:26,weight:600,font:MONO,color:DIM,align:'right'});txt(tm,930,y+34,{size:24,weight:600,color:RED,align:'right'});ctx.restore();}
-  const cnt=37+Math.floor(lt*3.2);txt('Calls today: '+cnt,150,1282,{size:26,weight:800,color:RED});
+  const cnt=37+Math.floor(lt*3.2);txt('Calls today: '+cnt,150,1272,{size:26,weight:800,color:RED});
   ctx.restore();
   dram(540,1350,{label:'DRAMATISED · masked numbers'});}
 
@@ -544,13 +544,13 @@ function sScan(lt,D){ctx.save();push(lt,D,0.03);
   const k=eOut(p(lt,0.3,0.4));const ty=lerp(820,968,k);ctx.save();ctx.fillStyle='#c7a183';rr(dx-62,ty-150,124,170,60);ctx.fill();
   ctx.fillStyle='rgba(0,0,0,0.12)';rr(dx-44,ty-126,88,60,26);ctx.fill();ctx.restore();
   // the print it reads
-  const fk=clamp((lt-0.8)/1.2);if(fk>0){fprint(880,840,110,GRN,fk);txt('PRINT READ',880,960,{size:22,weight:900,ls:3,align:'center',color:GRN,alpha:fk});}
+  const fk=clamp((lt-0.8)/1.2);if(fk>0){fprint(880,840,110,GRN,fk);txt('PRINT READ',880,990,{size:22,weight:900,ls:3,align:'center',color:GRN,alpha:fk});}
   const m=eOut(p(lt,2.3,0.3));if(m>0)pill(dx,1140,'✓  MATCHED · e-KYC',GRN,{size:30,ls:2,fillA:'2a',alpha:m,weight:900});
   ctx.restore();dram(540,1350,{label:'DRAMATISED · built from reported cases'});}
 
 // ---- 3: how it works — thumb → ID check → SIM in your name … then another ----
 function node(x,y,w,h,label,subl,a,c){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*18);panel(x-w/2,y-h/2,w,h,{edge:c,fill:'rgba(255,255,255,0.04)'});
-  txt(label,x,y+h/2-48,{size:fit(label,900,BODY,w-30,26,2),weight:900,ls:2,align:'center',color:c});if(subl)txt(subl,x,y+h/2-16,{size:fit(subl,600,BODY,w-30,22),weight:600,align:'center',color:DIM});ctx.restore();}
+  txt(label,x,y+h/2-52,{size:fit(label,900,BODY,w-24,30,1),weight:900,ls:1,align:'center',color:c});if(subl)txt(subl,x,y+h/2-16,{size:fit(subl,600,BODY,w-24,26),weight:600,align:'center',color:DIM});ctx.restore();}
 function sHow(lt,D){ctx.save();push(lt,D,0.03);
   const y=600,a1=eOut(p(lt,0.0,0.3)),a2=eOut(p(lt,0.55,0.3)),a3=eOut(p(lt,1.1,0.3));
   node(200,y,250,250,'YOUR THUMB','biometric scan',a1,WH);if(a1>0)fprint(200,y-30,70,WH,a1);
@@ -559,10 +559,10 @@ function sHow(lt,D){ctx.save();push(lt,D,0.03);
   arrowLine(675,y,750,y,p(lt,0.9,0.25),GRN);
   node(880,y,250,250,'TELECOM','issues the SIM',a3,WH);if(a3>0){ctx.save();ctx.globalAlpha*=a3;iPhone(880,y-40,56,WH);ctx.restore();}
   // SIMs come out — the first one yours, then more in your name
-  const out=[[540,1.5,WH,'SIM 1 · YOURS'],[260,2.4,RED,'SIM 2 · NOT YOURS'],[820,2.8,RED,'SIM 3 · NOT YOURS']];
+  const out=[[540,1.5,WH,'YOURS'],[230,2.4,RED,'NOT YOURS'],[850,2.8,RED,'NOT YOURS']];
   out.forEach(([x,t0,c,l])=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;const yy=lerp(760,960,e);
     ctx.save();stroke(c==RED?'rgba(255,59,78,0.5)':'rgba(255,255,255,0.35)',3);ctx.setLineDash([8,8]);ctx.beginPath();ctx.moveTo(880,y+125);ctx.quadraticCurveTo(x,y+200,x,yy-90);ctx.stroke();ctx.restore();
-    simTag(x,yy,120,c,l,e,{glow:c==RED?24:0,lsz:fit(l,800,BODY,300,26)});});
+    simTag(x,yy,120,c,l,e,{glow:c==RED?24:0,lsz:32});});
   const na=eOut(p(lt,3.1,0.3));if(na>0)pill(540,1260,'ALL IN YOUR NAME',RED,{size:34,ls:4,fillA:'2a',alpha:na,weight:900});
   ctx.restore();}
 
@@ -592,13 +592,13 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.03);
     txt('SUBSCRIBER RECORD',130,604,{size:30,weight:900,ls:4});pill(950,592,'MOCK · invented values',DIM,{size:18,ls:2,align:'right',fillA:'22'});
     ctx.fillStyle='rgba(255,255,255,0.18)';ctx.fillRect(130,630,820,2);ctx.restore();}
   const rows=[['Mobile number','+91 9XXXX XX317'],['Name',null],['ID check','e-KYC · biometric ✓'],['Activated','23 Oct · shop counter'],['Used in','another state'],['Calls, 30 days','1,240']];
-  rows.forEach(([k,v],i)=>{const e=eOut(p(lt,0.7+i*0.18,0.22));if(e<=0)return;const y=660+i*100;ctx.save();ctx.globalAlpha*=e;
+  rows.forEach(([k,v],i)=>{const e=eOut(p(lt,0.7+i*0.18,0.22));if(e<=0)return;const y=655+i*92;ctx.save();ctx.globalAlpha*=e;
     const hot=i===1&&lt>2.0;if(hot){rr(110,y,860,88,14);ctx.fillStyle='rgba(255,59,78,0.16)';ctx.fill();stroke(RED,3);ctx.stroke();}
     txt(k,140,y+56,{size:28,weight:600,color:DIM});
     if(i===1){const masked='R**** K*****';const sh=clamp((lt-2.0)/0.4);const s=sh<=0?masked:(sh<1?'YOUR NAME'.slice(0,Math.ceil(9*sh))+masked.slice(Math.ceil(9*sh)):'YOUR NAME');
       txt(s,940,y+58,{size:38,weight:900,font:sh>0?BODY:MONO,align:'right',color:sh>0?RED:WH});}
     else txt(v,940,y+56,{size:fit(v,700,MONO,480,30),weight:700,font:MONO,align:'right',color:i===4?RED:WH});ctx.restore();});
-  stamp(560,1250,'TRACED TO YOU',RED,p(lt,2.6,0.35),-0.06,46);
+  stamp(560,1262,'TRACED TO YOU',RED,p(lt,2.6,0.35),-0.06,46);
   ctx.restore();}
 
 // ---- 6: this week — the one data card (reported, sourced, no names) ----
@@ -697,7 +697,7 @@ window.EPISODE={
     {id:'scan',fn:sScan,dur:4.2,min:3.0,title:'One Thumb',key:'Thumb',
      cap:'A “free SIM” or an “Aadhaar update” at a shop: your thumb on a scanner.',capKey:'thumb',
      stings:[0.02],pops:[[0.15,620],[1.0,660],[0.7,520,0.06]],impacts:[[0.7,0.5,6],[2.3,0.6,8]],chimes:[2.3],
-     vo:'Free SIM या Aadhaar update के नाम पर, दुकान पर आपका अंगूठा scan होता है।'},
+     vo:'Free SIM या Aadhaar update के बहाने, आपका अंगूठा scan होता है।'},
     {id:'how',fn:sHow,dur:4.4,min:3.6,title:'How It Works',key:'Works',
      cap:'The scan proves it’s you. A SIM goes live in your name. Then another.',capKey:'another.',
      stings:[0.02],pops:[[0.0,560],[0.55,620],[1.1,680],[1.5,720],[2.4,600],[2.8,600]],impacts:[[2.4,0.7,10],[3.1,0.6,8]],
@@ -711,13 +711,13 @@ window.EPISODE={
      stings:[0.02],pops:[[0.0,600],[0.3,640],[0.6,680],[0.7,560,0.05],[0.88,560,0.05],[1.06,560,0.05],[1.24,560,0.05]],typing:[[2.0,2.4]],impacts:[[2.6,0.8,12]],
      vo:'Scam call trace हो, तो SIM के record में नाम आपका निकलता है।'},
     {id:'week',fn:sWeek,dur:4.4,min:3.2,title:'This Week',key:'Week',
-     cap:'Reported this week: 426 such SIMs in Karnataka, on 39 people’s identities.',capKey:'426|39',
+     cap:'Reported this week: 426 such SIMs seized in Karnataka.',capKey:'426',
      stings:[0.02],pops:[[0.1,560],[1.5,640]],impacts:[[0.15,0.7,10]],
-     vo:'इस हफ़्ते की खबर: Karnataka में ऐसी चार सौ छब्बीस SIMs, उनतालीस लोगों के नाम पर।'},
+     vo:'इस हफ़्ते की खबर: ऐसी चार सौ छब्बीस SIMs पकड़ी गईं।'},
     {id:'law',fn:sLaw,dur:4.6,min:3.6,title:'The Law',key:'Law',
-     cap:'The law: a SIM got by fraud or personation means up to 3 years, or a ₹50 lakh fine.',capKey:'3|₹50',
+     cap:'The law: getting a SIM by fraud is an offence. Up to 3 years.',capKey:'offence.|3',
      stings:[0.02],typing:[[0.25,1.9]],impacts:[[0.15,0.7,10],[2.4,0.6,8]],pops:[[2.0,700],[2.4,560]],
-     vo:'कानून: धोखे से SIM लेना अपराध है, तीन साल तक जेल या पचास लाख जुर्माना।'},
+     vo:'कानून: धोखे से SIM लेना अपराध है, तीन साल तक की सज़ा।'},
     {id:'check',fn:sCheck,dur:4.4,min:3.4,title:'Check Now',key:'Now',
      cap:'Sanchar Saathi: see every number in your name. Report the ones you didn’t take.',capKey:'Report',
      stings:[0.02],pops:[[0.45,760,0.06],[0.9,600],[1.1,500,0.04],[1.2,500,0.04],[1.3,500,0.04],[1.4,500,0.04],[1.5,500,0.04],[1.6,500,0.04],[1.8,640],[2.5,880,0.08]],impacts:[[2.75,0.5,6]],
