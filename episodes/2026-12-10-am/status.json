@@ -1,0 +1,22 @@
+{
+  "episode": 32,
+  "date": "2026-12-10",
+  "slot": "am",
+  "topic": "A SIM in your name. You never took it. — how a SIM is issued on a biometric ID check (thumb → e-KYC → SIM), and how a thumb given at a shop for a \"free SIM\" or an \"Aadhaar update\" can put extra SIMs in your name; the extra SIMs go to cyber criminals in another state, so a traced scam call shows your name (masked mock subscriber record); data card: 426 SIMs seized in Tumakuru, Karnataka, allegedly made on at least 39 people's identities (Daijiworld, The420, 8 Dec 2026) + Nuh, Haryana, 7 arrested over SIMs in other people's names (UNI, 7 Dec); law card Telecommunications Act 2023 s.42(3)(e) (SIMs obtained through fraud, cheating or personation: up to 3 years, or fine up to ₹50 lakh, or both); one-minute check: Sanchar Saathi › mobile connections in your name, report numbers you didn't take; send line \"Send this to your parents.\"",
+  "series": "Tech Decoded",
+  "audience": "Everyone with a mobile number in their name; parents and older relatives offered a \"free SIM\" or an \"Aadhaar update\" at a shop, reached through their children; send line: your parents",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 42.5,
+  "cover": "A: A SIM IN YOUR NAME? / YOU NEVER TOOK IT. (cover.jpg); B YOUR THUMB. / THEIR SIM. and C CHECK THE SIMS / IN YOUR NAME. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 9 Dec 2026 (6:40 PM run). No planned row for 10 Dec 7 AM (Tech Decoded); the trend scan picked the topic bank's first Tech Decoded topic (\"A SIM in your name\") with a fresh angle (24/25): biometric scans taken for a 'free SIM' or an 'Aadhaar update' used for extra SIMs (Karnataka, reported 8 Dec; Nuh, 7 Dec). No reel was built or committed for the 9 Dec 8 PM slot, so this is EP32. Facts verified (sources.md); IT Act s.66C and BNS s.319 left out (re-check pages refused this run). First voice take ran 46.5 s, so three lines were shortened (42.5 s). Built and passed the pre-post checklist 2026-12-09T19:03:36+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
