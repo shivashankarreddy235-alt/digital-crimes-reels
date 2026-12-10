@@ -7,10 +7,10 @@
   "audience": "Everyone with a mobile number in their name; parents and older relatives offered a \"free SIM\" or an \"Aadhaar update\" at a shop, reached through their children; send line: your parents",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-10T16:51:02+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-10T16:51:58+05:30",
+  "media_id": "18129073301314119",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 42.5,
   "cover": "A: A SIM IN YOUR NAME? / YOU NEVER TOOK IT. (cover.jpg); B YOUR THUMB. / THEIR SIM. and C CHECK THE SIMS / IN YOUR NAME. rendered (cover_B.jpg, cover_C.jpg)",
@@ -23,5 +23,6 @@
   "handled_reply_ids": [
     "1a25faa79fc72b26"
   ],
-  "reminder_sent": true
+  "reminder_sent": true,
+  "permalink": "https://www.instagram.com/reel/DgxCNBipREi/"
 }
