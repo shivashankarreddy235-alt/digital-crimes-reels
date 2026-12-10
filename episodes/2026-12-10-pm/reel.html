@@ -581,20 +581,20 @@ function sPay(lt,D){ctx.save();push(lt,D,0.03);
   rr(S.x+20,S.y+14,S.w-40,58,29);ctx.fillStyle='rgba(255,59,78,0.16)';ctx.fill();txt('sh••••-offer.shop',S.x+S.w/2,S.y+53,{size:26,weight:700,font:MONO,align:'center',color:RED});
   txt('Checkout',S.x+36,S.y+130,{size:40,weight:900,font:DISP});
   txt('Latest phone · 256 GB',S.x+36,S.y+178,{size:26,weight:600,color:DIM});txt('₹19,999',S.x+S.w-36,S.y+178,{size:28,weight:800,align:'right'});
-  const sent=lt>2.1;
+  const sent=lt>1.6;
   FIELDS.forEach(([k,v],i)=>{const y=S.y+215+i*124;txt(k,S.x+36,y+26,{size:24,weight:600,color:DIM});
     rr(S.x+30,y+40,S.w-60,70,14);ctx.fillStyle=sent?'rgba(255,59,78,0.14)':'rgba(255,255,255,0.07)';ctx.fill();if(sent){stroke(RED,2);ctx.stroke();}
-    const t0=0.2+i*0.55,n=Math.floor(clamp((lt-t0)/0.45)*v.length);txt(v.slice(0,n),S.x+52,y+88,{size:fit(v,700,MONO,S.w-110,30),weight:700,font:MONO});});
+    const t0=0.15+i*0.4,n=Math.floor(clamp((lt-t0)/0.35)*v.length);txt(v.slice(0,n),S.x+52,y+88,{size:fit(v,700,MONO,S.w-110,30),weight:700,font:MONO});});
   const by=S.y+600;rr(S.x+30,by,S.w-60,80,40);ctx.fillStyle=GRN;ctx.fill();iCard(S.x+92,by+40,24,'#062414');txt('Pay ₹19,999',S.x+S.w/2+20,by+52,{size:32,weight:900,align:'center',color:'#062414'});
-  tap(lt,1.85,S.x+S.w/2,by+40);
+  tap(lt,1.4,S.x+S.w/2,by+40);
   // the details fly to the scammers
-  const T=[880,640];const tk=eOut(p(lt,2.2,0.3));
+  const T=[880,640];const tk=eOut(p(lt,1.6,0.3));
   if(tk>0){ctx.save();ctx.globalAlpha*=tk;panel(T[0]-120,T[1]-110,240,220,{edge:RED,fill:'rgba(255,59,78,0.10)',lw:3});iWarn(T[0],T[1]-30,44,RED);
     txt('SCAMMERS',T[0],T[1]+62,{size:30,weight:900,ls:2,align:'center',color:RED});ctx.restore();}
-  ['CARD NO.','EXPIRY','CVV'].forEach((l,i)=>{const q=clamp((lt-2.3-i*0.22)/0.75);if(q<=0)return;const e=eInOut(q);
-    const x0=S.x+S.w-40,y0=S.y+290+i*124,x=lerp(x0,T[0],e),y=lerp(y0,T[1]+80,e)-Math.sin(e*Math.PI)*120;
-    if(q<1)pill(x,y,l,RED,{size:22,ls:2,fillA:'44',weight:900});});
-  const sa=eOut(p(lt,3.1,0.3));if(sa>0){txt('NOW',880,800,{size:34,weight:900,ls:3,align:'center',color:WH,alpha:sa});txt('THEIRS',880,842,{size:34,weight:900,ls:3,align:'center',color:RED,alpha:sa});}
+  ['CARD NO.','EXPIRY','CVV'].forEach((l,i)=>{const q=clamp((lt-1.7-i*0.18)/0.6);if(q<=0)return;const e=eInOut(q);
+    const x0=S.x+S.w-40,y0=S.y+290+i*124,x=lerp(x0,T[0],e),y=lerp(y0,T[1]-30,e)-Math.sin(e*Math.PI)*120;
+    if(q<1)pill(x,y,l,RED,{size:22,ls:2,fillA:'44',weight:900,alpha:clamp((1-q)*4)});});
+  const sa=eOut(p(lt,2.5,0.3));if(sa>0){txt('NOW',880,800,{size:34,weight:900,ls:3,align:'center',color:WH,alpha:sa});txt('THEIRS',880,842,{size:34,weight:900,ls:3,align:'center',color:RED,alpha:sa});}
   ctx.restore();dram(540,1350,{label:'DRAMATISED · masked card number'});}
 
 // ---- 5: then payments you never made ----
@@ -710,7 +710,7 @@ window.EPISODE={
      vo:'Website असली दुकान जैसी दिखती है, पर address अलग है।'},
     {id:'pay',fn:sPay,dur:4.2,min:3.6,title:'Card Details',key:'Card',
      cap:'You pay by card. Your card details go to the scammers.',capKey:'scammers.',
-     stings:[0.02],typing:[[0.2,1.6]],pops:[[1.85,820,0.08],[2.3,600],[2.52,640],[2.74,680]],impacts:[[2.2,0.6,8]],risers:[1.9],
+     stings:[0.02],typing:[[0.15,1.3]],pops:[[1.4,820,0.08],[1.7,600],[1.88,640],[2.06,680]],impacts:[[1.6,0.6,8]],risers:[1.45],
      vo:'Card से pay किया, और details ठगों के पास।'},
     {id:'debit',fn:sDebit,dur:4.0,min:3.2,title:'Not You',key:'You',
      cap:'Then come payments you never made.',capKey:'never',
