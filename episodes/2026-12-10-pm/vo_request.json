@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "सबसे ऊपर वाला search result, नकली दुकान हो सकता है।"
+  },
+  {
+   "scene": "ad",
+   "text": "Sponsored यानी ad, पैसे देकर ऊपर लगाया गया।"
+  },
+  {
+   "scene": "clone",
+   "text": "Website असली दुकान जैसी दिखती है, पर address अलग है।"
+  },
+  {
+   "scene": "pay",
+   "text": "Card से pay किया, और details ठगों के पास।"
+  },
+  {
+   "scene": "debit",
+   "text": "फिर ऐसे payments, जो आपने कभी किए ही नहीं।"
+  },
+  {
+   "scene": "week",
+   "text": "इस हफ़्ते Maharashtra Cyber ने इन fake ads पर चेतावनी दी।"
+  },
+  {
+   "scene": "law",
+   "text": "कानून: online किसी और का रूप धरकर ठगी, तीन साल तक की सज़ा।"
+  },
+  {
+   "scene": "check",
+   "text": "Ad से खरीदने से पहले, तीन dots दबाकर देखिए ad किसने दिया।"
+  },
+  {
+   "scene": "shot",
+   "text": "Brand के अपने app से खरीदिए, पैसे कटें तो तुरंत 1930।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video घर में online shopping करने वाले को भेजिए।"
+  }
+ ]
+}
