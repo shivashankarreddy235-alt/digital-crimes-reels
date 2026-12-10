@@ -1,0 +1,22 @@
+{
+  "episode": 34,
+  "date": "2026-12-11",
+  "slot": "am",
+  "topic": "An app from a link can send your OTPs to scammers. — a \"government\" or bill app sent as a link is an APK; it asks to send and view SMS; once allowed, OTPs are copied to the gang's server (dramatised, invented app, masked); the trail: analysis of the app file led investigators to the alleged developers (Surat, IANS 30 Nov 2026); masked mock data screen: a seized database of 37,200 people's banking details (Mumbai case, Aaj Tak 29 Jul / Navbharat 30 Jul 2026); data card: I4C and state police, 49 arrested at 38 places in 8 states over fake government-service apps (Business Today, Open/ANI, 10 Dec 2026); law card IT Act 2000 s.66 r/w s.43(c) (up to 3 years, or fine up to ₹5 lakh, or both); one-minute check: Play Store › profile icon › Play Protect › Settings › Scan apps with Play Protect ON; send line \"Send this to whoever in your family installs apps from links.\"",
+  "series": "Forensics File",
+  "audience": "Everyday Android users and families who get bill, KYC or government-scheme links on WhatsApp or SMS; send line: whoever in your family installs apps from links",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 42.8,
+  "cover": "A: APP FROM A LINK? / IT CAN READ YOUR OTPs. (cover.jpg); B HOW POLICE TRACE / A FAKE APP. and C THE FAKE APP / IS THE CLUE. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 10 Dec 2026 (6:40 PM run). No planned row for 11 Dec 7 AM (Forensics File); the trend scan picked today's I4C crackdown on fake government-service apps (reported 10 Dec) with the topic bank's Forensics File idea 'how a fake app is traced', 24/25 (trends.md). Voice lines cut before the first take; first take ran 42.8 s. Facts verified (sources.md); the single-source Mumbai '1.24 crore SMS' figure and the Gujarat '2,171 APKs' arrest were left out. Built and passed the pre-post checklist 2026-12-10T19:02:19+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}

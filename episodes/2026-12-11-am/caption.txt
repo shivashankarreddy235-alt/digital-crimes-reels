@@ -1,0 +1,11 @@
+An app from a link can send your OTPs to scammers.
+⚖️ For educational purposes only. Not legal advice.
+
+Reported 10 Dec 2026: I4C and state police arrested 49 people in 8 states over fake apps posing as government services. Such an app can ask to read your SMS and copy your OTPs to the gang's server; analysing the app file can lead investigators to its makers. Dishonestly planting such code on someone's device: IT Act s.66 read with s.43(c), up to 3 years, or a fine up to ₹5 lakh, or both (also s.66C, s.66D).
+
+Install apps only from the Play Store; keep Play Protect's "Scan apps" on. Money gone? Call 1930 and your bank at once, or report at cybercrime.gov.in.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #Phishing #DigitalForensics #CyberSafety #DigitalCrimes
