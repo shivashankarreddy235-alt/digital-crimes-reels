@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Link से आया एक app, आपके OTP ठगों तक पहुँचा सकता है।"
+  },
+  {
+   "scene": "allow",
+   "text": "दिखता सरकारी app है, पर SMS पढ़ने की permission माँगता है।"
+  },
+  {
+   "scene": "server",
+   "text": "Allow किया, तो हर OTP उनके server पर।"
+  },
+  {
+   "scene": "trail",
+   "text": "जाँच में यही app file, बनाने वालों तक ले जा सकती है।"
+  },
+  {
+   "scene": "list",
+   "text": "एक case में, सैंतीस हज़ार दो सौ लोगों की bank details मिलीं।"
+  },
+  {
+   "scene": "week",
+   "text": "इस हफ़्ते, fake सरकारी apps पर आठ राज्यों में उनचास गिरफ़्तार।"
+  },
+  {
+   "scene": "law",
+   "text": "क़ानून: किसी के phone में धोखे से virus डालना, तीन साल तक जेल।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी देखिए: Play Protect की settings में scan on हो।"
+  },
+  {
+   "scene": "shot",
+   "text": "App सिर्फ़ Play Store से। पैसे कटें तो तुरंत 1930।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video घर में links से app डालने वाले को भेजिए।"
+  }
+ ]
+}
