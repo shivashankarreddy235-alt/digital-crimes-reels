@@ -14,11 +14,12 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.0,
   "cover": "A: TOP SEARCH RESULT? / IT CAN BE A FAKE SHOP. (cover.jpg); B “SPONSORED” / DOESN’T MEAN SAFE. and C SAME LOOK. / FAKE SHOP. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Morning build 10 Dec 2026 (9:40 AM run). No planned row for 10 Dec 8 PM (Scam Alert); the trend scan picked Maharashtra Cyber's search-engine-fraud advisory (reported 8 Dec), 23/25 (trends.md). Voice lines cut from 121 to 103 words before the first take; first take ran 40.0 s. Facts verified (sources.md); bank-app card controls left out (current RBI page not reachable). Built and passed the pre-post checklist 2026-12-10T10:01:44+05:30. | Review emailed 10 Dec 2026, morning build (thread 1a25e3955ff4a3cd), asking for POST.",
+  "note": "Morning build 10 Dec 2026 (9:40 AM run). No planned row for 10 Dec 8 PM (Scam Alert); the trend scan picked Maharashtra Cyber's search-engine-fraud advisory (reported 8 Dec), 23/25 (trends.md). Voice lines cut from 121 to 103 words before the first take; first take ran 40.0 s. Facts verified (sources.md); bank-app card controls left out (current RBI page not reachable). Built and passed the pre-post checklist 2026-12-10T10:01:44+05:30. | Review emailed 10 Dec 2026, morning build (thread 1a25e3955ff4a3cd), asking for POST. | Owner replied POST by email at 7:06 AM IST, 11 Dec (msg 1a262be563c2d300), after the 8:00 PM 10 Dec slot and after the reel's date. Not posted (no posting on a later date without the owner saying so). 8:50 AM 11 Dec review check asked in the thread (msg 1a2631edad8ebf1d) for POST NOW or SKIP; status stays pending until he answers.",
   "review_thread_id": "1a25e3955ff4a3cd",
   "review_message_ids": [
     "1a25e3955ff4a3cd",
-    "1a260540ed5aaa44"
+    "1a260540ed5aaa44",
+    "1a2631edad8ebf1d"
   ],
   "handled_reply_ids": [
     "1a262be563c2d300"
