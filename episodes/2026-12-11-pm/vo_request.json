@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Supplier का email: नया bank account। पर वो email, supplier का था ही नहीं।"
+  },
+  {
+   "scene": "letter",
+   "text": "नाम वही, invoice वही, बस address में एक letter ज़्यादा।"
+  },
+  {
+   "scene": "account",
+   "text": "बहाना audit का, और अगला payment ठगों के account में।"
+  },
+  {
+   "scene": "case",
+   "text": "हैदराबाद की एक कंपनी के, ऐसे ही दो करोड़ अस्सी लाख गए।"
+  },
+  {
+   "scene": "law",
+   "text": "क़ानून: किसी और बनकर online धोखा, तीन साल तक जेल।"
+  },
+  {
+   "scene": "rule",
+   "text": "Account बदला? Supplier को पुराने number पर call कीजिए।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी देखिए: sender की photo पर tap करें, पूरा address पढ़ें।"
+  },
+  {
+   "scene": "shot",
+   "text": "पैसा चला गया? तुरंत 1930 और bank को call करें।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपनी accounts team को भेजिए।"
+  }
+ ]
+}
