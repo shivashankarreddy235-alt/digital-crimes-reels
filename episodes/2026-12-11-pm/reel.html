@@ -525,7 +525,7 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);
   // the finger reaches for the new account number
   const fk=eInOut(clamp((lt-1.0)/1.0));if(lt<2.8)finger(lerp(S.x+S.w*0.85,S.x+S.w*0.55,fk),lerp(S.y+S.h-20,y-80,fk),clamp(fk*3));
   tap(lt,2.05,S.x+S.w*0.55,y-90);
-  ctx.restore();stamp(830,795,'FAKE',RED,p(lt,2.5,0.35),-0.12,44);
+  ctx.restore();stamp(850,836,'FAKE',RED,p(lt,2.5,0.35),-0.12,44);
   dram(540,1350,{label:'DRAMATISED · invented company, masked account'});}
 
 // ---- 2: same name, same invoice — one extra letter in the address ----
@@ -572,10 +572,10 @@ function sCase(lt,D){ctx.save();push(lt,D,0.025);
   dataCard(80,510,920,420,{value:'₹2.8 CRORE',label:'A Hyderabad satellite maker paid a “supplier” writing from a lookalike address. The real supplier got nothing.',source:'Reported: Siasat · IND Today, 5 Dec 2026',c:RED,size:116,labelSize:34,alpha:eOut(p(lt,0.05,0.3))});
   // timeline
   const y=1080,x0=130,x1=950;const lk=eOut(p(lt,1.0,1.2));ctx.save();stroke('rgba(255,255,255,0.25)',4);ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(lerp(x0,x1,lk),y);ctx.stroke();ctx.restore();
-  TLN.forEach(([d,v,n],i)=>{const e=eOut(p(lt,1.0+i*0.35,0.25));if(e<=0)return;const x=x0+i*(x1-x0)/3,c=i<2?RED:i===2?COL.amber:WH;ctx.save();ctx.globalAlpha*=e;
+  TLN.forEach(([d,v,n],i)=>{const e=eOut(p(lt,1.0+i*0.35,0.25));if(e<=0)return;const x=[x0,390,640,x1][i],c=i<2?RED:i===2?COL.amber:WH;ctx.save();ctx.globalAlpha*=e;
     ctx.fillStyle=c;ctx.shadowColor=c;ctx.shadowBlur=14;ctx.beginPath();ctx.arc(x,y,12,0,7);ctx.fill();ctx.shadowBlur=0;
     const al=i===0?'left':i===3?'right':'center',tx=i===0?x-12:i===3?x+12:x;
-    txt(d,tx,y-30,{size:24,weight:900,ls:2,color:DIM,align:al});txt(v,tx,y+52,{size:fit(v,800,BODY,250,32),weight:800,color:c,align:al});txt(n,tx,y+88,{size:fit(n,500,BODY,250,22),weight:500,color:DIM,align:al});ctx.restore();});
+    txt(d,tx,y-30,{size:24,weight:900,ls:2,color:DIM,align:al});txt(v,tx,y+52,{size:fit(v,800,BODY,205,30),weight:800,color:c,align:al});txt(n,tx,y+88,{size:fit(n,500,BODY,205,22),weight:500,color:DIM,align:al});ctx.restore();});
   ctx.restore();}
 
 // ---- 5: the one law card — IT Act 2000, s.66D (bare words) ----
@@ -632,7 +632,7 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
 
 // ---- 8: screenshot card (holds 3 s) ----
 const FLAGS=['A new bank account, asked for by email','A reason: “audit”, “tax”, “new bank”','“Urgent” or “keep it confidential”'];
-const ACTS=['Call the supplier on the number you already have','A second person approves every bank change','Paid already? Call 1930 and your bank at once'];
+const ACTS=['Call the supplier on your saved number','A second person approves bank changes','Paid already? Call 1930 and your bank'];
 function sShot(lt,D){const a=eOut(p(lt,0.0,0.3));if(a<=0)return;const x=70,y=430,w=940,h=900;ctx.save();ctx.globalAlpha*=a;panel(x,y,w,h,{fill:'#191b20',edge:'rgba(255,255,255,0.35)'});
   const br=44;stroke(WH,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+72,{size:44,weight:900,font:DISP,align:'center',ls:4});
