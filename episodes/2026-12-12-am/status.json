@@ -1,0 +1,22 @@
+{
+  "episode": 36,
+  "date": "2026-12-12",
+  "slot": "am",
+  "topic": "A police notice on WhatsApp? The Supreme Court says it can't be served that way. — a dramatised \"police notice\" PDF on WhatsApp at night (\"appear within 2 hours or be arrested\"; a refundable \"deposit\" or a video call; masked values, no emblem or seal); law card BNSS s.35(3) (notice to appear; a real one must be obeyed, s.35(4), s.35(6)) + Supreme Court: not on WhatsApp or e-mail; court quote card: Satender Kumar Antil v. CBI, 16 Jul 2025, para 43 (\"unable to convince ourselves that electronic communication is a valid mode of service of notice under Section 35 of the BNSS, 2023\"), with the 21 Jan 2025 standing-order direction; masked REAL vs FAKE screen (on paper, names the FIR, never asks for money); a court summons can be electronic (BNSS s.63) but every case has a 16-character CNR number (data card, e-Committee); one-minute check: eCourts Services app › CNR › Search; send line \"Send this to your parents.\"",
+  "series": "Know Your Rights",
+  "audience": "Parents and senior citizens (reached through their children) and everyday WhatsApp users who get \"police notice\" PDFs; second: law students; send line: your parents",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 40.6,
+  "cover": "A: POLICE NOTICE ON WHATSAPP? / SUPREME COURT SAYS NO. (cover.jpg); B 'APPEAR OR BE ARRESTED'? / CHECK THE CASE NUMBER. and C A NOTICE THAT WANTS MONEY? / IT'S FAKE. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 11 Dec 2026 (6:40 PM run). No planned row for 12 Dec 7 AM (Know Your Rights); the trend scan picked the topic bank's unused 'how real notices and summons arrive vs fake notices', 23/25 (trends.md; RBI's 1 Jan 2027 compensation rule scored 24 but repeats EP13/EP20 inside 14 days — parked for 1 Jan). Voice took on the first take (9 lines); 40.6 s (EP17 template 40–43 s), voice not sped up. Facts verified (sources.md); a '15 Jan 2026' Supreme Court ruling on s.35(3) cited by one blog was not found in any primary source and was dropped. Built and passed the pre-post checklist 2026-12-11T18:57:56+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
