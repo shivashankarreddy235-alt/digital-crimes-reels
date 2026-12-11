@@ -14,9 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.3,
   "cover": "A: NEW BANK DETAILS? / NOT YOUR SUPPLIER. (cover.jpg); B ONE EXTRA LETTER. / ₹2.8 CRORE LOST. and C SAME NAME. / FAKE SUPPLIER. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Morning build 11 Dec 2026 (9:40 AM run). No planned row for 11 Dec 8 PM (Corporate Cyber Brief); the trend scan picked the topic bank's unused 'vendor bank-detail change fraud' with the 5 Dec Hyderabad ₹2.8 crore case, 22/25 (trends.md; Chennai Police's Boss Scam warning tied at 22 but repeats EP06's theme). Voice took on the first take (9 lines, 93 words); scene minimums raised so the reel runs 40.3 s (EP17 template 40–43 s), voice not sped up. Facts verified (sources.md); CERT-In 6-hour reporting for a company that only received a lookalike email left out (not confirmed). Built and passed the pre-post checklist 2026-12-11T10:00:33+05:30.",
-  "review_thread_id": null,
-  "review_message_ids": [],
+  "note": "Morning build 11 Dec 2026 (9:40 AM run). No planned row for 11 Dec 8 PM (Corporate Cyber Brief); the trend scan picked the topic bank's unused 'vendor bank-detail change fraud' with the 5 Dec Hyderabad ₹2.8 crore case, 22/25 (trends.md; Chennai Police's Boss Scam warning tied at 22 but repeats EP06's theme). Voice took on the first take (9 lines, 93 words); scene minimums raised so the reel runs 40.3 s (EP17 template 40–43 s), voice not sped up. Facts verified (sources.md); CERT-In 6-hour reporting for a company that only received a lookalike email left out (not confirmed). Built and passed the pre-post checklist 2026-12-11T10:00:33+05:30. | Review emailed 11 Dec 2026, morning build (thread 1a2635fbef89e1e0), asking for POST.",
+  "review_thread_id": "1a2635fbef89e1e0",
+  "review_message_ids": [
+    "1a2635fbef89e1e0"
+  ],
   "handled_reply_ids": [],
   "reminder_sent": false
 }
