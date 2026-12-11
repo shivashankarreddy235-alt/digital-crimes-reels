@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके WhatsApp पर police notice: \"थाने आओ, वरना arrest।\""
+  },
+  {
+   "scene": "demand",
+   "text": "फिर शर्त: \"deposit\" भरो, या video call पर आओ।"
+  },
+  {
+   "scene": "law",
+   "text": "पर Supreme Court कह चुका है: ये notice WhatsApp या email से serve नहीं हो सकता।"
+  },
+  {
+   "scene": "quote",
+   "text": "हर राज्य की police को आदेश: notice सिर्फ़ कानून के तरीके से।"
+  },
+  {
+   "scene": "real",
+   "text": "असली notice कागज़ पर आता है, और पैसे कभी नहीं माँगता।"
+  },
+  {
+   "scene": "summons",
+   "text": "Court summons online आ सकता है, पर हर case का सोलह अंकों का CNR number होता है।"
+  },
+  {
+   "scene": "check",
+   "text": "eCourts app में CNR डालिए, search कीजिए, बस एक मिनट।"
+  },
+  {
+   "scene": "shot",
+   "text": "पैसे मत भेजिए। थाने के official number पर पूछिए, और 1930 पर report कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने parents को भेजिए।"
+  }
+ ]
+}
