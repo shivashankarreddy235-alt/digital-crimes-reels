@@ -14,9 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.6,
   "cover": "A: POLICE NOTICE ON WHATSAPP? / SUPREME COURT SAYS NO. (cover.jpg); B 'APPEAR OR BE ARRESTED'? / CHECK THE CASE NUMBER. and C A NOTICE THAT WANTS MONEY? / IT'S FAKE. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Evening build 11 Dec 2026 (6:40 PM run). No planned row for 12 Dec 7 AM (Know Your Rights); the trend scan picked the topic bank's unused 'how real notices and summons arrive vs fake notices', 23/25 (trends.md; RBI's 1 Jan 2027 compensation rule scored 24 but repeats EP13/EP20 inside 14 days — parked for 1 Jan). Voice took on the first take (9 lines); 40.6 s (EP17 template 40–43 s), voice not sped up. Facts verified (sources.md); a '15 Jan 2026' Supreme Court ruling on s.35(3) cited by one blog was not found in any primary source and was dropped. Built and passed the pre-post checklist 2026-12-11T18:57:56+05:30.",
-  "review_thread_id": null,
-  "review_message_ids": [],
+  "note": "Evening build 11 Dec 2026 (6:40 PM run). No planned row for 12 Dec 7 AM (Know Your Rights); the trend scan picked the topic bank's unused 'how real notices and summons arrive vs fake notices', 23/25 (trends.md; RBI's 1 Jan 2027 compensation rule scored 24 but repeats EP13/EP20 inside 14 days — parked for 1 Jan). Voice took on the first take (9 lines); 40.6 s (EP17 template 40–43 s), voice not sped up. Facts verified (sources.md); a '15 Jan 2026' Supreme Court ruling on s.35(3) cited by one blog was not found in any primary source and was dropped. Built and passed the pre-post checklist 2026-12-11T18:57:56+05:30. | Review emailed 11 Dec 2026, 7:00 PM IST, evening build (thread 1a2654c02c11525e), asking for POST.",
+  "review_thread_id": "1a2654c02c11525e",
+  "review_message_ids": [
+    "1a2654c02c11525e"
+  ],
   "handled_reply_ids": [],
   "reminder_sent": false
 }
