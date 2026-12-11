@@ -515,7 +515,9 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);
   const subj='Updated bank details — invoice ••••4';txt(subj,S.x+30,y+16,{size:fit(subj,800,BODY,S.w-60,38),weight:800});y+=56;
   letterAvatar(S.x+66,y+40,36,'O','#c77d2b');
   txt('Orvita Parts · Accounts',S.x+120,y+30,{size:fit('Orvita Parts · Accounts',800,BODY,S.w-260,32),weight:800});
-  txt('to me ▾',S.x+120,y+68,{size:24,weight:500,color:DIM});txt('9:40 AM',S.x+S.w-30,y+30,{size:22,weight:500,color:DIM,align:'right'});y+=112;
+  if(lt<3.3)txt('to me ▾',S.x+120,y+68,{size:24,weight:500,color:DIM});
+  else{txt('from',S.x+120,y+68,{size:22,weight:600,color:DIM});addr(S.x+178,y+68,'accounts',FAKE,24,Math.floor(clamp((lt-3.3)/0.6)*26),'#e3e7f0',{hi:XI,mark:clamp((lt-4.1)/0.3)});}
+  txt('9:40 AM',S.x+S.w-30,y+30,{size:22,weight:500,color:DIM,align:'right'});y+=112;
   const body=['Dear Sir,','Due to an ongoing audit, our bank','account has changed. Please pay','invoice ••••4 to our new account:'];
   body.forEach((l,i)=>txt(l,S.x+30,y+i*46,{size:fit(l,500,BODY,S.w-60,33),weight:500,color:'#e3e7f0'}));y+=body.length*46+6;
   const pulse=0.55+0.45*Math.abs(Math.sin(lt*3.2));rr(S.x+26,y,S.w-52,130,20);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();
@@ -671,19 +673,19 @@ window.EPISODE={
       txt('From:',ox+30*s,oy+150*s,{size:24*s,weight:700,color:DIM});
       addr(ox+30*s,oy+204*s,'accounts',FAKE,fit('accounts@'+FAKE,700,MONO,410*s,30*s),99,WH,{hi:XI,mark:1});ctx.restore();}},
   scenes:[
-    {id:'hook',fn:sHook,dur:3.8,min:3.0,voLead:0.1,title:'Not Your Supplier',key:'Not',
+    {id:'hook',fn:sHook,dur:4.6,min:4.6,voLead:0.1,title:'Not Your Supplier',key:'Not',
      cap:'Your supplier emailed a new bank account. It wasn’t your supplier.',capKey:'wasn’t',
-     pops:[[0.05,520,0.1],[2.05,760,0.08]],impacts:[[0.05,0.85,14],[2.5,0.6,8]],risers:[0.0],chimes:[0.0],
+     pops:[[0.05,520,0.1],[2.05,760,0.08],[3.3,600,0.06],[4.1,820,0.08]],typing:[[3.3,3.9]],impacts:[[0.05,0.85,14],[2.5,0.6,8]],risers:[0.0],chimes:[0.0],
      vo:'Supplier का email: नया bank account। पर वो email, supplier का था ही नहीं।'},
-    {id:'letter',fn:sLetter,dur:4.2,min:3.4,title:'One Letter',key:'Letter',
+    {id:'letter',fn:sLetter,dur:4.3,min:4.3,title:'One Letter',key:'Letter',
      cap:'Same name, same invoice. Just one extra letter in the address.',capKey:'letter',
      stings:[0.02],typing:[[0.6,1.7]],pops:[[0.05,560],[0.3,600],[0.55,640]],impacts:[[1.95,0.7,10]],
      vo:'नाम वही, invoice वही, बस address में एक letter ज़्यादा।'},
-    {id:'account',fn:sAccount,dur:4.2,min:3.2,title:'New Account',key:'New',
+    {id:'account',fn:sAccount,dur:4.3,min:4.3,title:'New Account',key:'New',
      cap:'An “audit” excuse, and the next payment goes to their account.',capKey:'their',
      stings:[0.02],pops:[[0.15,560],[0.35,600],[0.55,640],[0.75,680],[0.95,720],[1.15,760]],risers:[1.6],impacts:[[2.6,0.8,12]],
      vo:'बहाना audit का, और अगला payment ठगों के account में।'},
-    {id:'case',fn:sCase,dur:4.4,min:3.0,title:'Real Case',key:'Case',
+    {id:'case',fn:sCase,dur:4.7,min:4.7,title:'Real Case',key:'Case',
      cap:'A Hyderabad firm lost ₹2.8 crore this way. The real supplier got nothing.',capKey:'₹2.8',
      stings:[0.02],pops:[[1.0,600],[1.35,640],[1.7,680],[2.05,720]],impacts:[[0.1,0.8,12]],
      vo:'हैदराबाद की एक कंपनी के, ऐसे ही दो करोड़ अस्सी लाख गए।'},
@@ -691,7 +693,7 @@ window.EPISODE={
      cap:'The law: cheating by posing as someone else, online. Up to 3 years.',capKey:'3',
      stings:[0.02],typing:[[0.2,1.4]],impacts:[[0.15,0.7,10],[2.4,0.6,8]],pops:[[2.0,700],[2.4,560]],
      vo:'क़ानून: किसी और बनकर online धोखा, तीन साल तक जेल।'},
-    {id:'rule',fn:sRule,dur:4.2,min:3.0,title:'The Rule',key:'Rule',
+    {id:'rule',fn:sRule,dur:4.3,min:4.3,title:'The Rule',key:'Rule',
      cap:'Bank details changed by email? Call the supplier on the number you already have.',capKey:'call',
      stings:[0.02],pops:[[0.0,560],[0.75,640],[1.55,700],[2.35,780,0.08]],impacts:[[2.4,0.5,6]],
      vo:'Account बदला? Supplier को पुराने number पर call कीजिए।'},
@@ -699,7 +701,7 @@ window.EPISODE={
      cap:'Check now: tap the sender’s picture and read the full address.',capKey:'address.',
      stings:[0.02],pops:[[0.6,760,0.06],[1.0,600],[2.0,820,0.08],[2.2,640]],typing:[[1.2,2.0]],impacts:[[2.6,0.7,10]],
      vo:'अभी देखिए: sender की photo पर tap करें, पूरा address पढ़ें।'},
-    {id:'shot',fn:sShot,dur:4.0,min:4.0,title:'Your Checklist',key:'Checklist',
+    {id:'shot',fn:sShot,dur:4.8,min:4.8,title:'Your Checklist',key:'Checklist',
      cap:'Paid already? Call 1930 and your bank at once.',capKey:'1930',
      pops:[[0.2,520,0.05],[0.32,560,0.05],[0.44,600,0.05],[0.7,640,0.05],[0.82,680,0.05],[0.94,720,0.05]],impacts:[[3.0,0.4,4]],
      vo:'पैसा चला गया? तुरंत 1930 और bank को call करें।'},
