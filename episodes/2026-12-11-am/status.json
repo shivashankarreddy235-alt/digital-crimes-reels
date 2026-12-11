@@ -7,10 +7,10 @@
   "audience": "Everyday Android users and families who get bill, KYC or government-scheme links on WhatsApp or SMS; send line: whoever in your family installs apps from links",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-11T07:51:08+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-11T07:52:53+05:30",
+  "media_id": "17873338026663336",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 42.8,
   "cover": "A: APP FROM A LINK? / IT CAN READ YOUR OTPs. (cover.jpg); B HOW POLICE TRACE / A FAKE APP. and C THE FAKE APP / IS THE CLUE. rendered (cover_B.jpg, cover_C.jpg)",
@@ -23,5 +23,6 @@
   "handled_reply_ids": [
     "1a262bdc69b3b098"
   ],
-  "reminder_sent": true
+  "reminder_sent": true,
+  "permalink": "https://www.instagram.com/reel/DgypNuQT12a/"
 }
