@@ -14,11 +14,12 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.8,
   "cover": "A: HE KNOWS YOUR LOAN. / HE'S NOT YOUR BANK. (cover.jpg); B YOUR BANK DATA LEAKED? / THE CALL IS THE TRAP. and C CALLER KNOWS YOU? / HANG UP. CALL BACK. rendered (cover_B.jpg, cover_C.jpg)",
-  "note": "Morning build 12 Dec 2026 (9:40 AM run). No planned row for 12 Dec 8 PM (Real Case Breakdown); the trend scan used the owner's Ideas-inbox item (SBI dark-web leak), which became a case with an arrest on 11 Dec, 24/25 (trends.md; Operation Octopus 4.0 scored 22 but repeats EP30 inside 14 days). Voice took on the first take (9 lines); 40.8 s, voice not sped up. Facts verified (sources.md). Built and passed the pre-post checklist 2026-12-12T10:03:19+05:30. | Review emailed 12 Dec 2026, 10:05 AM IST, morning build (thread 1a26888d25bdd4a2), asking for POST. Ideas-inbox item ticked in the strategy doc (rev 43) and in content/strategy.md.",
+  "note": "Morning build 12 Dec 2026 (9:40 AM run). No planned row for 12 Dec 8 PM (Real Case Breakdown); the trend scan used the owner's Ideas-inbox item (SBI dark-web leak), which became a case with an arrest on 11 Dec, 24/25 (trends.md; Operation Octopus 4.0 scored 22 but repeats EP30 inside 14 days). Voice took on the first take (9 lines); 40.8 s, voice not sped up. Facts verified (sources.md). Built and passed the pre-post checklist 2026-12-12T10:03:19+05:30. | Review emailed 12 Dec 2026, 10:05 AM IST, morning build (thread 1a26888d25bdd4a2), asking for POST. Ideas-inbox item ticked in the strategy doc (rev 43) and in content/strategy.md. | Run C 12 Dec 7:52 PM IST: no reply yet; 15-minute reminder sent in the thread (1a26aa0f24d3cb09).",
   "review_thread_id": "1a26888d25bdd4a2",
   "review_message_ids": [
-    "1a26888d25bdd4a2"
+    "1a26888d25bdd4a2",
+    "1a26aa0f24d3cb09"
   ],
   "handled_reply_ids": [],
-  "reminder_sent": false
+  "reminder_sent": true
 }
