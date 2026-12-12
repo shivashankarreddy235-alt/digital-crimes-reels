@@ -456,7 +456,8 @@ function draw(t){const TL=window.TIMELINE,T=TL.T,S=window._S;ctx.setTransform(1,
    if(sc.cap){const lead=sc.voLead??(sc.chapter?0.7:0.3),lt=t-sc.start;const k=clamp((lt-lead)/Math.max(0.6,sc.dur-lead-0.7));voCaption(sc.cap,sc.capKey,k);}}
   header(t,T);overlay();
   for(const b of TL.bounds.slice(1,-1)){const d=Math.abs(t-b);if(d<0.12){const s=1-d/0.12;ctx.fillStyle=`rgba(19,20,23,${0.55*s})`;ctx.fillRect(0,0,W,H);}}
-  if(t>T-0.5){ctx.fillStyle=`rgba(0,0,0,${p(t,T-0.5,0.5)})`;ctx.fillRect(0,0,W,H);}
+  // open hook / close hook (13 Dec 2026): EPISODE.loop = true ends on the hook's scene with no fade, so the reel replays seamlessly
+  if(t>T-0.5&&!window.EPISODE.loop){ctx.fillStyle=`rgba(0,0,0,${p(t,T-0.5,0.5)})`;ctx.fillRect(0,0,W,H);}
   // frame 1 is the hook (Reach fixes, 25 Nov 2026): no fade from black unless an episode sets EPISODE.fadeIn
   if(t<0.15&&window.EPISODE.fadeIn){ctx.fillStyle=`rgba(0,0,0,${1-t/0.15})`;ctx.fillRect(0,0,W,H);}}
 window.renderFrame=(t,q=0.92)=>{draw(t);return cv.toDataURL('image/jpeg',q);};
@@ -468,7 +469,7 @@ function boot(){buildTimeline();const fonts=['700 100px "Poppins"','700 52px "Po
   Promise.all([...fonts,person,ld(LOGO,base+'logo.png',()=>{LOGO_OK=true;}),ld(WORD,base+'wordmark.png',()=>{WORD_OK=true;})]).then(()=>{window.ready=true;});}
 
 /* =====================================================================================
-   EPISODE (rewrite per episode)  —  EP38 "Your son's voice, crying for help? It may not be him." · Myth vs Fact · dark format
+   EPISODE (rewrite per episode)  —  EP38 "Your son's voice, crying for help? It may not be him." · Myth vs Fact · dark format · v2: open hook / close hook (13 Dec 2026)
    Facts (sources.md): Ludhiana case, PTI 11 Dec 2026 (Deccan Herald, Asianet Newsable): callers posing as an "Interpol
    officer" said the son abroad had caused an accident and was in police custody, played an AI-cloned recording of him
    crying, kept the mother on the phone for two days, ₹18.50 lakh in several transfers; son never in any accident; case by
@@ -533,8 +534,12 @@ function sMyth(lt,D){ctx.save();push(lt,D,0.03);const a=eOut(p(lt,0,0.3));
   const col=(x,label,c,t0)=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);panel(x,820,420,300,{edge:'rgba(255,255,255,0.18)'});
     txt(label,x+210,880,{size:26,weight:900,ls:3,align:'center',color:c});wave(x+40,990,340,140,lt,WH,11,{n:20});ctx.restore();};
   col(80,'YOUR CHILD',DIM,0.5);col(580,'AI COPY',DIM,0.8);
-  const q=eOut(p(lt,1.1,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.fillStyle=RED;ctx.beginPath();ctx.arc(540,970,44,0,7);ctx.fill();txt('?',540,994,{size:64,weight:900,align:'center',color:'#fff'});ctx.restore();
-    sub('Can you tell them apart?',1180,q,{size:36,color:WH,weight:700});}
+  const q=eOut(p(lt,1.1,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.fillStyle=RED;ctx.beginPath();ctx.arc(540,970,44,0,7);ctx.fill();txt('?',540,994,{size:64,weight:900,align:'center',color:'#fff'});ctx.restore();}
+  // OPEN LOOP teaser: the one question, promised for the end (not revealed here)
+  const tz=eOut(p(lt,2.6,0.35));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*24);const g=0.5+0.5*Math.sin(lt*5);
+    panel(80,1160,920,150,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});ctx.save();ctx.shadowColor=RED;ctx.shadowBlur=10+14*g;iLock(160,1235,30,RED);ctx.restore();
+    txt('THE ONE QUESTION',220,1222,{size:40,weight:900,font:DISP,ls:2});txt('that tells you the truth · at the end',220,1272,{size:fit('that tells you the truth · at the end',600,BODY,700,30),weight:600,color:DIM});
+    txt('?',935,1262,{size:96,weight:900,font:DISP,align:'center',color:RED});ctx.restore();}
   ctx.restore();
   stamp(840,505,'MYTH',RED,p(lt,2.1,0.35),-0.14,52);}
 
@@ -650,6 +655,31 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
     iLock(150,1245,30,GRN);txt('Family code word',210,1236,{size:36,weight:800});txt('known only to your family · ask it on any such call',210,1278,{size:fit('known only to your family · ask it on any such call',600,BODY,760,26),weight:600,color:DIM});ctx.restore();}
   pill(540,1345,'MOCK SCREEN · menu names vary by phone',DIM,{size:19,ls:1,fillA:'22',alpha:eOut(p(lt,0.2,0.3))});}
 
+// ---- CLOSE HOOK: the one question, answered — a family code word (dramatised call) ----
+function sAnswer(lt,D){ctx.save();push(lt,D,0.03);
+  const h=eOut(p(lt,0,0.3));if(h>0){ctx.save();ctx.globalAlpha*=h;iLock(110,482,24,RED);pill(150,482,'THE ONE QUESTION',RED,{size:26,ls:4,align:'left',fillA:'33'});ctx.restore();}
+  panel(80,535,920,500,{alpha:h,edge:'rgba(255,255,255,0.2)'});
+  // caller (cloned voice)
+  const b1=eOut(p(lt,0.1,0.3));if(b1>0){ctx.save();ctx.globalAlpha*=b1;bubble(110,565,600,100,'#262a33');wave(130,615,130,46,lt,RED,7,{n:10,glow:8});
+    txt('“Ma… please help me…”',280,628,{size:fit('“Ma… please help me…”',700,BODY,410,34),weight:700,color:'#e8ecf6'});ctx.restore();}
+  // you ask
+  const b2=eOut(p(lt,0.9,0.35));if(b2>0){ctx.save();ctx.globalAlpha*=b2;ctx.translate((1-b2)*40,0);bubble(250,690,720,150,'rgba(53,242,154,0.16)');
+    txt('YOU',940,724,{size:20,weight:900,ls:3,align:'right',color:GRN});
+    txt('“What’s our family',290,772,{size:48,weight:900,font:DISP,color:WH});txt('code word?”',290,824,{size:48,weight:900,font:DISP,color:GRN});ctx.restore();}
+  // the caller dodges
+  const b3=eOut(p(lt,2.3,0.3));if(b3>0){ctx.save();ctx.globalAlpha*=b3;bubble(110,865,640,100,'#262a33');
+    txt('“Ma, there’s no time! Just send it!”',140,928,{size:fit('“Ma, there’s no time! Just send it!”',700,BODY,580,32),weight:700,color:'#e8ecf6'});
+    pill(870,915,'NO ANSWER',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}
+  ctx.restore();
+  stamp(800,1000,'HANG UP',RED,p(lt,2.8,0.35),-0.1,56);
+  const c=eOut(p(lt,3.3,0.35));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*20);panel(80,1100,920,170,{fill:'rgba(53,242,154,0.08)',edge:'rgba(53,242,154,0.6)',lw:3});
+    iLock(150,1185,30,GRN);txt('Today: agree a family code word',210,1172,{size:fit('Today: agree a family code word',800,BODY,760,38),weight:800});
+    txt('A voice can be copied. A secret only your family knows can’t.',210,1222,{size:fit('A voice can be copied. A secret only your family knows can’t.',600,BODY,760,28),weight:600,color:DIM});ctx.restore();}
+  dram(540,1335,{label:'DRAMATISED · invented call',size:19,ls:2,alpha:h});}
+
+// ---- loop-back: the last frames return to the hook's phone, so the reel replays seamlessly (EPISODE.loop) ----
+function sLoop(lt,D){const a=eOut(clamp(lt/0.3));ctx.save();ctx.globalAlpha*=a;sHook(0,4);ctx.restore();}
+
 // ---- 9: screenshot card (holds 3 s) ----
 const FLAGS=['A crying voice: “police custody” or “accident”','Money for bail or hospital, on the call','“Stay on the line. Tell no one.”'];
 const ACTS=['Hang up. Call back on the saved number','Ask your family code word','Lost money? 1930 · cybercrime.gov.in'];
@@ -674,7 +704,8 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   txt('Cyber law · cyber forensics · tech, explained.',540,890,{size:fit('Cyber law · cyber forensics · tech, explained.',500,BODY,880,34),weight:500,color:DIM,align:'center',alpha:a});
   const da=eOut(p(lt,0.1,0.3));txt('Legal awareness only · Not legal advice',540,1000,{size:38,weight:700,color:WH,align:'center',alpha:da});
   ['Law cited: IT Act 2000, s.66D','Also: BNS 2023, s.319 (cheating by personation)','Sources: PTI (11 Dec 2026) · McAfee (2023) · police and bank advisories','Report fraud: 1930 · cybercrime.gov.in'].forEach((l,i)=>
-    txt(l,540,1068+i*48,{size:fit(l,500,BODY,940,30),weight:500,color:DIM,align:'center',alpha:da}));}
+    txt(l,540,1068+i*48,{size:fit(l,500,BODY,940,30),weight:500,color:DIM,align:'center',alpha:da}));
+  pill(540,1300,'FOLLOW · A NEW CYBER CASE EVERY DAY',RED,{size:24,ls:2,fillA:'33',alpha:eOut(p(lt,0.4,0.3))});}
 
 window.EPISODE={
   title:'Your son’s voice, crying for help? It may not be him.',
@@ -682,6 +713,7 @@ window.EPISODE={
   aiVoice:false,            // set by render.py when the AI voice track is used
   series:'Myth vs Fact',ep:38,
   laws:'IT Act 2000 s.66D; BNS 2023 s.319',
+  loop:true,               // open hook / close hook (13 Dec 2026): the end cuts back to the hook
   cover:[0,2.6],
   coverSpec:{lines:[['YOUR SON,',COL.white],['CRYING?',COL.white],['IT MAY BE',COL.red],['AI.',COL.red]],
     person:'people/grey_blazer.png',
@@ -692,26 +724,25 @@ window.EPISODE={
       wave(ox+30*s,oy+130*s,410*s,50*s,1.3,RED,7,{n:24,still:true});
       txt('“Ma… please help me…”',ox+30*s,oy+204*s,{size:fit('“Ma… please help me…”',700,BODY,410*s,32*s),weight:700,color:'#e3e7f0'});ctx.restore();}},
   scenes:[
+    // OPEN HOOK
     {id:'hook',fn:sHook,dur:4.4,min:3.6,voLead:0.1,title:'Your Son’s Voice?',key:'Voice?',
      cap:'Your son calls, crying: “Ma, I’m in police custody.”',capKey:'custody.”',
      pops:[[0.05,520,0.1],[0.7,760,0.08]],impacts:[[0.05,0.85,14]],risers:[0.0],chimes:[0.0],
      vo:'बेटे का फ़ोन, रोती हुई आवाज़: "माँ, मैं police custody में हूँ।"'},
-    {id:'myth',fn:sMyth,dur:4.2,min:3.4,title:'Myth vs Fact',key:'Myth',
-     cap:'You’d know your own child’s voice anywhere? That’s the myth.',capKey:'myth.',
-     stings:[0.02],pops:[[0.05,560],[0.5,640],[0.8,680],[1.1,720]],impacts:[[2.15,0.8,12]],
-     vo:'बच्चे की आवाज़ तो पहचान ही लेंगे? यही myth है।'},
-    {id:'copy',fn:sCopy,dur:4.4,min:3.4,title:'Myth vs Fact',key:'Fact',
-     cap:'Fact: AI can make a convincing copy of a voice from a 3–4 second clip.',capKey:'copy',
-     stings:[0.02],pops:[[0.1,560],[0.8,640],[1.4,700]],impacts:[[1.95,0.7,10]],
-     vo:'Fact: AI तीन-चार सेकंड की clip से आवाज़ copy कर सकता है।'},
-    {id:'script',fn:sScript,dur:4.6,min:3.4,title:'The Script',key:'Script',
-     cap:'Then an “officer” asks for bail money. “Tell no one.”',capKey:'bail|no',
-     stings:[0.02],pops:[[0.2,560],[0.62,600],[1.04,640],[1.46,700],[1.88,760]],impacts:[[1.9,0.5,6]],
-     vo:'फिर "officer" कहता है: bail के पैसे भेजो, किसी को मत बताना।'},
+    // OPEN LOOP: the payoff is promised, not given
+    {id:'myth',fn:sMyth,dur:4.8,min:3.6,title:'Myth vs Fact',key:'Myth',
+     cap:'You’d know his voice? That’s the myth. At the end: the one question that tells you.',capKey:'myth.|question',
+     stings:[0.02],pops:[[0.05,560],[0.5,640],[0.8,680],[1.1,720]],impacts:[[2.15,0.8,12],[2.65,0.5,6]],
+     vo:'आवाज़ पहचान लेंगे? यही myth है। आख़िर में: वो एक सवाल, जो सच बता देगा।'},
+    // RE-HOOK
     {id:'case',fn:sCase,dur:4.6,min:3.4,title:'Real Case',key:'Case',
-     cap:'Reported this week: a mother in Ludhiana sent ₹18.5 lakh in two days.',capKey:'₹18.5',
+     cap:'And it really happened: a mother in Ludhiana sent ₹18.5 lakh.',capKey:'₹18.5',
      stings:[0.02],pops:[[1.0,600],[1.4,640],[1.8,700]],impacts:[[0.1,0.85,14]],
-     vo:'लुधियाना में एक माँ ने दो दिन में साढ़े अठारह लाख भेज दिए।'},
+     vo:'और ये सच में हुआ: लुधियाना में एक माँ ने साढ़े अठारह लाख भेज दिए।'},
+    {id:'copy',fn:sCopy,dur:4.4,min:3.4,title:'Myth vs Fact',key:'Fact',
+     cap:'How? AI can make a convincing copy of a voice from a 3–4 second clip.',capKey:'copy',
+     stings:[0.02],pops:[[0.1,560],[0.8,640],[1.4,700]],impacts:[[1.95,0.7,10]],
+     vo:'कैसे? AI तीन-चार सेकंड की clip से आवाज़ copy कर सकता है।'},
     {id:'law',fn:sLaw,dur:4.6,min:3.4,title:'The Law',key:'Law',
      cap:'Cheating by posing as someone, over a phone, is a crime: IT Act s.66D.',capKey:'crime:',
      stings:[0.02],typing:[[0.2,1.9]],impacts:[[0.15,0.7,10],[2.05,0.6,8]],pops:[[2.3,700]],
@@ -720,18 +751,23 @@ window.EPISODE={
      cap:'Hang up. Call back on the number you saved.',capKey:'hang|back',
      stings:[0.02],pops:[[0.85,760,0.08],[1.2,600],[2.1,700]],impacts:[[0.9,0.5,6]],
      vo:'Phone काटिए। Saved number पर खुद call कीजिए।'},
-    {id:'check',fn:sCheck,dur:4.4,min:3.4,title:'1-Minute Check',key:'Check',
-     cap:'Now: add your children to Favourites, and agree a family code word.',capKey:'favourites,|code',
-     stings:[0.02],pops:[[0.8,760,0.08],[1.2,640],[1.6,700],[2.3,600]],impacts:[[2.35,0.5,6]],
-     vo:'अभी बच्चों के number Favourites में डालिए, और code word तय कीजिए।'},
+    // CLOSE HOOK: the loop opened in scene 2 is paid off
+    {id:'answer',fn:sAnswer,dur:4.8,min:4.2,title:'The One Question',key:'Question',
+     cap:'The one question: “What’s our family code word?” A voice can be copied. Your code word can’t.',capKey:'question:|code',
+     stings:[0.02],pops:[[0.1,560],[0.9,700,0.08],[2.3,600]],impacts:[[0.95,0.7,10],[2.85,0.8,12]],risers:[0.0],
+     vo:'वो एक सवाल: "हमारा family code word क्या है?" आवाज़ copy हो सकती है, code word नहीं।'},
     {id:'shot',fn:sShot,dur:4.8,min:4.8,title:'Your Checklist',key:'Checklist',
      cap:'Screenshot this. Lost money? Call 1930 right away.',capKey:'1930',
      pops:[[0.2,520,0.05],[0.32,560,0.05],[0.44,600,0.05],[0.7,640,0.05],[0.82,680,0.05],[0.94,720,0.05]],impacts:[[3.0,0.4,4]],
      vo:'Screenshot कीजिए। पैसे गए, तो तुरंत 1930 पर call कीजिए।'},
-    {id:'outro',fn:sOut,dur:3.0,min:3.0,voLead:0.1,title:'Send This',key:'Send',
-     cap:'Send this to your parents.',capKey:'parents.',
-     pops:[[0.05,880,0.1]],impacts:[[0.1,0.5,6]],
-     vo:'ये video अपने parents को भेजिए।'},
+    {id:'outro',fn:sOut,dur:3.6,min:3.6,voLead:0.1,title:'Send This',key:'Send',
+     cap:'Next time: ask the code word first. Send this to your parents.',capKey:'first.|parents.',
+     pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
+     vo:'अगली बार, पहले code word पूछिए। ये video अपने parents को भेजिए।'},
+    // LOOP: back to frame 1 (no voice)
+    {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Your Son’s Voice?',key:'Voice?',
+     cap:'Your son calls, crying: “Ma, I’m in police custody.”',capKey:'custody.”',
+     pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();
 </script></body></html>

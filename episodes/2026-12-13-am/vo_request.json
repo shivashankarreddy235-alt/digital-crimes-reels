@@ -8,19 +8,15 @@
   },
   {
    "scene": "myth",
-   "text": "बच्चे की आवाज़ तो पहचान ही लेंगे? यही myth है।"
-  },
-  {
-   "scene": "copy",
-   "text": "Fact: AI तीन-चार सेकंड की clip से आवाज़ copy कर सकता है।"
-  },
-  {
-   "scene": "script",
-   "text": "फिर \"officer\" कहता है: bail के पैसे भेजो, किसी को मत बताना।"
+   "text": "आवाज़ पहचान लेंगे? यही myth है। आख़िर में: वो एक सवाल, जो सच बता देगा।"
   },
   {
    "scene": "case",
-   "text": "लुधियाना में एक माँ ने दो दिन में साढ़े अठारह लाख भेज दिए।"
+   "text": "और ये सच में हुआ: लुधियाना में एक माँ ने साढ़े अठारह लाख भेज दिए।"
+  },
+  {
+   "scene": "copy",
+   "text": "कैसे? AI तीन-चार सेकंड की clip से आवाज़ copy कर सकता है।"
   },
   {
    "scene": "law",
@@ -31,8 +27,8 @@
    "text": "Phone काटिए। Saved number पर खुद call कीजिए।"
   },
   {
-   "scene": "check",
-   "text": "अभी बच्चों के number Favourites में डालिए, और code word तय कीजिए।"
+   "scene": "answer",
+   "text": "वो एक सवाल: \"हमारा family code word क्या है?\" आवाज़ copy हो सकती है, code word नहीं।"
   },
   {
    "scene": "shot",
@@ -40,7 +36,11 @@
   },
   {
    "scene": "outro",
-   "text": "ये video अपने parents को भेजिए।"
+   "text": "अगली बार, पहले code word पूछिए। ये video अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
   }
  ]
 }
