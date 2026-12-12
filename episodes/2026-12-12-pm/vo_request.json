@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Caller को आपका नाम, branch, loan पता है। पर वो bank नहीं।"
+  },
+  {
+   "scene": "sale",
+   "text": "October में SBI के करीब पौने चार लाख records dark web पर बिकने आए।"
+  },
+  {
+   "scene": "leaked",
+   "text": "करीब चार हज़ार customers के नाम, number, पता, loan details।"
+  },
+  {
+   "scene": "trail",
+   "text": "Maharashtra Cyber ने IP address का पीछा किया: Kerala में बीस साल का student गिरफ़्तार।"
+  },
+  {
+   "scene": "law",
+   "text": "बेईमानी से, बिना इजाज़त data copy: तीन साल तक जेल।"
+  },
+  {
+   "scene": "why",
+   "text": "पर उसमें PIN, OTP नहीं था। इसलिए call आता है।"
+  },
+  {
+   "scene": "check",
+   "text": "Bank का number उसकी official website से save कीजिए, call ख़ुद कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "OTP किसी को मत बताइए। धोखा हो, तो 1930।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video किसी SBI account वाले को भेजिए।"
+  }
+ ]
+}
