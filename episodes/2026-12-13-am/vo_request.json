@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "बेटे का फ़ोन, रोती हुई आवाज़: \"माँ, मैं police custody में हूँ।\""
+  },
+  {
+   "scene": "myth",
+   "text": "बच्चे की आवाज़ तो पहचान ही लेंगे? यही myth है।"
+  },
+  {
+   "scene": "copy",
+   "text": "Fact: AI तीन-चार सेकंड की clip से आवाज़ copy कर सकता है।"
+  },
+  {
+   "scene": "script",
+   "text": "फिर \"officer\" कहता है: bail के पैसे भेजो, किसी को मत बताना।"
+  },
+  {
+   "scene": "case",
+   "text": "लुधियाना में एक माँ ने दो दिन में साढ़े अठारह लाख भेज दिए।"
+  },
+  {
+   "scene": "law",
+   "text": "किसी की आवाज़ बनकर ठगना crime है: IT Act Section 66D।"
+  },
+  {
+   "scene": "callback",
+   "text": "Phone काटिए। Saved number पर खुद call कीजिए।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी बच्चों के number Favourites में डालिए, और code word तय कीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "Screenshot कीजिए। पैसे गए, तो तुरंत 1930 पर call कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये video अपने parents को भेजिए।"
+  }
+ ]
+}
