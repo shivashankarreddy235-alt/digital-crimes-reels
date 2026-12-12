@@ -133,6 +133,42 @@ voice and English on-screen text (owner's instruction, 23 Nov 2026, until he say
      mockup between y≈430 and y≈1360. Covers come from `render.py cover` in the same look (wordmark top
      centre, owner's photo with a soft red glow, second hook line in COL.red). Canva may be used for
      extra stills only.
+   **Open hook / close hook (owner's instruction, 13 Dec 2026, 1:05 AM IST — for every reel from the
+   13 Dec 7:00 AM reel on, morning and evening, builds and rebuilds alike; wins over the script and
+   structure parts of the EP17 template, the five-part spine and the strategy doc where they differ).**
+   Model: EP17 (tower dump, 1 Dec, `episodes/2026-12-01-am/`): 1,32,239 views, 1,00,652 reach, 2,366 saves,
+   1,982 shares, 15.6 s average watch — every other reel 250–2,400 views, and the 11–12 Dec reels fell to
+   4–7 s average watch with 67–72% skip. EP17 opened a question about the viewer ("Near a crime scene? Your
+   number is on the list.") that they had to stay to have answered. Goal: more views and new followers
+   through longer watch time, rewatches, saves and shares.
+   - **OPEN HOOK (0–3 s):** frame 1 opens a question about the viewer's own phone, number, money, face or
+     family that this reel will answer: a surprise about them or a belief they hold, 4–8 words on screen,
+     about "you/your", spoken from 0.1 s over moving visuals. Within the first 4 s, voice and screen promise
+     the payoff without giving it away, and name what is coming ("आख़िर में: वो एक सवाल जो सच बता देगा";
+     a small on-screen teaser such as "THE ONE QUESTION · at the end"). Never a bare "watch till the end".
+   - **Keep the loop open:** the answer the hook promises is held back until the last 8–10 s. The middle is
+     how it works, the trail, the case, the law.
+   - **RE-HOOK at 10–15 s** (where the average viewer leaves): one turn line that raises the stakes
+     ("और ये सच में हुआ…", "पर असली twist…") with a new visual.
+   - **CLOSE HOOK (last 8–10 s):** pay the loop off in words that echo the opening line, so the end answers
+     frame 1; that answer is (or leads straight into) the one-minute check. Then the send line naming a
+     specific person. Set `EPISODE.loop = true` (no fade to black) and let the last second cut back to the
+     hook's scene, so the reel replays seamlessly. The outro shows a small "FOLLOW · a new cyber case every
+     day" pill (on screen only; never "comment / type / DM", never anything about the owner's practice).
+   - One open loop per reel, always closed in the same reel (no cliffhanger that withholds the answer). A
+     "Part 2" tease only when the next reel on that topic is already in the calendar.
+   - The cover hook = the open hook; caption line 1 = the open hook. The caption may give the answer.
+   - Write the open hook and the payoff first, then the middle. In `script.md` mark the OPEN HOOK, RE-HOOK and
+     CLOSE HOOK lines; in the review email, say which question the reel opens and where it closes it.
+   - Length stays 35–45 s: cut middle lines, never the open or close hook; never speed up the voice.
+   - **Lawful, educational only:** every hook and loop must be true and paid off with verified facts; no fake
+     urgency, no fear beyond the facts, no promise the reel doesn't keep. The channel never presents itself or a
+     reel as the government, police, CERT-In, I4C, RBI, DoT or any official body: no "official alert",
+     "government warning" or "police notice" framing, no official-looking notices or letterheads, no emblems,
+     seals, uniforms or agency logos; an agency is named only as a credited source ("I4C advisory says…").
+     No solicitation (BCI Rule 36). All "Legal rules" below still win.
+   - The Sunday learning loop reports each reel's skip rate and average watch, and which open hooks and
+     re-hooks held best.
    Hindi-voice episodes: write the `vo` lines in **Hindi (Devanagari)**, natural spoken Hindi; keep
    technical/legal terms in English where people say them that way (CDR, IMEI, Section 94, BNSS).
 4. **Build the reel.** Copy `engine/reel_template.html` to `E/reel.html`. Keep the ENGINE
@@ -357,6 +393,9 @@ Run A writes `E/tags.json` and lists the tags in the review message. Run B passe
    line if used, 5 hashtags per `content/hashtags.md`, no comment/DM prompts; tags only from the Approved list.
 6. Safe zones respected; frames checked by eye; length 35–45 s; frame 1 is the hook, voice within 0.5 s;
    one law card at most; send line in the last 5 s; file ≤ 100 MB.
+7. Open hook / close hook (13 Dec 2026): the hook opens one question about the viewer, the payoff is promised
+   in the first 4 s and held back until the last 8–10 s, a re-hook lands at 10–15 s, the close echoes the
+   opening line, `EPISODE.loop` is true; nothing presents the reel as the government, police or any official body.
 
 ## Housekeeping
 

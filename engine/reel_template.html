@@ -27,7 +27,8 @@
      Scenes draw only their mockup between y≈430 and y≈1360 (phone, SMS/UPI screen, data table, moneyGraph, tower diagram,
      timeline, checklistCard). Don't use tag()/head() at the top when a scene has a title. Accent = COL.red only.
    - Format (owner's instruction, 25 Nov 2026): reels are 35–45 s. Frame 1 is the hook: draw the hook text at full opacity
-     from t = 0 and give the first scene voLead ≤ 0.1; no fade from black (EPISODE.fadeIn is off by default); use small
+     from t = 0 and give the first scene voLead ≤ 0.1; no fade from black (EPISODE.fadeIn is off by default); open hook /
+     close hook (13 Dec 2026): set EPISODE.loop = true so the last frame cuts back to the hook with no fade to black; use small
      corner chapter labels rather than full-screen chapter cards; at most one law card; a send line in the last 5 s.
    ===================================================================================== */
 const cv=document.getElementById('c'), ctx=cv.getContext('2d');
@@ -456,7 +457,8 @@ function draw(t){const TL=window.TIMELINE,T=TL.T,S=window._S;ctx.setTransform(1,
    if(sc.cap){const lead=sc.voLead??(sc.chapter?0.7:0.3),lt=t-sc.start;const k=clamp((lt-lead)/Math.max(0.6,sc.dur-lead-0.7));voCaption(sc.cap,sc.capKey,k);}}
   header(t,T);overlay();
   for(const b of TL.bounds.slice(1,-1)){const d=Math.abs(t-b);if(d<0.12){const s=1-d/0.12;ctx.fillStyle=`rgba(19,20,23,${0.55*s})`;ctx.fillRect(0,0,W,H);}}
-  if(t>T-0.5){ctx.fillStyle=`rgba(0,0,0,${p(t,T-0.5,0.5)})`;ctx.fillRect(0,0,W,H);}
+  // open hook / close hook (13 Dec 2026): EPISODE.loop = true ends on the hook's scene with no fade, so the reel replays seamlessly
+  if(t>T-0.5&&!window.EPISODE.loop){ctx.fillStyle=`rgba(0,0,0,${p(t,T-0.5,0.5)})`;ctx.fillRect(0,0,W,H);}
   // frame 1 is the hook (Reach fixes, 25 Nov 2026): no fade from black unless an episode sets EPISODE.fadeIn
   if(t<0.15&&window.EPISODE.fadeIn){ctx.fillStyle=`rgba(0,0,0,${1-t/0.15})`;ctx.fillRect(0,0,W,H);}}
 window.renderFrame=(t,q=0.92)=>{draw(t);return cv.toDataURL('image/jpeg',q);};
