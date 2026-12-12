@@ -17,7 +17,8 @@
   "note": "Evening build 12 Dec 2026 (6:40 PM run). No planned row for 13 Dec 7 AM (Myth vs Fact); the trend scan picked a fresh reported case (Ludhiana AI voice clone, PTI 11 Dec 2026), 23/25, busting one myth rather than a list (insights: list hooks did worst). Voice took on the first take (10 lines, 106 words); 41.6 s, voice not sped up. Facts verified (sources.md). Built and passed the pre-post checklist 2026-12-12T19:02:29+05:30. | Review emailed 12 Dec 2026, 7:04 PM IST, evening build (thread 1a26a764c8afb64e), asking for POST. | Run C 12 Dec 11:50 PM IST: owner replied POST at 11:21 PM IST (1a26b61497b3fdb2); approved 2026-12-12T23:52:33+05:30 for 7:00 AM Sun 13 Dec (Run B posts it).",
   "review_thread_id": "1a26a764c8afb64e",
   "review_message_ids": [
-    "1a26a764c8afb64e"
+    "1a26a764c8afb64e",
+    "1a26b7e71a4b4802"
   ],
   "handled_reply_ids": [
     "1a26b61497b3fdb2"
