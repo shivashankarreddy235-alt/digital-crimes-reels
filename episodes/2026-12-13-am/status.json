@@ -1,0 +1,22 @@
+{
+  "episode": 38,
+  "date": "2026-12-13",
+  "slot": "am",
+  "topic": "Your son's voice, crying for help? It may not be him. — Myth vs Fact, one myth: \"I'd know my own child's voice anywhere\"; fact: AI can make a convincing copy of a voice from a 3–4 second clip (McAfee, May 2023, an estimated 85% match); dramatised night call from an unknown number (\"Ma… please help me… I'm in police custody\"); masked reported script (an \"Interpol officer\", an accident, the cloned voice, bail and hospital money, \"tell no one\"); data card ₹18.5 lakh — a mother in Ludhiana, two days, son never in any accident (PTI, 11 Dec 2026); law card IT Act s.66D (BNS s.319 in the caption); hang up and call back on the saved number; one-minute check: Phone › Favourites › add your children, and agree a family code word; send line 'Send this to your parents.'",
+  "series": "Myth vs Fact",
+  "audience": "Parents and senior citizens whose children study or work away or abroad, reached through their children; second: everyday families; send line: your parents",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 41.6,
+  "cover": "A: YOUR SON, CRYING? / IT MAY BE AI. (cover.jpg); B YOU'D KNOW HIS VOICE? / AI NEEDS JUST 3–4 SECONDS. and C \"MA, I'M IN CUSTODY\"? / HANG UP. CALL BACK. rendered (cover_B.jpg, cover_C.jpg)",
+  "note": "Evening build 12 Dec 2026 (6:40 PM run). No planned row for 13 Dec 7 AM (Myth vs Fact); the trend scan picked a fresh reported case (Ludhiana AI voice clone, PTI 11 Dec 2026), 23/25, busting one myth rather than a list (insights: list hooks did worst). Voice took on the first take (10 lines, 106 words); 41.6 s, voice not sped up. Facts verified (sources.md). Built and passed the pre-post checklist 2026-12-12T19:02:29+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}

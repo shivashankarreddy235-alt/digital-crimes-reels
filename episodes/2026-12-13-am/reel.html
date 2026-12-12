@@ -586,7 +586,7 @@ function sScript(lt,D){ctx.save();push(lt,D,0.025);const a=eOut(p(lt,0,0.3));
 function sCase(lt,D){ctx.save();push(lt,D,0.025);
   dataCard(80,440,920,500,{value:'₹18.5 LAKH',label:'sent in two days by a mother in Ludhiana to a cloned voice of her son. He was never in any accident.',source:'Reported: PTI via Deccan Herald, 11 Dec 2026',c:RED,size:150,labelSize:38,alpha:eOut(p(lt,0,0.3))});
   // what happened, in three steps
-  const steps=[['DAY 1','Kept on the phone for hours',RED],['DAY 2','More transfers. “Tell no one.”',RED],['THEN','She reaches her son: no accident',GRN]];
+  const steps=[['2 DAYS','Kept on the phone for hours',RED],['MONEY','Sent in several transfers',RED],['THEN','She reaches her son: no accident',GRN]];
   steps.forEach(([d,s,c],i)=>{const e=eOut(p(lt,1.0+i*0.4,0.3));if(e<=0)return;const y=1010+i*86;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*-30,0);
     rr(80,y-36,920,72,16);ctx.fillStyle='rgba(255,255,255,0.04)';ctx.fill();
     pill(110,y,d,c,{size:22,ls:3,align:'left',fillA:'33'});txt(s,290,y+12,{size:fit(s,700,BODY,690,34),weight:700});
