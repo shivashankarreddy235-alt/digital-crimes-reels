@@ -536,7 +536,7 @@ function sMyth(lt,D){ctx.save();push(lt,D,0.03);const a=eOut(p(lt,0,0.3));
   col(80,'YOUR CHILD',DIM,0.5);col(580,'AI COPY',DIM,0.8);
   const q=eOut(p(lt,1.1,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.fillStyle=RED;ctx.beginPath();ctx.arc(540,970,44,0,7);ctx.fill();txt('?',540,994,{size:64,weight:900,align:'center',color:'#fff'});ctx.restore();}
   // OPEN LOOP teaser: the one question, promised for the end (not revealed here)
-  const tz=eOut(p(lt,2.6,0.35));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*24);const g=0.5+0.5*Math.sin(lt*5);
+  const tz=eOut(p(lt,3.0,0.35));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*24);const g=0.5+0.5*Math.sin(lt*5);
     panel(80,1160,920,150,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});ctx.save();ctx.shadowColor=RED;ctx.shadowBlur=10+14*g;iLock(160,1235,30,RED);ctx.restore();
     txt('THE ONE QUESTION',220,1222,{size:40,weight:900,font:DISP,ls:2});txt('that tells you the truth · at the end',220,1272,{size:fit('that tells you the truth · at the end',600,BODY,700,30),weight:600,color:DIM});
     txt('?',935,1262,{size:96,weight:900,font:DISP,align:'center',color:RED});ctx.restore();}
@@ -732,7 +732,7 @@ window.EPISODE={
     // OPEN LOOP: the payoff is promised, not given
     {id:'myth',fn:sMyth,dur:4.8,min:3.6,title:'Myth vs Fact',key:'Myth',
      cap:'You’d know his voice? That’s the myth. At the end: the one question that tells you.',capKey:'myth.|question',
-     stings:[0.02],pops:[[0.05,560],[0.5,640],[0.8,680],[1.1,720]],impacts:[[2.15,0.8,12],[2.65,0.5,6]],
+     stings:[0.02],pops:[[0.05,560],[0.5,640],[0.8,680],[1.1,720]],impacts:[[2.15,0.8,12],[3.05,0.5,6]],
      vo:'आवाज़ पहचान लेंगे? यही myth है। आख़िर में: वो एक सवाल, जो सच बता देगा।'},
     // RE-HOOK
     {id:'case',fn:sCase,dur:4.6,min:3.4,title:'Real Case',key:'Case',
