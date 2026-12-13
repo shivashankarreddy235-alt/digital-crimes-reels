@@ -14,9 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 37.5,
   "cover": "A: MONEY GONE? / CAN POLICE FIND THEM? (cover.jpg, = the open hook); B THE CALL HIDES. / THE MONEY LEAVES A TRAIL. and C SCAMMED? / ONE CALL STARTS THE CHASE. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
-  "note": "Morning build 13 Dec 2026 (9:40 AM run, Sunday). Sunday learning loop written first (content/insights.md). No planned row for 13 Dec 8 PM (This Week slot); the trend scan picked the week's top story, Operation Octopus 4.0 (23/25), told as one idea in the open hook / close hook format. Overlaps EP30 (8 Dec, renting out your account; never posted, awaiting the owner's post-now-or-skip) only in the lesson 'don't rent your account', which here is a caption line. Facts verified (sources.md). Voice: three takes (the scene order and the open-loop line were changed so the payoff is promised inside 4 s, the re-hook lands at 14.9 s and the answer in the last 10 s); 37.5 s, voice not sped up. The EP17-template screenshot card was dropped so the payoff lands in the last 10 s; its lines are in the caption.",
-  "review_thread_id": null,
-  "review_message_ids": [],
+  "note": "Morning build 13 Dec 2026 (9:40 AM run, Sunday). Sunday learning loop written first (content/insights.md). No planned row for 13 Dec 8 PM (This Week slot); the trend scan picked the week's top story, Operation Octopus 4.0 (23/25), told as one idea in the open hook / close hook format. Overlaps EP30 (8 Dec, renting out your account; never posted, awaiting the owner's post-now-or-skip) only in the lesson 'don't rent your account', which here is a caption line. Facts verified (sources.md). Voice: three takes (the scene order and the open-loop line were changed so the payoff is promised inside 4 s, the re-hook lands at 14.9 s and the answer in the last 10 s); 37.5 s, voice not sped up. The EP17-template screenshot card was dropped so the payoff lands in the last 10 s; its lines are in the caption. | Review emailed 13 Dec 2026, 10:18 AM IST, morning build (thread 1a26dba50b089894), asking for POST; it includes the Sunday insights summary and the 13 Dec slot-check suggestion.",
+  "review_thread_id": "1a26dba50b089894",
+  "review_message_ids": [
+    "1a26dba50b089894"
+  ],
   "handled_reply_ids": [],
   "reminder_sent": false
 }
