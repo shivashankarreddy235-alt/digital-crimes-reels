@@ -551,7 +551,7 @@ function sHidden(lt,D){ctx.save();push(lt,D,0.03);const a=eOut(p(lt,0,0.3));
     txt('• • • •',905,1210,{size:44,weight:900,font:DISP,align:'center',color:RED});ctx.restore();}
   ctx.restore();}
 
-// ---- 3: RE-HOOK — this week, it really happened: 61 arrested (the one data card) ----
+// ---- 4: RE-HOOK — this week, it really happened: 61 arrested (the one data card) ----
 function sWeek(lt,D){ctx.save();push(lt,D,0.025);
   dataCard(80,440,920,560,{num:61,suffix:' ARRESTED',k:p(lt,0.05,0.9),label:'in one operation by Hyderabad police this week — among them 42 mule account holders, 7 account suppliers, 5 SIM suppliers and 4 bank employees.',
     source:'Reported: IANS · ETV Bharat · Daily Jagran, 11 Dec 2026 · Operation Octopus 4.0',c:RED,size:130,labelSize:36,alpha:eOut(p(lt,0,0.3))});
@@ -562,7 +562,7 @@ function sWeek(lt,D){ctx.save();push(lt,D,0.025);
   ctx.restore();
   sub('Arrests are allegations · not yet proved in court',1250,eOut(p(lt,1.6,0.3)),{size:28});}
 
-// ---- 4: the trail — calls hide behind SIMs; money lands in an account with a name ----
+// ---- 3: the trail — calls hide behind SIMs; money lands in an account with a name ----
 function sTrail(lt,D){ctx.save();push(lt,D,0.025);
   // left: THE CALLS
   const l=eOut(p(lt,0,0.3));if(l>0){ctx.save();ctx.globalAlpha*=l;panel(80,440,440,640,{edge:'rgba(255,255,255,0.18)'});
@@ -609,30 +609,30 @@ function sAnswer(lt,D){ctx.save();push(lt,D,0.02);
   const h=eOut(p(lt,0,0.3));if(h>0){ctx.save();ctx.globalAlpha*=h;handset(112,482,16,RED,0);pill(150,482,'THE ONE CALL',RED,{size:26,ls:4,align:'left',fillA:'33'});ctx.restore();}
   // beat 1 (0–2.2 s): "Who took it? The money trail shows." — the dial pad, digits hidden until the voice says 1930
   panel(80,535,920,330,{alpha:h,edge:'rgba(255,255,255,0.2)'});
-  const D4=['1','9','3','0'];const shown=Math.floor(clamp((lt-3.4)/0.7)*4+0.0001);
+  const D4=['1','9','3','0'];const shown=Math.floor(clamp((lt-3.3)/0.6)*4+0.0001);
   if(h>0){ctx.save();ctx.globalAlpha*=h;
     D4.forEach((d,i)=>{const x=200+i*130,on=i<shown;rr(x-50,590,100,130,18);ctx.fillStyle=on?'rgba(255,59,78,0.18)':'rgba(255,255,255,0.05)';ctx.fill();stroke(on?RED:'rgba(255,255,255,0.2)',on?4:2);ctx.stroke();
       txt(on?d:'•',x,690,{size:on?84:60,weight:900,font:DISP,align:'center',color:on?WH:DIM});});
     // call button
-    const ck=eOut(p(lt,4.15,0.3));ctx.save();ctx.fillStyle=ck>0?GRN:'#2a2e37';if(ck>0){ctx.shadowColor=GRN;ctx.shadowBlur=24*ck;}ctx.beginPath();ctx.arc(860,655,58,0,7);ctx.fill();ctx.restore();handset(860,660,32,'#fff',0);
-    tap(lt,4.15,860,655);
-    txt(lt<3.3?'Who took it? The money trail shows.':'National cyber fraud helpline · 24×7',540,800,{size:fit('Who took it? The money trail shows.',800,BODY,820,36),weight:800,align:'center',color:lt<3.3?AMB:DIM});ctx.restore();}
+    const ck=eOut(p(lt,3.95,0.25));ctx.save();ctx.fillStyle=ck>0?GRN:'#2a2e37';if(ck>0){ctx.shadowColor=GRN;ctx.shadowBlur=24*ck;}ctx.beginPath();ctx.arc(860,655,58,0,7);ctx.fill();ctx.restore();handset(860,660,32,'#fff',0);
+    tap(lt,3.95,860,655);
+    txt(lt<3.2?'Who took it? The money trail shows.':'National cyber fraud helpline · 24×7',540,800,{size:fit('Who took it? The money trail shows.',800,BODY,820,36),weight:800,align:'center',color:lt<3.2?AMB:DIM});ctx.restore();}
   // beat 1 echo: the money trail from the open hook leads to a name (fades out as the chase starts)
-  const r1=eOut(p(lt,0.3,0.35))*(1-eOut(p(lt,4.0,0.3)));if(r1>0){ctx.save();ctx.globalAlpha*=r1;
+  const r1=eOut(p(lt,0.3,0.35))*(1-eOut(p(lt,3.85,0.25)));if(r1>0){ctx.save();ctx.globalAlpha*=r1;
     panel(80,900,300,180,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});txt('₹48,000',230,985,{size:52,weight:900,font:DISP,align:'center',color:RED});txt('your money',230,1035,{size:26,weight:600,align:'center',color:DIM});
     arrowTo(400,990,470,990,AMB,eOut(p(lt,0.7,0.4)),6);
     kycCard(490,915,510,eOut(p(lt,1.0,0.3)),{acct:'A/c ••••4821',hot:lt>1.4,lt,t0:1.0});ctx.restore();}
   // beat 2 (4.4 s on): the complaint follows the money, bank to bank, until it is held
   const banks=[['BANK A','money moved on',RED],['BANK B','money moved on',RED],['BANK C','still there',GRN]];
-  banks.forEach(([b,s,c],i)=>{const e=eOut(p(lt,4.4+i*0.4,0.3));if(e<=0)return;const x=80+i*313,y=900;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
+  banks.forEach(([b,s,c],i)=>{const e=eOut(p(lt,4.05+i*0.25,0.25));if(e<=0)return;const x=80+i*313,y=900;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
     panel(x,y,290,180,{fill:i===2?'rgba(53,242,154,0.10)':'rgba(30,32,38,0.96)',edge:c,lw:3});iBank(x+145,y+56,30,c);
     txt(b,x+145,y+118,{size:32,weight:900,align:'center'});txt(s,x+145,y+156,{size:24,weight:600,align:'center',color:DIM});ctx.restore();
     if(i>0){arrowTo(x-24,y+90,x-6,y+90,AMB,1,5);}});
   // the complaint ticket hops along
-  const tq=clamp((lt-4.4)/1.0);if(lt>4.4){const tx=lerp(225,851,eInOut(tq));ctx.save();ctx.globalAlpha*=eOut(p(lt,4.4,0.2));rr(tx-90,1100,180,56,28);ctx.fillStyle=AMB;ctx.fill();
+  const tq=clamp((lt-4.05)/0.7);if(lt>4.05){const tx=lerp(225,851,eInOut(tq));ctx.save();ctx.globalAlpha*=eOut(p(lt,4.05,0.15));rr(tx-90,1100,180,56,28);ctx.fillStyle=AMB;ctx.fill();
     txt('COMPLAINT',tx,1137,{size:24,weight:900,ls:2,align:'center',color:'#151515'});ctx.restore();}
-  stamp(860,1000,'HOLD',GRN,p(lt,5.4,0.35),-0.12,50);
-  const c=eOut(p(lt,5.6,0.35));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);
+  stamp(860,1000,'HOLD',GRN,p(lt,4.75,0.3),-0.12,50);
+  const c=eOut(p(lt,4.3,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);
     txt('If the money is still in an account, the bank can hold it.',540,1225,{size:fit('If the money is still in an account, the bank can hold it.',800,BODY,920,34),weight:800,align:'center'});ctx.restore();}
   ctx.restore();
   sub('How 1930 works: police via PTI · Hyderabad police, 11 Dec: report immediately',1300,eOut(p(lt,0.3,0.3)),{size:24,maxW:960});}
@@ -658,23 +658,7 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
   const w=eOut(p(lt,2.2,0.35));if(w>0){ctx.save();ctx.globalAlpha*=w;panel(80,1225,920,90,{fill:'rgba(255,255,255,0.04)'});txt('Online: cybercrime.gov.in',540,1283,{size:34,weight:800,align:'center'});ctx.restore();}
   pill(540,1352,'MOCK SCREEN · menu names vary by phone',DIM,{size:19,ls:1,fillA:'22',alpha:eOut(p(lt,0.2,0.3))});}
 
-// ---- 8: screenshot card (holds 3 s) ----
-const ACTS=['Call 1930 or report at cybercrime.gov.in','Call your bank: block the card or UPI','Keep the transaction ID, number and screenshots'];
-const NEVER=['Rent out your bank account or give your SIM for commission'];
-function sShot(lt,D){const a=eOut(p(lt,0.0,0.3));if(a<=0)return;const x=70,y=430,w=940,h=840;ctx.save();ctx.globalAlpha*=a;panel(x,y,w,h,{fill:'#191b20',edge:'rgba(255,255,255,0.35)'});
-  const br=44;stroke(WH,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
-  txt('SCREENSHOT THIS',x+w/2,y+72,{size:44,weight:900,font:DISP,align:'center',ls:4});
-  const t2='MONEY GONE? THE FIRST HOUR';txt(t2,x+w/2,y+120,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:RED});
-  ctx.fillStyle='rgba(255,255,255,0.18)';ctx.fillRect(x+48,y+146,w-96,2);
-  let yy=y+222;const sec=(label,items,c,icon,base)=>{const e=eOut(p(lt,base-0.15,0.25));txt(label,x+60,yy,{size:26,weight:900,ls:4,color:c,alpha:e});yy+=60;
-    items.forEach((it,i)=>{const k=eOut(p(lt,base+i*0.12,0.22));const L=wrap(it,w-190,font(700,35));if(k>0){ctx.save();ctx.globalAlpha*=k;ctx.translate((1-k)*-40,0);
-      ctx.fillStyle=c+'33';ctx.beginPath();ctx.arc(x+92,yy-11,24,0,7);ctx.fill();if(icon==='x')iCross(x+92,yy-11,20,c);else iCheck(x+92,yy-11,22,c,clamp(k*1.5));
-      L.forEach((l,j)=>txt(l,x+136,yy+j*44,{size:35,weight:700}));ctx.restore();}yy+=Math.max(78,L.length*44+34);});yy+=24;};
-  sec('DO THIS FIRST',ACTS,GRN,'check',0.2);sec('NEVER',NEVER,RED,'x',0.75);
-  txt('— Hyderabad City Police, 11 Dec 2026',x+136,yy-40,{size:24,weight:600,color:DIM,alpha:eOut(p(lt,0.9,0.25))});
-  ctx.restore();const f=p(lt,3.0,0.35);if(f>0&&f<1){ctx.fillStyle=`rgba(255,255,255,${0.5*(1-f)})`;ctx.fillRect(0,0,W,H);}}
-
-// ---- 9: outro — send line (spoken + caption + title), logo, disclaimer, law cited, FOLLOW pill ----
+// ---- 8: outro — send line (spoken + caption + title), logo, disclaimer, law cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   if(a>0){ctx.save();ctx.globalAlpha*=a;rr(110,455,860,96,48);ctx.fillStyle='rgba(255,59,78,0.16)';ctx.fill();stroke(RED,3);ctx.stroke();
     ctx.fillStyle=RED;ctx.beginPath();ctx.moveTo(156,503);ctx.lineTo(212,479);ctx.lineTo(192,531);ctx.lineTo(182,511);ctx.closePath();ctx.fill();
@@ -715,32 +699,28 @@ window.EPISODE={
      cap:'Fake name. Number switched off. At the end: the one call that starts the chase.',capKey:'call',
      stings:[0.02],pops:[[0.25,560],[0.6,640],[0.95,700]],impacts:[[2.15,0.7,10]],
      vo:'नाम फ़र्ज़ी, number बंद। पर आख़िर में: वो एक call, जिससे पीछा शुरू होता है।'},
+    {id:'trail',fn:sTrail,dur:4.8,min:3.6,title:'The Money Trail',key:'Trail',
+     cap:'Calls hide behind 675 SIMs. But money lands in an account with someone’s name on it.',capKey:'name',
+     stings:[0.02],pops:[[0.2,560],[1.45,640],[1.75,700],[2.05,740]],impacts:[[2.65,0.7,10]],
+     vo:'Call छुप जाती है, पर पैसा किसी के नाम वाले account में उतरता है।'},
     // RE-HOOK
     {id:'week',fn:sWeek,dur:4.0,min:3.0,title:'This Week',key:'Week',
      cap:'And this week it really happened: 61 arrested in Hyderabad.',capKey:'61',
      stings:[0.02],pops:[[1.0,600],[1.35,680]],impacts:[[0.1,0.9,16]],risers:[0.0],
      vo:'और इसी हफ़्ते, हैदराबाद में 61 लोग पकड़े गए।'},
-    {id:'trail',fn:sTrail,dur:4.8,min:3.6,title:'The Money Trail',key:'Trail',
-     cap:'Calls hide behind 675 SIMs. But money lands in an account with someone’s name on it.',capKey:'name',
-     stings:[0.02],pops:[[0.2,560],[1.45,640],[1.75,700],[2.05,740]],impacts:[[2.65,0.7,10]],
-     vo:'Call छुप जाती है, पर पैसा किसी के नाम वाले account में उतरता है।'},
     {id:'law',fn:sLaw,dur:4.8,min:3.2,title:'The Law',key:'Law',
      cap:'BNSS Section 106: police may seize property suspected to be stolen.',capKey:'seize',
      stings:[0.02],typing:[[0.2,1.9]],impacts:[[0.15,0.7,10],[2.25,0.6,8]],
      vo:'BNSS Section 106: चोरी के शक वाली property, police seize कर सकती है।'},
     // CLOSE HOOK: the loop opened in scene 2 is paid off
-    {id:'answer',fn:sAnswer,dur:6.4,min:6.4,title:'The One Call',key:'Call',
+    {id:'answer',fn:sAnswer,dur:5.4,min:5.0,title:'The One Call',key:'Call',
      cap:'Who took it? The money trail shows. The one call: 1930, right away.',capKey:'1930,',
-     stings:[0.02],pops:[[3.4,700],[3.58,740],[3.76,780],[3.94,820],[4.4,600],[4.8,640],[5.2,680]],impacts:[[4.15,0.6,8],[5.45,0.85,12]],risers:[3.2],
+     stings:[0.02],pops:[[3.3,700],[3.45,740],[3.6,780],[3.75,820],[4.05,600],[4.3,640],[4.55,680]],impacts:[[3.95,0.6,8],[4.8,0.85,12]],risers:[3.1],
      vo:'किसने लिए? पैसे का trail बताता है। वो एक call: तुरंत 1930।'},
     {id:'check',fn:sCheck,dur:3.6,min:3.0,title:'Check Now',key:'Now',
      cap:'Save 1930 in your phone now. It takes ten seconds.',capKey:'1930',
      stings:[0.02],typing:[[0.15,0.75],[0.85,1.45]],pops:[[1.6,760,0.08],[1.95,640]],
      vo:'अभी 1930 अपने phone में save कर लीजिए।'},
-    {id:'shot',fn:sShot,dur:4.4,min:4.4,title:'Your Checklist',key:'Checklist',
-     cap:'Screenshot this list. Keep it handy.',capKey:'screenshot',
-     pops:[[0.2,520,0.05],[0.32,560,0.05],[0.44,600,0.05],[0.75,640,0.05]],impacts:[[3.0,0.4,4]],
-     vo:'ये list screenshot कर लीजिए।'},
     {id:'outro',fn:sOut,dur:4.0,min:3.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to the friend who says “police can’t do anything.”',capKey:'friend',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
