@@ -1,0 +1,22 @@
+{
+  "episode": 39,
+  "date": "2026-12-13",
+  "slot": "pm",
+  "topic": "Your money's gone. Can police find who took it? — This Week in Cyber Crime: the week's top police story (Operation Octopus 4.0, Hyderabad, 11 Dec 2026: 61 arrested, among them 42 mule account holders, 7 account suppliers, 5 SIM suppliers and 4 bank employees; three accused used about 675 SIMs in just three phones; money moved through 41 mule accounts; ~350 cases, ~₹80 crore) told from the victim's side: calls hide behind SIMs, but money lands in KYC'd bank accounts with someone's name; law card BNSS s.106(1) (seizure of property suspected to be stolen); close hook: the one call — 1930, right away (held if still in an account, else passed to the next bank); one-minute check: save 1930 in your contacts; send line 'Send this to the friend who says police can't do anything.'",
+  "series": "This Week in Cyber Crime",
+  "audience": "Everyday UPI users and their families — anyone who could lose money to a scam; second: students offered money for their accounts; send line: the friend who says police can't do anything",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 37.5,
+  "cover": "A: MONEY GONE? / CAN POLICE FIND THEM? (cover.jpg, = the open hook); B THE CALL HIDES. / THE MONEY LEAVES A TRAIL. and C SCAMMED? / ONE CALL STARTS THE CHASE. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
+  "note": "Morning build 13 Dec 2026 (9:40 AM run, Sunday). Sunday learning loop written first (content/insights.md). No planned row for 13 Dec 8 PM (This Week slot); the trend scan picked the week's top story, Operation Octopus 4.0 (23/25), told as one idea in the open hook / close hook format. Overlaps EP30 (8 Dec, renting out your account; never posted, awaiting the owner's post-now-or-skip) only in the lesson 'don't rent your account', which here is a caption line. Facts verified (sources.md). Voice: three takes (the scene order and the open-loop line were changed so the payoff is promised inside 4 s, the re-hook lands at 14.9 s and the answer in the last 10 s); 37.5 s, voice not sped up. The EP17-template screenshot card was dropped so the payoff lands in the last 10 s; its lines are in the caption.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
