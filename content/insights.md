@@ -3,6 +3,64 @@
 Written by the Sunday 9:40 AM build run (strategy doc, trend scan step 7). Source: Windsor.ai `get_data`,
 connector `instagram`, account 17841412954133912. Newest week first.
 
+## Week of 6–13 Dec 2026 (pulled Sun 13 Dec 2026, 9:45 AM IST)
+
+Windsor returned live data (no cache age; on-request refresh isn't in the plan). EP38 was under 3 hours old when
+pulled, so it is undercounted. EP28 (7 Dec pm) and EP30 (8 Dec pm) were never approved, and there was no 9 Dec pm reel,
+so the 8 PM slot has only four reels this week. Several reels went out hours after their slot because approval came
+late (posted times below). The feed post of 8 Dec, 1:03 AM (511 reach) is not a reel from this repository.
+Targets (Reach fixes, 25 Nov): skip rate under 50%, average watch over 15 s. "OH/CH" = open hook / close hook format
+(owner's instruction, 13 Dec 2026).
+
+| EP | Posted | Slot | Series | OH/CH | Reach | Views | Skip rate (first 3 s) | Avg watch | Likes | Saves | Shares | Hook (first line) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 | Sun 6, 7:00 AM | am | Myth vs Fact | no | 1,782 | 2,155 | 62.0% | 10.7 s | 32 | 33 | 11 | Nothing to hide? Hear these 3 privacy myths. |
+| 26 | Sun 6, 8:01 PM | pm | This Week in Cyber Crime | no | 737 | 1,055 | 55.1% | **15.6 s** | 19 | 11 | 16 | No SIM? No WhatsApp. |
+| 27 | Mon 7, 7:01 AM | am | Tech Decoded | no | **1,777** | 2,067 | **48.8%** | 9.3 s | 32 | 19 | 14 | No network? Someone may have your number. |
+| 29 | Tue 8, 7:00 AM | am | Forensics File | no | 920 | 1,236 | 53.1% | 13.4 s | 22 | 24 | **63** | Can police read your WhatsApp? |
+| 31 | Wed 9, 11:53 AM | am | Know Your Rights | no | 1,023 | 1,249 | 56.4% | 9.2 s | 18 | 3 | 2 | Arrested on a video call? No such arrest exists. |
+| 32 | Thu 10, 4:51 PM | am | Tech Decoded | no | 525 | 633 | 62.4% | 7.7 s | 14 | 10 | 2 | A SIM in your name. You never took it. |
+| 34 | Fri 11, 7:52 AM | am | Forensics File | no | 261 | 330 | 68.2% | 7.4 s | 5 | 1 | 1 | An app from a link can send your OTPs to scammers. |
+| 33 | Fri 11, 3:53 PM | pm (10 Dec) | Scam Alert | no | 323 | 390 | 72.0% | 4.3 s | 3 | 1 | 0 | Your top search result can be a fake shop. |
+| 35 | Fri 11, 8:01 PM | pm | Corporate Cyber Brief | no | 386 | 464 | 69.8% | 5.3 s | 4 | 1 | 3 | Your supplier emailed a new bank account. It wasn't your supplier. |
+| 36 | Fri 11, 11:19 PM | am (12 Dec) | Know Your Rights | no | 267 | 373 | 65.0% | 7.1 s | 4 | 4 | 0 | A police notice on WhatsApp? The Supreme Court says it can't be served that way. |
+| 37 | Sat 12, 11:52 PM | pm | Real Case Breakdown | no | 493 | 597 | 62.5% | 6.8 s | 10 | 1 | 0 | He knows your name, branch and loan. He isn't your bank. |
+| 38 | Sun 13, 7:00 AM | am | Myth vs Fact | **yes (first)** | 162 | 202 | 67.4% | 5.6 s | 2 | 2 | 2 | Your son's voice, crying for help? It may not be him. (3 h old) |
+
+Account: profile reach by day 6,111 (6 Dec), 4,505, 4,460, 3,117, 2,884, 4,655, 3,578 (12 Dec); new followers by day
+174, 157, 165, 94, 92, 152, 0 (12 Dec, probably incomplete); **3,186 followers on 13 Dec** (2,263 on 6 Dec: +923 in the
+week). EP17 kept growing: 1,01,071 reach, 1,32,951 views, 2,377 saves, 1,999 shares, 15.6 s average watch.
+
+### What it says (small numbers: read as direction, not proof)
+
+- **Two halves.** 6–8 Dec (EP25–29): average reach 1,304, skip 54.8%, watch 12.2 s, 26 shares a reel. 9–12 Dec
+  (EP31–37): reach 468, skip 65.2%, watch 6.8 s, about 1 share a reel. Four of those seven went out 4–16 hours off
+  their slot because approval came late, and the 11–12 Dec reels had the longest, most statement-like hooks.
+- **Hooks that held:** short questions about the viewer's own phone or chat, 4–6 words: "No network? Someone may have
+  your number." (48.8% skip, 1,777 reach), "Can police read your WhatsApp?" (13.4 s, 63 shares), "No SIM? No WhatsApp."
+  (15.6 s average watch, second only to EP17). **Hooks that failed:** long statements or ones about a third party
+  ("Your top search result can be a fake shop." 72.0% / 4.3 s; "Your supplier emailed a new bank account…" 69.8% /
+  5.3 s; the 13-word Supreme Court notice hook 65.0%).
+- **Open hook / close hook:** only EP38 so far, and it was 3 hours old (162 reach, 67.4% skip, 5.6 s). Too early to
+  compare; next Sunday's loop compares the OH/CH reels (13 Dec on) with this week's table at the same age.
+- **Re-hooks:** no reel before EP38 had a marked re-hook, so there is nothing to rank yet.
+- **Slots, two weeks (30 Nov–12 Dec, without EP17 and the 4 Dec HyperFrames extra):** 7 AM (11 reels) averaged 965 reach,
+  57.0% skip, 9.9 s, 15.4 saves, 15.2 shares; 8 PM (9 reels) 614 reach, 59.3% skip, 9.5 s, 7.3 saves, 4.8 shares.
+  Counting only reels posted on time: 7 AM 1,000 reach vs 8 PM 691. **8 PM is clearly weaker on reach, saves and
+  shares; skip and watch are level.** Series and time are tangled: the 8 PM slot carried the story-led series
+  (Scam Alert, Corporate Cyber Brief, Real Case Breakdown), the 7 AM slot the explainers that won (Forensics File,
+  Tech Decoded). The strategy doc's 13 Dec slot check: the review email suggests a test to the owner (below);
+  nothing changes until he decides.
+
+### For next week
+
+- Every reel is OH/CH from 13 Dec: open on a 4–7 word question about the viewer's own phone, number, chat, money or
+  family; no third-party or business-process hooks in frame 1.
+- Get approvals in on time: a reel posted 4–16 hours late lost most of its first-day push.
+- Slot test to put to the owner: for one week, put a Forensics File / "what investigators can see about your phone"
+  reel in the evening slot too (keeping 8 PM), to see whether the gap is the time or the series. If he prefers to test
+  the time itself, try 1:00 PM IST (EP21, posted at 1:02 PM on 4 Dec, reached 1,988).
+
 ## Week of 30 Nov – 6 Dec 2026 (pulled Sun 6 Dec 2026, 9:50 AM IST)
 
 Windsor returned live data (no cache age). EP25 was about 3 hours old when pulled, so it is undercounted.
