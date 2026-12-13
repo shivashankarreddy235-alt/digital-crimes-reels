@@ -532,7 +532,7 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);
   ctx.restore();
   dram(540,1350,{label:'DRAMATISED · invented amounts, masked numbers'});
   // open loop, on screen inside the first 4 s: the payoff is named, not given
-  const tz=eOut(p(lt,2.2,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,420,'THE ONE CALL THAT STARTS THE CHASE · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
+  const tz=eOut(p(lt,2.2,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,398,'THE ONE CALL THAT STARTS THE CHASE · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: OPEN LOOP — the scammer is hidden; the payoff is promised, not given ----
 function sHidden(lt,D){ctx.save();push(lt,D,0.03);const a=eOut(p(lt,0,0.3));
@@ -701,12 +701,12 @@ window.EPISODE={
      cap:'At the end: the one call that starts the chase. The scammer? Fake name, number switched off.',capKey:'call',
      stings:[0.02],pops:[[2.9,560],[3.25,640],[3.6,700]],impacts:[[0.35,0.7,10]],
      vo:'आख़िर में: वो एक call, जिससे पीछा शुरू होता है। Scammer? नाम फ़र्ज़ी, number बंद।'},
-    {id:'trail',fn:sTrail,dur:4.8,min:3.6,title:'The Money Trail',key:'Trail',
+    {id:'trail',fn:sTrail,dur:4.8,min:3.6,voLead:0.15,title:'The Money Trail',key:'Trail',
      cap:'Calls hide behind 675 SIMs. But money lands in an account with someone’s name on it.',capKey:'name',
      stings:[0.02],pops:[[0.2,560],[1.45,640],[1.75,700],[2.05,740]],impacts:[[2.65,0.7,10]],
      vo:'Call छुप जाती है, पर पैसा किसी के नाम वाले account में उतरता है।'},
     // RE-HOOK
-    {id:'week',fn:sWeek,dur:4.0,min:3.0,title:'This Week',key:'Week',
+    {id:'week',fn:sWeek,dur:4.0,min:3.0,voLead:0.15,title:'This Week',key:'Week',
      cap:'And this week it really happened: 61 arrested in Hyderabad.',capKey:'61',
      stings:[0.02],pops:[[1.0,600],[1.35,680]],impacts:[[0.1,0.9,16]],risers:[0.0],
      vo:'और इसी हफ़्ते, हैदराबाद में 61 लोग पकड़े गए।'},
