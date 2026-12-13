@@ -535,7 +535,7 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);
 // ---- 2: OPEN LOOP — the scammer is hidden; the payoff is promised, not given ----
 function sHidden(lt,D){ctx.save();push(lt,D,0.03);const a=eOut(p(lt,0,0.3));
   if(a>0){ctx.save();ctx.globalAlpha*=a;panel(80,440,920,600,{edge:'rgba(255,255,255,0.25)'});
-    txt('THE SCAMMER',130,506,{size:28,weight:900,ls:4,color:RED});txt('what you know',380,506,{size:24,weight:600,color:DIM});
+    txt('THE SCAMMER',130,506,{size:28,weight:900,ls:4,color:RED});txt('what you know',420,506,{size:24,weight:600,color:DIM});
     ctx.fillStyle='rgba(255,255,255,0.14)';ctx.fillRect(130,530,820,2);
     // silhouette with a question mark
     ctx.fillStyle='#2a2e37';ctx.beginPath();ctx.arc(230,680,92,0,7);ctx.fill();avatar(230,700,120,'#4a505e');
@@ -585,7 +585,7 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.025);
     txt('each opened in someone’s name',780,1030,{size:fit('each opened in someone’s name',600,BODY,400,26),weight:600,align:'center',color:DIM});ctx.restore();}
   ctx.restore();
   // the trail reaches the name on the account
-  const t=eOut(p(lt,2.6,0.4));stamp(880,628,'TRACED',AMB,p(lt,2.6,0.35),-0.12,30);
+  const t=eOut(p(lt,2.6,0.4));stamp(905,596,'TRACED',AMB,p(lt,2.6,0.35),-0.12,26);
   pill(540,1140,'KYC: every account is opened with a verified name, ID and address',AMB,{size:22,ls:1,fillA:'22',alpha:t});
   sub('Reported: Operation Octopus 4.0 · 11 Dec 2026 · KYC: RBI Directions, 2025',1230,eOut(p(lt,0.3,0.3)),{size:24,maxW:960});}
 
@@ -617,7 +617,12 @@ function sAnswer(lt,D){ctx.save();push(lt,D,0.02);
     const ck=eOut(p(lt,4.15,0.3));ctx.save();ctx.fillStyle=ck>0?GRN:'#2a2e37';if(ck>0){ctx.shadowColor=GRN;ctx.shadowBlur=24*ck;}ctx.beginPath();ctx.arc(860,655,58,0,7);ctx.fill();ctx.restore();handset(860,660,32,'#fff',0);
     tap(lt,4.15,860,655);
     txt(lt<3.3?'Who took it? The money trail shows.':'National cyber fraud helpline · 24×7',540,800,{size:fit('Who took it? The money trail shows.',800,BODY,820,36),weight:800,align:'center',color:lt<3.3?AMB:DIM});ctx.restore();}
-  // beat 2 (3.3 s on): the complaint follows the money, bank to bank, until it is held
+  // beat 1 echo: the money trail from the open hook leads to a name (fades out as the chase starts)
+  const r1=eOut(p(lt,0.3,0.35))*(1-eOut(p(lt,4.0,0.3)));if(r1>0){ctx.save();ctx.globalAlpha*=r1;
+    panel(80,900,300,180,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});txt('₹48,000',230,985,{size:52,weight:900,font:DISP,align:'center',color:RED});txt('your money',230,1035,{size:26,weight:600,align:'center',color:DIM});
+    arrowTo(400,990,470,990,AMB,eOut(p(lt,0.7,0.4)),6);
+    kycCard(490,915,510,eOut(p(lt,1.0,0.3)),{acct:'A/c ••••4821',hot:lt>1.4,lt,t0:1.0});ctx.restore();}
+  // beat 2 (4.4 s on): the complaint follows the money, bank to bank, until it is held
   const banks=[['BANK A','money moved on',RED],['BANK B','money moved on',RED],['BANK C','still there',GRN]];
   banks.forEach(([b,s,c],i)=>{const e=eOut(p(lt,4.4+i*0.4,0.3));if(e<=0)return;const x=80+i*313,y=900;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
     panel(x,y,290,180,{fill:i===2?'rgba(53,242,154,0.10)':'rgba(30,32,38,0.96)',edge:c,lw:3});iBank(x+145,y+56,30,c);
@@ -656,7 +661,7 @@ function sCheck(lt,D){ctx.save();push(lt,D,0.03);
 // ---- 8: screenshot card (holds 3 s) ----
 const ACTS=['Call 1930 or report at cybercrime.gov.in','Call your bank: block the card or UPI','Keep the transaction ID, number and screenshots'];
 const NEVER=['Rent out your bank account or give your SIM for commission'];
-function sShot(lt,D){const a=eOut(p(lt,0.0,0.3));if(a<=0)return;const x=70,y=430,w=940,h=910;ctx.save();ctx.globalAlpha*=a;panel(x,y,w,h,{fill:'#191b20',edge:'rgba(255,255,255,0.35)'});
+function sShot(lt,D){const a=eOut(p(lt,0.0,0.3));if(a<=0)return;const x=70,y=430,w=940,h=840;ctx.save();ctx.globalAlpha*=a;panel(x,y,w,h,{fill:'#191b20',edge:'rgba(255,255,255,0.35)'});
   const br=44;stroke(WH,6);for(const[cx,cy,sx,sy]of[[x,y,1,1],[x+w,y,-1,1],[x,y+h,1,-1],[x+w,y+h,-1,-1]]){ctx.beginPath();ctx.moveTo(cx-sx*8,cy+sy*br);ctx.lineTo(cx-sx*8,cy-sy*8);ctx.lineTo(cx+sx*br,cy-sy*8);ctx.stroke();}
   txt('SCREENSHOT THIS',x+w/2,y+72,{size:44,weight:900,font:DISP,align:'center',ls:4});
   const t2='MONEY GONE? THE FIRST HOUR';txt(t2,x+w/2,y+120,{size:fit(t2,900,BODY,w-100,28,3),weight:900,ls:3,align:'center',color:RED});
