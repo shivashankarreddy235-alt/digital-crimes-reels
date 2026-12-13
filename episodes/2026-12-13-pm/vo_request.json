@@ -1,0 +1,46 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "पैसे चले गए। क्या police पता लगा पाएगी, किसने लिए?"
+  },
+  {
+   "scene": "hidden",
+   "text": "नाम फ़र्ज़ी, number बंद। पर आख़िर में: वो एक call, जिससे पीछा शुरू होता है।"
+  },
+  {
+   "scene": "week",
+   "text": "और इसी हफ़्ते, हैदराबाद में 61 लोग पकड़े गए।"
+  },
+  {
+   "scene": "trail",
+   "text": "Call छुप जाती है, पर पैसा किसी के नाम वाले account में उतरता है।"
+  },
+  {
+   "scene": "law",
+   "text": "BNSS Section 106: चोरी के शक वाली property, police seize कर सकती है।"
+  },
+  {
+   "scene": "answer",
+   "text": "किसने लिए? पैसे का trail बताता है। वो एक call: तुरंत 1930।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी 1930 अपने phone में save कर लीजिए।"
+  },
+  {
+   "scene": "shot",
+   "text": "ये list screenshot कर लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "उस दोस्त को भेजिए, जो कहता है police कुछ नहीं कर सकती।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
