@@ -20,11 +20,11 @@
   },
   {
    "scene": "answer",
-   "text": "तो account disabled? सब ख़त्म नहीं। वो जगह है: G A C डॉट gov डॉट in — 30 दिन के अंदर।"
+   "text": "तो account disabled? सब ख़त्म नहीं। वो जगह है: G A C — 30 दिन के अंदर।"
   },
   {
    "scene": "check",
-   "text": "अभी, एक मिनट में: two-factor authentication on कीजिए।"
+   "text": "अभी two-factor on कीजिए।"
   },
   {
    "scene": "outro",
@@ -34,5 +34,6 @@
    "scene": "loop",
    "text": ""
   }
- ]
+ ],
+ "attempt": 2
 }

@@ -555,7 +555,6 @@ function sCourt(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'IT REALLY HAPPENED',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const a=eOut(p(lt,0.15,0.3));if(a>0){ctx.save();ctx.globalAlpha*=a;panel(80,530,920,640,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,554,8,592,4);ctx.fill();
     const h1='DELHI HIGH COURT · ORDER OF 9 OCT 2026';txt(h1,130,604,{size:fit(h1,800,BODY,820,28,3),weight:800,ls:3,color:RED});
-    txt('“',900,690,{size:150,weight:900,font:DISP,align:'center',color:'rgba(255,59,78,0.35)'});
     txt('on the appeals committee for platforms',130,650,{size:fit('on the appeals committee for platforms',600,BODY,700,28),weight:600,color:DIM});
     ctx.fillStyle='rgba(255,59,78,0.35)';ctx.fillRect(130,680,820,2);
     richTypeR(QUOTE,130,752,800,44,62,Math.max(0,(lt-0.45)*110));
@@ -583,9 +582,9 @@ function sRoute(lt,D){ctx.save();push(lt,D,0.02);
   if(lt>0.25)iCheck(940,530,24,GRN,eOut(p(lt,0.25,0.3)));
   node(690,'2','Grievance Officer','by law, every platform has one',AMB,eOut(p(lt,0.7,0.3)),{glow:18});
   // 24 h badge
-  const b=eOut(p(lt,2.1,0.3));if(b>0){ctx.save();ctx.globalAlpha*=b;panel(640,770,330,76,{fill:'rgba(255,182,39,0.14)',edge:AMB,lw:2,r:38});
-    stroke(AMB,4);ctx.beginPath();ctx.arc(690,808,20,0,7);ctx.stroke();ctx.beginPath();ctx.moveTo(690,808);ctx.lineTo(690,795);ctx.moveTo(690,808);ctx.lineTo(700,814);ctx.stroke();
-    txt('acknowledged in 24 h',725,818,{size:fit('acknowledged in 24 h',800,BODY,230,28),weight:800,color:AMB});ctx.restore();}
+  const b=eOut(p(lt,2.1,0.3));if(b>0){ctx.save();ctx.globalAlpha*=b;panel(600,872,400,64,{fill:'rgba(255,182,39,0.14)',edge:AMB,lw:2,r:32});
+    stroke(AMB,4);ctx.beginPath();ctx.arc(642,904,18,0,7);ctx.stroke();ctx.beginPath();ctx.moveTo(642,904);ctx.lineTo(642,892);ctx.moveTo(642,904);ctx.lineTo(651,910);ctx.stroke();
+    txt('acknowledged in 24 h',675,914,{size:fit('acknowledged in 24 h',800,BODY,300,30),weight:800,color:AMB});ctx.restore();}
   const g=0.5+0.5*Math.sin(lt*5);
   node(950,'3','? ? ?','one more appeal · at the end',RED,eOut(p(lt,3.1,0.3)),{glow:10+14*g,fill:'rgba(255,59,78,0.10)',headColor:RED});
   if(lt>3.1){ctx.save();ctx.globalAlpha*=eOut(p(lt,3.1,0.3));ctx.shadowColor=RED;ctx.shadowBlur=10+14*g;lockOpen(930,1030,30,RED,0);ctx.restore();}
@@ -678,18 +677,18 @@ window.EPISODE={
      stings:[0.02],typing:[[0.45,1.9]],impacts:[[0.1,0.9,16],[2.45,0.6,8]],risers:[0.0],
      vo:'और ये सच में हुआ: Delhi High Court ने कहा — platform चुप रहे, सिर्फ़ इस वजह से appeal बंद नहीं होनी चाहिए।'},
     {id:'route',fn:sRoute,dur:5.6,min:4.0,voLead:0.15,title:'Your Route',key:'Route',
-     cap:'By law, every platform has a Grievance Officer, and a complaint must be acknowledged within 24 hours.',capKey:'Grievance',
+     cap:'By law, every platform has a Grievance Officer: complaints acknowledged in 24 hours.',capKey:'Grievance',
      stings:[0.02],pops:[[0.0,560],[0.7,640],[2.1,700],[3.1,520]],impacts:[[3.15,0.6,8]],
      vo:'Law कहता है: हर platform का एक Grievance Officer होता है, और complaint 24 घंटे में acknowledge होनी चाहिए।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off
     {id:'answer',fn:sAnswer,dur:5.6,min:4.4,title:'One More Appeal',key:'Appeal',
      cap:'So, account disabled? Not over. The place: the GAC, at gac.gov.in. Appeal within 30 days.',capKey:'gac.gov.in.',
      stings:[0.02],pops:[[0.1,560],[1.0,640],[2.95,700],[3.95,620]],impacts:[[2.3,0.9,14]],risers:[1.9],
-     vo:'तो account disabled? सब ख़त्म नहीं। वो जगह है: G A C डॉट gov डॉट in — 30 दिन के अंदर।'},
+     vo:'तो account disabled? सब ख़त्म नहीं। वो जगह है: G A C — 30 दिन के अंदर।'},
     {id:'check',fn:sCheck,dur:3.4,min:3.0,title:'Check Now',key:'Now',
-     cap:'Now, one minute: turn on two-factor authentication.',capKey:'two-factor',
+     cap:'Now: turn on two-factor authentication.',capKey:'two-factor',
      stings:[0.02],pops:[[0.6,700],[1.3,740],[1.9,820,0.08],[2.2,640]],
-     vo:'अभी, एक मिनट में: two-factor authentication on कीजिए।'},
+     vo:'अभी two-factor on कीजिए।'},
     {id:'outro',fn:sOut,dur:4.0,min:3.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to the friend whose Instagram is their business.',capKey:'friend',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
