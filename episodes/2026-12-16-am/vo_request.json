@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका Instagram account disabled? सब ख़त्म? आख़िर में बताऊँगा, अब भी कहाँ appeal करें।"
+  },
+  {
+   "scene": "locked",
+   "text": "Photos, followers, business — सब lock। पहला कदम: app के अंदर ही appeal कीजिए।"
+  },
+  {
+   "scene": "court",
+   "text": "और ये सच में हुआ: Delhi High Court ने कहा — platform चुप रहे, सिर्फ़ इस वजह से appeal बंद नहीं होनी चाहिए।"
+  },
+  {
+   "scene": "route",
+   "text": "Law कहता है: हर platform का एक Grievance Officer होता है, और complaint 24 घंटे में acknowledge होनी चाहिए।"
+  },
+  {
+   "scene": "answer",
+   "text": "तो account disabled? सब ख़त्म नहीं। वो जगह है: G A C डॉट gov डॉट in — 30 दिन के अंदर।"
+  },
+  {
+   "scene": "check",
+   "text": "अभी, एक मिनट में: two-factor authentication on कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए, जिसका Instagram ही उसका business है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
