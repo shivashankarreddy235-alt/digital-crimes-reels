@@ -660,7 +660,7 @@ window.EPISODE={
     visual:P=>{const s=P?1:1.3,ox=P?60:200,oy=1300;ctx.save();rr(ox,oy,470*s,230*s,26*s);ctx.fillStyle='rgba(31,34,42,0.95)';ctx.fill();stroke(RED,3);ctx.stroke();
       lockOpen(ox+62*s,oy+66*s,30*s,RED,0);txt('Account disabled',ox+112*s,oy+80*s,{size:fit('Account disabled',900,DISP,330*s,40*s),weight:900,font:DISP});
       txt('@your.page · 12.4K followers',ox+30*s,oy+150*s,{size:fit('@your.page · 12.4K followers',700,BODY,410*s,28*s),weight:700,color:'#9aa7c7'});
-      txt('One more appeal: 30 days',ox+30*s,oy+198*s,{size:fit('One more appeal: 30 days',800,BODY,410*s,28*s),weight:800,color:RED});ctx.restore();}},
+      txt('What now?',ox+30*s,oy+198*s,{size:fit('What now?',800,BODY,410*s,28*s),weight:800,color:RED});ctx.restore();}},
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
     {id:'hook',fn:sHook,dur:5.6,min:3.4,voLead:0.1,title:'Account Disabled?',key:'Disabled?',
