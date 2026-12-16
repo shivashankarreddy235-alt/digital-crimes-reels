@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Update: एक जनवरी को आपका WhatsApp बंद होगा? आख़िर में: आपके फ़ोन पर क्या होगा।"
+  },
+  {
+   "scene": "how",
+   "text": "SIM binding: app देखेगा कि account वाले number का SIM इसी फ़ोन में है — ताकि ठग SIM हटाकर account न चला सकें।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर बारह दिसंबर को सरकार ने इसे लागू करने का तरीका बदल दिया।"
+  },
+  {
+   "scene": "new",
+   "text": "नए account: एक जनवरी से, सिर्फ़ SIM binding के साथ बनेंगे। पुराने accounts का रास्ता अलग है।"
+  },
+  {
+   "scene": "answer",
+   "text": "तो, एक जनवरी को आपका WhatsApp अचानक बंद नहीं होगा — पहले notice आएगा। अभी देखिए: number का SIM इसी फ़ोन में है?"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने विदेश वाले रिश्तेदार को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
