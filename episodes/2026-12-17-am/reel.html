@@ -612,22 +612,25 @@ function sNew(lt,D){ctx.save();push(lt,D,0.02);
   sub('Source: Ministry of Communications statement, 12 Dec 2026 (DD News / PIB) · PTI, ANI, Reuters',1290,eOut(p(lt,0.5,0.3)),{size:22,maxW:960});}
 
 // ---- 5: CLOSE HOOK — no sudden stop on 1 January; a notice comes first. Then the one-minute check ----
-const T_ANS=1.55; // local time the voice says "अचानक बंद नहीं होगा" (measured on the take-2 mix: 25.95 s of 35.6 s)
-const T_CHK=4.1;  // local time the voice says "देखिए" (measured: 28.55 s)
+const T_NOT=1.9;  // local time the voice says "पहले notice" (estimate for take 4; re-measured on the mix)
+const T_ANS=4.5;  // local time the voice says "अचानक बंद नहीं होगा"
+const T_CHK=6.4;  // local time the voice says "देखिए"
 const LADDER=[['1','The app checks for your SIM.'],['2','Not found? A notice in the app, then help.'],['3','Limits in phases. Logout last, after adequate chances.']];
 function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
-  const e1=eOut(p(lt,0.05,0.25))*(1-eOut(p(lt,T_ANS-0.1,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
+  const e1=eOut(p(lt,0.05,0.25))*(1-eOut(p(lt,T_NOT-0.15,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
     calTile(540,640,200,1,lt);txt('Does your WhatsApp stop?',540,880,{size:fit('Does your WhatsApp stop?',900,DISP,900,72),weight:900,font:DISP,align:'center'});ctx.restore();}
   // beat 2: the answer
+  const kl=eOut(p(lt,T_NOT-0.05,0.3));if(kl>0){ctx.save();ctx.globalAlpha*=kl;
+    LADDER.forEach(([n,s],i)=>{const r=eOut(p(lt,T_NOT+i*0.5,0.3));if(r<=0)return;const y=640+i*92;ctx.save();ctx.globalAlpha*=r;ctx.translate((1-r)*-30,0);
+      panel(80,y,920,78,{edge:i===1?'rgba(255,59,78,0.6)':'rgba(255,255,255,0.18)',fill:i===1?'rgba(255,59,78,0.08)':PANEL,r:18});
+      ctx.fillStyle=i===1?RED:'rgba(255,255,255,0.16)';ctx.beginPath();ctx.arc(126,y+39,20,0,7);ctx.fill();txt(n,126,y+49,{size:26,weight:900,align:'center'});
+      txt(s,164,y+50,{size:fit(s,700,BODY,810,31),weight:700});ctx.restore();});
+    ctx.restore();}
   const k=eOut(p(lt,T_ANS-0.05,0.3));if(k>0){ctx.save();ctx.globalAlpha*=k;
     const gl=0.5+0.5*Math.sin(lt*4);ctx.save();ctx.shadowColor=RED;ctx.shadowBlur=16+14*gl;
     const s1='NO SUDDEN STOP',sz=fit(s1,900,DISP,900,92*(0.9+0.1*k));txt(s1,540,540,{size:sz,weight:900,font:DISP,align:'center',color:RED});ctx.restore();
     txt('on 1 January for existing accounts',540,596,{size:fit('on 1 January for existing accounts',700,BODY,900,34),weight:700,align:'center',color:WH});
-    LADDER.forEach(([n,s],i)=>{const r=eOut(p(lt,T_ANS+0.35+i*0.5,0.3));if(r<=0)return;const y=640+i*92;ctx.save();ctx.globalAlpha*=r;ctx.translate((1-r)*-30,0);
-      panel(80,y,920,78,{edge:i===1?'rgba(255,59,78,0.6)':'rgba(255,255,255,0.18)',fill:i===1?'rgba(255,59,78,0.08)':PANEL,r:18});
-      ctx.fillStyle=i===1?RED:'rgba(255,255,255,0.16)';ctx.beginPath();ctx.arc(126,y+39,20,0,7);ctx.fill();txt(n,126,y+49,{size:26,weight:900,align:'center'});
-      txt(s,164,y+50,{size:fit(s,700,BODY,810,31),weight:700});ctx.restore();});
     ctx.restore();}
   // beat 3: the one-minute check (generic mock, masked)
   const m=eOut(p(lt,T_CHK-0.1,0.35));if(m>0){ctx.save();ctx.globalAlpha*=m;ctx.translate(0,(1-m)*24);
@@ -646,7 +649,7 @@ function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
     ctx.restore();}
   ctx.restore();
   pill(540,1318,'MOCK SCREEN · masked number · menus vary by phone',DIM,{size:18,ls:1,fillA:'22',alpha:m});
-  sub('Ministry of Communications statement, 12 Dec 2026 · Reuters: no cut-off date set',1318,k*(1-m),{size:22,maxW:960});}
+  sub('Ministry of Communications statement, 12 Dec 2026 · Reuters: no cut-off date set',1318,kl*(1-m),{size:22,maxW:960});}
 
 // ---- 6: outro — send line (spoken + caption + title), logo, disclaimer, rule cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -697,14 +700,14 @@ window.EPISODE={
      stings:[0.02],typing:[[0.25,1.0]],pops:[[0.05,560],[1.6,640],[2.0,600],[2.6,880,0.07],[3.8,700]],impacts:[[0.1,0.6,8]],
      vo:'नए account: एक जनवरी से, सिर्फ़ SIM binding के साथ बनेंगे। पुराने accounts का रास्ता अलग है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'answer',fn:sAnswer,dur:7.6,min:6.9,voLead:0.1,title:'Update: 1 January',key:'1 January',
-     cap:'No sudden stop on 1 January: a notice may come first. Check: is your number’s SIM in this phone?',capKey:'no|notice|sim',
-     stings:[0.02],pops:[[0.1,560],[1.9,620],[2.4,660],[2.9,700],[4.0,600],[4.6,760,0.08],[5.5,880,0.08]],impacts:[[1.5,0.9,14]],risers:[0.75],chimes:[5.5],
-     vo:'तो, एक जनवरी को आपका चालू WhatsApp अचानक बंद नहीं होगा — पहले notice आ सकता है। देखिए: number का SIM इसी फ़ोन में है?'},
+    {id:'answer',fn:sAnswer,dur:9.6,min:9.0,voLead:0.1,title:'Update: 1 January',key:'1 January',
+     cap:'1 January? A notice may come first. No sudden stop. Check: is your number’s SIM in this phone?',capKey:'notice|no|sim',
+     stings:[0.02],pops:[[0.1,560],[1.9,620],[2.4,660],[2.9,700],[6.3,600],[6.9,760,0.08],[7.8,880,0.08]],impacts:[[4.45,0.9,14]],risers:[3.6],chimes:[7.8],
+     vo:'तो, एक जनवरी को क्या होगा? पहले notice आ सकता है — आपका चालू WhatsApp अचानक बंद नहीं होगा। देखिए: number का SIM इसी फ़ोन में है?'},
     {id:'outro',fn:sOut,dur:3.4,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your relative abroad on an Indian number.',capKey:'abroad',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
-     vo:'ये विदेश में Indian number वाले रिश्तेदार को भेजिए।'},
+     vo:'ये अपने विदेश वाले रिश्तेदार को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Update: 1 January',key:'1 January',
      cap:'Update: will your WhatsApp stop on 1 January? At the end: what happens on your phone.',capKey:'whatsapp|phone.',

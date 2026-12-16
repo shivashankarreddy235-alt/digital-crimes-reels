@@ -1,0 +1,11 @@
+Update: will your WhatsApp stop on 1 January?
+⚖️ For educational purposes only. Not legal advice.
+
+No sudden stop for existing accounts. From 1 Jan 2027, chat apps must create new accounts only with SIM binding: the app checks that your number's SIM is in that phone (Ministry of Communications, 12 Dec 2026). Existing accounts: if the app can't find the SIM, users may get an in-app notice and help first, then limits in phases; logout only after adequate opportunity. A laptop needs no SIM once linked to your phone. Rule: DoT's SIM-binding directions (28 Nov 2025), Telecom Cyber Security Rules.
+
+Check now: WhatsApp → Settings → tap your name → Phone. Is that number's SIM in this phone? Cyber fraud: 1930 or cybercrime.gov.in.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #CyberSecurityAwareness #CyberLaw #CyberSafety #DigitalCrimes
