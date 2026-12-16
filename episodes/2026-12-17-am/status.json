@@ -1,0 +1,22 @@
+{
+  "episode": 42,
+  "date": "2026-12-17",
+  "slot": "am",
+  "topic": "Update: 1 January. Does your WhatsApp stop? — Tech Decoded, open hook / close hook: an update to EP26 (6 Dec). SIM binding = the app checks your number's SIM is in that phone (so a scammer can't remove the SIM and keep the account); RE-HOOK: in December the government changed how it applies (DoT letter 10 Dec; Ministry of Communications statement 12 Dec 2026); law card: DoT SIM-binding directions (Nov 2025, Telecom Cyber Security Rules) as set out on 12 Dec — from 1 Jan 2027 new accounts only with SIM binding; laptop needs no SIM once linked to the phone; CLOSE HOOK: existing accounts — a notice may come first, no sudden stop on 1 Jan (logout only after adequate opportunity; Reuters: no cut-off date); one-minute check: WhatsApp › Settings › your name › Phone — is that number's SIM in this phone?; send line \"Send this to your relative abroad\" (chip: Indian number)",
+  "series": "Tech Decoded",
+  "audience": "Everyone who uses WhatsApp or another chat app, above all people who run it on a phone without the registered SIM (relatives abroad on an Indian WhatsApp number, a second phone); viewers of EP26; send line: your relative abroad",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 40.9,
+  "cover": "A: UPDATE: / YOUR WHATSAPP / ON 1 JAN? (cover.jpg, = the open hook); B NO SIM IN / THE PHONE? / 1 JAN: WHAT HAPPENS and C WHATSAPP / ON 1 JAN? / NO SUDDEN STOP. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
+  "note": "Evening build 16 Dec 2026 (6:40 PM run). No planned row for 17 Dec 7 AM (Thursday = Tech Decoded); the trend scan picked the 12 Dec SIM-binding statement as an update to EP26, 24/25 (trends.md). Facts verified (sources.md; DD News/PIB, PTI, ANI, Reuters, All India Radio); independent fact-check before review: every claim supported, six wording fixes made (December, 'may', law-card title, laptop condition, attributed outro line, send chip). Voice: four takes (close reordered so the answer lands in the last 9.0 s); 40.9 s, voice not sped up; close beats synced to the voice measured on the mix. Built and passed the pre-post checklist 2026-12-16T19:32:05+05:30.",
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false
+}
