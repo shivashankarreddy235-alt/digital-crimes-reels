@@ -7,10 +7,10 @@
   "audience": "Small-business owners, accounts and finance teams and whoever opens the office's tax mail; second: salaried taxpayers; send line: your accounts team",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-16T20:51:28+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-16T20:53:46+05:30",
+  "media_id": "18123658828768286",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 38.5,
   "cover": "A: TAX NOTICE? / REAL OR / FAKE? (cover.jpg, = the open hook); B TAX NOTICE? / ONE NUMBER / TELLS YOU. and C FAKE TAX / NOTICE? / CHECK THE DIN. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
@@ -23,5 +23,6 @@
   "handled_reply_ids": [
     "1a27f6dc8447243e"
   ],
-  "reminder_sent": true
+  "reminder_sent": true,
+  "permalink": "https://www.instagram.com/reel/DhA6l_osbcC/"
 }
