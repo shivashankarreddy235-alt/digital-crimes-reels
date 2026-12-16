@@ -612,9 +612,9 @@ function sNew(lt,D){ctx.save();push(lt,D,0.02);
   sub('Source: Ministry of Communications statement, 12 Dec 2026 (DD News / PIB) · PTI, ANI, Reuters',1290,eOut(p(lt,0.5,0.3)),{size:22,maxW:960});}
 
 // ---- 5: CLOSE HOOK — no sudden stop on 1 January; a notice comes first. Then the one-minute check ----
-const T_NOT=1.9;  // local time the voice says "पहले notice" (estimate for take 4; re-measured on the mix)
-const T_ANS=4.5;  // local time the voice says "अचानक बंद नहीं होगा"
-const T_CHK=6.4;  // local time the voice says "देखिए"
+const T_NOT=2.2;  // local time the voice says "पहले notice" (estimate for take 4; re-measured on the mix)
+const T_ANS=5.7;  // local time the voice says "अचानक बंद नहीं होगा"
+const T_CHK=7.5;  // local time the voice says "देखिए"
 const LADDER=[['1','The app checks for your SIM.'],['2','Not found? A notice in the app, then help.'],['3','Limits in phases. Logout last, after adequate chances.']];
 function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
@@ -686,12 +686,12 @@ window.EPISODE={
      cap:'Update: will your WhatsApp stop on 1 January? At the end: what happens on your phone.',capKey:'whatsapp|phone.',
      pops:[[0.05,520,0.1],[0.7,760,0.07],[1.2,820,0.07],[2.0,700,0.06]],impacts:[[0.05,0.85,14],[0.75,0.6,8]],risers:[0.0],chimes:[0.0],
      vo:'Update: एक जनवरी को आपका WhatsApp बंद होगा? आख़िर में: आपके फ़ोन पर क्या होगा।'},
-    {id:'how',fn:sHow,dur:6.4,min:5.8,voLead:0.15,title:'SIM Binding',key:'Binding',
+    {id:'how',fn:sHow,dur:6.4,min:5.8,voLead:0.05,title:'SIM Binding',key:'Binding',
      cap:'SIM binding: the app checks your SIM is in this phone, so scammers can’t remove it and carry on.',capKey:'sim|scammers',
      stings:[0.02],pops:[[0.05,600],[0.4,620],[0.75,700,0.06],[1.4,880,0.08],[3.5,560],[3.85,520,0.06],[4.45,480,0.06]],impacts:[[5.2,0.85,12]],risers:[3.4],
      vo:'SIM binding: app देखेगा कि account वाले number का SIM इसी फ़ोन में है — ताकि ठग SIM हटाकर account न चला सकें।'},
     // RE-HOOK (10–15 s)
-    {id:'twist',fn:sTwist,dur:5.0,min:3.6,voLead:0.15,title:'Rule Changed',key:'Changed',
+    {id:'twist',fn:sTwist,dur:5.0,min:3.6,voLead:0.05,title:'Rule Changed',key:'Changed',
      cap:'But in December, the government changed how it applies.',capKey:'changed',
      stings:[0.02],risers:[0.0],impacts:[[1.8,0.9,16]],pops:[[0.1,600],[2.4,640],[2.55,700]],
      vo:'पर दिसंबर में सरकार ने इसे लागू करने का तरीका बदल दिया।'},
@@ -702,7 +702,7 @@ window.EPISODE={
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'answer',fn:sAnswer,dur:9.6,min:9.0,voLead:0.1,title:'Update: 1 January',key:'1 January',
      cap:'1 January? A notice may come first. No sudden stop. Check: is your number’s SIM in this phone?',capKey:'notice|no|sim',
-     stings:[0.02],pops:[[0.1,560],[1.9,620],[2.4,660],[2.9,700],[6.3,600],[6.9,760,0.08],[7.8,880,0.08]],impacts:[[4.45,0.9,14]],risers:[3.6],chimes:[7.8],
+     stings:[0.02],pops:[[0.1,560],[2.2,620],[2.7,660],[3.2,700],[7.4,600],[8.0,760,0.08],[8.9,880,0.08]],impacts:[[5.65,0.9,14]],risers:[4.8],chimes:[8.9],
      vo:'तो, एक जनवरी को क्या होगा? पहले notice आ सकता है — आपका चालू WhatsApp अचानक बंद नहीं होगा। देखिए: number का SIM इसी फ़ोन में है?'},
     {id:'outro',fn:sOut,dur:3.4,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your relative abroad on an Indian number.',capKey:'abroad',
