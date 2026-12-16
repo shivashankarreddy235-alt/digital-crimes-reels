@@ -550,18 +550,18 @@ function sHow(lt,D){ctx.save();push(lt,D,0.03);
     para('its SIM inside?',760,576,230,{size:30,weight:700,lh:36});ctx.restore();}
   // the app checks: scan beam travels along the link
   const lk=eOut(p(lt,0.7,0.4));linkLine(470,560,610,560,lt,lk);
-  const ck=eOut(p(lt,1.4,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;ctx.fillStyle='#131417';ctx.beginPath();ctx.arc(540,560,32,0,7);ctx.fill();ctx.fillStyle='rgba(53,242,154,0.18)';ctx.beginPath();ctx.arc(540,560,32,0,7);ctx.fill();iCheck(540,562,22,GRN,clamp((lt-1.4)*3));ctx.restore();}
-  sub('THE APP CHECKS · same number’s SIM, same phone',722,eOut(p(lt,1.0,0.3)),{size:27,color:WH,weight:800});
+  const ck=eOut(p(lt,4.0,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;ctx.fillStyle='#131417';ctx.beginPath();ctx.arc(540,560,32,0,7);ctx.fill();ctx.fillStyle='rgba(53,242,154,0.18)';ctx.beginPath();ctx.arc(540,560,32,0,7);ctx.fill();iCheck(540,562,22,GRN,clamp((lt-4.0)*3));ctx.restore();}
+  sub('THE APP CHECKS · same number’s SIM, same phone',722,eOut(p(lt,1.2,0.3)),{size:27,color:WH,weight:800});
   // why: an account kept running after its SIM was removed is hard to trace
-  const b=eOut(p(lt,3.5,0.3));if(b>0){ctx.save();ctx.globalAlpha*=b;ctx.translate(0,(1-b)*18);panel(70,790,940,430,{edge:'rgba(255,59,78,0.45)',fill:'rgba(255,59,78,0.05)'});
+  const b=eOut(p(lt,5.1,0.3));if(b>0){ctx.save();ctx.globalAlpha*=b;ctx.translate(0,(1-b)*18);panel(70,790,940,430,{edge:'rgba(255,59,78,0.45)',fill:'rgba(255,59,78,0.05)'});
     txt('WHY',110,846,{size:24,weight:900,ls:4,color:RED});txt('the old loophole',190,846,{size:24,weight:600,color:DIM});
     panel(110,880,450,190,{edge:'rgba(255,255,255,0.25)'});txt('+91 98XXX XXX07',140,940,{size:fit('+91 98XXX XXX07',700,MONO,390,30),weight:700,font:MONO});
     const bl=0.5+0.5*Math.sin(lt*8);ctx.fillStyle=`rgba(243,246,255,${0.4+0.6*bl})`;ctx.beginPath();ctx.arc(152,992,9,0,7);ctx.fill();txt('ACCOUNT STILL RUNNING',174,1001,{size:fit('ACCOUNT STILL RUNNING',900,BODY,370,24,2),weight:900,ls:2});
     txt('SIM taken out long ago',140,1046,{size:24,weight:500,color:DIM});ctx.restore();}
   // the SIM drops into the bin
-  const f=eInOut(p(lt,3.8,0.7));if(b>0&&(f<1||lt<4.7)){const sy=lerp(880,965,f);sim(800,sy,44,WH,1-p(lt,4.45,0.2));}
+  const f=eInOut(p(lt,5.45,0.7));if(b>0&&(f<1||lt<6.35)){const sy=lerp(880,965,f);sim(800,sy,44,WH,1-p(lt,6.1,0.2));}
   if(b>0){ctx.save();ctx.globalAlpha*=b;iTrash(800,1012,46,DIM);ctx.restore();}
-  stamp(540,1150,'HARD TO TRACE',RED,p(lt,5.2,0.35),-0.05,46);
+  stamp(540,1150,'HARD TO TRACE',RED,p(lt,6.8,0.35),-0.05,46);
   ctx.restore();
   sub('Ministry of Communications, 12 Dec 2026 (DD News / PIB) · All India Radio, 1 Dec 2025',1290,eOut(p(lt,0.5,0.3)),{size:22,maxW:960});}
 
@@ -612,9 +612,9 @@ function sNew(lt,D){ctx.save();push(lt,D,0.02);
   sub('Source: Ministry of Communications statement, 12 Dec 2026 (DD News / PIB) · PTI, ANI, Reuters',1290,eOut(p(lt,0.5,0.3)),{size:22,maxW:960});}
 
 // ---- 5: CLOSE HOOK — no sudden stop on 1 January; a notice comes first. Then the one-minute check ----
-const T_NOT=2.2;  // local time the voice says "पहले notice" (estimate for take 4; re-measured on the mix)
-const T_ANS=5.7;  // local time the voice says "अचानक बंद नहीं होगा"
-const T_CHK=7.5;  // local time the voice says "देखिए"
+const T_NOT=2.64; // local time the voice says "पहले notice" (measured on the take-4 mix: 28.3 s)
+const T_ANS=6.24; // local time the voice says "अचानक बंद नहीं होगा" (measured: 31.9 s of 40.9 s)
+const T_CHK=8.04; // local time the voice says "देखिए" (measured: 33.7 s)
 const LADDER=[['1','The app checks for your SIM.'],['2','Not found? A notice in the app, then help.'],['3','Limits in phases. Logout last, after adequate chances.']];
 function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
@@ -688,7 +688,7 @@ window.EPISODE={
      vo:'Update: एक जनवरी को आपका WhatsApp बंद होगा? आख़िर में: आपके फ़ोन पर क्या होगा।'},
     {id:'how',fn:sHow,dur:6.4,min:5.8,voLead:0.05,title:'SIM Binding',key:'Binding',
      cap:'SIM binding: the app checks your SIM is in this phone, so scammers can’t remove it and carry on.',capKey:'sim|scammers',
-     stings:[0.02],pops:[[0.05,600],[0.4,620],[0.75,700,0.06],[1.4,880,0.08],[3.5,560],[3.85,520,0.06],[4.45,480,0.06]],impacts:[[5.2,0.85,12]],risers:[3.4],
+     stings:[0.02],pops:[[0.05,600],[0.4,620],[0.75,700,0.06],[1.2,640,0.06],[4.0,880,0.08],[5.1,560],[5.5,520,0.06],[6.1,480,0.06]],impacts:[[6.8,0.85,12]],risers:[5.0],
      vo:'SIM binding: app देखेगा कि account वाले number का SIM इसी फ़ोन में है — ताकि ठग SIM हटाकर account न चला सकें।'},
     // RE-HOOK (10–15 s)
     {id:'twist',fn:sTwist,dur:5.0,min:3.6,voLead:0.05,title:'Rule Changed',key:'Changed',
@@ -702,7 +702,7 @@ window.EPISODE={
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'answer',fn:sAnswer,dur:9.6,min:9.0,voLead:0.1,title:'Update: 1 January',key:'1 January',
      cap:'1 January? A notice may come first. No sudden stop. Check: is your number’s SIM in this phone?',capKey:'notice|no|sim',
-     stings:[0.02],pops:[[0.1,560],[2.2,620],[2.7,660],[3.2,700],[7.4,600],[8.0,760,0.08],[8.9,880,0.08]],impacts:[[5.65,0.9,14]],risers:[4.8],chimes:[8.9],
+     stings:[0.02],pops:[[0.1,560],[2.64,620],[3.14,660],[3.64,700],[7.94,600],[8.54,760,0.08],[9.44,880,0.08]],impacts:[[6.19,0.9,14]],risers:[5.3],chimes:[9.44],
      vo:'तो, एक जनवरी को क्या होगा? पहले notice आ सकता है — आपका चालू WhatsApp अचानक बंद नहीं होगा। देखिए: number का SIM इसी फ़ोन में है?'},
     {id:'outro',fn:sOut,dur:3.4,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your relative abroad on an Indian number.',capKey:'abroad',
