@@ -14,9 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.9,
   "cover": "A: UPDATE: / YOUR WHATSAPP / ON 1 JAN? (cover.jpg, = the open hook); B NO SIM IN / THE PHONE? / 1 JAN: WHAT HAPPENS and C WHATSAPP / ON 1 JAN? / NO SUDDEN STOP. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
-  "note": "Evening build 16 Dec 2026 (6:40 PM run). No planned row for 17 Dec 7 AM (Thursday = Tech Decoded); the trend scan picked the 12 Dec SIM-binding statement as an update to EP26, 24/25 (trends.md). Facts verified (sources.md; DD News/PIB, PTI, ANI, Reuters, All India Radio); independent fact-check before review: every claim supported, six wording fixes made (December, 'may', law-card title, laptop condition, attributed outro line, send chip). Voice: four takes (close reordered so the answer lands in the last 9.0 s); 40.9 s, voice not sped up; close beats synced to the voice measured on the mix. Built and passed the pre-post checklist 2026-12-16T19:32:05+05:30.",
-  "review_thread_id": null,
-  "review_message_ids": [],
+  "note": "Evening build 16 Dec 2026 (6:40 PM run). No planned row for 17 Dec 7 AM (Thursday = Tech Decoded); the trend scan picked the 12 Dec SIM-binding statement as an update to EP26, 24/25 (trends.md). Facts verified (sources.md; DD News/PIB, PTI, ANI, Reuters, All India Radio); independent fact-check before review: every claim supported, six wording fixes made (December, 'may', law-card title, laptop condition, attributed outro line, send chip). Voice: four takes (close reordered so the answer lands in the last 9.0 s); 40.9 s, voice not sped up; close beats synced to the voice measured on the mix. Built and passed the pre-post checklist 2026-12-16T19:32:05+05:30. | Review emailed 16 Dec 2026, 7:33 PM IST, evening build (thread 1a27f2a4986e6927), asking for POST.",
+  "review_thread_id": "1a27f2a4986e6927",
+  "review_message_ids": [
+    "1a27f2a4986e6927"
+  ],
   "handled_reply_ids": [],
   "reminder_sent": false
 }
