@@ -1,9 +1,9 @@
 A tax notice in your inbox. Real or fake?
 ⚖️ For educational purposes only. Not legal advice.
 
-Fake "penalty notice" e-mails give you 48 hours and a zip file to open; tax-themed zips have hidden remote-access malware. The Income Tax Department says it never e-mails for your PIN, password or bank details, and PIB Fact Check flagged a ₹6,000 "tax demand" notice as fake. Cheating by posing as someone else online: IT Act s.66D (up to 3 years); also BNS s.204, s.319.
+A fake "penalty notice" going round gives 48 hours and a zip; in reported campaigns, such zips hid remote-access malware. The Income Tax Department never e-mails for your PIN, password or bank log-ins; PIB Fact Check flagged a ₹6,000 "tax demand" notice as fake. Posing as someone else to cheat online: IT Act s.66D (up to 3 years); also BNS s.204, s.319.
 
-Real notices carry a DIN (CBDT Circular 4/2026). Check it on incometax.gov.in › Authenticate Notice/Order issued by ITD, no login. "No record found"? Don't click or pay: log in yourself › e-Proceedings. Money lost? 1930 / cybercrime.gov.in.
+Real notices carry a DIN or say why not (CBDT Circular 4/2026); fakes can print one, so check it: incometax.gov.in › Authenticate Notice/Order issued by ITD, no login. Not confirmed? Don't use its link or pay through it: log in yourself › e-Proceedings. Money lost? 1930 / cybercrime.gov.in.
 
 Save this and send it to someone who needs it.
 Voiceover: AI-generated.

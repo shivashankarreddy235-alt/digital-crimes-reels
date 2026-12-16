@@ -561,7 +561,7 @@ function sTrap(lt,D){ctx.save();push(lt,D,0.03);
     laptopEye(300,1130,120,1,lt);
     for(let i=0;i<4;i++)flyDoc(300,1080,130+i*16,1000,((lt-3.0-i*0.35)%1.4)/1.4,22);
     txt('INSIDE THE ZIP',480,1040,{size:26,weight:900,ls:3,color:RED});
-    para('A remote-access app: it can watch your screen and take your files.',480,1094,480,{size:32,weight:800,lh:42});
+    para('A remote-access app: it can track what you do and steal your data.',480,1094,480,{size:32,weight:800,lh:42});
     ctx.restore();}
   ctx.restore();
   sub('Reported pattern: Moneylife, 6 Nov 2026 · remote-access malware: Seqrite Labs; CYFIRMA, Jun 2026',1372,eOut(p(lt,2.7,0.3)),{size:21,maxW:960});}
@@ -574,7 +574,7 @@ function sReal(lt,D){ctx.save();push(lt,D,0.022);
   stamp(800,640,'FAKE',RED,p(lt,1.1,0.35),-0.12,64);
   const c2=eOut(p(lt,1.9,0.35));if(c2>0){ctx.save();ctx.globalAlpha*=c2;ctx.translate(0,(1-c2)*18);panel(80,970,920,250,{edge:'rgba(255,182,39,0.6)'});ctx.fillStyle=AMB;rr(80,994,8,202,4);ctx.fill();
     iMail(170,1080,44,AMB);
-    txt('Fake “penalty notice” e-mails',250,1062,{size:fit('Fake “penalty notice” e-mails',800,BODY,700,38),weight:800});
+    txt('A fake “penalty notice” going round',250,1062,{size:fit('A fake “penalty notice” going round',800,BODY,700,38),weight:800});
     txt('48-hour deadline · a zip to download',250,1110,{size:fit('48-hour deadline · a zip to download',600,BODY,700,30),weight:600,color:DIM});
     txt('Reported: Moneylife, 6 Nov 2026',250,1170,{size:24,weight:500,color:DIM});ctx.restore();}
   ctx.restore();}
@@ -585,7 +585,7 @@ function sNever(lt,D){ctx.save();push(lt,D,0.02);
   const a=eOut(p(lt,0,0.3));if(a>0){ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*16);
     panel(80,445,920,300,{edge:'rgba(255,255,255,0.2)'});
     txt('THE TAX DEPARTMENT SAYS IT',130,505,{size:fit('THE TAX DEPARTMENT SAYS IT',900,BODY,820,26,3),weight:900,ls:3,color:DIM});
-    const rows=[['never e-mails for your PIN or password',0.25],['never e-mails for bank or card details',0.75]];
+    const rows=[['never e-mails for your PIN or password',0.25],['never e-mails for bank or card log-ins',0.75]];
     rows.forEach(([s,t0],i)=>{const r=eOut(p(lt,t0,0.3));if(r<=0)return;ctx.save();ctx.globalAlpha*=r;ctx.translate((1-r)*30,0);
       ctx.save();ctx.fillStyle='rgba(255,59,78,0.18)';ctx.beginPath();ctx.arc(160,575+i*90,30,0,7);ctx.fill();ctx.restore();iCross(160,575+i*90,24,RED);
       txt(s,215,588+i*90,{size:fit(s,800,BODY,760,40),weight:800});ctx.restore();});
@@ -610,7 +610,7 @@ function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
     pill(80,470,'THE ONE NUMBER',RED,{size:24,ls:3,align:'left',fillA:'33'});
     const gl=0.5+0.5*Math.sin(lt*4);ctx.save();ctx.shadowColor=RED;ctx.shadowBlur=22+18*gl;txt('DIN',300,640,{size:150*(0.85+0.15*k),weight:900,font:DISP,align:'center',color:RED});ctx.restore();
     txt('Document',470,560,{size:34,weight:800});txt('Identification',470,602,{size:34,weight:800});txt('Number',470,644,{size:34,weight:800});
-    txt('on real notices — but fakes',470,684,{size:28,weight:600,color:DIM});txt('copy the look: check it',470,718,{size:28,weight:700,color:AMB});ctx.restore();}
+    txt('on real notices — fakes can',470,684,{size:28,weight:600,color:DIM});txt('print one too: check it',470,718,{size:28,weight:700,color:AMB});ctx.restore();}
   // beat 3: the check — a mock phone browser (generic design, not the real site's)
   const m=eOut(p(lt,T_ANS+0.7,0.35));if(m>0){ctx.save();ctx.globalAlpha*=m;ctx.translate(0,(1-m)*24);
     panel(80,735,920,600,{fill:'#111216',edge:'rgba(255,255,255,0.28)',lw:3,r:40});
@@ -636,7 +636,7 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
     const s='Your accounts team';txt(s,240,516,{size:fit(s,800,BODY,700,44),weight:800});ctx.restore();}
   logoMark(540,700,100,a);
   const da=eOut(p(lt,0.1,0.3));
-  txt('“No record found”? Don’t click, don’t pay.',540,835,{size:fit('“No record found”? Don’t click, don’t pay.',800,BODY,940,36),weight:800,color:AMB,align:'center',alpha:da});
+  txt('Not confirmed? Don’t use its link or pay through it.',540,835,{size:fit('Not confirmed? Don’t use its link or pay through it.',800,BODY,940,36),weight:800,color:AMB,align:'center',alpha:da});
   txt('Log in yourself › e-Proceedings',540,880,{size:32,weight:700,color:AMB,align:'center',alpha:da});
   txt('Legal awareness only · Not legal advice',540,960,{size:38,weight:700,color:WH,align:'center',alpha:da});
   ['Law cited: IT Act 2000 s.66D · BNS s.204, s.319','Sources: incometax.gov.in · CBDT Circular 4/2026 · PIB Fact Check','Money lost to a scam? 1930 · cybercrime.gov.in'].forEach((l,i)=>
@@ -676,7 +676,7 @@ window.EPISODE={
      cap:'And it really happened: a ₹6,000 “tax demand” notice, flagged fake by PIB Fact Check.',capKey:'fake',
      stings:[0.02],impacts:[[0.1,0.9,16],[1.15,0.8,12]],risers:[0.0],pops:[[1.9,600]],
      vo:'और ये सच में हुआ: छह हज़ार का tax demand notice — PIB Fact Check ने fake बताया।'},
-    {id:'never',fn:sNever,dur:6.2,min:4.2,voLead:0.15,title:'Never By Email',key:'Never',
+    {id:'never',fn:sNever,dur:6.2,min:4.2,voLead:0.15,title:'It Never Asks',key:'Never',
      cap:'The tax department never asks for passwords or bank details by email. This fraud is a crime: Section 66D.',capKey:'never|66D.',
      stings:[0.02],pops:[[0.25,600],[0.75,660],[1.6,560],[2.4,700]],impacts:[[1.65,0.6,8]],typing:[[1.75,3.2]],
      vo:'Department email पर password या bank details कभी नहीं माँगता। ये ठगी Section 66D में अपराध है।'},

@@ -107,7 +107,9 @@ otherwise. "Stored copy" = the fetch tool served a cached copy (retrieval date n
 - **e-Filing portal, "Respond to e-Proceedings" FAQ** — https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq
   (stored copy, retrieved 15 Dec 2026) — FAQ 7: "All notices / intimations / letters issued by the Income Tax
   Department and CPC are made available under e-Proceedings"; path Dashboard › Pending action › E-proceeding.
-  Supports the outro line "'No record found'? Don't click, don't pay. Log in yourself › e-Proceedings".
+  Supports the outro line "Not confirmed? Don't use its link or pay through it. Log in yourself › e-Proceedings" (worded so
+  nobody ignores a genuine notice: a mistyped DIN, or a genuine no-DIN notice still within its 15-working-day upload
+  window, can also return "No record found").
 
 ## Dropped or not claimed
 - "A notice without a DIN is invalid / never issued" — true under Circular 19/2019 (and the e-filing FAQ still says
@@ -122,3 +124,9 @@ otherwise. "Stored copy" = the fetch tool served a cached copy (retrieval date n
 ## Trend-scan news (trends.md; not on screen)
 - Delhi Police IFSO, 41 arrested, ~₹84 crore, NBFC ₹41.27 crore (PTI via Deccan Herald, 13 Dec 2026); Newsgram 18 Nov
   2026; CBI ₹26 crore fintech case (Inc42 13 Dec, Dynamite News 12 Dec 2026); Delhi APK case (The Statesman, 15 Dec 2026).
+
+## Independent check
+A separate fact-check agent (16 Dec 2026, 10:15–10:20 AM IST) re-opened every source above: claims 1, 3–6, 8–10
+supported; "remote-access app can watch your screen" was overstated (sources say tracks user activity, exfiltrates
+data) and the DIN line was mildly overstated (exceptions; fakes have carried DIN-style numbers). Both fixed before
+review (see script.md). BNS s.319(2) allows up to 5 years; the caption's "up to 3 years" is for s.66D only.
