@@ -613,7 +613,7 @@ function sNew(lt,D){ctx.save();push(lt,D,0.02);
 
 // ---- 5: CLOSE HOOK — no sudden stop on 1 January; a notice comes first. Then the one-minute check ----
 const T_ANS=1.6;  // local time the voice says "अचानक बंद नहीं होगा" (re-measured on the mix)
-const T_CHK=4.0;  // local time the voice says "अभी देखिए"
+const T_CHK=4.0;  // local time the voice says "देखिए"
 const LADDER=[['1','The app checks for your SIM.'],['2','Not found? A notice in the app, then help.'],['3','Limits in phases. Logout last, after adequate chances.']];
 function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
@@ -698,10 +698,10 @@ window.EPISODE={
      vo:'नए account: एक जनवरी से, सिर्फ़ SIM binding के साथ बनेंगे। पुराने accounts का रास्ता अलग है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'answer',fn:sAnswer,dur:7.6,min:6.0,voLead:0.1,title:'Update: 1 January',key:'1 January',
-     cap:'No sudden stop on 1 January: a notice comes first. Check now: is your number’s SIM in this phone?',capKey:'no|notice|sim',
+     cap:'No sudden stop on 1 January: a notice comes first. Check: is your number’s SIM in this phone?',capKey:'no|notice|sim',
      stings:[0.02],pops:[[0.1,560],[1.95,620],[2.3,660],[2.65,700],[3.9,600],[4.5,760,0.08],[5.4,880,0.08]],impacts:[[1.55,0.9,14]],risers:[0.9],chimes:[5.4],
-     vo:'तो, एक जनवरी को आपका WhatsApp अचानक बंद नहीं होगा — पहले notice आएगा। अभी देखिए: number का SIM इसी फ़ोन में है?'},
-    {id:'outro',fn:sOut,dur:3.4,min:3.2,voLead:0.1,title:'Send This',key:'Send',
+     vo:'तो, एक जनवरी को आपका WhatsApp अचानक बंद नहीं होगा — पहले notice आएगा। देखिए: number का SIM इसी फ़ोन में है?'},
+    {id:'outro',fn:sOut,dur:3.4,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your relative abroad.',capKey:'abroad.',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
      vo:'ये अपने विदेश वाले रिश्तेदार को भेजिए।'},
