@@ -20,6 +20,8 @@
     "1a27d2d74c463077",
     "1a27f3a7962f7af5"
   ],
-  "handled_reply_ids": [],
+  "handled_reply_ids": [
+    "1a27f6dc8447243e"
+  ],
   "reminder_sent": true
 }
