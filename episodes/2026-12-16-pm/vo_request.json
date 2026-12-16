@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके inbox में tax notice — असली या fake? आख़िर में बताऊँगा: वो एक number, जो सच बता देगा।"
+  },
+  {
+   "scene": "trap",
+   "text": "“अड़तालीस घंटे में penalty भरिए” — साथ में एक zip file। अंदर एक app, जो आपका computer उनके हाथ में दे देता है।"
+  },
+  {
+   "scene": "real",
+   "text": "और ये सच में हो रहा है: छह हज़ार का tax demand notice — PIB Fact Check ने कहा, fake।"
+  },
+  {
+   "scene": "never",
+   "text": "Department email पर password या bank details कभी नहीं माँगता। Officer बनकर online ठगी — Section 66D: तीन साल तक की सज़ा।"
+  },
+  {
+   "scene": "answer",
+   "text": "तो tax notice असली या fake? वो number है: D I N। e-filing site पर डालिए — बिना login, एक मिनट में जवाब।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपनी accounts team को forward कीजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
