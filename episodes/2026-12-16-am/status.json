@@ -7,14 +7,14 @@
   "audience": "Young people, creators and small businesses who run their life or work on Instagram; second: law students; send line: the friend whose Instagram is their business",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-16T08:51:08+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-16T08:52:02+05:30",
+  "media_id": "17922881781497292",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 39.4,
   "cover": "A: ACCOUNT DISABLED? / IS IT OVER? (cover.jpg, = the open hook); B DISABLED? / THERE'S ONE MORE APPEAL. and C ACCOUNT GONE? / 30 DAYS TO APPEAL. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
-  "note": "Evening build 15 Dec 2026 (6:40 PM run). No planned row for 16 Dec 7 AM (Know Your Rights); the trend scan found nothing in the last 72 hours that gave this slot a clean, verified answer, and picked the platform-appeal route (GAC) with the Delhi High Court's 9 Oct 2026 order as the re-hook, 22/25 (trends.md; the phone-password question scored 17 — unsettled law). Facts verified (sources.md); the Grievance Officer's resolution time (15 days, or 7 after the Feb 2026 amendment per LiveLaw) was not confirmed and is left out. Voice: two takes (the close was shortened so the answer lands in the last 10 s); 39.4 s, voice not sped up. Built and passed the pre-post checklist 2026-12-15T19:06:33+05:30. | Review emailed 15 Dec 2026, 7:08 PM IST, evening build (thread 1a279ecd4392429e), asking for POST. | Reminder sent in the review thread 16 Dec 2026, 6:51 AM IST (no reply yet). | Owner replied POST by email 16 Dec 2026, 8:18 AM IST (after the 7:00 AM slot); approved 2026-12-16T08:51:08+05:30, publishing now (Run C).",
+  "note": "Evening build 15 Dec 2026 (6:40 PM run). No planned row for 16 Dec 7 AM (Know Your Rights); the trend scan found nothing in the last 72 hours that gave this slot a clean, verified answer, and picked the platform-appeal route (GAC) with the Delhi High Court's 9 Oct 2026 order as the re-hook, 22/25 (trends.md; the phone-password question scored 17 — unsettled law). Facts verified (sources.md); the Grievance Officer's resolution time (15 days, or 7 after the Feb 2026 amendment per LiveLaw) was not confirmed and is left out. Voice: two takes (the close was shortened so the answer lands in the last 10 s); 39.4 s, voice not sped up. Built and passed the pre-post checklist 2026-12-15T19:06:33+05:30. | Review emailed 15 Dec 2026, 7:08 PM IST, evening build (thread 1a279ecd4392429e), asking for POST. | Reminder sent in the review thread 16 Dec 2026, 6:51 AM IST (no reply yet). | Owner replied POST by email 16 Dec 2026, 8:18 AM IST (after the 7:00 AM slot); approved 2026-12-16T08:51:08+05:30, publishing now (Run C). | Live 8:52 AM IST 16 Dec 2026 (Run C, after POST at 8:18 AM): media 17922881781497292, https://www.instagram.com/reel/Dg_oD_Nhm95/ (tag: adv.shivashankar).",
   "review_thread_id": "1a279ecd4392429e",
   "review_message_ids": [
     "1a279ecd4392429e",
@@ -23,5 +23,6 @@
   "handled_reply_ids": [
     "1a27cc0c793b23a4"
   ],
-  "reminder_sent": true
+  "reminder_sent": true,
+  "permalink": "https://www.instagram.com/reel/Dg_oD_Nhm95/"
 }
