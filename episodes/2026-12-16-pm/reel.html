@@ -599,7 +599,7 @@ function sNever(lt,D){ctx.save();push(lt,D,0.02);
   sub('Fake tax e-mail? Forward it to webmanager@incometax.gov.in',1240,eOut(p(lt,2.4,0.3)),{size:24,maxW:940,color:WH});}
 
 // ---- 5: CLOSE HOOK — real or fake? the number is the DIN; check it (the one-minute check, mock screen) ----
-const T_ANS=3.0; // local time the voice says "D I N" (estimated from take 3: clip 7.2 s, DIN after ~9 words and two pauses)
+const T_ANS=3.55; // local time the voice says "D I N" (measured on the take-3 mix: 30.2 s in a 38.5 s reel)
 function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1 — "Tax notice? Real or fake?"
   const e1=eOut(p(lt,0.05,0.3))*(1-eOut(p(lt,T_ANS-0.15,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
@@ -683,7 +683,7 @@ window.EPISODE={
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'answer',fn:sAnswer,dur:6.4,min:5.4,voLead:0.1,title:'Real or Fake?',key:'Fake?',
      cap:'So, real or fake? The number is the DIN. Enter it on the e-filing site, no login.',capKey:'DIN.',
-     stings:[0.02],pops:[[0.1,560],[0.65,640],[3.0,760,0.1],[3.7,620],[4.0,700],[4.6,720],[5.2,820,0.08]],impacts:[[2.95,0.9,14]],risers:[2.2],typing:[[4.0,5.0]],
+     stings:[0.02],pops:[[0.1,560],[0.65,640],[3.55,760,0.1],[4.25,620],[4.55,700],[5.15,720],[5.75,820,0.08]],impacts:[[3.5,0.9,14]],risers:[2.75],typing:[[4.55,5.5]],
      vo:'तो tax notice असली या fake? वो number है: D I N। e-filing site पर डालिए — बिना login।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Forward This',key:'Forward',
      cap:'Forward this to your accounts team.',capKey:'accounts',
