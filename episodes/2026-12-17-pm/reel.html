@@ -602,25 +602,25 @@ function sRule(lt,D){ctx.save();push(lt,D,0.02);
   sub('Text: RBI Master Direction on credit and debit cards, 21 Apr 2022 (updated 7 Mar 2024), para 11(b)',1300,eOut(p(lt,0.6,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — why the OTP? It isn't for a limit: it approves a payment. Then the one-minute check ----
-const T_ANS=3.5;  // local time the voice says "limit के लिए नहीं" (re-measured on the mix)
-const T_CHK=6.2;  // local time the voice starts "Limit खुद set कीजिए"
+const T_ANS=1.9;  // local time the voice says "वो limit के लिए नहीं" (measured on the take-2 mix: 24.9 s)
+const T_CHK=5.0;  // local time the voice starts "Limit खुद set कीजिए" (measured on the take-2 mix: 28.0 s)
 function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
   const e1=eOut(p(lt,0.05,0.3))*(1-eOut(p(lt,T_ANS-0.15,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
     ccard(320,520,440,{tilt:-0.04});
     txt('“Your card limit is going up.”',540,920,{size:fit('“Your card limit is going up.”',900,DISP,920,64),weight:900,font:DISP,align:'center'});
-    txt('Why the OTP?',540,1030,{size:92,weight:900,font:DISP,align:'center',color:RED,alpha:eOut(p(lt,0.7,0.3))});ctx.restore();}
+    txt('Why the OTP?',540,1030,{size:92,weight:900,font:DISP,align:'center',color:RED,alpha:eOut(p(lt,0.45,0.25))});ctx.restore();}
   // beat 2: NOT A LIMIT — it approves a PAYMENT
   const k=eOut(p(lt,T_ANS-0.1,0.35));const mv=1-eOut(p(lt,T_CHK-0.2,0.4));if(k>0){ctx.save();ctx.globalAlpha*=k;const yo=(1-mv)*-0;
     const big=lt<T_CHK-0.2;
     if(big){txt('Not a limit.',540,560,{size:96,weight:900,font:DISP,align:'center'});
-      const pk=eOut(p(lt,T_ANS+0.6,0.35));
+      const pk=eOut(p(lt,T_ANS+0.5,0.3));
       otpChip(270,700,40,{alpha:pk});
-      ctx.save();ctx.globalAlpha*=pk;stroke(RED,6);const ax=lerp(400,620,eOut(p(lt,T_ANS+0.8,0.5)));ctx.beginPath();ctx.moveTo(400,700);ctx.lineTo(ax,700);ctx.stroke();
+      ctx.save();ctx.globalAlpha*=pk;stroke(RED,6);const ax=lerp(400,620,eOut(p(lt,T_ANS+0.7,0.4)));ctx.beginPath();ctx.moveTo(400,700);ctx.lineTo(ax,700);ctx.stroke();
       ctx.fillStyle=RED;ctx.beginPath();ctx.moveTo(ax+4,700);ctx.lineTo(ax-22,684);ctx.lineTo(ax-22,716);ctx.closePath();ctx.fill();ctx.restore();
-      const pay=eOut(p(lt,T_ANS+1.1,0.35));if(pay>0){ctx.save();ctx.globalAlpha*=pay;panel(640,620,360,170,{fill:'rgba(255,59,78,0.14)',edge:RED,lw:3});
+      const pay=eOut(p(lt,T_ANS+1.05,0.3));if(pay>0){ctx.save();ctx.globalAlpha*=pay;panel(640,620,360,170,{fill:'rgba(255,59,78,0.14)',edge:RED,lw:3});
         txt('PAYMENT',820,680,{size:38,weight:900,align:'center',ls:3,color:RED});iCheck(700,738,22,GRN,pay);txt('approved',820,752,{size:32,weight:800,align:'center'});ctx.restore();}
-      const q=eOut(p(lt,T_ANS+1.2,0.35));if(q>0){ctx.save();ctx.globalAlpha*=q;
+      const q=eOut(p(lt,T_ANS+1.4,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;
         txt('It approves a payment —',540,900,{size:fit('It approves a payment —',900,DISP,920,72),weight:900,font:DISP,align:'center'});
         txt('from your card.',540,990,{size:80,weight:900,font:DISP,align:'center',color:RED});
         para('“That OTP confirms a fraudulent transaction or fund transfer, not a limit increase.”',540,1090,860,{size:30,weight:600,color:DIM,align:'center',lh:40});
@@ -698,9 +698,9 @@ window.EPISODE={
      stings:[0.02],pops:[[0.1,560],[0.35,640],[3.0,700]],impacts:[[0.15,0.6,8],[3.05,0.7,10]],typing:[[0.2,2.2]],
      vo:'RBI का नियम: आपकी मंज़ूरी बिना limit नहीं बढ़ सकती। और OTP — bank वाले को भी नहीं।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'answer',fn:sAnswer,dur:9.0,min:9.0,voLead:0.1,title:'Why The OTP?',key:'OTP?',
+    {id:'answer',fn:sAnswer,dur:8.6,min:8.5,voLead:0.1,title:'Why The OTP?',key:'OTP?',
      cap:'Why the OTP? Not for a limit: it approves a payment from your card. Set your limit in your bank app.',capKey:'payment|limit',
-     stings:[0.02],pops:[[0.1,560],[0.75,640],[4.1,700],[4.6,760,0.1],[6.2,620],[6.8,660],[7.3,700],[8.1,820,0.08]],impacts:[[3.45,0.9,14]],risers:[2.6],
+     stings:[0.02],pops:[[0.1,560],[0.5,640],[2.4,700],[2.95,760,0.1],[5.0,620],[5.6,660],[6.1,700],[6.9,820,0.08]],impacts:[[1.85,0.9,14]],risers:[0.9],
      vo:'तो limit के लिए OTP क्यों? वो limit के लिए नहीं — आपके card से payment मंज़ूर करता है। Limit खुद set कीजिए — bank app में।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to whoever in your family has a credit card.',capKey:'credit',
