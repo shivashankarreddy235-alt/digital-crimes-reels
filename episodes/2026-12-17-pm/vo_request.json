@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "“आपकी card limit बढ़ रही है — बस OTP बता दीजिए।” आख़िर में: वो OTP असल में करता क्या है।"
+  },
+  {
+   "scene": "trick",
+   "text": "Caller को card के आख़िरी चार अंक पता हैं, फिर link: card number, CVV।"
+  },
+  {
+   "scene": "real",
+   "text": "और ये सच में हुआ: झालावाड़ में limit के नाम पर OTP — अट्ठानवे हज़ार गए।"
+  },
+  {
+   "scene": "rule",
+   "text": "RBI का नियम: आपकी मंज़ूरी बिना limit नहीं बढ़ सकती। OTP किसी को नहीं — bank वाले को भी नहीं।"
+  },
+  {
+   "scene": "answer",
+   "text": "तो limit के लिए OTP क्यों? वो limit के लिए है ही नहीं — वो आपके card से payment मंज़ूर करता है। Limit आप खुद set कीजिए — अपने bank app में।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये परिवार में उसे भेजिए, जिसके पास credit card है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
