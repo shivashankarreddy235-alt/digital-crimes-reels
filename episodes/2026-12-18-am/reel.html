@@ -551,7 +551,7 @@ function sPicture(lt,D){ctx.save();push(lt,D,0.03);
 
 // ---- 3: RE-HOOK — the Supreme Court, Oct 2026: a disputed WhatsApp message "creates a suspicion", not enough on its own ----
 const QUOTE=[['“…creates a ',false],['suspicion',true],[' against the accused-appellant which by itself is ',false],['not sufficient',true],[' to sustain conviction.”',false]];
-const T_Q=2.7; // local time the voice reaches "WhatsApp message पर कहा"
+const T_Q=3.3; // local time the voice reaches "WhatsApp message पर कहा"
 function sCourt(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'IT REALLY HAPPENED · OCTOBER 2026',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const c=eOut(p(lt,0.25,0.35));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate((1-c)*30,0);panel(80,520,920,250,{edge:'rgba(255,182,39,0.55)'});ctx.fillStyle=AMB;rr(80,544,8,202,4);ctx.fill();
@@ -581,7 +581,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
   sub('Text: Bharatiya Sakshya Adhiniyam, 2023, s.57, Explanation 5',1310,eOut(p(lt,0.6,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — what matters more than the screenshot? The original chat, on that phone. Then the one-minute check ----
-const T_ANS=1.9;  // local time the voice says "Original chat"
+const T_ANS=2.0;  // local time the voice says "Original chat"
 const T_CHK=3.9;  // local time the voice starts "Screenshot लीजिए…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
@@ -645,34 +645,34 @@ window.EPISODE={
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
     {id:'hook',fn:sHook,dur:6.2,min:3.4,voLead:0.1,title:'Your Screenshot',key:'Screenshot',
-     cap:'You took a screenshot. But is it proof? At the end: what matters more than a screenshot.',capKey:'proof?',
+     cap:'You took a screenshot. But is it proof? At the end: what matters more.',capKey:'proof?',
      pops:[[0.05,520,0.1],[0.7,1400,0.12],[1.2,760,0.07],[2.0,700,0.06]],impacts:[[0.05,0.85,14],[0.72,0.45,6]],risers:[0.0],
-     vo:'आपने screenshot ले लिया — पर क्या ये सबूत है? आख़िर में: screenshot से ज़्यादा ज़रूरी क्या है।'},
+     vo:'आपने screenshot ले लिया — पर क्या ये सबूत है? आख़िर में: इससे ज़्यादा ज़रूरी क्या है।'},
     {id:'picture',fn:sPicture,dur:5.6,min:4.6,voLead:0.15,title:'Just A Picture',key:'Picture',
      cap:'A screenshot is just a picture, and pictures can be edited. The court asks: where did it come from?',capKey:'picture,|edited.',
      stings:[0.02],pops:[[0.3,600],[0.6,680],[1.6,760,0.08],[1.9,820,0.08],[2.9,640],[3.4,700]],impacts:[[1.9,0.5,6],[2.95,0.6,8]],typing:[[1.5,2.6]],
      vo:'Screenshot बस एक तस्वीर है, जो edit हो सकती है। Court पूछता है: ये आया कहाँ से?'},
     // RE-HOOK (10–15 s)
-    {id:'court',fn:sCourt,dur:7.2,min:6.6,voLead:0.15,title:'Suspicion, Not Proof',key:'Proof',
-     cap:'In October, the Supreme Court set aside a murder conviction: the WhatsApp message raised “a suspicion”, not enough on its own.',capKey:'suspicion',
+    {id:'court',fn:sCourt,dur:7.2,min:6.8,voLead:0.15,title:'Suspicion, Not Proof',key:'Proof',
+     cap:'And in October, the Supreme Court set aside a murder conviction. The WhatsApp message: “a suspicion”, not enough on its own.',capKey:'suspicion',
      stings:[0.02],impacts:[[0.3,0.9,16]],risers:[0.0],pops:[[0.25,600],[2.5,640],[4.2,700]],typing:[[2.7,5.6]],
-     vo:'और अक्टूबर में Supreme Court ने एक murder conviction रद्द की: WhatsApp message पर कहा — शक पैदा करता है, पर अकेले काफ़ी नहीं।'},
+     vo:'और अक्टूबर में, Supreme Court ने murder conviction रद्द की — WhatsApp message पर: शक है, पर अकेले काफ़ी नहीं।'},
     {id:'law',fn:sLaw,dur:6.0,min:5.2,voLead:0.15,title:'What Counts',key:'Counts',
-     cap:'The law, BSA Section 57: an electronic record from proper custody is primary evidence, unless it is disputed.',capKey:'primary|evidence,',
+     cap:'BSA Section 57: an electronic record from proper custody is primary evidence, unless it is disputed.',capKey:'primary|evidence,',
      stings:[0.02],pops:[[0.1,560],[0.35,640],[3.6,700]],impacts:[[0.15,0.6,8]],typing:[[0.3,2.4]],
-     vo:'क़ानून — BSA धारा 57: सही custody से आया electronic record primary evidence है, जब तक उस पर विवाद न हो।'},
+     vo:'BSA धारा 57: सही custody से आया electronic record primary evidence है — जब तक विवाद न हो।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:7.6,min:7.6,voLead:0.1,title:'Your Screenshot',key:'Screenshot',
-     cap:'So what matters more? The original chat, on that phone. Take the screenshot, but never delete the chat.',capKey:'original|delete',
+     cap:'So what matters more than a screenshot? The original chat, on that phone. Take the screenshot, but don’t delete the chat.',capKey:'original|delete',
      stings:[0.02],pops:[[0.1,560],[0.4,640],[2.2,700],[2.6,760,0.1],[4.2,620],[4.7,660],[5.2,700]],impacts:[[1.85,0.9,14]],risers:[0.9],
-     vo:'तो screenshot से ज़्यादा ज़रूरी क्या? Original chat — उसी phone में। Screenshot लीजिए, पर chat कभी delete मत कीजिए।'},
+     vo:'तो screenshot से ज़्यादा ज़रूरी क्या? Original chat — उसी phone में। Screenshot लीजिए, पर chat delete मत कीजिए।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to the friend who keeps screenshots as proof.',capKey:'proof.',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
      vo:'ये उस दोस्त को भेजिए, जो screenshot को ही सबूत मानता है।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Your Screenshot',key:'Screenshot',
-     cap:'You took a screenshot. But is it proof? At the end: what matters more than a screenshot.',capKey:'proof?',
+     cap:'You took a screenshot. But is it proof? At the end: what matters more.',capKey:'proof?',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();

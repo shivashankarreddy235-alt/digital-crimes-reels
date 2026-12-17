@@ -4,7 +4,7 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "आपने screenshot ले लिया — पर क्या ये सबूत है? आख़िर में: screenshot से ज़्यादा ज़रूरी क्या है।"
+   "text": "आपने screenshot ले लिया — पर क्या ये सबूत है? आख़िर में: इससे ज़्यादा ज़रूरी क्या है।"
   },
   {
    "scene": "picture",
@@ -12,15 +12,15 @@
   },
   {
    "scene": "court",
-   "text": "और अक्टूबर में Supreme Court ने एक murder conviction रद्द की: WhatsApp message पर कहा — शक पैदा करता है, पर अकेले काफ़ी नहीं।"
+   "text": "और अक्टूबर में, Supreme Court ने murder conviction रद्द की — WhatsApp message पर: शक है, पर अकेले काफ़ी नहीं।"
   },
   {
    "scene": "law",
-   "text": "क़ानून — BSA धारा 57: सही custody से आया electronic record primary evidence है, जब तक उस पर विवाद न हो।"
+   "text": "BSA धारा 57: सही custody से आया electronic record primary evidence है — जब तक विवाद न हो।"
   },
   {
    "scene": "close",
-   "text": "तो screenshot से ज़्यादा ज़रूरी क्या? Original chat — उसी phone में। Screenshot लीजिए, पर chat कभी delete मत कीजिए।"
+   "text": "तो screenshot से ज़्यादा ज़रूरी क्या? Original chat — उसी phone में। Screenshot लीजिए, पर chat delete मत कीजिए।"
   },
   {
    "scene": "outro",
@@ -30,5 +30,6 @@
    "scene": "loop",
    "text": ""
   }
- ]
+ ],
+ "attempt": 2
 }
