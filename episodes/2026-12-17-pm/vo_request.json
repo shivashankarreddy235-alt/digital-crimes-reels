@@ -4,7 +4,7 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "“आपकी card limit बढ़ रही है — बस OTP बता दीजिए।” आख़िर में: वो OTP असल में करता क्या है।"
+   "text": "“आपकी limit बढ़ रही है — बस OTP बताइए।” आख़िर में: वो OTP असल में करता क्या है।"
   },
   {
    "scene": "trick",
@@ -12,15 +12,15 @@
   },
   {
    "scene": "real",
-   "text": "और ये सच में हुआ: झालावाड़ में limit के नाम पर OTP — अट्ठानवे हज़ार गए।"
+   "text": "और ये सच में हुआ: limit के नाम पर OTP — अट्ठानवे हज़ार गए।"
   },
   {
    "scene": "rule",
-   "text": "RBI का नियम: आपकी मंज़ूरी बिना limit नहीं बढ़ सकती। OTP किसी को नहीं — bank वाले को भी नहीं।"
+   "text": "RBI का नियम: आपकी मंज़ूरी बिना limit नहीं बढ़ सकती। और OTP — bank वाले को भी नहीं।"
   },
   {
    "scene": "answer",
-   "text": "तो limit के लिए OTP क्यों? वो limit के लिए है ही नहीं — वो आपके card से payment मंज़ूर करता है। Limit आप खुद set कीजिए — अपने bank app में।"
+   "text": "तो limit के लिए OTP क्यों? वो limit के लिए नहीं — आपके card से payment मंज़ूर करता है। Limit खुद set कीजिए — bank app में।"
   },
   {
    "scene": "outro",
