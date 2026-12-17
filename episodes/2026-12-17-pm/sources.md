@@ -10,7 +10,7 @@ Every page below was opened this run (17 Dec 2026, 9:45–10:15 AM IST) through 
   will "authorise" it. "In reality, that OTP confirms a fraudulent transaction or fund transfer, not a limit increase."
   Advice: "Never share OTPs, PINs, or CVV numbers with anyone, even if the caller claims to be from your bank"; hang up,
   use the app / net banking or the number on the bank's website; 1930; cybercrime.gov.in.
-  → supports the close hook ("that OTP isn't for a limit — it approves a payment") and the outro line.
+  → supports the close hook ("that OTP isn't for a limit — it approves a payment or transfer") and the outro line.
 - **The Quint (WebQoof), "Credit Card Scam Alert: How Fraudsters Use 'Limit Enhancement' as Bait"**, 2 Dec 2025.
   https://www.thequint.com/news/webqoof/credit-card-scam-using-cvv-otp
   The caller uses "the last four digits" of the card and recent transactions to build trust, asks for the CVV, then says
@@ -24,29 +24,40 @@ Every page below was opened this run (17 Dec 2026, 9:45–10:15 AM IST) through 
   → supports scene 4's line "Never share an OTP — not even with 'the bank'" (credited to SBI Card).
 
 ## The law card: a card-issuer can't raise your limit on its own
-- **RBI Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022** (RBI/2022-23/92, 21 Apr
-  2022; page shows "Updated as on March 07, 2024"). https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12300
-  - Para 11(b): "Card-issuers shall not unilaterally upgrade credit cards and enhance credit limits." Next sentence:
-    "Explicit consent of the cardholder shall invariably be taken whenever there is/are any change/s in terms and
-    conditions."
-  - Para 3(a)(xxiii): "Upgradation of Credit Card" includes "an increase in the credit or cash limit of the card."
-  - Para 6(b)(v): the credit limit "is not breached at any point in time without seeking explicit consent from the
-    cardholder."
-  → law card wording: "A card-issuer can't raise your credit limit on its own. Your explicit consent is needed." (plain
-  words for 11(b) read with 3(a)(xxiii)); the reel does not claim RBI says how consent must be given.
+- **RBI (Commercial Banks – Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025**, RBI/DOR/2025-26/155,
+  28 Nov 2025 (page "Updated as on October 1, 2026"), in force immediately.
+  https://rbi.org.in/SCRIPTs/BS_ViewMasDirections.aspx?id=13155 (HTML read verbatim to para 97 this run; the PDF
+  link could not be fetched)
+  - Para 34 (heading H, "Issue of unsolicited facilities"): "Card-issuers shall not unilaterally upgrade credit cards and
+    enhance credit limits." "Explicit consent of the cardholder shall invariably be taken whenever there is / are any
+    change/s in terms and conditions." Para 11(4): "The issue of unsolicited cards / upgradation is strictly prohibited."
+  - Para 93 (repeal and saving): the existing directions "relating to Credit Card and Debit Card: Issuance and Conduct
+    as applicable for Commercial Banks stand repealed" — so the 2022 Master Direction's para 11(b) (same words) is the
+    old text for banks.
+- **RBI (Non-Banking Financial Companies – Credit Cards: Issuance and Conduct) Directions, 2025**, RBI/DOR/2025-26/348,
+  28 Nov 2025, https://rbi.org.in/SCRIPts/BS_ViewMasDirections.aspx?id=12956 — same rule at para 34 (read by the
+  independent fact-checker; second read was a summary), so the reel says "Para 34 (banks)".
+- Old text, superseded for banks: Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022,
+  para 11(b) and 3(a)(xxiii) (upgradation includes a limit increase).
+  https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12300
+  → law card wording: "A card-issuer can't raise your credit limit on its own. Your explicit consent is needed." (para
+  34 in plain words); the reel does not claim RBI says how consent must be given.
 
 ## The one-minute check: set your card's limits yourself
-- **RBI circular "Enhancing Security of Card Transactions"**, RBI/2019-20/142, DPSS.CO.PD No.1343/02.14.003/2019-20,
-  15 Jan 2020, in force 16 Mar 2020. https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11788
-  Para 1(c): a "facility to switch on / off and set / modify transaction limits … for all types of transactions –
-  domestic and international, at PoS / ATMs / online transactions / contactless transactions"; channels: "on a 24x7
-  basis through multiple channels - mobile application / internet banking / ATMs / Interactive Voice Response (IVR)";
-  alerts by SMS / e-mail on any change in the card's status. Covers "all cards (physical and virtual)". The page shows no
-  withdrawal note against this circular.
-  → the check: bank app › your card › card controls: switch online / international use off if you don't use it, set your
-  own online limit. The mock screen is generic ("menu names vary by bank").
-- **Business Standard**, 15 Jan 2020 (same circular reported).
-  https://www.business-standard.com/amp/article/finance/now-switch-on-off-your-card-for-online-payment-set-transaction-limits-120011501390_1.html
+- **RBI (Digital Payments – Card-based transaction) Directions, 2026**, RBI/DPSS/2026-27/477, 27 Nov 2026, "effective
+  immediately from the date of issuance". https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13760
+  - Chapter III para G(a)(i): "facility to switch on / off and set / modify transaction limits (within the overall card
+    limit, if any, set by the issuer)" "for all types of transactions – domestic and international, at PoS / ATMs /
+    online transactions / contactless transactions, etc.;"
+  - G(a)(ii): "the above facility on a 24x7 basis through one or more of the channels - mobile application / internet
+    banking / ATMs" (and IVR; may also be offered at branches).
+  - Para Q(a), item 17: repeals "DPSS.CO.PD No.1343/02.14.003/2019-20 | January 15, 2020 | Enhancing Security of Card
+    Transactions" — the 2020 circular this run first cited
+    (https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11788; same duty, para 1(c)).
+  → the check: bank app › your card › card controls: switch international use off if you don't use it, set your own
+  online limit; on screen "RBI: card issuers must offer this, 24x7 · app · net banking · ATM · IVR (Directions, 27 Nov
+  2026)", because a given card may offer it in net banking, ATM or IVR rather than the app. The mock screen is generic
+  ("menu names vary by bank").
 
 ## Reported cases (re-hook and data cards)
 - **Jhalawar, Rajasthan — ETV Bharat (Hindi)**, "Published: December 8, 2026 at 1:45 PM IST".
@@ -93,3 +104,13 @@ Every page below was opened this run (17 Dec 2026, 9:45–10:15 AM IST) through 
 - Axis Bank and Kotak pages on limit/vishing scams — page bodies not readable; not used.
 - RBI FAQ on the Directions — the link redirected to the RBI home page; not used.
 - Hyderabad City Police credit-card advisory on X — not opened (X post); not used.
+
+## Independent fact-check (separate agent that hadn't seen the work, 17 Dec 2026)
+All case facts, IT Act s.66C/66D and the advice lines supported. Fixed before review: (1) both RBI citations were out of
+date — the 2022 card Master Direction (para 11(b)) is replaced for banks by the 2025 Directions (para 34, same words) and
+the 15 Jan 2020 card-controls circular was repealed by the 27 Nov 2026 Card-based transaction Directions (G(a), same
+duty; "one or more of" the channels) — re-verified on the RBI pages above and changed on screen, outro and caption;
+(2) "It approves a payment — from your card" on screen → "It approves a payment or a transfer" (Business Standard: "a
+fraudulent transaction or fund transfer"; the Hindi voice "आपके card से payment मंज़ूर करता है" kept — in the reel's
+credit-card scenario the OTP approves a card transaction, as in the Jhalawar case); (3) Jhalawar data card now adds
+"₹47,500 later returned"; (4) caption "Offences:" → "Offences that may apply:".

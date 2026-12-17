@@ -476,9 +476,11 @@ function boot(){buildTimeline();const fonts=['700 100px "Poppins"','700 52px "Po
    fund transfer, not a limit increase" (Business Standard, 28 Oct 2025); the caller uses the card's last four digits, then
    asks for the CVV and the OTP (The Quint, 2 Dec 2025); "never disclose … OTP, CVV … even to individuals claiming to
    represent banks" (SBI Card via Business Today, 15 Nov 2026); RBI Credit Card Directions 2022 para 11(b): "Card-issuers
-   shall not unilaterally upgrade credit cards and enhance credit limits" (+ explicit consent; 3(a)(xxiii): upgradation
-   includes a limit increase); RBI circular 15 Jan 2020 para 1(c): switch on/off and set/modify limits for online,
-   international, PoS, ATM, contactless use, 24x7 via mobile app / internet banking / ATM / IVR. Reported cases: Jhalawar
+   shall not unilaterally upgrade credit cards and enhance credit limits" + explicit consent — now para 34 of the RBI
+   (Commercial Banks – Credit Cards and Debit Cards) Directions, 2025 (28 Nov 2025; para 93 repealed the earlier card
+   directions for banks); RBI (Digital Payments – Card-based transaction) Directions, 2026 (27 Nov 2026) Ch. III para
+   G(a): switch on/off and set/modify limits for online, international, PoS, ATM, contactless use, 24x7 through one or
+   more of mobile app / internet banking / ATM / IVR (replaced the 15 Jan 2020 circular, repealed in para Q(a) item 17). Reported cases: Jhalawar
    ₹98,534 in two transactions via a fake "limit update" site + OTPs (ETV Bharat, 8 Dec 2026); Kalyan–Dombivli, 12 people,
    about ₹17 lakh, an app sent for a "limit increase" (FPJ, 30 Nov 2026); Bareilly ₹1,40,998 not yet back (Amar Ujala,
    15 Dec 2026). Dramatised scenes: invented caller, masked numbers, no bank name, logo or real website design.
@@ -575,7 +577,7 @@ function sTrick(lt,D){ctx.save();push(lt,D,0.03);
 function sReal(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'IT REALLY HAPPENED',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const k=eOut(p(lt,0.15,0.6));
-  dataCard(80,530,920,390,{num:98534,prefix:'₹',k,label:'gone in two transactions: a fake “limit update” site, then OTPs — Jhalawar, Rajasthan',source:'Reported: ETV Bharat, 8 Dec 2026',c:RED,alpha:eOut(p(lt,0.1,0.3)),size:140});
+  dataCard(80,530,920,400,{num:98534,prefix:'₹',k,label:'gone in two transactions: a fake “limit update” site, then OTPs — Jhalawar, Rajasthan (₹47,500 later returned)',source:'Reported: ETV Bharat, 8 Dec 2026',labelSize:32,c:RED,alpha:eOut(p(lt,0.1,0.3)),size:140});
   const rows=[[1.7,'About ₹17 lakh · 12 people','an app sent for a “limit increase” — Kalyan–Dombivli','Reported: Free Press Journal, 30 Nov 2026'],
               [2.3,'₹1.4 lakh still not back','a “limit increase” call — Bareilly','Reported: Amar Ujala, 15 Dec 2026']];
   rows.forEach(([t0,big,small,src],i)=>{const c2=eOut(p(lt,t0,0.35));if(c2<=0)return;const y=960+i*195;ctx.save();ctx.globalAlpha*=c2;ctx.translate((1-c2)*30,0);
@@ -589,8 +591,8 @@ function sReal(lt,D){ctx.save();push(lt,D,0.022);
 const LAW=[['A card-issuer ',false],['can’t raise your credit limit on its own.',true],[' Your ',false],['explicit consent',true],[' is needed.',false]];
 function sRule(lt,D){ctx.save();push(lt,D,0.02);
   const c=eOut(p(lt,0,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,445,920,430,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,469,8,382,4);ctx.fill();
-    txt('RBI · CREDIT CARD DIRECTIONS 2022',130,515,{size:fit('RBI · CREDIT CARD DIRECTIONS 2022',800,BODY,700,28,3),weight:800,ls:3,color:RED});
-    txt('Para 11(b)',130,556,{size:26,weight:600,color:DIM});shield(930,515,34,RED,eOut(p(lt,0.3,0.4)));
+    txt('RBI · CREDIT CARD DIRECTIONS 2025',130,515,{size:fit('RBI · CREDIT CARD DIRECTIONS 2025',800,BODY,700,28,3),weight:800,ls:3,color:RED});
+    txt('Para 34 (banks)',130,556,{size:26,weight:600,color:DIM});shield(930,515,34,RED,eOut(p(lt,0.3,0.4)));
     ctx.fillStyle='rgba(255,59,78,0.35)';ctx.fillRect(130,580,820,2);
     richTypeR(LAW,130,650,820,46,62,Math.max(0,(lt-0.2)*95),{cursor:false});ctx.restore();}
   const n=eOut(p(lt,3.0,0.3));if(n>0){ctx.save();ctx.globalAlpha*=n;ctx.translate(0,(1-n)*16);panel(80,920,920,330,{fill:'rgba(255,59,78,0.08)',edge:'rgba(255,59,78,0.7)',lw:3});
@@ -599,7 +601,7 @@ function sRule(lt,D){ctx.save();push(lt,D,0.02);
     para('not even with someone who says he’s from your bank',130,1110,820,{size:34,weight:700,lh:44});
     txt('SBI Card advisory · reported by Business Today, 15 Nov 2026',130,1218,{size:22,weight:500,color:DIM});ctx.restore();}
   ctx.restore();
-  sub('Text: RBI Master Direction on credit and debit cards, 21 Apr 2022 (updated 7 Mar 2024), para 11(b)',1300,eOut(p(lt,0.6,0.3)),{size:20,maxW:960});}
+  sub('Text: RBI Credit Cards and Debit Cards Directions for commercial banks, 28 Nov 2025, para 34',1300,eOut(p(lt,0.6,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — why the OTP? It isn't for a limit: it approves a payment. Then the one-minute check ----
 const T_ANS=1.9;  // local time the voice says "वो limit के लिए नहीं" (measured on the take-2 mix: 24.9 s)
@@ -621,12 +623,12 @@ function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
       const pay=eOut(p(lt,T_ANS+1.05,0.3));if(pay>0){ctx.save();ctx.globalAlpha*=pay;panel(640,620,360,170,{fill:'rgba(255,59,78,0.14)',edge:RED,lw:3});
         txt('PAYMENT',820,680,{size:38,weight:900,align:'center',ls:3,color:RED});iCheck(700,738,22,GRN,pay);txt('approved',820,752,{size:32,weight:800,align:'center'});ctx.restore();}
       const q=eOut(p(lt,T_ANS+1.4,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;
-        txt('It approves a payment —',540,900,{size:fit('It approves a payment —',900,DISP,920,72),weight:900,font:DISP,align:'center'});
-        txt('from your card.',540,990,{size:80,weight:900,font:DISP,align:'center',color:RED});
+        txt('It approves a payment',540,900,{size:fit('It approves a payment',900,DISP,920,72),weight:900,font:DISP,align:'center'});
+        txt('or a transfer.',540,990,{size:80,weight:900,font:DISP,align:'center',color:RED});
         para('“That OTP confirms a fraudulent transaction or fund transfer, not a limit increase.”',540,1090,860,{size:30,weight:600,color:DIM,align:'center',lh:40});
         txt('— Business Standard, 28 Oct 2025',540,1185,{size:24,weight:600,color:DIM,align:'center'});ctx.restore();}}
     else{ // compact header while the check runs
-      pill(80,470,'NOT A LIMIT · IT APPROVES A PAYMENT',RED,{size:24,ls:2,align:'left',fillA:'33'});}
+      pill(80,470,'NOT A LIMIT · IT APPROVES A PAYMENT OR TRANSFER',RED,{size:24,ls:2,align:'left',fillA:'33'});}
     ctx.restore();}
   // beat 3: the check — your card's limit, set by you in your bank app (mock screen)
   const m=eOut(p(lt,T_CHK,0.35));if(m>0){ctx.save();ctx.globalAlpha*=m;ctx.translate(0,(1-m)*24);
@@ -644,7 +646,7 @@ function sAnswer(lt,D){ctx.save();push(lt,D,0.015);
     rr(150,y+168,780,14,7);ctx.fillStyle='rgba(255,255,255,0.15)';ctx.fill();const sx=lerp(930,170,s);rr(150,y+168,sx-150,14,7);ctx.fillStyle=GRN;ctx.fill();
     ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(sx,y+175,20,0,7);ctx.fill();
     txt('YOU set it',900,y+132,{size:34,weight:900,align:'right',color:WH,alpha:eOut(p(lt,T_CHK+1.9,0.3))});
-    txt('RBI: banks must offer this, 24x7 (circular, 15 Jan 2020)',540,1290,{size:fit('RBI: banks must offer this, 24x7 (circular, 15 Jan 2020)',600,BODY,860,26),weight:600,color:DIM,align:'center'});
+    txt('RBI: card issuers must offer this, 24x7',540,1258,{size:28,weight:700,color:DIM,align:'center'});txt('app · net banking · ATM · IVR (Directions, 27 Nov 2026)',540,1300,{size:fit('app · net banking · ATM · IVR (Directions, 27 Nov 2026)',600,BODY,820,26),weight:600,color:DIM,align:'center'});
     ctx.restore();}
   ctx.restore();
   pill(540,1372,'MOCK SCREEN · menu names vary by bank · amounts illustrative',DIM,{size:18,ls:1,fillA:'22',alpha:m});}
@@ -659,7 +661,7 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   txt('A “limit” call? Hang up. Call the number',540,830,{size:fit('A “limit” call? Hang up. Call the number',800,BODY,940,36),weight:800,color:AMB,align:'center',alpha:da});
   txt('on your bank’s own app or website.',540,876,{size:fit('on your bank’s own app or website.',700,BODY,940,32),weight:700,color:AMB,align:'center',alpha:da});
   txt('Legal awareness only · Not legal advice',540,956,{size:38,weight:700,color:WH,align:'center',alpha:da});
-  ['Law cited: IT Act 2000 s.66C, s.66D · BNS s.318(4), s.319','Rules: RBI Credit Card Directions 2022, para 11(b) · RBI circular, 15 Jan 2020','Money lost to a scam? 1930 · cybercrime.gov.in'].forEach((l,i)=>
+  ['Law cited: IT Act 2000 s.66C, s.66D · BNS s.318(4), s.319','RBI: Card Directions 2025, para 34 · Card Directions 2026','Money lost to a scam? 1930 · cybercrime.gov.in'].forEach((l,i)=>
     txt(l,540,1024+i*48,{size:fit(l,500,BODY,940,30),weight:500,color:DIM,align:'center',alpha:da}));
   pill(540,1240,'FOLLOW · A NEW CYBER CASE EVERY DAY',RED,{size:24,ls:2,fillA:'33',alpha:eOut(p(lt,0.4,0.3))});}
 
@@ -671,7 +673,7 @@ window.EPISODE={
   voice:'Hindi',            // voiceover language; on-screen text is always English
   aiVoice:false,            // set by render.py when the AI voice track is used
   series:'Scam Alert',ep:43,
-  laws:'IT Act 2000 s.66C, s.66D; BNS s.318(4), s.319; RBI Credit Card Directions 2022 para 11(b)',
+  laws:'IT Act 2000 s.66C, s.66D; BNS s.318(4), s.319; RBI Credit Card Directions 2025 para 34',
   loop:true,               // open hook / close hook (13 Dec 2026): the end cuts back to the hook
   cover:[0,2.6],
   coverSpec:{lines:[['CARD LIMIT UP?',COL.white],['WHY THE OTP?',COL.red]],
@@ -699,7 +701,7 @@ window.EPISODE={
      vo:'RBI का नियम: आपकी मंज़ूरी बिना limit नहीं बढ़ सकती। और OTP — bank वाले को भी नहीं।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'answer',fn:sAnswer,dur:8.6,min:8.5,voLead:0.1,title:'Why The OTP?',key:'OTP?',
-     cap:'Why the OTP? Not for a limit: it approves a payment from your card. Set your limit in your bank app.',capKey:'payment|limit',
+     cap:'Why the OTP? Not for a limit: it approves a payment. Set your limit yourself, in your bank app.',capKey:'payment.|limit',
      stings:[0.02],pops:[[0.1,560],[0.5,640],[2.4,700],[2.95,760,0.1],[5.0,620],[5.6,660],[6.1,700],[6.9,820,0.08]],impacts:[[1.85,0.9,14]],risers:[0.9],
      vo:'तो limit के लिए OTP क्यों? वो limit के लिए नहीं — आपके card से payment मंज़ूर करता है। Limit खुद set कीजिए — bank app में।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
