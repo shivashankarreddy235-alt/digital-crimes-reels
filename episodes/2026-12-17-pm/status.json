@@ -14,9 +14,11 @@
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 36.1,
   "cover": "A: CARD LIMIT UP? / WHY THE OTP? (cover.jpg, = the open hook); B LIMIT GOING UP? / DON’T SAY THE OTP. and C THAT OTP ISN’T / FOR A LIMIT. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
-  "note": "Morning build 17 Dec 2026 (9:40 AM run). No planned row for 17 Dec 8 PM (Thursday = Scam Alert); the trend scan picked the credit-card 'limit increase' OTP scam, 23/25 (four reported cases 30 Nov–15 Dec; trends.md). Facts verified (sources.md). Voice: two takes (middle lines cut, hook and close tightened); 36.1 s, voice not sped up; close beats synced to the voice measured on the mix (answer at 24.9 s / 26.6 s). Independent fact-check before review: RBI citations updated to the 2025 card Directions (para 34) and the 27 Nov 2026 Card-based transaction Directions (the 2022 Master Direction and the 15 Jan 2020 circular they replaced were the first citations); 'from your card' → 'or a transfer' on screen; '₹47,500 later returned' added; caption 'Offences that may apply'. Built and passed the pre-post checklist 2026-12-17T10:21:38+05:30.",
-  "review_thread_id": null,
-  "review_message_ids": [],
+  "note": "Morning build 17 Dec 2026 (9:40 AM run). No planned row for 17 Dec 8 PM (Thursday = Scam Alert); the trend scan picked the credit-card 'limit increase' OTP scam, 23/25 (four reported cases 30 Nov–15 Dec; trends.md). Facts verified (sources.md). Voice: two takes (middle lines cut, hook and close tightened); 36.1 s, voice not sped up; close beats synced to the voice measured on the mix (answer at 24.9 s / 26.6 s). Independent fact-check before review: RBI citations updated to the 2025 card Directions (para 34) and the 27 Nov 2026 Card-based transaction Directions (the 2022 Master Direction and the 15 Jan 2020 circular they replaced were the first citations); 'from your card' → 'or a transfer' on screen; '₹47,500 later returned' added; caption 'Offences that may apply'. Built and passed the pre-post checklist 2026-12-17T10:21:38+05:30. | Review emailed 17 Dec 2026, 10:22 AM IST, morning build (thread 1a282582d39bbc52), asking for POST.",
+  "review_thread_id": "1a282582d39bbc52",
+  "review_message_ids": [
+    "1a282582d39bbc52"
+  ],
   "handled_reply_ids": [],
   "reminder_sent": false
 }
