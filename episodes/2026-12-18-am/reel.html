@@ -537,21 +537,21 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);
 
 // ---- 2: a screenshot is just a picture; pictures can be edited; the court asks where it came from ----
 function sPicture(lt,D){ctx.save();push(lt,D,0.03);
-  const a=eOut(p(lt,0,0.3));const g=eInOut(p(lt,0.3,1.2));const ed=lt>1.7;
-  shot(250,450,470,{rot:-0.03,alpha:a,grid:g,amt:ed&&Math.floor(lt*3)%2===0||lt>2.6?'₹80,000':'₹8,000',amtHot:lt>1.5,cursor:lt>1.5&&lt<2.9&&Math.floor(lt*3)%2===0});
+  const a=eOut(p(lt,0,0.3));const g=eInOut(p(lt,0.3,1.4));const ed=lt>2.2;
+  shot(250,450,470,{rot:-0.03,alpha:a,grid:g,amt:ed&&Math.floor(lt*3)%2===0||lt>3.1?'₹80,000':'₹8,000',amtHot:lt>2.0,cursor:lt>2.0&&lt<3.4&&Math.floor(lt*3)%2===0});
   const c1=eOut(p(lt,0.6,0.3));if(c1>0)pill(752,520,'IMAGE · PNG',WH,{size:22,ls:2,fillA:'22',alpha:c1,align:'left'});
-  const c2=eOut(p(lt,1.9,0.3));if(c2>0)pill(752,600,'CAN BE EDITED',RED,{size:22,ls:2,fillA:'33',alpha:c2,align:'left'});
+  const c2=eOut(p(lt,2.4,0.3));if(c2>0)pill(752,600,'CAN BE EDITED',RED,{size:22,ls:2,fillA:'33',alpha:c2,align:'left'});
   // the court's question
-  const q=eOut(p(lt,2.9,0.35));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.translate(0,(1-q)*20);panel(80,1140,920,200,{fill:'rgba(255,255,255,0.04)',edge:'rgba(255,255,255,0.3)'});
+  const q=eOut(p(lt,3.6,0.35));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.translate(0,(1-q)*20);panel(80,1140,920,200,{fill:'rgba(255,255,255,0.04)',edge:'rgba(255,255,255,0.3)'});
     txt('THE COURT ASKS',120,1190,{size:24,weight:800,ls:3,color:DIM});
     txt('Where did it come from?',120,1252,{size:fit('Where did it come from?',900,DISP,840,56),weight:900,font:DISP});
-    txt('Who sent it?',120,1310,{size:40,weight:800,color:RED,alpha:eOut(p(lt,3.4,0.3))});ctx.restore();}
+    txt('Who sent it?',120,1310,{size:40,weight:800,color:RED,alpha:eOut(p(lt,4.2,0.3))});ctx.restore();}
   ctx.restore();
   sub('Illustration: invented message · a screenshot is a picture of the screen',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — the Supreme Court, Oct 2026: a disputed WhatsApp message "creates a suspicion", not enough on its own ----
 const QUOTE=[['“…creates a ',false],['suspicion',true],[' against the accused-appellant which by itself is ',false],['not sufficient',true],[' to sustain conviction.”',false]];
-const T_Q=3.3; // local time the voice reaches "WhatsApp message पर कहा"
+const T_Q=3.8; // local time the voice reaches "WhatsApp message पर कहा"
 function sCourt(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'IT REALLY HAPPENED · OCTOBER 2026',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const c=eOut(p(lt,0.25,0.35));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate((1-c)*30,0);panel(80,520,920,250,{edge:'rgba(255,182,39,0.55)'});ctx.fillStyle=AMB;rr(80,544,8,202,4);ctx.fill();
@@ -560,7 +560,7 @@ function sCourt(lt,D){ctx.save();push(lt,D,0.022);
     para('a murder appeal · a disputed WhatsApp message: its sender denied sending it',120,712,840,{size:30,weight:600,lh:38});ctx.restore();}
   const q=eOut(p(lt,T_Q-0.2,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.translate(0,(1-q)*20);panel(80,805,920,400,{fill:'rgba(255,59,78,0.06)',edge:'rgba(255,59,78,0.6)',lw:3});
     bigQ(110,945,150,RED);
-    richTypeR(QUOTE,130,950,820,44,60,Math.max(0,(lt-T_Q)*42),{cursor:false});
+    richTypeR(QUOTE,130,950,820,44,60,Math.max(0,(lt-T_Q)*45),{cursor:false});
     txt('— Supreme Court of India, October 2026',130,1170,{size:26,weight:700,color:DIM,alpha:eOut(p(lt,T_Q+1.6,0.3))});ctx.restore();}
   ctx.restore();
   sub('Reported: LiveLaw, 23 Oct 2026 · LawBeat · quoted with commentary',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
@@ -573,7 +573,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
     txt('Section 57 · Explanation 5',130,556,{size:28,weight:600,color:DIM});shield(930,515,34,RED,eOut(p(lt,0.3,0.4)));
     ctx.fillStyle='rgba(255,59,78,0.35)';ctx.fillRect(130,580,820,2);
     richTypeR(LAW,130,660,820,50,68,Math.max(0,(lt-0.3)*40),{cursor:false});ctx.restore();}
-  const n=eOut(p(lt,3.6,0.3));if(n>0){ctx.save();ctx.globalAlpha*=n;ctx.translate(0,(1-n)*16);panel(80,985,920,270,{fill:'rgba(255,255,255,0.04)'});
+  const n=eOut(p(lt,4.3,0.3));if(n>0){ctx.save();ctx.globalAlpha*=n;ctx.translate(0,(1-n)*16);panel(80,985,920,270,{fill:'rgba(255,255,255,0.04)'});
     txt('AND A COPY, LIKE A PRINTOUT?',130,1040,{size:26,weight:800,ls:2,color:DIM});
     para('It is proved with a certificate: Part A by you, Part B by an expert, with its hash value.',130,1100,820,{size:36,weight:700,lh:46});
     txt('BSA s.63(4) and the Schedule · upheld by the Supreme Court, 22 May 2026',130,1228,{size:fit('BSA s.63(4) and the Schedule · upheld by the Supreme Court, 22 May 2026',500,BODY,820,22),weight:500,color:DIM});ctx.restore();}
@@ -581,8 +581,8 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
   sub('Text: Bharatiya Sakshya Adhiniyam, 2023, s.57, Explanation 5',1310,eOut(p(lt,0.6,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — what matters more than the screenshot? The original chat, on that phone. Then the one-minute check ----
-const T_ANS=2.0;  // local time the voice says "Original chat"
-const T_CHK=3.9;  // local time the voice starts "Screenshot लीजिए…"
+const T_ANS=2.4;  // local time the voice says "Original chat"
+const T_CHK=4.4;  // local time the voice starts "Screenshot लीजिए…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1
   const e1=eOut(p(lt,0.05,0.3))*(1-eOut(p(lt,T_ANS-0.15,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
@@ -650,21 +650,21 @@ window.EPISODE={
      vo:'आपने screenshot ले लिया — पर क्या ये सबूत है? आख़िर में: इससे ज़्यादा ज़रूरी क्या है।'},
     {id:'picture',fn:sPicture,dur:5.6,min:4.6,voLead:0.15,title:'Just A Picture',key:'Picture',
      cap:'A screenshot is just a picture, and pictures can be edited. The court asks: where did it come from?',capKey:'picture,|edited.',
-     stings:[0.02],pops:[[0.3,600],[0.6,680],[1.6,760,0.08],[1.9,820,0.08],[2.9,640],[3.4,700]],impacts:[[1.9,0.5,6],[2.95,0.6,8]],typing:[[1.5,2.6]],
+     stings:[0.02],pops:[[0.3,600],[0.6,680],[2.1,760,0.08],[2.4,820,0.08],[3.6,640],[4.2,700]],impacts:[[2.4,0.5,6],[3.65,0.6,8]],typing:[[2.0,3.1]],
      vo:'Screenshot बस एक तस्वीर है, जो edit हो सकती है। Court पूछता है: ये आया कहाँ से?'},
     // RE-HOOK (10–15 s)
     {id:'court',fn:sCourt,dur:7.2,min:6.8,voLead:0.15,title:'Suspicion, Not Proof',key:'Proof',
      cap:'And in October, the Supreme Court set aside a murder conviction. The WhatsApp message: “a suspicion”, not enough on its own.',capKey:'suspicion',
-     stings:[0.02],impacts:[[0.3,0.9,16]],risers:[0.0],pops:[[0.25,600],[2.5,640],[4.2,700]],typing:[[2.7,5.6]],
+     stings:[0.02],impacts:[[0.3,0.9,16]],risers:[0.0],pops:[[0.25,600],[3.6,640],[5.4,700]],typing:[[3.8,6.6]],
      vo:'और अक्टूबर में, Supreme Court ने murder conviction रद्द की — WhatsApp message पर: शक है, पर अकेले काफ़ी नहीं।'},
     {id:'law',fn:sLaw,dur:6.0,min:5.2,voLead:0.15,title:'What Counts',key:'Counts',
      cap:'BSA Section 57: an electronic record from proper custody is primary evidence, unless it is disputed.',capKey:'primary|evidence,',
-     stings:[0.02],pops:[[0.1,560],[0.35,640],[3.6,700]],impacts:[[0.15,0.6,8]],typing:[[0.3,2.4]],
+     stings:[0.02],pops:[[0.1,560],[0.35,640],[4.3,700]],impacts:[[0.15,0.6,8]],typing:[[0.3,2.7]],
      vo:'BSA धारा 57: सही custody से आया electronic record primary evidence है — जब तक विवाद न हो।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:7.6,min:7.6,voLead:0.1,title:'Your Screenshot',key:'Screenshot',
      cap:'So what matters more than a screenshot? The original chat, on that phone. Take the screenshot, but don’t delete the chat.',capKey:'original|delete',
-     stings:[0.02],pops:[[0.1,560],[0.4,640],[2.2,700],[2.6,760,0.1],[4.2,620],[4.7,660],[5.2,700]],impacts:[[1.85,0.9,14]],risers:[0.9],
+     stings:[0.02],pops:[[0.1,560],[0.4,640],[2.7,700],[3.1,760,0.1],[4.4,620],[4.7,660],[5.2,700],[5.7,740]],impacts:[[2.3,0.9,14]],risers:[1.3],
      vo:'तो screenshot से ज़्यादा ज़रूरी क्या? Original chat — उसी phone में। Screenshot लीजिए, पर chat delete मत कीजिए।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to the friend who keeps screenshots as proof.',capKey:'proof.',
