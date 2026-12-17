@@ -7,10 +7,10 @@
   "audience": "Everyone who uses WhatsApp or another chat app, above all people who run it on a phone without the registered SIM (relatives abroad on an Indian WhatsApp number, a second phone); viewers of EP26; send line: your relative abroad",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-16T20:51:28+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-17T07:00:48+05:30",
+  "media_id": "18659433040063579",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.9,
   "cover": "A: UPDATE: / YOUR WHATSAPP / ON 1 JAN? (cover.jpg, = the open hook); B NO SIM IN / THE PHONE? / 1 JAN: WHAT HAPPENS and C WHATSAPP / ON 1 JAN? / NO SUDDEN STOP. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
@@ -23,5 +23,6 @@
   "handled_reply_ids": [
     "1a27f6da8b933f3d"
   ],
-  "reminder_sent": false
+  "reminder_sent": false,
+  "permalink": "https://www.instagram.com/reel/DhCAIHSTtha/"
 }
