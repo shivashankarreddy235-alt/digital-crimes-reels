@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपने screenshot ले लिया — पर क्या ये सबूत है? आख़िर में: screenshot से ज़्यादा ज़रूरी क्या है।"
+  },
+  {
+   "scene": "picture",
+   "text": "Screenshot बस एक तस्वीर है, जो edit हो सकती है। Court पूछता है: ये आया कहाँ से?"
+  },
+  {
+   "scene": "court",
+   "text": "और अक्टूबर में Supreme Court ने एक murder conviction रद्द की: WhatsApp message पर कहा — शक पैदा करता है, पर अकेले काफ़ी नहीं।"
+  },
+  {
+   "scene": "law",
+   "text": "क़ानून — BSA धारा 57: सही custody से आया electronic record primary evidence है, जब तक उस पर विवाद न हो।"
+  },
+  {
+   "scene": "close",
+   "text": "तो screenshot से ज़्यादा ज़रूरी क्या? Original chat — उसी phone में। Screenshot लीजिए, पर chat कभी delete मत कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए, जो screenshot को ही सबूत मानता है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
