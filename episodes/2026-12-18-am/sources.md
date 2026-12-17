@@ -89,6 +89,17 @@ build). Old law (Evidence Act s.65B) appears only as "old law" context, never on
   Never delete it. Report: 1930 · cybercrime.gov.in", and the on-screen source line. Police are named only as credited
   sources; nothing presents the reel as a police notice.
 
+## Independent fact-check (17 Dec 2026)
+A separate agent that hadn't seen the work re-checked every claim (LiveLaw, LawBeat, Deccan Herald, aaptaxlaw, Lawchakra
+for the Supreme Court case: Kusumlal Sao v. State of Chhattisgarh, 2026 INSC 1148, decided 13 Oct 2026; India Code PDF and
+AdvocateKhoj for s.57 and the Schedule; the LiveLaw order PDF
+https://www.livelaw.in/pdf_upload/2026/05/27/pune-bar-association-v-union-of-india-676590.pdf and LiveLaw's report for the
+22 May 2026 order, which found s.63(4) "cannot be said to be either arbitrary or unreasonable" and disposed of the
+petition; the Navi Mumbai, Kerala and Gujarat police pages). Fixes made: "admitted" (not "proved") with a certificate;
+Part A "by the party producing it"; "challenge rejected" (not "upheld"); labels "can be primary evidence" and "a copy
+(s.63 certificate)"; "decided under the old Evidence Act" on the court card's source line and in the caption (the case
+turned on relevance under the Evidence Act ss.6–8, not on s.57 or s.63); "…" after the truncated Navi Mumbai quote.
+
 ## Considered and left out
 - **Deleted chats can be recovered** (Pune murder probe): the reports are from 27–29 June 2026, not December; nothing was
   reported as recovered; pending case with named accused; and a "how to really delete" pull against "explain, never
