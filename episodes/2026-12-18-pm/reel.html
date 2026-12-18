@@ -539,7 +539,7 @@ function folderFront(x,y,w,h,label,o={}){ctx.save();ctx.globalAlpha*=(o.alpha??1
   if(label){const sz=fit(label,800,BODY,w-80,o.size||34,3);txt(label,x+w/2,fy+(y+h-fy)/2+sz*0.35,{size:sz,weight:800,ls:3,color:o.labelC||'#c9ced9',align:'center'});}ctx.restore();}
 function eye(cx,cy,s,k,o={}){if(k<=0)return;const sc=0.6+0.4*eBack(clamp(k));ctx.save();ctx.globalAlpha*=clamp(k*2);ctx.translate(cx,cy);ctx.scale(sc,sc);
   ctx.fillStyle='rgba(19,20,23,0.85)';ctx.beginPath();ctx.arc(0,0,s*1.25,0,7);ctx.fill();stroke(o.c||WH,s*0.12);ctx.stroke();
-  const bl=o.blink?Math.max(0.12,Math.abs(Math.cos(o.blink))):1;ctx.beginPath();ctx.moveTo(-s*0.85,0);ctx.quadraticCurveTo(0,-s*0.62*bl,s*0.85,0);ctx.quadraticCurveTo(0,s*0.62*bl,-s*0.85,0);ctx.closePath();
+  const ph=o.blink!=null?((o.blink%2.6)+2.6)%2.6:1;const bl=ph<0.16?0.15+Math.abs(ph-0.08)/0.08*0.85:1;ctx.beginPath();ctx.moveTo(-s*0.85,0);ctx.quadraticCurveTo(0,-s*0.62*bl,s*0.85,0);ctx.quadraticCurveTo(0,s*0.62*bl,-s*0.85,0);ctx.closePath();
   stroke(WH,s*0.11);ctx.stroke();ctx.fillStyle=RED;ctx.shadowColor=RED;ctx.shadowBlur=s*0.6;ctx.beginPath();ctx.arc((o.look||0)*s*0.2,0,s*0.26*bl,0,7);ctx.fill();ctx.restore();
   if(o.q)txt('?',cx+s*1.05,cy-s*0.75,{size:s*1.1,weight:900,font:DISP,color:RED,alpha:clamp(k*2)});}
 
@@ -551,13 +551,13 @@ function hookArt(lt){
   idCopy(F1.x+70,F1.y+90,520,{rot:-0.05,alpha:0.85});idCopy(F1.x+120,F1.y+70,520,{rot:0.04,alpha:0.92});
   // this copy: handed over, slides in and drops into the file (moving from frame 1)
   const k=eOut(p(lt,0,0.75)),d=eInOut(p(lt,0.75,0.45));
-  const cx=lerp(F1.x+380,F1.x+90,k),cy=lerp(F1.y-150,F1.y-60,k)+d*130,rot=lerp(0.16,-0.02,k);
+  const cx=lerp(F1.x+300,F1.x+90,k),cy=lerp(F1.y-20,F1.y-70,k)+d*130,rot=lerp(0.12,-0.02,k);
   idCopy(cx,cy,520,{rot});
   folderFront(F1.x,F1.y,F1.w,F1.h,'GUEST ID COPIES',{front:0.5});
   // who else sees it? eyes pop around the file
-  eye(220,560,46,eOut(p(lt,1.15,0.3)),{q:true,look:1,blink:lt*1.3});
-  eye(880,640,46,eOut(p(lt,1.45,0.3)),{q:true,look:-1,blink:lt*1.1+1});
-  eye(860,1150,40,eOut(p(lt,1.75,0.3)),{q:true,look:-1,blink:lt*1.6+2});}
+  eye(220,560,46,eOut(p(lt,1.15,0.3)),{q:true,look:1,blink:lt+0.4});
+  eye(880,640,46,eOut(p(lt,1.45,0.3)),{q:true,look:-1,blink:lt+1.7});
+  eye(860,1150,40,eOut(p(lt,1.75,0.3)),{q:true,look:-1,blink:lt+1.0});}
 function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
   dram(540,1300,{label:'DRAMATISED · sample copy, no real data',size:18,ls:2});
   // the open hook about the viewer, full opacity from frame 1
@@ -567,9 +567,9 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
   const tz=eOut(p(lt,2.0,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,1372,'THE SAFER COPY · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: what a full copy carries, and how many files keep one ----
-const T_FIELDS=2.2; // local time the voice reaches "पूरा नंबर"
+const T_FIELDS=2.7; // local time the voice reaches "पूरा नंबर"
 function sFull(lt,D){ctx.save();push(lt,D,0.03);
-  [['HOTEL',60,0.15],['OFFICE',400,0.45],['PG / HOSTEL',740,0.75]].forEach(([lab,x,t0])=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
+  [['HOTEL',60,0.15],['OFFICE',400,0.6],['PG / HOSTEL',740,1.1]].forEach(([lab,x,t0])=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
     folderBack(x,470,280,170);const q=eInOut(p(lt,t0+0.25,0.45));idCopy(x+55,lerp(400,500,q),170,{rot:-0.04,alpha:q,bw:2});folderFront(x,470,280,170,lab,{front:0.42,size:26});ctx.restore();});
   const c=eOut(p(lt,0.9,0.4));const f=i=>eOut(p(lt,T_FIELDS+i*0.42,0.25));
   idCopy(190,690,700,{alpha:c,hl:{num:f(0),addr:f(1),dob:f(2),photo:f(3)}});
@@ -580,54 +580,53 @@ function sFull(lt,D){ctx.save();push(lt,D,0.03);
 
 // ---- 3: RE-HOOK — the law already says it: Aadhaar Act s.8A(4)(b) (the one law card) ----
 const LAW=[['“No offline verification-seeking entity shall … ',false],['collect, use, or store',true],[' an Aadhaar number … ',false],['for any purpose.”',true]];
-const T_MODES=2.3; // local time the voice reaches "offline चेक करे"
+const T_MODES=2.3;
+const T_STORE=4.45; // local time the voice reaches "store" // local time the voice reaches "offline चेक करे"
 function sLaw(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'THE TWIST · IT’S ALREADY THE LAW',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const c=eOut(p(lt,0.2,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,520,920,470,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,544,8,422,4);ctx.fill();
     txt('AADHAAR ACT, 2016',130,592,{size:30,weight:800,ls:3,color:RED});
     txt('Section 8A(4)(b) · offline verification',130,634,{size:28,weight:600,color:DIM});
     ctx.fillStyle='rgba(255,59,78,0.35)';ctx.fillRect(130,660,820,2);
-    const pulse=lt>4.0?0.5+0.5*Math.sin((lt-4.0)*7):0;
+    const pulse=lt>4.4?0.5+0.5*Math.sin((lt-4.4)*7):0;
     richTypeR(LAW,130,738,820,48,66,Math.max(0,(lt-0.35)*48),{cursor:false,glow:pulse*20});ctx.restore();}
   // what "offline" covers: QR, e-Aadhaar, paper (reg. 3A)
   const m=eOut(p(lt,T_MODES-0.2,0.3));if(m>0){ctx.save();ctx.globalAlpha*=m;txt('OFFLINE CHECK =',80,1062,{size:26,weight:800,ls:3,color:DIM});ctx.restore();}
   [['QR CODE',WH],['e-AADHAAR',WH],['PAPER COPY',RED]].forEach(([lab,col],i)=>{const e=eOut(p(lt,T_MODES+i*0.3,0.25));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*14);
     pill([215,525,840][i],1140,lab,col,{size:30,ls:2,fillA:i===2?'33':'22'});ctx.restore();});
-  const n=eOut(p(lt,T_MODES+1.4,0.3));if(n>0)txt('They may not keep your number.',540,1250,{size:fit('They may not keep your number.',800,BODY,900,46),weight:800,align:'center',alpha:n});
+  const n=eOut(p(lt,T_STORE,0.3));if(n>0)txt('They may not keep your number.',540,1250,{size:fit('They may not keep your number.',800,BODY,900,46),weight:800,align:'center',alpha:n});
   ctx.restore();
-  sub('Text: Aadhaar Act 2016, s.8A(4)(b), inserted 2019 · offline modes include paper: Aadhaar Regulations 2021, reg. 3A',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
+  sub('Text: Aadhaar Act 2016, s.8A(4)(b) · paper is an offline mode: Aadhaar Regulations 2021, reg. 3A',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 4: a kept copy must be masked: the first 8 digits ----
-const T_MASK=1.3; // local time the voice reaches "पहले 8 अंक"
+const T_MASK=1.45; // local time the voice reaches "पहले 8 अंक"
 function sMask(lt,D){ctx.save();push(lt,D,0.025);
   const c=eOut(p(lt,0,0.3));const rd=eInOut(p(lt,T_MASK,1.0));
   idCopy(190,460,700,{alpha:c,redact:rd,hl:{num:lt>T_MASK-0.3?1:0},lastC:'#0e7a4a'});
   const e=eOut(p(lt,T_MASK+1.0,0.3));if(e>0)pill(540,950,'XXXX XXXX + LAST 4 DIGITS',GRN,{size:24,ls:2,fillA:'2a',alpha:e});
   const d=eOut(p(lt,T_MASK+1.4,0.35));dataCard(80,1000,920,230,{value:'8 of 12',label:'digits masked before a copy is kept',source:'Aadhaar Regulations 2021, reg. 14(1)(mb) · UIDAI circular to offline verifiers, Oct 2022',c:RED,alpha:d,size:92,labelSize:36});
-  const q=eOut(p(lt,T_MASK+2.6,0.3));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.translate(0,(1-q)*12);panel(80,1250,920,86,{fill:'rgba(53,242,154,0.06)',edge:'rgba(53,242,154,0.45)',r:43});
-    const s1='Aadhaar app: a QR check shares only the fields you choose · 300 verifiers onboarded (MeitY, 5 Nov 2026)';
-    txt(s1,540,1302,{size:fit(s1,700,BODY,860,26),weight:700,align:'center'});ctx.restore();}
   ctx.restore();
   sub('Sample copy · masked = first 8 digits hidden, last 4 shown',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — who sees it? whoever gets the file. So: a masked Aadhaar. Then the one-minute check ----
 const T_WHO=1.3;  // local time the voice says "जिसके हाथ फ़ाइल लगे"
-const T_ANS=4.6;  // local time the voice says "masked Aadhaar"
-const T_CHK=7.0;  // local time the voice starts "myAadhaar पर…"
+const T_PRE=3.05; // local time the voice reaches "जहाँ पूरा नंबर"
+const T_ANS=4.85;  // local time the voice says "masked Aadhaar"
+const T_CHK=7.95;  // local time the voice starts "myAadhaar पर…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // beat 1: the echo of frame 1 — and its answer
-  const e1=eOut(p(lt,0.05,0.3))*(1-eOut(p(lt,T_ANS-0.55,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
-    idCopy(320,480,440,{rot:-0.03});eye(250,500,40,1,{q:true,look:1,blink:lt*1.3});eye(840,560,40,1,{q:true,look:-1,blink:lt*1.1+1});
-    txt('Who else sees it?',540,960,{size:fit('Who else sees it?',900,DISP,920,96),weight:900,font:DISP,align:'center',color:RED,alpha:eOut(p(lt,0.2,0.25))});
-    const w=eOut(p(lt,T_WHO,0.3));txt('Whoever gets hold of the file.',540,1060,{size:fit('Whoever gets hold of the file.',800,BODY,920,50),weight:800,align:'center',alpha:w});ctx.restore();}
+  const e1=eOut(p(lt,0.05,0.3))*(1-eOut(p(lt,T_PRE-0.2,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
+    idCopy(290,500,500,{rot:-0.03});eye(220,520,44,1,{q:true,look:1,blink:lt+0.4});eye(870,600,44,1,{q:true,look:-1,blink:lt+1.7});
+    txt('Who else sees it?',540,930,{size:fit('Who else sees it?',900,DISP,920,96),weight:900,font:DISP,align:'center',color:RED,alpha:eOut(p(lt,0.2,0.25))});
+    const w=eOut(p(lt,T_WHO,0.3));txt('Whoever gets hold of the file.',540,1030,{size:fit('Whoever gets hold of the file.',800,BODY,920,50),weight:800,align:'center',alpha:w});ctx.restore();}
   // beat 2: THE SAFER COPY — a masked Aadhaar, only the last 4 digits
-  const k=eOut(p(lt,T_ANS-0.35,0.35));const big=lt<T_CHK-0.15;if(k>0){ctx.save();ctx.globalAlpha*=k;
-    if(big){const pre=eOut(p(lt,T_ANS-0.35,0.3));txt('Where the full number isn’t needed:',540,520,{size:fit('Where the full number isn’t needed:',700,BODY,900,38),weight:700,align:'center',color:DIM,alpha:pre});
-      txt('A masked Aadhaar',540,620,{size:fit('A masked Aadhaar',900,DISP,920,100),weight:900,font:DISP,align:'center',color:RED});
-      txt('only the last 4 digits show',540,690,{size:44,weight:800,align:'center'});
+  const k=eOut(p(lt,T_PRE,0.3)),mOut=eOut(p(lt,T_CHK,0.3));const big=mOut<1;if(k>0){ctx.save();ctx.globalAlpha*=k;
+    if(big){ctx.save();ctx.globalAlpha*=1-mOut;const pre=eOut(p(lt,T_PRE,0.3));txt('Where the full number isn’t needed:',540,520,{size:fit('Where the full number isn’t needed:',700,BODY,900,38),weight:700,align:'center',color:DIM,alpha:pre});
+      const an=eOut(p(lt,T_ANS-0.1,0.3));ctx.save();ctx.globalAlpha*=an;ctx.translate(0,(1-an)*16);txt('A masked Aadhaar',540,620,{size:fit('A masked Aadhaar',900,DISP,920,100),weight:900,font:DISP,align:'center',color:RED});
+      txt('only the last 4 digits show',540,690,{size:44,weight:800,align:'center'});ctx.restore();
       const g=eOut(p(lt,T_ANS+0.2,0.35));idCopy(190,750,700,{mask:true,alpha:g,glow:'rgba(53,242,154,0.55)',border:GRN,bw:5,hl:{}});
-      pill(540,1260,'THE SAFER COPY',GRN,{size:26,ls:3,fillA:'2a',alpha:eOut(p(lt,T_ANS+0.6,0.3))});}
-    else pill(80,470,'THE SAFER COPY: A MASKED AADHAAR',RED,{size:24,ls:2,align:'left',fillA:'33'});
+      pill(540,1260,'THE SAFER COPY',GRN,{size:26,ls:3,fillA:'2a',alpha:eOut(p(lt,T_ANS+0.6,0.3))});ctx.restore();}
+    if(mOut>0)pill(80,470,'THE SAFER COPY: A MASKED AADHAAR',RED,{size:24,ls:2,align:'left',fillA:'33',alpha:mOut});
     ctx.restore();}
   // beat 3: the one-minute check — myAadhaar › Download Aadhaar › tick "masked" (held on screen so it can be screenshotted)
   const m=eOut(p(lt,T_CHK,0.35));if(m>0){ctx.save();ctx.globalAlpha*=m;ctx.translate(0,(1-m)*24);
@@ -692,23 +691,23 @@ window.EPISODE={
      vo:'आपकी Aadhaar copy — और कौन देखता है? आख़िर में: वो copy, जिसमें पूरा नंबर होता ही नहीं।'},
     {id:'full',fn:sFull,dur:5.6,min:4.4,voLead:0.15,title:'The Full Copy',key:'Full',
      cap:'Hotel, office, PG: a copy at each, with your full number, address, date of birth and photo.',capKey:'full|number,',
-     stings:[0.02],pops:[[0.15,600],[0.45,640],[0.75,680],[0.9,560],[2.2,760,0.08],[2.62,700],[3.04,700],[3.46,700]],impacts:[[2.25,0.55,7]],
+     stings:[0.02],pops:[[0.15,600],[0.6,640],[1.1,680],[0.9,560],[2.7,760,0.08],[3.12,700],[3.54,700],[3.96,700]],impacts:[[2.75,0.55,7]],
      vo:'होटल, ऑफ़िस, PG — हर जगह एक copy: पूरा नंबर, पता, जन्मतिथि और फ़ोटो।'},
     // RE-HOOK (10–15 s)
     {id:'law',fn:sLaw,dur:6.6,min:6.0,voLead:0.15,title:'Can’t Keep It',key:'Keep',
      cap:'The twist: the law says whoever checks your Aadhaar offline cannot store your number.',capKey:'store',
-     stings:[0.02],impacts:[[0.25,0.9,16]],risers:[0.0],pops:[[0.2,600],[2.1,640],[2.4,700],[2.7,740],[3.0,780],[3.7,700]],typing:[[0.35,2.6]],
+     stings:[0.02],impacts:[[0.25,0.9,16]],risers:[0.0],pops:[[0.2,600],[2.1,640],[2.3,700],[2.6,740],[2.9,780],[4.45,700]],typing:[[0.35,2.6]],
      vo:'पर twist: क़ानून कहता है — जो Aadhaar offline चेक करे, वो आपका Aadhaar नंबर store नहीं कर सकता।'},
     {id:'mask',fn:sMask,dur:5.8,min:4.6,voLead:0.15,title:'Mask 8 Digits',key:'Mask',
      cap:'Must keep a copy? The first 8 digits have to be masked. That’s UIDAI’s rule.',capKey:'masked.',
-     stings:[0.02],pops:[[0.1,560],[1.3,700],[2.3,760,0.08],[2.7,620],[3.9,680]],impacts:[[2.3,0.6,8]],risers:[1.0],
+     stings:[0.02],pops:[[0.1,560],[1.45,700],[2.45,760,0.08],[2.85,620]],impacts:[[2.45,0.6,8]],risers:[1.1],
      vo:'Copy रखनी ही पड़े, तो पहले 8 अंक छुपाने होंगे — ये UIDAI का नियम है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:10.8,min:10.2,voLead:0.1,title:'Your Aadhaar Copy',key:'Copy',
+    {id:'close',fn:sClose,dur:11.2,min:11.2,voLead:0.1,title:'Your Aadhaar Copy',key:'Copy',
      cap:'Who sees it? Whoever gets the file. So give a masked Aadhaar: only the last 4 digits.',capKey:'masked|last|4',
-     stings:[0.02],pops:[[0.1,560],[1.3,640],[4.3,700],[4.8,760,0.1],[7.0,620],[7.3,660],[7.7,700],[7.9,900,0.08],[8.1,740],[8.4,780]],impacts:[[4.3,0.9,14]],risers:[3.4],
-     vo:'तो कौन देखता है? जिसके हाथ फ़ाइल लगे। इसलिए जहाँ पूरा नंबर ज़रूरी नहीं, वहाँ दीजिए masked Aadhaar — सिर्फ़ आख़िरी 4 अंक। myAadhaar पर download करते समय masked चुनिए।'},
-    {id:'outro',fn:sOut,dur:3.6,min:3.2,voLead:0.1,title:'Send This',key:'Send',
+     stings:[0.02],pops:[[0.1,560],[1.3,640],[3.05,600],[5.1,760,0.1],[7.95,620],[8.2,660],[8.58,700],[8.85,900,0.08],[8.96,740],[9.34,780]],impacts:[[4.85,0.9,14]],risers:[3.9],
+     vo:'तो कौन देखता है? जिसके हाथ फ़ाइल लगे। इसलिए जहाँ पूरा नंबर ज़रूरी नहीं, वहाँ दीजिए masked Aadhaar — सिर्फ़ आख़िरी 4 अंक। myAadhaar पर masked चुनिए।'},
+    {id:'outro',fn:sOut,dur:2.9,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your HR team.',capKey:'HR',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
      vo:'ये अपनी HR team को भेजिए।'},
