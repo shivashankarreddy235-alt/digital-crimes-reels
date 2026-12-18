@@ -102,3 +102,22 @@ build). Pages were read through the web-fetch tool; quotes below are short extra
 - "Every hotel must register with UIDAI" — reports disagree; not used.
 - How a photocopy can be misused (SIMs, loans) — not needed for the loop, and the details would edge towards "how to".
 - "Masked Aadhaar is valid everywhere" — no UIDAI source.
+
+## Independent fact-check (a separate agent that hadn't seen the work, 18 Dec 2026, before review)
+- Supported: s.8A(4)(b) text and sub-section (Gazette 2019; AdvocateKhoj); reg. 3A modes (QR, paperless offline e-KYC,
+  e-Aadhaar, offline paper-based, + any other UIDAI adds); "whoever checks your Aadhaar offline cannot store your number"
+  as a fair summary (the Act also bars collecting and using it); masked Aadhaar = first 8 digits "xxxx-xxxx", last 4
+  visible (UIDAI FAQ); download steps (secondary sources only — no official page with the steps could be opened); the
+  "where the full number isn't needed" qualifier (full number is still needed for e.g. Aadhaar authentication for
+  benefits under s.7); no notified photocopy "ban" (MediaNama, updated 13 Nov 2026; Business Today calls hotel
+  registration a "proposed framework").
+- **Fixed before review:** reg. 14(1)(mb)'s "first 8 digits" applies to **requesting entities** (reg. 14 = roles of
+  requesting entities); for offline verifiers the Oct 2022 circular says a kept copy must have the "Aadhaar number …
+  redacted/ masked and irretrievable", with no digit count. So the voice line now says "Copy रखनी ही पड़े, तो Aadhaar
+  नंबर mask करना होगा — ये UIDAI का नियम है" (was "पहले 8 अंक छुपाने होंगे"; voice take 4), the title is "Mask The
+  Number" (was "Mask 8 Digits"), the data card reads "8 of 12 — digits hidden in a masked copy (xxxx-xxxx)"
+  (UIDAI FAQ) with the kept-copy rule credited to the circular and reg. 14(1)(mb), and the caption says "for requesting
+  entities, the first 8 digits: reg. 14(1)(mb)". The on-screen "OFFLINE CHECK =" became "OFFLINE CHECK, FOR EXAMPLE:" (the
+  list in reg. 3A is open).
+- Caveat: the UIDAI regulations PDF read is "Updated as on 15.2.2024"; the Dec 2025 amendment (per MediaNama) inserted
+  reg. 13A — no report says 3A or 14(1)(mb) changed, but the consolidated 2026 text could not be opened.

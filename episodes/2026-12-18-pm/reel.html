@@ -567,11 +567,11 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
   const tz=eOut(p(lt,2.0,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,1372,'THE SAFER COPY · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: what a full copy carries, and how many files keep one ----
-const T_FIELDS=3.2; // local time the voice reaches "पूरा नंबर"
+const T_FIELDS=2.85; // local time the voice reaches "पूरा नंबर"
 function sFull(lt,D){ctx.save();push(lt,D,0.03);
-  [['HOTEL',60,0.15],['OFFICE',400,0.72],['PG / HOSTEL',740,1.3]].forEach(([lab,x,t0])=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
+  [['HOTEL',60,0.15],['OFFICE',400,0.65],['PG / HOSTEL',740,1.15]].forEach(([lab,x,t0])=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
     folderBack(x,470,280,170);const q=eInOut(p(lt,t0+0.25,0.45));idCopy(x+55,lerp(400,500,q),170,{rot:-0.04,alpha:q,bw:2});folderFront(x,470,280,170,lab,{front:0.42,size:26});ctx.restore();});
-  const c=eOut(p(lt,0.9,0.4));const f=i=>eOut(p(lt,T_FIELDS+i*0.62,0.25));
+  const c=eOut(p(lt,0.9,0.4));const f=i=>eOut(p(lt,T_FIELDS+i*0.58,0.25));
   idCopy(190,690,700,{alpha:c,hl:{num:f(0),addr:f(1),dob:f(2),photo:f(3)}});
   [['FULL 12-DIGIT NUMBER',RED],['ADDRESS',WH],['DATE OF BIRTH',WH],['PHOTO',WH]].forEach(([lab,col],i)=>{const e=f(i);if(e<=0)return;
     const pos=[[540,1196],[250,1272],[540,1272],[800,1272]][i];pill(pos[0],pos[1],lab,col,{size:24,ls:2,fillA:i===0?'33':'22',alpha:e});});
@@ -580,8 +580,8 @@ function sFull(lt,D){ctx.save();push(lt,D,0.03);
 
 // ---- 3: RE-HOOK — the law already says it: Aadhaar Act s.8A(4)(b) (the one law card) ----
 const LAW=[['“No offline verification-seeking entity shall … ',false],['collect, use, or store',true],[' an Aadhaar number … ',false],['for any purpose.”',true]];
-const T_MODES=2.5;
-const T_STORE=4.85; // local time the voice reaches "store" // local time the voice reaches "offline चेक करे"
+const T_MODES=2.6;
+const T_STORE=5.05; // local time the voice reaches "store" // local time the voice reaches "offline चेक करे"
 function sLaw(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'THE TWIST · IT’S ALREADY THE LAW',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const c=eOut(p(lt,0.2,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,520,920,470,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,544,8,422,4);ctx.fill();
@@ -599,20 +599,20 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.022);
   sub('Text: Aadhaar Act 2016, s.8A(4)(b) · paper is an offline mode: Aadhaar Regulations 2021, reg. 3A',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 4: a kept copy must be masked: the first 8 digits ----
-const T_MASK=1.35; // local time the voice reaches "पहले 8 अंक"
+const T_MASK=1.9; // local time the voice reaches "पहले 8 अंक"
 function sMask(lt,D){ctx.save();push(lt,D,0.025);
   const c=eOut(p(lt,0,0.3));const rd=eInOut(p(lt,T_MASK,1.0));
   idCopy(190,460,700,{alpha:c,redact:rd,hl:{num:lt>T_MASK-0.3?1:0},lastC:'#0e7a4a'});
   const e=eOut(p(lt,T_MASK+1.0,0.3));if(e>0)pill(540,950,'XXXX XXXX + LAST 4 DIGITS',GRN,{size:24,ls:2,fillA:'2a',alpha:e});
-  const d=eOut(p(lt,T_MASK+1.4,0.35));dataCard(80,1000,920,250,{value:'8 of 12',label:'digits hidden in a masked copy: xxxx-xxxx + last 4',source:'UIDAI FAQ · kept copies: number masked (UIDAI circular, Oct 2022; reg. 14(1)(mb))',c:RED,alpha:d,size:92,labelSize:36});
+  const d=eOut(p(lt,T_MASK+1.4,0.35));dataCard(80,1000,920,250,{value:'8 of 12',label:'digits hidden in a masked copy (xxxx-xxxx)',source:'UIDAI FAQ · kept copies: number masked (UIDAI circular, Oct 2022; reg. 14(1)(mb))',c:RED,alpha:d,size:92,labelSize:36});
   ctx.restore();
   sub('Sample copy · masked = first 8 digits hidden, last 4 shown',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — who sees it? whoever gets the file. So: a masked Aadhaar. Then the one-minute check ----
-const T_WHO=1.35;  // local time the voice says "जिसके हाथ फ़ाइल लगे"
-const T_PRE=3.35; // local time the voice reaches "जहाँ पूरा नंबर"
-const T_ANS=5.45;  // local time the voice says "masked Aadhaar"
-const T_CHK=7.35;  // local time the voice starts "myAadhaar पर…"
+const T_WHO=1.33;  // local time the voice says "जिसके हाथ फ़ाइल लगे"
+const T_PRE=3.28; // local time the voice reaches "जहाँ पूरा नंबर"
+const T_ANS=5.29;  // local time the voice says "masked Aadhaar"
+const T_CHK=7.14;  // local time the voice starts "myAadhaar पर…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // the copy stays on screen the whole close: full (blurred) → moves to centre → its first 8 digits are masked → the safer copy
   const mOut=eOut(p(lt,T_CHK,0.3));
@@ -694,21 +694,21 @@ window.EPISODE={
      vo:'आपकी Aadhaar copy — और कौन देखता है? आख़िर में: वो copy, जिसमें पूरा नंबर होता ही नहीं।'},
     {id:'full',fn:sFull,dur:5.6,min:4.4,voLead:0.15,title:'The Full Copy',key:'Full',
      cap:'Hotel, office, PG: a copy at each, with your full number, address, date of birth and photo.',capKey:'full|number,',
-     stings:[0.02],pops:[[0.15,600],[0.72,640],[1.3,680],[0.9,560],[3.2,760,0.08],[3.82,700],[4.44,700],[5.06,700]],impacts:[[3.25,0.55,7]],
+     stings:[0.02],pops:[[0.15,600],[0.65,640],[1.15,680],[0.9,560],[2.85,760,0.08],[3.43,700],[4.01,700],[4.59,700]],impacts:[[2.9,0.55,7]],
      vo:'होटल, ऑफ़िस, PG — हर जगह एक copy: पूरा नंबर, पता, जन्मतिथि और फ़ोटो।'},
     // RE-HOOK (10–15 s)
     {id:'law',fn:sLaw,dur:6.6,min:6.0,voLead:0.15,title:'Can’t Keep It',key:'Keep',
      cap:'The twist: the law says whoever checks your Aadhaar offline cannot store your number.',capKey:'store',
-     stings:[0.02],impacts:[[0.25,0.9,16]],risers:[0.0],pops:[[0.2,600],[2.5,700],[2.8,740],[3.1,780],[4.85,700]],typing:[[0.35,2.6]],
+     stings:[0.02],impacts:[[0.25,0.9,16]],risers:[0.0],pops:[[0.2,600],[2.6,700],[2.9,740],[3.2,780],[5.05,700]],typing:[[0.35,2.6]],
      vo:'पर twist: क़ानून कहता है — जो Aadhaar offline चेक करे, वो आपका Aadhaar नंबर store नहीं कर सकता।'},
     {id:'mask',fn:sMask,dur:5.8,min:4.6,voLead:0.15,title:'Mask The Number',key:'Mask',
      cap:'Must keep a copy? The Aadhaar number has to be masked. That’s UIDAI’s rule.',capKey:'masked.',
-     stings:[0.02],pops:[[0.1,560],[1.35,700],[2.35,760,0.08],[2.75,620]],impacts:[[2.35,0.6,8]],risers:[1.0],
+     stings:[0.02],pops:[[0.1,560],[1.9,700],[2.9,760,0.08],[3.3,620]],impacts:[[2.9,0.6,8]],risers:[1.5],
      vo:'Copy रखनी ही पड़े, तो Aadhaar नंबर mask करना होगा — ये UIDAI का नियम है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:11.2,min:10.0,voLead:0.1,title:'Your Aadhaar Copy',key:'Copy',
      cap:'Who sees it? Whoever gets the file. So give a masked Aadhaar. Choose it on myAadhaar.',capKey:'masked',
-     stings:[0.02],pops:[[0.1,560],[1.35,640],[3.35,600],[5.7,760,0.1],[7.35,620],[7.6,660],[7.98,700],[8.25,900,0.08],[8.36,740],[8.74,780]],impacts:[[5.45,0.9,14]],risers:[4.4],
+     stings:[0.02],pops:[[0.1,560],[1.33,640],[3.28,600],[5.55,760,0.1],[7.14,620],[7.39,660],[7.77,700],[8.04,900,0.08],[8.15,740],[8.53,780]],impacts:[[5.29,0.9,14]],risers:[4.3],
      vo:'तो कौन देखता है? जिसके हाथ फ़ाइल लगे। इसलिए जहाँ पूरा नंबर ज़रूरी नहीं, वहाँ दीजिए masked Aadhaar। myAadhaar पर masked चुनिए।'},
     {id:'outro',fn:sOut,dur:2.9,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your HR team.',capKey:'HR',
