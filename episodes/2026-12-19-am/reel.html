@@ -551,7 +551,7 @@ function hookArt(lt){
     rr(-95,-55,190,110,18);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();ctx.setLineDash([10,8]);stroke(RED,3);ctx.stroke();ctx.setLineDash([]);
     txt('?',0,22,{size:64,weight:900,font:DISP,color:RED,align:'center',alpha:0.6+0.4*Math.sin(lt*5+i)});ctx.restore();});
   if(lt>T_TILES-0.4){const e=eOut(p(lt,T_TILES-0.4,0.3));txt('WORD 1',600,1240,{size:20,weight:800,ls:3,color:DIM,align:'center',alpha:e});txt('WORD 2',820,1240,{size:20,weight:800,ls:3,color:DIM,align:'center',alpha:e});}}
-const T_TILES=4.0;
+const T_TILES=3.5;
 function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
   dram(540,1300,{label:'DRAMATISED · sample complaint, no real case',size:18,ls:2});
   // the open hook about the viewer, full opacity from frame 1
@@ -576,7 +576,7 @@ function sArea(lt,D){ctx.save();push(lt,D,0.03);gridBg(eOut(p(lt,0,0.3)));
   sub('Illustration · invented example, no real places',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — the twist: big frauds, a 1930 complaint becomes an FIR on its own (the data card) ----
-const T_AMT=1.9,T_FLOW=4.1,T_FIR=5.7;
+const T_AMT=1.7,T_FLOW=3.6,T_FIR=5.0;
 function sTwist(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'THE TWIST · BIG FRAUDS',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
   const d=eOut(p(lt,0.15,0.35)),dp=lt>T_AMT?0.5+0.5*Math.sin((lt-T_AMT)*6):0;if(dp>0){ctx.save();ctx.globalAlpha*=dp*0.7;rr(74,514,932,312,30);stroke(RED,4);ctx.shadowColor=RED;ctx.shadowBlur=26;ctx.stroke();ctx.restore();}
@@ -598,7 +598,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.022);
 
 // ---- 4: the law — BNSS s.173(1): whatever the area, any police station (the one law card) ----
 const LAW=[['“Every information relating to the commission of a cognizable offence, ',false],['irrespective of the area',true],[' where the offence is committed, may be given … to an officer in charge of ',false],['a police station',true],[' …”',false]];
-const T_AREA=2.8,T_ANY=4.6;
+const T_AREA=2.6,T_ANY=4.3;
 function sLaw(lt,D){ctx.save();push(lt,D,0.022);
   const c=eOut(p(lt,0.1,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,480,920,560,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,504,8,512,4);ctx.fill();
     txt('BNSS, 2023',130,552,{size:30,weight:800,ls:3,color:RED});
@@ -694,7 +694,7 @@ window.EPISODE={
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
     {id:'hook',fn:sHook,dur:6.6,min:3.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
      cap:'Your complaint: “Not our area.” Now what? At the end: the two words to say right there.',capKey:'area',
-     pops:[[0.05,520,0.1],[0.85,900,0.08],[1.0,700,0.07],[1.6,600,0.06],[2.0,700,0.06],[3.6,640,0.06],[4.0,760,0.08],[4.2,800,0.08]],impacts:[[0.05,0.85,14],[0.98,0.7,10]],risers:[0.0,3.2],
+     pops:[[0.05,520,0.1],[0.85,900,0.08],[1.0,700,0.07],[1.6,600,0.06],[2.0,700,0.06],[3.1,640,0.06],[3.5,760,0.08],[3.7,800,0.08]],impacts:[[0.05,0.85,14],[0.98,0.7,10]],risers:[0.0,2.7],
      vo:'आपसे थाना कहे — "हमारे इलाके का नहीं"? आख़िर में: वो दो शब्द, जो वहीं बोलने हैं।'},
     {id:'area',fn:sArea,dur:6.0,min:5.2,voLead:0.15,title:'Whose Area?',key:'Area?',
      cap:'You’re in one city, the call came from another state, the money went to a third. Whose area?',capKey:'whose',
@@ -703,11 +703,11 @@ window.EPISODE={
     // RE-HOOK (10–15 s)
     {id:'twist',fn:sTwist,dur:7.0,min:6.0,voLead:0.15,title:'FIR, Automatically',key:'Automatically',
      cap:'The twist: in many states, a 1930 complaint of ₹5 lakh or more becomes an FIR on its own.',capKey:'fir',
-     stings:[0.02],impacts:[[0.05,0.9,16],[1.95,0.6,8]],risers:[0.0],pops:[[1.9,600],[4.1,640],[5.2,700],[5.7,680],[6.0,900,0.08],[6.15,720],[6.4,700],[7.0,620]],
+     stings:[0.02],impacts:[[0.05,0.9,16],[1.75,0.6,8]],risers:[0.0],pops:[[1.7,600],[3.6,640],[4.5,700],[5.0,680],[5.3,900,0.08],[5.45,720],[5.7,700],[6.3,620]],
      vo:'Twist: कई राज्यों में पाँच लाख या ज़्यादा की ठगी पर, 1930 की शिकायत ख़ुद FIR बन जाती है।'},
     {id:'law',fn:sLaw,dur:7.2,min:6.0,voLead:0.15,title:'The Law Says',key:'Law',
      cap:'Less? Section 173: wherever it happened, you can complain at any police station.',capKey:'any',
-     stings:[0.02],impacts:[[0.15,0.8,12],[4.6,0.5,6]],pops:[[0.1,560],[2.8,700],[4.6,640],[4.85,680],[5.1,720],[5.5,600]],typing:[[0.3,3.4]],
+     stings:[0.02],impacts:[[0.15,0.8,12],[4.3,0.5,6]],pops:[[0.1,560],[2.6,700],[4.3,640],[4.55,680],[4.8,720],[5.2,600]],typing:[[0.3,3.4]],
      vo:'कम रकम? क़ानून, धारा 173: अपराध कहीं भी हुआ हो, शिकायत किसी भी थाने में दी जा सकती है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:10.6,min:9.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
