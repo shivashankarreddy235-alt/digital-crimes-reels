@@ -32,3 +32,13 @@ Not used (could not be verified, or overstates):
 Scenario: dramatised and generic (invented sample complaint, plain building icon labelled POLICE STATION, abstract map with
 no real places, no uniforms, badges, emblems or agency logos). No real case, victim or officer. I4C, MHA and the
 Maharashtra Council appear only as credited sources.
+
+## Independent fact-check (separate agent, 18 Dec 2026, before review)
+- Confirmed: s.173(1) text ("irrespective of the area"), s.173(2) free copy, s.173(3) (3 to under 7 years, DSP permission,
+  14 days), BNS s.318(4) up to 7 years, cognizable, non-bailable (LawSikho, citing the BNSS First Schedule).
+- Changed: the voice line "अपराध कहीं भी हुआ हो" → "ठगी कहीं भी हुई हो" (s.173(1) covers cognizable offences; for a
+  non-cognizable offence, s.174 applies); caption: s.173(4) is "in writing and by post" to the SP, then the Magistrate;
+  e-Zero FIR runs in 18 states/UTs and each sets its own limit (often ₹5 lakh; Punjab above ₹5 lakh, GKToday 29 Jul 2026;
+  ClarityUPSC 30 Jul 2026: thresholds set by each State/UT).
+- Noted: Chrome may show "Install app" instead of "Add to Home screen" for installable sites (9to5Google, 29 Jan 2024);
+  Apple iOS 26 guide: Share › Add to Home Screen (Edit Actions if missing).
