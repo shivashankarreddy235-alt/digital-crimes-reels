@@ -35,7 +35,7 @@ law (BNSS s.173(1), the one law card). No court quote card (no verified judgment
 can be given.
 
 Lawful, educational only: the reel does **not** say police must register an FIR at once (s.173(3) allows a preliminary
-enquiry for some offences — in the caption), that a Zero FIR must be transferred within a fixed time (that is a state
+enquiry for some offences; online cheating, up to 7 years, falls outside its 3-to-under-7 band), that a Zero FIR must be transferred within a fixed time (that is a state
 circular / MHA SOP, not s.173), or that the e-Zero FIR threshold is the same everywhere (it differs by state: "in many
 states", "₹5 lakh or more", Rajasthan ₹1 lakh on screen). The police-station building is a plain icon with a text label:
 no emblem, badge, uniform, vehicle marking or agency logo; the complaint is a sample with masked name and phone and an
@@ -57,8 +57,7 @@ voice never sped up.
 
 Independent fact-check (separate agent, before review): s.173(1)–(3) and BNS s.318(4) confirmed; voice line narrowed to
 the fraud (above); caption made exact (s.173(4) "in writing and by post" to the SP, then the Magistrate; e-Zero FIR in 18
-states/UTs, limit varies by state, "often ₹5 lakh or more"); s.173(3) kept generic in the caption ("for some offences") and
-dropped from it in the end to stay within 140 words — the reel never promises an instant FIR. Framing: "Say two words:
+states/UTs, limit varies by state, "often ₹5 lakh or more"); s.173(3) left out of the final caption (140 words) — the reel never promises an instant FIR. Framing: "Say two words:
 Zero FIR" is shown with "Any police station · whatever the area · BNSS s.173(1)", and the outro says "Refused? Write to the
 SP." Chrome may show "Install app" instead of "Add to Home screen" for some sites (9to5Google) — the check card's sub-line
 names both browsers' paths.
