@@ -541,11 +541,17 @@ function hookArt(lt){
   // the complaint: already moving at frame 1, reaches the station, is stamped, slides back
   const k=eOut(p(lt,0,0.85)),b=eInOut(p(lt,1.55,0.5));
   const x=lerp(lerp(70,420,k),150,b),y=lerp(lerp(560,640,k),610,b),rot=lerp(lerp(-0.12,0.04,k),-0.08,b);
-  complaint(x,y,330,{rot,stampTxt:lt>0.95?'NOT OUR AREA':null,st:eOut(p(lt,0.95,0.3)),stampSize:34});
+  complaint(x,y,330,{rot,stampTxt:lt>0.95?'NOT OUR AREA':null,st:eOut(p(lt,0.95,0.3)),stampSize:40});
   // a hand-off line from the station
   const sp=eOut(p(lt,1.0,0.3));if(sp>0){ctx.save();ctx.globalAlpha*=sp;rr(640,560,330,84,42);ctx.fillStyle='rgba(255,59,78,0.14)';ctx.fill();stroke(RED,3);ctx.stroke();
     ctx.fillStyle=RED;ctx.beginPath();ctx.moveTo(700,640);ctx.lineTo(730,690);ctx.lineTo(752,640);ctx.closePath();ctx.fill();
-    txt('“Not our area.”',805,614,{size:34,weight:800,align:'center'});ctx.restore();}}
+    txt('“Not our area.”',805,614,{size:34,weight:800,align:'center'});ctx.restore();}
+  // the two words, still hidden (the voice promises them at ≈ 4.5 s; the close fills them in)
+  [[0,600],[1,820]].forEach(([i,x])=>{const e=eOut(p(lt,T_TILES+i*0.2,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(x,1150);ctx.scale(0.7+0.3*eBack(e),0.7+0.3*eBack(e));
+    rr(-95,-55,190,110,18);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();ctx.setLineDash([10,8]);stroke(RED,3);ctx.stroke();ctx.setLineDash([]);
+    txt('?',0,22,{size:64,weight:900,font:DISP,color:RED,align:'center',alpha:0.6+0.4*Math.sin(lt*5+i)});ctx.restore();});
+  if(lt>T_TILES-0.4){const e=eOut(p(lt,T_TILES-0.4,0.3));txt('WORD 1',600,1240,{size:20,weight:800,ls:3,color:DIM,align:'center',alpha:e});txt('WORD 2',820,1240,{size:20,weight:800,ls:3,color:DIM,align:'center',alpha:e});}}
+const T_TILES=5.4;
 function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
   dram(540,1300,{label:'DRAMATISED · sample complaint, no real case',size:18,ls:2});
   // the open hook about the viewer, full opacity from frame 1
@@ -555,7 +561,7 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
   const tz=eOut(p(lt,2.0,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,1372,'THE TWO WORDS TO SAY · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: whose area? you in one city, the call from another state, the money in a third ----
-const T_YOU=0.3,T_CALL=1.3,T_MONEY=2.5,T_WHOSE=3.6;
+const T_YOU=0.25,T_CALL=1.2,T_MONEY=2.3,T_WHOSE=3.4;
 function sArea(lt,D){ctx.save();push(lt,D,0.03);gridBg(eOut(p(lt,0,0.3)));
   zone(ZONES[0],eOut(p(lt,T_YOU,0.35)),{lt});zone(ZONES[1],eOut(p(lt,T_CALL,0.35)),{lt});zone(ZONES[2],eOut(p(lt,T_MONEY,0.35)),{lt});
   const pk=eOut(p(lt,T_YOU+0.1,0.3));if(pk>0){ctx.save();ctx.globalAlpha*=pk;avatar(290,1010,96,'#cfd6e4');iPin(290,930,26,'#3a7bff');txt('YOU',290,1110,{size:24,weight:800,ls:3,color:WH,align:'center'});ctx.restore();}
@@ -570,28 +576,28 @@ function sArea(lt,D){ctx.save();push(lt,D,0.03);gridBg(eOut(p(lt,0,0.3)));
   sub('Illustration · invented example, no real places',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — the twist: big frauds, a 1930 complaint becomes an FIR on its own (the data card) ----
-const T_AMT=1.4,T_FLOW=3.3;
+const T_AMT=1.9,T_FLOW=4.1,T_FIR=5.7;
 function sTwist(lt,D){ctx.save();push(lt,D,0.022);
   const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'THE TWIST · BIG FRAUDS',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
-  const d=eOut(p(lt,T_AMT,0.35));dataCard(80,520,920,300,{value:'₹5 lakh+',label:'a 1930 / cybercrime.gov.in complaint becomes an FIR on its own, in many states',source:'I4C system, 18 states/UTs (MoS Home, Jul 2026) · Maharashtra Council, 17 Dec 2026 · Rajasthan: from ₹1 lakh',c:RED,alpha:d,size:104,labelSize:34});
+  const d=eOut(p(lt,T_AMT,0.35));dataCard(80,520,920,300,{value:'₹5 lakh+',label:'a 1930 / cybercrime.gov.in complaint becomes an FIR on its own, in many states',source:'I4C system, 18 states/UTs (Jul 2026) · Maharashtra, 17 Dec 2026 · Rajasthan: ₹1 lakh+',c:RED,alpha:d,size:104,labelSize:34});
   // the flow: your complaint on 1930 → FIR, automatically → the cyber police station
-  const f0=eOut(p(lt,T_FLOW,0.3)),f1=eOut(p(lt,T_FLOW+0.7,0.3)),f2=eOut(p(lt,T_FLOW+1.4,0.3));
+  const f0=eOut(p(lt,T_FLOW,0.3)),f1=eOut(p(lt,T_FIR,0.3)),f2=eOut(p(lt,T_FIR+0.7,0.3));
   if(f0>0){ctx.save();ctx.globalAlpha*=f0;const S=phoneFrame(200,1020,190,300,{time:'9:41'});txt('1930',200,S.y+80,{size:50,weight:900,font:DISP,align:'center',color:WH});
     rr(S.x+20,S.y+120,S.w-40,52,26);ctx.fillStyle=GRN;ctx.fill();handset(200,S.y+146,16,'#07140d');txt('COMPLAINT',200,S.y+214,{size:18,weight:800,ls:2,color:DIM,align:'center'});ctx.restore();}
-  arrowTo(310,1020,410,1020,WH,eOut(p(lt,T_FLOW+0.45,0.3)),5);
+  arrowTo(310,1020,410,1020,WH,eOut(p(lt,T_FIR-0.5,0.4)),5);
   if(f1>0){ctx.save();ctx.globalAlpha*=f1;ctx.translate(540,1020);ctx.scale(0.8+0.2*eBack(f1),0.8+0.2*eBack(f1));ctx.translate(-540,-1020);
     rr(440,900,200,240,18);ctx.fillStyle='#e4e7ee';ctx.fill();txt('FIR',540,980,{size:64,weight:900,font:DISP,color:'#16181d',align:'center'});
     ctx.fillStyle='rgba(22,24,29,0.3)';for(let i=0;i<3;i++){rr(470,1010+i*30,140-i*30,12,6);ctx.fill();}
-    stamp(540,1100,'AUTOMATIC',GRN,eOut(p(lt,T_FLOW+1.0,0.3)),-0.12,26);ctx.restore();}
-  arrowTo(660,1020,760,1020,WH,eOut(p(lt,T_FLOW+1.15,0.3)),5);
+    stamp(540,1100,'AUTOMATIC',GRN,eOut(p(lt,T_FIR+0.3,0.3)),-0.12,26);ctx.restore();}
+  arrowTo(660,1020,760,1020,WH,eOut(p(lt,T_FIR+0.45,0.3)),5);
   if(f2>0){station(880,1000,88,{alpha:f2,label:'CYBER POLICE STATION',labelSize:20,glow:'rgba(53,242,154,0.5)'});}
-  const n=eOut(p(lt,T_FLOW+1.9,0.3));if(n>0)txt('Then sign it at the cyber police station within 3 days.',540,1240,{size:fit('Then sign it at the cyber police station within 3 days.',700,BODY,900,34),weight:700,align:'center',color:WH,alpha:n});
+  const n=eOut(p(lt,T_FIR+1.3,0.3));if(n>0)txt('Then sign it at the cyber police station within 3 days.',540,1240,{size:fit('Then sign it at the cyber police station within 3 days.',700,BODY,900,34),weight:700,align:'center',color:WH,alpha:n});
   ctx.restore();
   sub('Sources: PIB (MHA), 19 May 2025 · News On AIR, 28 Jul 2026 · UNI, 17 Dec 2026 · the amount differs by state',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 4: the law — BNSS s.173(1): whatever the area, any police station (the one law card) ----
 const LAW=[['“Every information relating to the commission of a cognizable offence, ',false],['irrespective of the area',true],[' where the offence is committed, may be given … to an officer in charge of ',false],['a police station',true],[' …”',false]];
-const T_AREA=2.2,T_ANY=3.6;
+const T_AREA=2.8,T_ANY=4.6;
 function sLaw(lt,D){ctx.save();push(lt,D,0.022);
   const c=eOut(p(lt,0.1,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,480,920,560,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,504,8,512,4);ctx.fill();
     txt('BNSS, 2023',130,552,{size:30,weight:800,ls:3,color:RED});
@@ -608,22 +614,23 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.022);
 
 // ---- 5: CLOSE HOOK — “Not our area”? Say two words: ZERO FIR. Then the one-minute check ----
 const T_ECHO=0.15;  // "तो थाना कहे 'हमारे इलाके का नहीं'"
-const T_ANS=3.5;    // the voice says "Zero FIR"
-const T_CHK=4.5;    // "और अभी, cybercrime dot gov dot in…"
+const T_SAY=2.8;     // "बोलिए दो शब्द"
+const T_ANS=4.0;    // the voice says "Zero FIR"
+const T_CHK=5.0;    // "और अभी, cybercrime dot gov dot in…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const mOut=eOut(p(lt,T_CHK,0.3));
   // beats 1–2: the hook's picture again; the red stamp is overruled by a green ZERO FIR stamp
   const ca=(1-mOut);if(ca>0){ctx.save();ctx.globalAlpha*=ca;
     avatar(200,1060,120,'#cfd6e4',1);txt('YOU',200,1180,{size:26,weight:800,ls:4,color:DIM,align:'center'});
     const ok=lt>T_ANS-0.1;station(720,880,150,{glow:ok?'rgba(53,242,154,0.6)':undefined,win:ok?'rgba(53,242,154,0.7)':undefined});
-    const k=eOut(p(lt,0,0.7));const x=lerp(80,400,k),y=lerp(580,640,k);
+    const k=eOut(p(lt,0,0.7));const x=lerp(60,150,k),y=lerp(600,650,k);
     const red=eOut(p(lt,0.7,0.3))*(1-eOut(p(lt,T_ANS-0.2,0.2)));const grn=eOut(p(lt,T_ANS-0.1,0.3));
     complaint(x,y,330,{rot:0.03,glow:grn>0.5?'rgba(53,242,154,0.6)':undefined});
-    if(red>0)stamp(x+330*0.55,y+330*0.72*0.52,'NOT OUR AREA',RED,red,-0.14,34);
+    if(red>0)stamp(x+330*0.55,y+330*0.72*0.52,'NOT OUR AREA',RED,red,-0.14,40);
     if(grn>0)stamp(x+330*0.55,y+330*0.72*0.52,'ZERO FIR',GRN,grn,-0.1,52);
-    const e1=eOut(p(lt,0.2,0.25))*(1-eOut(p(lt,T_ANS-0.3,0.25)));if(e1>0)txt('“Not our area”?',540,520,{size:fit('“Not our area”?',900,DISP,900,84),weight:900,font:DISP,align:'center',color:RED,alpha:e1});
+    const e1=eOut(p(lt,0.2,0.25))*(1-eOut(p(lt,T_SAY-0.2,0.25)));if(e1>0)txt('“Not our area”?',540,520,{size:fit('“Not our area”?',900,DISP,900,84),weight:900,font:DISP,align:'center',color:RED,alpha:e1});
+    const sy=eOut(p(lt,T_SAY,0.3));if(sy>0)txt('Say two words:',540,500,{size:40,weight:700,align:'center',color:DIM,alpha:sy});
     const an=eOut(p(lt,T_ANS-0.1,0.3));if(an>0){ctx.save();ctx.globalAlpha*=an;ctx.translate(0,(1-an)*14);
-      txt('Say two words:',540,500,{size:40,weight:700,align:'center',color:DIM});
       txt('ZERO FIR',540,600,{size:fit('ZERO FIR',900,DISP,900,110),weight:900,font:DISP,align:'center',color:GRN,glow:24});
       txt('Any police station · whatever the area · BNSS s.173(1)',540,1260,{size:fit('Any police station · whatever the area · BNSS s.173(1)',800,BODY,920,34),weight:800,align:'center'});ctx.restore();}
     ctx.restore();}
@@ -685,26 +692,26 @@ window.EPISODE={
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
     {id:'hook',fn:sHook,dur:6.6,min:3.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
-     cap:'Your complaint, and the police station says “not our area”? At the end: the two words to say right there.',capKey:'area',
-     pops:[[0.05,520,0.1],[0.85,900,0.08],[1.0,700,0.07],[1.6,600,0.06],[2.0,700,0.06]],impacts:[[0.05,0.85,14],[0.98,0.7,10]],risers:[0.0],
+     cap:'Your complaint: “Not our area.” Now what? At the end: the two words to say right there.',capKey:'area',
+     pops:[[0.05,520,0.1],[0.85,900,0.08],[1.0,700,0.07],[1.6,600,0.06],[2.0,700,0.06],[5.0,640,0.06],[5.4,760,0.08],[5.6,800,0.08]],impacts:[[0.05,0.85,14],[0.98,0.7,10]],risers:[0.0,4.6],
      vo:'आपकी शिकायत, और थाना कहे — "हमारे इलाके का नहीं"? आख़िर में: वो दो शब्द, जो वहीं बोलने हैं।'},
     {id:'area',fn:sArea,dur:6.0,min:5.2,voLead:0.15,title:'Whose Area?',key:'Area?',
      cap:'You’re in one city, the call came from another state, the money went to a third. Whose area?',capKey:'whose',
-     stings:[0.02],pops:[[0.3,560],[0.4,600],[1.45,640],[1.55,680],[2.7,700],[2.8,720],[4.45,760,0.08],[4.63,780,0.08],[4.81,800,0.08]],impacts:[[4.45,0.5,6]],
+     stings:[0.02],pops:[[0.25,560],[0.35,600],[1.2,640],[1.3,680],[2.3,700],[2.4,720],[3.4,760,0.08],[3.58,780,0.08],[3.76,800,0.08]],impacts:[[3.4,0.5,6]],
      vo:'आप एक शहर में, call दूसरे राज्य से, पैसा तीसरे में — इलाका किसका?'},
     // RE-HOOK (10–15 s)
     {id:'twist',fn:sTwist,dur:7.0,min:6.0,voLead:0.15,title:'FIR, Automatically',key:'Automatically',
      cap:'The twist: in many states, a 1930 complaint of ₹5 lakh or more becomes an FIR on its own.',capKey:'fir',
-     stings:[0.02],impacts:[[0.05,0.9,16],[1.2,0.6,8]],risers:[0.0],pops:[[1.15,600],[3.55,640],[4.0,700],[4.25,680],[4.55,900,0.08],[4.95,720],[5.45,700]],
+     stings:[0.02],impacts:[[0.05,0.9,16],[1.95,0.6,8]],risers:[0.0],pops:[[1.9,600],[4.1,640],[5.2,700],[5.7,680],[6.0,900,0.08],[6.15,720],[6.4,700],[7.0,620]],
      vo:'Twist: कई राज्यों में पाँच लाख या ज़्यादा की ठगी पर, 1930 की शिकायत ख़ुद FIR बन जाती है।'},
     {id:'law',fn:sLaw,dur:7.2,min:6.0,voLead:0.15,title:'The Law Says',key:'Law',
-     cap:'Less than that? Section 173: wherever the crime happened, a complaint can be given at any police station.',capKey:'any',
-     stings:[0.02],impacts:[[0.15,0.8,12],[4.35,0.5,6]],pops:[[0.1,560],[2.75,700],[4.35,640],[4.6,680],[4.85,720],[5.25,600]],typing:[[0.3,3.4]],
+     cap:'Less? Section 173: wherever it happened, you can complain at any police station.',capKey:'any',
+     stings:[0.02],impacts:[[0.15,0.8,12],[4.6,0.5,6]],pops:[[0.1,560],[2.8,700],[4.6,640],[4.85,680],[5.1,720],[5.5,600]],typing:[[0.3,3.4]],
      vo:'कम रकम? क़ानून, धारा 173: अपराध कहीं भी हुआ हो, शिकायत किसी भी थाने में दी जा सकती है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:10.6,min:9.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
      cap:'“Not our area”? Say two words: Zero FIR. And put the cybercrime site on your home screen.',capKey:'zero|fir.',
-     stings:[0.02],pops:[[0.1,560],[0.7,900,0.08],[3.1,600],[5.0,620],[5.55,660],[5.65,700],[6.05,700],[6.45,740],[6.6,900,0.08],[6.85,780]],impacts:[[0.75,0.5,8],[3.15,0.95,16]],risers:[2.3],
+     stings:[0.02],pops:[[0.1,560],[0.7,900,0.08],[2.8,600],[5.0,620],[5.55,660],[5.65,700],[6.05,700],[6.45,740],[6.6,900,0.08],[6.85,780]],impacts:[[0.75,0.5,8],[3.95,0.95,16]],risers:[3.1],
      vo:'तो थाना कहे "हमारे इलाके का नहीं" — बोलिए दो शब्द: Zero FIR। और cybercrime की site, home screen पर रखिए।'},
     {id:'outro',fn:sOut,dur:2.9,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents',
@@ -712,7 +719,7 @@ window.EPISODE={
      vo:'ये अपने मम्मी-पापा को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Your Complaint',key:'Complaint',
-     cap:'Your complaint, and the police station says “not our area”? At the end: the two words to say right there.',capKey:'area',
+     cap:'Your complaint: “Not our area.” Now what? At the end: the two words to say right there.',capKey:'area',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();
