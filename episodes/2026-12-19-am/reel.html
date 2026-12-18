@@ -469,20 +469,18 @@ function boot(){buildTimeline();const fonts=['700 100px "Poppins"','700 52px "Po
   const cs=window.EPISODE.coverSpec,person=cs&&cs.person?ld(PERSON,base+cs.person,()=>{PERSON_OK=true;}):Promise.resolve();
   Promise.all([...fonts,person,ld(LOGO,base+'logo.png',()=>{LOGO_OK=true;}),ld(WORD,base+'wordmark.png',()=>{WORD_OK=true;})]).then(()=>{window.ready=true;});}
 
-/* =====================================================================================
 
 /* =====================================================================================
-   EPISODE (rewrite per episode)  —  EP46 "Scammed? Police say: not our area." · Know Your Rights · dark format · open hook / close hook (13 Dec 2026)
-   Facts (sources.md): BNSS 2023 s.173(1): information relating to the commission of a cognizable offence, "irrespective of
-   the area where the offence is committed", may be given orally or by electronic communication to an officer in charge of a
-   police station (writinglaw, advocatetanmoy, apnilaw — same text); s.173(2) free copy; s.173(3) preliminary enquiry for
-   3-to-under-7-year offences; s.173(4) refusal → SP in writing, then Magistrate. "Zero FIR": file an FIR at any police
-   station, regardless of jurisdiction (PIB, 30 Jul 2024). e-Zero FIR: 1930 / NCRP complaints above a threshold become a Zero
-   FIR automatically, routed to the territorial cybercrime police station; visit within 3 days to make it a regular FIR (PIB
-   19 May 2025, ₹10 lakh Delhi pilot; News On AIR 28 Jul 2026, 18 states/UTs; FPJ 28 Jul 2026 + Navbharat 21 Jul 2026, ₹5 lakh
-   or more; Rajasthan ₹1 lakh, FPJ 23 Jul 2026; Maharashtra Council, UNI 17 Dec 2026). Chrome ⋮ › Add to Home screen;
-   Safari Share › Add to Home Screen (Tom's Guide 2025; MacRumors 2024). Scenes are dramatised and generic: plain building
-   icon, sample complaint, abstract map with no real places, no uniforms, badges, emblems or agency logos.
+   EPISODE (rewrite per episode)  —  EP45 "Your Aadhaar copy. Who else sees it?" · Corporate Cyber Brief · dark format · open hook / close hook (13 Dec 2026)
+   Facts (sources.md): Aadhaar Act 2016 s.8A(4)(b) (inserted 2019): "No offline verification-seeking entity shall … collect,
+   use, or store an Aadhaar number or biometric information of any individual for any purpose" (Gazette, Act 14 of 2019;
+   AdvocateKhoj). Offline modes include "Offline Paper based verification" (Aadhaar (Authentication and Offline Verification)
+   Regulations 2021, reg. 3A). Kept physical copies: "masked … by redacting the first 8 digits" (reg. 14(1)(mb)); OVSEs that
+   must keep a copy: "Aadhaar number is redacted/ masked and irretrievable" (UIDAI circular, Oct 2022). Masked Aadhaar: first 8
+   digits shown as "xxxx-xxxx", only the last 4 visible (UIDAI FAQ); myaadhaar.uidai.gov.in › Download Aadhaar › "Do you want a
+   masked Aadhaar?" (Zerodha, ClearTax, Airtel). Aadhaar app: shares "only the specific identity fields required" (PIB, 28 Jan
+   2026); 300 offline verifiers onboarded (MeitY, 5 Nov 2026; News On AIR, Elets). The copy shown is a sample: no emblem, no
+   logo, number blurred or masked.
    ===================================================================================== */
 const RED=COL.red,WH=COL.white,DIM=COL.dim,GRN=COL.green,AMB=COL.amber;
 const PANEL='#1b1d22';
@@ -494,184 +492,182 @@ function richTypeR(segs,x,y,maxW,size,lh,shown,o={}){ctx.save();ctx.font=font(60
   let cx=x,cy=y,n=0;for(const[w,h]of words){ctx.font=font(h?800:600,size,o.font);const ww=ctx.measureText(w).width;if(!/^\s+$/.test(w)&&cx+ww>x+maxW){cx=x;cy+=lh;}if(/^\s+$/.test(w)&&cx===x)continue;
     const vis=Math.max(0,Math.min(w.length,shown-n));if(vis>0){ctx.fillStyle=h?(o.hot||RED):(o.color||WH);if(h&&o.glow){ctx.shadowColor=o.hot||RED;ctx.shadowBlur=o.glow;}else ctx.shadowBlur=0;ctx.fillText(w.slice(0,vis),cx,cy);}
     n+=w.length;cx+=ww;}
-  ctx.restore();return n;}
+  if(o.cursor!==false&&shown<n&&Math.floor(shown*0.5)%2===0){ctx.fillStyle=WH;ctx.fillRect(cx+4,cy-size*0.8,4,size*0.95);}ctx.restore();return n;}
 
-// ---------- a plain police-station building (no emblem, no logo, no uniform): pediment, pillars, door, a text label ----------
-function station(cx,cy,s,o={}){const a=o.alpha??1;if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const c=o.c||'#c9ced9',w=s*2.2,h=s*1.15,top=cy-h/2;
-  if(o.glow){ctx.shadowColor=o.glow;ctx.shadowBlur=s*0.5;}
-  ctx.fillStyle='#202329';ctx.beginPath();ctx.moveTo(cx-w/2-s*0.12,top);ctx.lineTo(cx,top-s*0.55);ctx.lineTo(cx+w/2+s*0.12,top);ctx.closePath();ctx.fill();stroke(c,s*0.05);ctx.stroke();
-  rr(cx-w/2,top,w,h,s*0.04);ctx.fillStyle='#1a1c21';ctx.fill();ctx.stroke();ctx.shadowBlur=0;
-  stroke(c,s*0.045);for(let i=0;i<4;i++){const px=cx-w/2+w*(0.14+i*0.24);if(i===1||i===2)continue;ctx.beginPath();ctx.moveTo(px,top+s*0.12);ctx.lineTo(px,top+h-s*0.08);ctx.stroke();}
-  rr(cx-s*0.28,top+h*0.38,s*0.56,h*0.62,s*0.05);ctx.fillStyle=o.door||'#2d3139';ctx.fill();stroke(c,s*0.04);ctx.stroke();
-  // a plain window strip
-  ctx.fillStyle=o.win||'rgba(255,214,120,0.55)';[-0.62,0.62].forEach(k=>{rr(cx+k*s-s*0.13,top+h*0.3,s*0.26,s*0.22,s*0.03);ctx.fill();});
-  rr(cx-w/2-s*0.15,top+h,w+s*0.3,s*0.1,s*0.03);ctx.fillStyle=c;ctx.fill();
-  if(o.label!==false){const L=o.label||'POLICE STATION';txt(L,cx,top+h+s*0.42,{size:fit(L,800,BODY,w+s*0.6,o.labelSize||Math.max(18,s*0.22),2),weight:800,ls:2,color:o.labelC||'#c9ced9',align:'center'});}
-  ctx.restore();}
-// ---------- a sample complaint sheet (dark mode, invented, masked) ----------
-function complaint(x,y,w,o={}){const a=o.alpha??1;if(a<=0)return;const s=w/360,h=w*0.72;ctx.save();ctx.globalAlpha*=a;
+// ---------- the sample ID photocopy (no emblem, no logo, no real data) ----------
+// (x,y) top-left, width w. o={alpha, rot, mask (show XXXX XXXX 1234), redact (0..1 sweep over the first 8 digits), hl:{num,name,dob,addr,photo: 0..1}, glow}
+function copyRegions(x,y,w){const s=w/600,h=w*0.63;return {s,h,
+  photo:[x+26*s,y+66*s,118*s,146*s],name:[x+164*s,y+78*s,270*s,46*s],dob:[x+164*s,y+132*s,200*s,40*s],addr:[x+164*s,y+180*s,300*s,64*s],num:[x+90*s,y+h-84*s,420*s,64*s]};}
+function idCopy(x,y,w,o={}){const a=o.alpha??1;if(a<=0)return w*0.63;const R=copyRegions(x,y,w),s=R.s,h=R.h;ctx.save();ctx.globalAlpha*=a;
   if(o.rot){ctx.translate(x+w/2,y+h/2);ctx.rotate(o.rot);ctx.translate(-(x+w/2),-(y+h/2));}
-  ctx.shadowColor=o.glow||'rgba(0,0,0,0.65)';ctx.shadowBlur=o.glow?40:30;rr(x,y,w,h,16*s);ctx.fillStyle='#e4e7ee';ctx.fill();ctx.shadowBlur=0;
-  txt('COMPLAINT',x+22*s,y+44*s,{size:26*s,weight:900,ls:2*s,color:'#16181d',font:DISP});
-  pill(x+w-22*s,y+34*s,'SAMPLE',RED,{size:15*s,ls:1,align:'right',fillA:'33',textColor:'#a3121f'});
-  const row=(lab,val,yy,col)=>{txt(lab,x+22*s,yy,{size:15*s,weight:700,ls:1,color:'#6a707c'});txt(val,x+22*s,yy+26*s,{size:21*s,weight:800,color:col||'#16181d'});};
-  row('WHAT HAPPENED','Online fraud (UPI)',y+82*s);row('AMOUNT','₹ 85,000',y+142*s,'#a3121f');
-  ctx.fillStyle='rgba(22,24,29,0.35)';rr(x+200*s,y+128*s,130*s,12*s,6*s);ctx.fill();rr(x+200*s,y+150*s,100*s,12*s,6*s);ctx.fill();
-  txt('NAME  ••••••  ·  PHONE  ••••• •••••',x+22*s,y+h-22*s,{size:15*s,weight:700,color:'#6a707c',font:MONO});
-  if(o.stampTxt)stamp(x+w*0.55,y+h*0.52,o.stampTxt,o.stampC||RED,o.st??1,o.stampRot??-0.14,o.stampSize||44*s);
-  ctx.restore();return h;}
-// ---------- abstract map zones (no real places) ----------
-const ZONES=[
-  {name:'YOUR CITY',pts:[[110,760],[420,700],[500,930],[430,1200],[140,1230],[95,1000]],c:'#3a7bff'},
-  {name:'ANOTHER STATE',pts:[[560,500],[960,520],[985,760],[700,830],[540,720]],c:'#9b7bff'},
-  {name:'A THIRD STATE',pts:[[560,900],[980,860],[990,1250],[640,1270],[520,1080]],c:'#ffb627'}];
-function zone(Z,k,o={}){if(k<=0)return;ctx.save();ctx.globalAlpha*=clamp(k);ctx.beginPath();Z.pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();
-  ctx.fillStyle=Z.c+(o.fillA||'16');ctx.fill();ctx.setLineDash([14,10]);stroke(Z.c,3);ctx.lineDashOffset=-(o.lt||0)*20;ctx.stroke();ctx.setLineDash([]);
-  const lx=Z.pts.reduce((s,p)=>s+p[0],0)/Z.pts.length,ly=Math.min(...Z.pts.map(p=>p[1]))+44;txt(Z.name,lx,ly,{size:24,weight:800,ls:3,color:Z.c,align:'center'});ctx.restore();}
-function gridBg(a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a*0.5;stroke('rgba(255,255,255,0.06)',1);for(let x=80;x<=1000;x+=46){ctx.beginPath();ctx.moveTo(x,480);ctx.lineTo(x,1300);ctx.stroke();}
-  for(let y=480;y<=1300;y+=46){ctx.beginPath();ctx.moveTo(80,y);ctx.lineTo(1000,y);ctx.stroke();}ctx.restore();}
-function qmark(cx,cy,k,c=RED){if(k<=0)return;const sc=0.6+0.4*eBack(clamp(k));ctx.save();ctx.globalAlpha*=clamp(k*2);ctx.translate(cx,cy);ctx.scale(sc,sc);
-  ctx.fillStyle='rgba(19,20,23,0.9)';ctx.beginPath();ctx.arc(0,0,30,0,7);ctx.fill();stroke(c,4);ctx.stroke();txt('?',0,15,{size:44,weight:900,font:DISP,color:c,align:'center'});ctx.restore();}
+  ctx.shadowColor=o.glow||'rgba(0,0,0,0.6)';ctx.shadowBlur=(o.glow?50:34)*s;rr(x,y,w,h,14*s);ctx.fillStyle='#cfd2d8';ctx.fill();ctx.shadowBlur=0;
+  ctx.save();rr(x,y,w,h,14*s);ctx.clip();
+  // photocopy texture: speckles + a darker toner band
+  const r=rng(41);ctx.fillStyle='rgba(40,42,48,0.18)';for(let i=0;i<90;i++){ctx.fillRect(x+r()*w,y+r()*h,1.5+r()*3*s,1.5+r()*3*s);}
+  const gb=ctx.createLinearGradient(x,0,x+w,0);gb.addColorStop(0,'rgba(0,0,0,0.10)');gb.addColorStop(0.5,'rgba(0,0,0,0)');gb.addColorStop(1,'rgba(0,0,0,0.08)');ctx.fillStyle=gb;ctx.fillRect(x,y,w,h);
+  txt('ID COPY · SAMPLE',x+26*s,y+42*s,{size:20*s,weight:800,ls:2*s,color:'#5a5e68'});
+  // photo box with a plain silhouette
+  const[px,py,pw,ph]=R.photo;ctx.fillStyle='#a9adb6';rr(px,py,pw,ph,6*s);ctx.fill();ctx.fillStyle='#7d828c';ctx.beginPath();ctx.arc(px+pw/2,py+ph*0.38,pw*0.22,0,7);ctx.fill();
+  ctx.beginPath();ctx.ellipse(px+pw/2,py+ph*0.98,pw*0.42,ph*0.32,0,Math.PI,0);ctx.fill();
+  // fields: short labels + bars (no readable personal data)
+  const lab=(t,xx,yy)=>txt(t,xx,yy,{size:16*s,weight:700,ls:1,color:'#5a5e68'});
+  const bar=(xx,yy,ww)=>{ctx.fillStyle='rgba(42,45,52,0.62)';rr(xx,yy,ww,14*s,7*s);ctx.fill();};
+  lab('NAME',R.name[0],R.name[1]+12*s);bar(R.name[0],R.name[1]+22*s,230*s);
+  lab('DATE OF BIRTH',R.dob[0],R.dob[1]+12*s);bar(R.dob[0],R.dob[1]+20*s,150*s);
+  lab('ADDRESS',R.addr[0],R.addr[1]+12*s);bar(R.addr[0],R.addr[1]+22*s,280*s);bar(R.addr[0],R.addr[1]+44*s,210*s);
+  // a generic square code (pattern only)
+  const qx=x+w-128*s,qy=y+70*s,qs=100*s,qr=rng(7);ctx.fillStyle='#3a3d45';for(let i=0;i<10;i++)for(let j=0;j<10;j++){if(qr()>0.52)ctx.fillRect(qx+i*qs/10,qy+j*qs/10,qs/10,qs/10);}
+  ctx.fillStyle='rgba(42,45,52,0.25)';ctx.fillRect(x+24*s,R.num[1]-14*s,w-48*s,2*s);
+  // the 12-digit number: blurred sample, or masked (first 8 hidden, last 4 shown)
+  const fs=50*s,cy=R.num[1]+46*s;ctx.save();ctx.font=font(800,fs,MONO);const full='1234 5678 9012',tw=ctx.measureText(full).width;const nx=x+w/2-tw/2;ctx.restore();
+  const firstW=(()=>{ctx.save();ctx.font=font(800,fs,MONO);const v=ctx.measureText('1234 5678 ').width;ctx.restore();return v;})();
+  const rd=clamp(o.redact??(o.mask?1:0));
+  if(rd>=1){txt('XXXX XXXX ',nx,cy,{size:fs,weight:800,font:MONO,color:'#2a2d33'});txt('9012',nx+firstW,cy,{size:fs,weight:800,font:MONO,color:o.lastC||'#0e7a4a'});}
+  else{ctx.save();ctx.filter=`blur(${Math.max(3,7*s)}px)`;txt(full,nx,cy,{size:fs,weight:800,font:MONO,color:'#2a2d33'});ctx.restore();
+    if(rd>0){ctx.save();ctx.fillStyle='#16171b';rr(nx-8*s,cy-fs*0.9,(firstW+4*s)*rd,fs*1.15,8*s);ctx.fill();ctx.restore();
+      stroke(RED,4*s);ctx.shadowColor=RED;ctx.shadowBlur=16;ctx.beginPath();ctx.moveTo(nx-8*s+(firstW+4*s)*rd,cy-fs*1.05);ctx.lineTo(nx-8*s+(firstW+4*s)*rd,cy+fs*0.4);ctx.stroke();ctx.shadowBlur=0;}}
+  ctx.restore();
+  // highlight boxes
+  if(o.hl)for(const k in o.hl){const v=o.hl[k];if(!(v>0)||!R[k])continue;const[hx,hy,hw,hh]=R[k];ctx.save();ctx.globalAlpha*=v;stroke(RED,5*s);ctx.shadowColor=RED;ctx.shadowBlur=18;rr(hx-8*s,hy-6*s,hw+16*s,hh+12*s,10*s);ctx.stroke();ctx.restore();}
+  stroke(o.border||'rgba(255,255,255,0.55)',(o.bw||3)*Math.max(0.6,s));rr(x,y,w,h,14*s);ctx.stroke();ctx.restore();return h;}
 
-// ---- 1: OPEN HOOK — "Your complaint: “Not our area.” Now what?" — a complaint slides to a station and is stamped back ----
+// a dark file folder with a tab label; papers peek out of it. front=false draws only the back.
+function folderBack(x,y,w,h,o={}){ctx.save();ctx.globalAlpha*=(o.alpha??1);rr(x,y+34,w,h-34,18);ctx.fillStyle='#22242a';ctx.fill();stroke('rgba(255,255,255,0.22)',2);ctx.stroke();
+  rr(x+24,y,w*0.38,50,12);ctx.fillStyle='#22242a';ctx.fill();ctx.stroke();ctx.restore();}
+function folderFront(x,y,w,h,label,o={}){ctx.save();ctx.globalAlpha*=(o.alpha??1);const fy=y+h*(o.front??0.42);rr(x-6,fy,w+12,y+h-fy,18);
+  const g=ctx.createLinearGradient(0,fy,0,y+h);g.addColorStop(0,'#2b2e35');g.addColorStop(1,'#1d1f24');ctx.fillStyle=g;ctx.fill();stroke('rgba(255,255,255,0.30)',2);ctx.stroke();
+  if(label){const sz=fit(label,800,BODY,w-80,o.size||34,3);txt(label,x+w/2,fy+(y+h-fy)/2+sz*0.35,{size:sz,weight:800,ls:3,color:o.labelC||'#c9ced9',align:'center'});}ctx.restore();}
+function eye(cx,cy,s,k,o={}){if(k<=0)return;const sc=0.6+0.4*eBack(clamp(k));ctx.save();ctx.globalAlpha*=clamp(k*2);ctx.translate(cx,cy);ctx.scale(sc,sc);
+  ctx.fillStyle='rgba(19,20,23,0.85)';ctx.beginPath();ctx.arc(0,0,s*1.25,0,7);ctx.fill();stroke(o.c||WH,s*0.12);ctx.stroke();
+  const ph=o.blink!=null?((o.blink%2.6)+2.6)%2.6:1;const bl=ph<0.16?0.15+Math.abs(ph-0.08)/0.08*0.85:1;ctx.beginPath();ctx.moveTo(-s*0.85,0);ctx.quadraticCurveTo(0,-s*0.62*bl,s*0.85,0);ctx.quadraticCurveTo(0,s*0.62*bl,-s*0.85,0);ctx.closePath();
+  stroke(WH,s*0.11);ctx.stroke();ctx.fillStyle=RED;ctx.shadowColor=RED;ctx.shadowBlur=s*0.6;ctx.beginPath();ctx.arc((o.look||0)*s*0.2,0,s*0.26*bl,0,7);ctx.fill();ctx.restore();
+  if(o.q)txt('?',cx+s*1.05,cy-s*0.75,{size:s*1.1,weight:900,font:DISP,color:RED,alpha:clamp(k*2)});}
+
+// ---- 1: OPEN HOOK — "Your Aadhaar copy. Who else sees it?" — a copy slides across a front desk into the guest file ----
+const F1={x:190,y:600,w:700,h:600};
 function hookArt(lt){
-  // you, on the left
-  avatar(200,1060,120,'#cfd6e4',1);txt('YOU',200,1180,{size:26,weight:800,ls:4,color:DIM,align:'center'});
-  station(720,880,150,{});
-  // the complaint: already moving at frame 1, reaches the station, is stamped, slides back
-  const k=eOut(p(lt,0,0.85)),b=eInOut(p(lt,1.55,0.5));
-  const x=lerp(lerp(70,420,k),150,b),y=lerp(lerp(560,640,k),610,b),rot=lerp(lerp(-0.12,0.04,k),-0.08,b);
-  complaint(x,y,330,{rot,stampTxt:lt>0.95?'NOT OUR AREA':null,st:eOut(p(lt,0.95,0.3)),stampSize:40});
-  // a hand-off line from the station
-  const sp=eOut(p(lt,1.0,0.3));if(sp>0){ctx.save();ctx.globalAlpha*=sp;rr(640,560,330,84,42);ctx.fillStyle='rgba(255,59,78,0.14)';ctx.fill();stroke(RED,3);ctx.stroke();
-    ctx.fillStyle=RED;ctx.beginPath();ctx.moveTo(700,640);ctx.lineTo(730,690);ctx.lineTo(752,640);ctx.closePath();ctx.fill();
-    txt('“Not our area.”',805,614,{size:34,weight:800,align:'center'});ctx.restore();}
-  // the two words, still hidden (the voice promises them at ≈ 4.5 s; the close fills them in)
-  [[0,600],[1,820]].forEach(([i,x])=>{const e=eOut(p(lt,T_TILES+i*0.2,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(x,1150);ctx.scale(0.7+0.3*eBack(e),0.7+0.3*eBack(e));
-    rr(-95,-55,190,110,18);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();ctx.setLineDash([10,8]);stroke(RED,3);ctx.stroke();ctx.setLineDash([]);
-    txt('?',0,22,{size:64,weight:900,font:DISP,color:RED,align:'center',alpha:0.6+0.4*Math.sin(lt*5+i)});ctx.restore();});
-  if(lt>T_TILES-0.4){const e=eOut(p(lt,T_TILES-0.4,0.3));txt('WORD 1',600,1240,{size:20,weight:800,ls:3,color:DIM,align:'center',alpha:e});txt('WORD 2',820,1240,{size:20,weight:800,ls:3,color:DIM,align:'center',alpha:e});}}
-const T_TILES=3.5;
+  folderBack(F1.x,F1.y,F1.w,F1.h);
+  // older copies already in the file
+  idCopy(F1.x+70,F1.y+90,520,{rot:-0.05,alpha:0.85});idCopy(F1.x+120,F1.y+70,520,{rot:0.04,alpha:0.92});
+  // this copy: handed over, slides in and drops into the file (moving from frame 1)
+  const k=eOut(p(lt,0,0.75)),d=eInOut(p(lt,0.75,0.45));
+  const cx=lerp(F1.x+300,F1.x+90,k),cy=lerp(F1.y-20,F1.y-70,k)+d*130,rot=lerp(0.12,-0.02,k);
+  idCopy(cx,cy,520,{rot});
+  folderFront(F1.x,F1.y,F1.w,F1.h,'GUEST ID COPIES',{front:0.5});
+  // who else sees it? eyes pop around the file
+  eye(220,560,46,eOut(p(lt,1.15,0.3)),{q:true,look:1,blink:lt+0.4});
+  eye(880,640,46,eOut(p(lt,1.45,0.3)),{q:true,look:-1,blink:lt+1.7});
+  eye(860,1150,40,eOut(p(lt,1.75,0.3)),{q:true,look:-1,blink:lt+1.0});}
 function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
-  dram(540,1300,{label:'DRAMATISED · sample complaint, no real case',size:18,ls:2});
+  dram(540,1300,{label:'DRAMATISED · sample copy, no real data',size:18,ls:2});
   // the open hook about the viewer, full opacity from frame 1
-  const h1='“Not our area.” ',h2='Now what?';ctx.save();ctx.font=font(800,62,TITLE);const w1=ctx.measureText(h1).width,w2=ctx.measureText(h2).width;ctx.restore();
-  const x0=540-(w1+w2)/2;txt(h1,x0,458,{size:62,weight:800,font:TITLE,color:RED});txt(h2,x0+w1,458,{size:62,weight:800,font:TITLE});
+  const hl='Who else ',hk='sees it?';ctx.save();ctx.font=font(800,64,TITLE);const w1=ctx.measureText(hl).width,w2=ctx.measureText(hk).width;ctx.restore();
+  const x0=540-(w1+w2)/2;txt(hl,x0,458,{size:64,weight:800,font:TITLE});txt(hk,x0+w1,458,{size:64,weight:800,font:TITLE,color:RED});
   // open loop on screen inside the first 4 s: the payoff is named, not given
-  const tz=eOut(p(lt,2.0,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,1372,'THE TWO WORDS TO SAY · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
+  const tz=eOut(p(lt,2.0,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,1372,'THE SAFER COPY · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
 
-// ---- 2: whose area? you in one city, the call from another state, the money in a third ----
-const T_YOU=0.25,T_CALL=1.2,T_MONEY=2.3,T_WHOSE=3.4;
-function sArea(lt,D){ctx.save();push(lt,D,0.03);gridBg(eOut(p(lt,0,0.3)));
-  zone(ZONES[0],eOut(p(lt,T_YOU,0.35)),{lt});zone(ZONES[1],eOut(p(lt,T_CALL,0.35)),{lt});zone(ZONES[2],eOut(p(lt,T_MONEY,0.35)),{lt});
-  const pk=eOut(p(lt,T_YOU+0.1,0.3));if(pk>0){ctx.save();ctx.globalAlpha*=pk;avatar(290,1010,96,'#cfd6e4');iPin(290,930,26,'#3a7bff');txt('YOU',290,1110,{size:24,weight:800,ls:3,color:WH,align:'center'});ctx.restore();}
-  const ck=eOut(p(lt,T_CALL+0.1,0.3));if(ck>0){ctx.save();ctx.globalAlpha*=ck;handset(770,650,46,'#9b7bff',-0.3);txt('THE CALL',770,740,{size:24,weight:800,ls:3,color:WH,align:'center'});ctx.restore();
-    const q=eInOut(p(lt,T_CALL+0.3,0.7));arrowTo(720,700,350,930,'#9b7bff',q,5,[12,10]);}
-  const mk=eOut(p(lt,T_MONEY+0.1,0.3));if(mk>0){ctx.save();ctx.globalAlpha*=mk;iBank(780,1080,56,AMB);txt('THE MONEY',780,1170,{size:24,weight:800,ls:3,color:WH,align:'center'});ctx.restore();
-    const q=eInOut(p(lt,T_MONEY+0.3,0.7));arrowTo(350,1040,700,1080,AMB,q,5);if(q>0&&q<1)coin(350,1040,700,1080,q);
-    if(lt>T_MONEY+1.0){const r=((lt-T_MONEY-1.0)%1.1)/1.1;coin(350,1040,700,1080,r,AMB,8);}}
-  // whose area? a question mark over each zone
-  [[260,820],[880,590],[900,960]].forEach(([x,y],i)=>qmark(x,y,eOut(p(lt,T_WHOSE+i*0.18,0.3))));
+// ---- 2: what a full copy carries, and how many files keep one ----
+const T_FIELDS=2.85; // local time the voice reaches "पूरा नंबर"
+function sFull(lt,D){ctx.save();push(lt,D,0.03);
+  [['HOTEL',60,0.15],['OFFICE',400,0.65],['PG / HOSTEL',740,1.15]].forEach(([lab,x,t0])=>{const e=eOut(p(lt,t0,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*20);
+    folderBack(x,470,280,170);const q=eInOut(p(lt,t0+0.25,0.45));idCopy(x+55,lerp(400,500,q),170,{rot:-0.04,alpha:q,bw:2});folderFront(x,470,280,170,lab,{front:0.42,size:26});ctx.restore();});
+  const c=eOut(p(lt,0.9,0.4));const f=i=>eOut(p(lt,T_FIELDS+i*0.58,0.25));
+  idCopy(190,690,700,{alpha:c,hl:{num:f(0),addr:f(1),dob:f(2),photo:f(3)}});
+  [['FULL 12-DIGIT NUMBER',RED],['ADDRESS',WH],['DATE OF BIRTH',WH],['PHOTO',WH]].forEach(([lab,col],i)=>{const e=f(i);if(e<=0)return;
+    const pos=[[540,1196],[250,1272],[540,1272],[800,1272]][i];pill(pos[0],pos[1],lab,col,{size:24,ls:2,fillA:i===0?'33':'22',alpha:e});});
   ctx.restore();
-  sub('Illustration · invented example, no real places',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
+  sub('Illustration: sample copy · number blurred · no real data',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
-// ---- 3: RE-HOOK — the twist: big frauds, a 1930 complaint becomes an FIR on its own (the data card) ----
-const T_AMT=1.7,T_FLOW=3.6,T_FIR=5.0;
-function sTwist(lt,D){ctx.save();push(lt,D,0.022);
-  const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'THE TWIST · BIG FRAUDS',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
-  const d=eOut(p(lt,0.15,0.35)),dp=lt>T_AMT?0.5+0.5*Math.sin((lt-T_AMT)*6):0;if(dp>0){ctx.save();ctx.globalAlpha*=dp*0.7;rr(74,514,932,312,30);stroke(RED,4);ctx.shadowColor=RED;ctx.shadowBlur=26;ctx.stroke();ctx.restore();}
-  dataCard(80,520,920,300,{value:'₹5 lakh+',label:'a 1930 / cybercrime.gov.in complaint becomes an FIR on its own, in many states',source:'I4C system, 18 states/UTs (Jul 2026) · Maharashtra, 17 Dec 2026 · Rajasthan: ₹1 lakh+',c:RED,alpha:d,size:104,labelSize:34});
-  // the flow: your complaint on 1930 → FIR, automatically → the cyber police station
-  const f0=eOut(p(lt,T_FLOW,0.3)),f1=eOut(p(lt,T_FIR,0.3)),f2=eOut(p(lt,T_FIR+0.7,0.3));
-  if(f0>0){ctx.save();ctx.globalAlpha*=f0;const S=phoneFrame(200,1020,190,300,{time:'9:41'});txt('1930',200,S.y+80,{size:50,weight:900,font:DISP,align:'center',color:WH});
-    rr(S.x+20,S.y+120,S.w-40,52,26);ctx.fillStyle=GRN;ctx.fill();handset(200,S.y+146,16,'#07140d');txt('COMPLAINT',200,S.y+214,{size:18,weight:800,ls:2,color:DIM,align:'center'});ctx.restore();}
-  arrowTo(310,1020,410,1020,WH,eOut(p(lt,T_FIR-0.5,0.4)),5);
-  if(f1>0){ctx.save();ctx.globalAlpha*=f1;ctx.translate(540,1020);ctx.scale(0.8+0.2*eBack(f1),0.8+0.2*eBack(f1));ctx.translate(-540,-1020);
-    rr(440,900,200,240,18);ctx.fillStyle='#e4e7ee';ctx.fill();txt('FIR',540,980,{size:64,weight:900,font:DISP,color:'#16181d',align:'center'});
-    ctx.fillStyle='rgba(22,24,29,0.3)';for(let i=0;i<3;i++){rr(470,1010+i*30,140-i*30,12,6);ctx.fill();}
-    stamp(540,1100,'AUTOMATIC',GRN,eOut(p(lt,T_FIR+0.3,0.3)),-0.12,26);ctx.restore();}
-  arrowTo(660,1020,760,1020,WH,eOut(p(lt,T_FIR+0.45,0.3)),5);
-  if(f2>0){station(880,1000,88,{alpha:f2,label:'CYBER POLICE STATION',labelSize:20,glow:'rgba(53,242,154,0.5)'});}
-  const n=eOut(p(lt,T_FIR+1.3,0.3));if(n>0)txt('Then sign it at the cyber police station within 3 days.',540,1240,{size:fit('Then sign it at the cyber police station within 3 days.',700,BODY,900,34),weight:700,align:'center',color:WH,alpha:n});
-  ctx.restore();
-  sub('Sources: PIB (MHA), 19 May 2025 · News On AIR, 28 Jul 2026 · UNI, 17 Dec 2026 · the amount differs by state',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
-
-// ---- 4: the law — BNSS s.173(1): whatever the area, any police station (the one law card) ----
-const LAW=[['“Every information relating to the commission of a cognizable offence, ',false],['irrespective of the area',true],[' where the offence is committed, may be given … to an officer in charge of ',false],['a police station',true],[' …”',false]];
-const T_AREA=2.6,T_ANY=4.1;
+// ---- 3: RE-HOOK — the law already says it: Aadhaar Act s.8A(4)(b) (the one law card) ----
+const LAW=[['“No offline verification-seeking entity shall … ',false],['collect, use, or store',true],[' an Aadhaar number … ',false],['for any purpose.”',true]];
+const T_MODES=2.6;
+const T_STORE=5.05; // local time the voice reaches "store" // local time the voice reaches "offline चेक करे"
 function sLaw(lt,D){ctx.save();push(lt,D,0.022);
-  const c=eOut(p(lt,0.1,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,480,920,560,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,504,8,512,4);ctx.fill();
-    txt('BNSS, 2023',130,552,{size:30,weight:800,ls:3,color:RED});
-    txt('Section 173(1) · information in cognizable cases',130,594,{size:28,weight:600,color:DIM});
-    ctx.fillStyle='rgba(255,59,78,0.35)';ctx.fillRect(130,620,820,2);
-    const pulse=lt>T_AREA?0.5+0.5*Math.sin((lt-T_AREA)*7):0;
-    richTypeR(LAW,130,690,820,42,58,Math.max(0,(lt-0.3)*64),{glow:pulse*20});ctx.restore();}
-  // any police station: the same building, in every area, each one lit
-  const L=['YOUR AREA','ANOTHER AREA','ANY AREA'];[200,540,880].forEach((x,i)=>{const e=eOut(p(lt,T_ANY+i*0.25,0.3));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*18);
-    station(x,1140,70,{label:L[i],labelSize:20,glow:'rgba(53,242,154,0.45)',labelC:i===0?WH:DIM});iCheck(x+70,1085,26,GRN,clamp(e*1.3));ctx.restore();});
-  const n=eOut(p(lt,T_ANY+0.9,0.3));if(n>0)txt('Whatever the area: any police station.',540,1290,{size:fit('Whatever the area: any police station.',800,BODY,900,40),weight:800,align:'center',alpha:n});
+  const h=eOut(p(lt,0,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'THE TWIST · IT’S ALREADY THE LAW',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
+  const c=eOut(p(lt,0.2,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,520,920,470,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,544,8,422,4);ctx.fill();
+    txt('AADHAAR ACT, 2016',130,592,{size:30,weight:800,ls:3,color:RED});
+    txt('Section 8A(4)(b) · offline verification',130,634,{size:28,weight:600,color:DIM});
+    ctx.fillStyle='rgba(255,59,78,0.35)';ctx.fillRect(130,660,820,2);
+    const pulse=lt>T_STORE?0.5+0.5*Math.sin((lt-T_STORE)*7):0;
+    richTypeR(LAW,130,738,820,48,66,Math.max(0,(lt-0.35)*48),{cursor:false,glow:pulse*20});ctx.restore();}
+  // what "offline" covers: QR, e-Aadhaar, paper (reg. 3A)
+  const m=eOut(p(lt,T_MODES-0.2,0.3));if(m>0){ctx.save();ctx.globalAlpha*=m;txt('OFFLINE CHECK, FOR EXAMPLE:',80,1062,{size:26,weight:800,ls:3,color:DIM});ctx.restore();}
+  [['QR CODE',WH],['e-AADHAAR',WH],['PAPER COPY',RED]].forEach(([lab,col],i)=>{const e=eOut(p(lt,T_MODES+i*0.3,0.25));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*14);
+    pill([215,525,840][i],1140,lab,col,{size:30,ls:2,fillA:i===2?'33':'22'});ctx.restore();});
+  const n=eOut(p(lt,T_STORE,0.3));if(n>0)txt('They may not keep your number.',540,1250,{size:fit('They may not keep your number.',800,BODY,900,46),weight:800,align:'center',alpha:n});
   ctx.restore();
-  sub('Text: BNSS 2023, s.173(1) · online cheating is a cognizable offence (BNS s.318(4))',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
+  sub('Text: Aadhaar Act 2016, s.8A(4)(b) · paper is an offline mode: Aadhaar Regulations 2021, reg. 3A',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
-// ---- 5: CLOSE HOOK — “Not our area”? Say two words: ZERO FIR. Then the one-minute check ----
-const T_ECHO=0.15;  // "तो थाना कहे 'हमारे इलाके का नहीं'"
-const T_SAY=2.55;     // "बोलिए दो शब्द"
-const T_ANS=3.65;    // the voice says "Zero FIR"
-const T_CHK=4.55;    // "और अभी, cybercrime dot gov dot in…"
+// ---- 4: a kept copy must be masked: the first 8 digits ----
+const T_MASK=1.9; // local time the voice reaches "पहले 8 अंक"
+function sMask(lt,D){ctx.save();push(lt,D,0.025);
+  const c=eOut(p(lt,0,0.3));const rd=eInOut(p(lt,T_MASK,1.0));
+  idCopy(190,460,700,{alpha:c,redact:rd,hl:{num:lt>T_MASK-0.3?1:0},lastC:'#0e7a4a'});
+  const e=eOut(p(lt,T_MASK+1.0,0.3));if(e>0)pill(540,950,'XXXX XXXX + LAST 4 DIGITS',GRN,{size:24,ls:2,fillA:'2a',alpha:e});
+  const d=eOut(p(lt,T_MASK+1.4,0.35));dataCard(80,1000,920,250,{value:'8 of 12',label:'digits hidden in a masked copy (xxxx-xxxx)',source:'UIDAI FAQ · kept copies: number masked (UIDAI circular, Oct 2022; reg. 14(1)(mb))',c:RED,alpha:d,size:92,labelSize:36});
+  ctx.restore();
+  sub('Sample copy · masked = first 8 digits hidden, last 4 shown',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
+
+// ---- 5: CLOSE HOOK — who sees it? whoever gets the file. So: a masked Aadhaar. Then the one-minute check ----
+const T_WHO=1.33;  // local time the voice says "जिसके हाथ फ़ाइल लगे"
+const T_PRE=3.28; // local time the voice reaches "जहाँ पूरा नंबर"
+const T_ANS=5.29;  // local time the voice says "masked Aadhaar"
+const T_CHK=7.14;  // local time the voice starts "myAadhaar पर…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
+  // the copy stays on screen the whole close: full (blurred) → moves to centre → its first 8 digits are masked → the safer copy
   const mOut=eOut(p(lt,T_CHK,0.3));
-  // beats 1–2: the hook's picture again; the red stamp is overruled by a green ZERO FIR stamp
-  const ca=(1-mOut);if(ca>0){ctx.save();ctx.globalAlpha*=ca;
-    avatar(200,1060,120,'#cfd6e4',1);txt('YOU',200,1180,{size:26,weight:800,ls:4,color:DIM,align:'center'});
-    const ok=lt>T_ANS-0.1;station(720,880,150,{glow:ok?'rgba(53,242,154,0.6)':undefined,win:ok?'rgba(53,242,154,0.7)':undefined});
-    const k=eOut(p(lt,0,0.7));const x=lerp(60,150,k),y=lerp(600,650,k);
-    const red=eOut(p(lt,0.7,0.3))*(1-eOut(p(lt,T_ANS-0.2,0.2)));const grn=eOut(p(lt,T_ANS-0.1,0.3));
-    complaint(x,y,330,{rot:0.03,glow:grn>0.5?'rgba(53,242,154,0.6)':undefined});
-    if(red>0)stamp(x+330*0.55,y+330*0.72*0.52,'NOT OUR AREA',RED,red,-0.14,40);
-    if(grn>0)stamp(x+330*0.55,y+330*0.72*0.52,'ZERO FIR',GRN,grn,-0.1,52);
-    const e1=eOut(p(lt,0.2,0.25))*(1-eOut(p(lt,T_SAY-0.2,0.25)));if(e1>0)txt('“Not our area”?',540,520,{size:fit('“Not our area”?',900,DISP,900,84),weight:900,font:DISP,align:'center',color:RED,alpha:e1});
-    const sy=eOut(p(lt,T_SAY,0.3));if(sy>0)txt('Say two words:',540,500,{size:40,weight:700,align:'center',color:DIM,alpha:sy});
-    const an=eOut(p(lt,T_ANS-0.1,0.3));if(an>0){ctx.save();ctx.globalAlpha*=an;ctx.translate(0,(1-an)*14);
-      txt('ZERO FIR',540,600,{size:fit('ZERO FIR',900,DISP,900,110),weight:900,font:DISP,align:'center',color:GRN,glow:24});
-      txt('Any police station · whatever the area · BNSS s.173(1)',540,1260,{size:fit('Any police station · whatever the area · BNSS s.173(1)',800,BODY,920,34),weight:800,align:'center'});ctx.restore();}
+  {const ca=eOut(p(lt,0.05,0.3))*(1-mOut);if(ca>0){const q=eInOut(p(lt,T_PRE-0.2,0.6)),rd=eInOut(p(lt,T_ANS-0.15,0.6));const done=rd>=1;
+    idCopy(lerp(290,190,q),lerp(500,760,q),lerp(500,700,q),{rot:lerp(-0.03,0,q),alpha:ca,redact:rd,glow:done?'rgba(53,242,154,0.55)':undefined,border:done?GRN:undefined,bw:done?5:3,hl:{num:rd>0&&!done?1:0}});}}
+  // beat 1: the echo of frame 1 — and its answer
+  const e1=eOut(p(lt,0.05,0.3))*(1-eOut(p(lt,T_PRE-0.2,0.25)));if(e1>0){ctx.save();ctx.globalAlpha*=e1;
+    eye(220,520,44,1,{q:true,look:1,blink:lt+0.4});eye(870,600,44,1,{q:true,look:-1,blink:lt+1.7});
+    txt('Who else sees it?',540,930,{size:fit('Who else sees it?',900,DISP,920,96),weight:900,font:DISP,align:'center',color:RED,alpha:eOut(p(lt,0.2,0.25))});
+    const w=eOut(p(lt,T_WHO,0.3));txt('Whoever gets hold of the file.',540,1030,{size:fit('Whoever gets hold of the file.',800,BODY,920,50),weight:800,align:'center',alpha:w});ctx.restore();}
+  // beat 2: THE SAFER COPY — a masked Aadhaar, only the last 4 digits
+  const k=eOut(p(lt,T_PRE,0.3));if(k>0){ctx.save();ctx.globalAlpha*=k;
+    if(mOut<1){ctx.save();ctx.globalAlpha*=1-mOut;txt('Where the full number isn’t needed:',540,520,{size:fit('Where the full number isn’t needed:',700,BODY,900,38),weight:700,align:'center',color:DIM});
+      const an=eOut(p(lt,T_ANS-0.1,0.3));ctx.save();ctx.globalAlpha*=an;ctx.translate(0,(1-an)*16);txt('A masked Aadhaar',540,620,{size:fit('A masked Aadhaar',900,DISP,920,100),weight:900,font:DISP,align:'center',color:RED});
+      txt('only the last 4 digits show',540,690,{size:44,weight:800,align:'center'});ctx.restore();
+      pill(540,1260,'THE SAFER COPY',GRN,{size:26,ls:3,fillA:'2a',alpha:eOut(p(lt,T_ANS+0.6,0.3))});ctx.restore();}
+    if(mOut>0)pill(80,470,'THE SAFER COPY: A MASKED AADHAAR',RED,{size:24,ls:2,align:'left',fillA:'33',alpha:mOut});
     ctx.restore();}
-  if(mOut>0)pill(80,470,'YOUR TWO WORDS: ZERO FIR',GRN,{size:24,ls:2,align:'left',fillA:'2a',alpha:mOut});
-  // beat 3: the one-minute check — put the real complaint site on your home screen (held so it can be screenshotted)
+  // beat 3: the one-minute check — myAadhaar › Download Aadhaar › tick "masked" (held on screen so it can be screenshotted)
   const m=eOut(p(lt,T_CHK,0.35));if(m>0){ctx.save();ctx.globalAlpha*=m;ctx.translate(0,(1-m)*24);
     panel(60,520,960,800,{fill:'#111216',edge:'rgba(255,255,255,0.28)',lw:3,r:40});
     txt('CHECK NOW · UNDER A MINUTE',100,584,{size:26,weight:800,ls:3,color:DIM});
-    const S=phoneFrame(285,935,360,640,{top:'#181b22',bottom:'#101217',time:'9:41'});
-    const bx=S.x+18,bw=S.w-36;ctx.save();rr(bx,S.y+56,bw-40,46,23);ctx.fillStyle='#262a33';ctx.fill();iLock(bx+26,S.y+76,12,DIM);
-    txt('cybercrime.gov.in',bx+48,S.y+87,{size:fit('cybercrime.gov.in',600,BODY,bw-110,22),weight:600,color:'#dfe4ee'});ctx.restore();
-    [0,1,2].forEach(i=>{ctx.fillStyle=WH;ctx.beginPath();ctx.arc(bx+bw-16,S.y+64+i*10,3.2,0,7);ctx.fill();});
-    // page behind (generic bars), then the browser menu
-    ctx.fillStyle='rgba(255,255,255,0.08)';for(let i=0;i<5;i++){rr(bx,S.y+130+i*46,bw*(0.9-i*0.1),20,10);ctx.fill();}
-    const mk=eOut(p(lt,T_CHK+0.55,0.3));if(mk>0){ctx.save();ctx.globalAlpha*=mk;rr(bx+bw*0.25,S.y+108,bw*0.75,300,14);ctx.fillStyle='#262a33';ctx.fill();stroke('rgba(255,255,255,0.18)',2);ctx.stroke();
-      const items=['New tab','Bookmarks','Add to Home screen','Share…'];items.forEach((s,i)=>{const yy=S.y+150+i*66;const hot=i===2;
-        if(hot){const pk=eOut(p(lt,T_CHK+1.0,0.3));ctx.save();ctx.globalAlpha*=pk;rr(bx+bw*0.25+8,yy-34,bw*0.75-16,52,10);ctx.fillStyle='rgba(255,59,78,0.22)';ctx.fill();stroke(RED,3);ctx.shadowColor=RED;ctx.shadowBlur=14;ctx.stroke();ctx.restore();}
-        txt(s,bx+bw*0.25+22,yy,{size:fit(s,700,BODY,bw*0.75-40,22),weight:hot?800:600,color:hot?WH:'#cfd6e4'});});ctx.restore();}
-    const ic=eOut(p(lt,T_CHK+1.6,0.3));if(ic>0){ctx.save();ctx.globalAlpha*=ic;rr(bx+bw/2-46,S.y+S.h-150,92,92,22);ctx.fillStyle='#1f2a44';ctx.fill();stroke(GRN,3);ctx.stroke();iGlobe(bx+bw/2,S.y+S.h-104,26,WH);
-      txt('Cybercrime',bx+bw/2,S.y+S.h-34,{size:18,weight:700,align:'center',color:'#dfe4ee'});ctx.restore();}
-    const steps=[['1','Open cybercrime.gov.in',WH],['2','⋮ menu (iPhone: Share)',WH],['3','“Add to Home screen”',RED],['✓','The real site, one tap away',GRN]];
-    steps.forEach(([n,s,col],i)=>{const e=eOut(p(lt,T_CHK+0.25+i*0.4,0.3));if(e<=0)return;const y=700+i*150;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*30,0);
+    // mock phone: the download page (site name as text only; no logo or emblem)
+    const S=phoneFrame(285,935,360,640,{top:'#181b22',bottom:'#101217',time:'8:14'});
+    const bx=S.x+18,bw=S.w-36;ctx.save();rr(bx,S.y+56,bw,46,23);ctx.fillStyle='#262a33';ctx.fill();iLock(bx+26,S.y+76,12,DIM);
+    txt('myaadhaar.uidai.gov.in',bx+48,S.y+87,{size:fit('myaadhaar.uidai.gov.in',600,BODY,bw-60,22),weight:600,color:'#dfe4ee'});ctx.restore();
+    txt('Download Aadhaar',bx,S.y+160,{size:34,weight:800});
+    const fld=(lab,val,yy)=>{txt(lab,bx,yy,{size:18,weight:700,color:DIM});rr(bx,yy+10,bw,46,10);ctx.fillStyle='#1f232b';ctx.fill();stroke('rgba(255,255,255,0.18)',2);ctx.stroke();txt(val,bx+14,yy+42,{size:20,weight:700,font:MONO,color:'#cfd6e4'});};
+    fld('Aadhaar number','•••• •••• ••••',S.y+204);fld('Captcha','••••••',S.y+290);
+    const tk=eOut(p(lt,T_CHK+0.9,0.3)),hot=lt>T_CHK+0.6;ctx.save();if(hot){ctx.shadowColor=RED;ctx.shadowBlur=18+8*Math.sin(lt*8);}
+    rr(bx,S.y+372,bw,84,14);ctx.fillStyle=hot?'rgba(255,59,78,0.14)':'#1a1d24';ctx.fill();stroke(hot?RED:'rgba(255,255,255,0.2)',3);ctx.stroke();ctx.restore();
+    rr(bx+14,S.y+396,36,36,8);ctx.fillStyle=tk>0.5?RED:'#262a33';ctx.fill();stroke(WH,2);ctx.stroke();if(tk>0)iCheck(bx+32,S.y+414,16,WH,clamp(tk*1.4));
+    para('Do you want a masked Aadhaar?',bx+64,S.y+408,bw-74,{size:20,weight:800,lh:24});
+    rr(bx,S.y+482,bw,52,26);ctx.fillStyle=eOut(p(lt,T_CHK+1.4,0.3))>0.5?GRN:'#2a3a33';ctx.fill();txt('Verify & Download',bx+bw/2,S.y+516,{size:22,weight:800,align:'center',color:'#07140d'});
+    // the steps, readable on their own
+    const steps=[['1','myaadhaar.uidai.gov.in',WH],['2','Download Aadhaar',WH],['3','Tick “masked Aadhaar”',RED],['✓','Keep it on your phone',GRN]];
+    steps.forEach(([n,s,col],i)=>{const e=eOut(p(lt,T_CHK+0.25+i*0.38,0.3));if(e<=0)return;const y=700+i*150;ctx.save();ctx.globalAlpha*=e;ctx.translate((1-e)*30,0);
       ctx.fillStyle=col+'2a';ctx.beginPath();ctx.arc(530,y,30,0,7);ctx.fill();stroke(col,3);ctx.stroke();txt(n,530,y+11,{size:30,weight:900,align:'center',color:col});
-      para(s,580,y+12,400,{size:fit(s,800,BODY,400,34),weight:800,lh:40,color:i===2?RED:WH});ctx.restore();});
-    txt('Type the address yourself — don’t search for it',540,1290,{size:fit('Type the address yourself — don’t search for it',600,BODY,880,26),weight:600,color:DIM,align:'center',alpha:eOut(p(lt,T_CHK+1.9,0.3))});
+      para(s,580,y+12,400,{size:fit(s,800,BODY,400,36),weight:800,lh:42,color:i===2?RED:WH});ctx.restore();});
+    txt('Your own OTP, on the official site only',540,1290,{size:fit('Your own OTP, on the official site only',600,BODY,880,26),weight:600,color:DIM,align:'center',alpha:eOut(p(lt,T_CHK+1.8,0.3))});
     ctx.restore();}
   ctx.restore();
-  sub(lt<T_CHK?'Zero FIR: a complaint at any police station, whatever the area — BNSS 2023, s.173(1)':'Chrome: ⋮ › Add to Home screen · iPhone Safari: Share › Add to Home Screen',1372,1,{size:20,maxW:960});}
+  sub(lt<T_CHK?'Sample copy · no real data':'Masked Aadhaar: first 8 digits “xxxx-xxxx”, last 4 shown — UIDAI FAQ',1372,1,{size:20,maxW:960});}
 
 // ---- 6: outro — send line (spoken + caption + title), logo, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   if(a>0){ctx.save();ctx.globalAlpha*=a;rr(80,455,920,96,48);ctx.fillStyle='rgba(255,59,78,0.16)';ctx.fill();stroke(RED,3);ctx.stroke();
     ctx.fillStyle=RED;ctx.beginPath();ctx.moveTo(126,503);ctx.lineTo(182,479);ctx.lineTo(162,531);ctx.lineTo(152,511);ctx.closePath();ctx.fill();
-    const s='Your parents';txt(s,210,520,{size:fit(s,800,BODY,760,48),weight:800});ctx.restore();}
+    const s='Your HR team';txt(s,210,520,{size:fit(s,800,BODY,760,48),weight:800});ctx.restore();}
   logoMark(540,690,96,a);
   const da=eOut(p(lt,0.1,0.3));
-  const l1='“Not our area”? Say: Zero FIR. Refused? Write to the SP.';
+  const l1='A masked copy where the full number isn’t needed.';
   txt(l1,540,840,{size:fit(l1,800,BODY,940,36),weight:800,color:AMB,align:'center',alpha:da});
   txt('Legal awareness only · Not legal advice',540,940,{size:38,weight:700,color:WH,align:'center',alpha:da});
-  ['Law cited: BNSS 2023, s.173(1), (2), (4) · e-Zero FIR (I4C, MHA)','Lost money online? Report: 1930 · cybercrime.gov.in'].forEach((l,i)=>
+  ['Law cited: Aadhaar Act 2016, s.8A(4)(b) · Aadhaar (Authentication & Offline Verification) Regulations 2021','Aadhaar misused? Report: cybercrime.gov.in · 1930'].forEach((l,i)=>
     txt(l,540,1010+i*48,{size:fit(l,500,BODY,940,30),weight:500,color:DIM,align:'center',alpha:da}));
   pill(540,1200,'FOLLOW · A NEW CYBER CASE EVERY DAY',RED,{size:24,ls:2,fillA:'33',alpha:eOut(p(lt,0.4,0.3))});}
 
@@ -679,48 +675,48 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
 function sLoop(lt,D){const a=eOut(clamp(lt/0.3));ctx.save();ctx.globalAlpha*=a;sHook(0,4);ctx.restore();}
 
 window.EPISODE={
-  title:'Your complaint: “Not our area.” Now what?',
+  title:'Your Aadhaar copy. Who else sees it?',
   voice:'Hindi',            // voiceover language; on-screen text is always English
   aiVoice:false,            // set by render.py when the AI voice track is used
-  series:'Know Your Rights',ep:46,
-  laws:'BNSS 2023 s.173(1), (2), (4); e-Zero FIR (I4C, MHA)',
+  series:'Corporate Cyber Brief',ep:45,
+  laws:'Aadhaar Act 2016 s.8A(4)(b); Aadhaar (Authentication and Offline Verification) Regulations 2021',
   loop:true,               // open hook / close hook (13 Dec 2026): the end cuts back to the hook
   cover:[0,2.6],
-  coverSpec:{lines:[['SCAMMED? POLICE SAY',COL.white],['“NOT OUR AREA.”',COL.red]],
-    person:'people/black_suit_glasses.png',
+  coverSpec:{lines:[['YOUR AADHAAR COPY.',COL.white],['WHO ELSE SEES IT?',COL.red]],
+    person:'people/black_suit_front.png',
     personShift:120,
-    visual:P=>{const s=P?1:1.25,ox=P?250:540,oy=1240;ctx.save();station(ox,oy,110*s,{label:false});complaint(ox-250*s,oy-260*s,260*s,{rot:-0.08,stampTxt:'NOT OUR AREA',st:1,stampSize:30*s});ctx.restore();}},
+    visual:P=>{const s=P?1:1.3,ox=P?60:240,oy=1120;ctx.save();idCopy(ox,oy,420*s,{rot:-0.06,bw:4});eye(ox+420*s-10,oy-10,44,1,{q:true,look:-1});ctx.restore();}},
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
-    {id:'hook',fn:sHook,dur:6.6,min:3.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
-     cap:'Your complaint: “Not our area.” Now what? At the end: the two words to say right there.',capKey:'area',
-     pops:[[0.05,520,0.1],[0.85,900,0.08],[1.0,700,0.07],[1.6,600,0.06],[2.0,700,0.06],[3.1,640,0.06],[3.5,760,0.08],[3.7,800,0.08]],impacts:[[0.05,0.85,14],[0.98,0.7,10]],risers:[0.0,2.7],
-     vo:'आपसे थाना कहे — "हमारे इलाके का नहीं"? आख़िर में: वो दो शब्द, जो वहीं बोलने हैं।'},
-    {id:'area',fn:sArea,dur:6.0,min:5.2,voLead:0.15,title:'Whose Area?',key:'Area?',
-     cap:'You’re in one city, the call came from another state, the money went to a third. Whose area?',capKey:'whose',
-     stings:[0.02],pops:[[0.25,560],[0.35,600],[1.2,640],[1.3,680],[2.3,700],[2.4,720],[3.4,760,0.08],[3.58,780,0.08],[3.76,800,0.08]],impacts:[[3.4,0.5,6]],
-     vo:'आप एक शहर में, call दूसरे राज्य से, पैसा तीसरे में — इलाका किसका?'},
+    {id:'hook',fn:sHook,dur:6.2,min:3.4,voLead:0.1,title:'Your Aadhaar Copy',key:'Copy',
+     cap:'Your Aadhaar copy: who else sees it? At the end: the copy without your full number.',capKey:'sees',
+     pops:[[0.05,520,0.1],[0.75,900,0.08],[1.15,760,0.07],[1.45,800,0.07],[1.75,840,0.07],[2.0,700,0.06]],impacts:[[0.05,0.85,14],[1.2,0.4,5]],risers:[0.0],
+     vo:'आपकी Aadhaar copy — और कौन देखता है? आख़िर में: वो copy, जिसमें पूरा नंबर होता ही नहीं।'},
+    {id:'full',fn:sFull,dur:5.6,min:4.4,voLead:0.15,title:'The Full Copy',key:'Full',
+     cap:'Hotel, office, PG: a copy at each, with your full number, address, date of birth and photo.',capKey:'full|number,',
+     stings:[0.02],pops:[[0.15,600],[0.65,640],[1.15,680],[0.9,560],[2.85,760,0.08],[3.43,700],[4.01,700],[4.59,700]],impacts:[[2.9,0.55,7]],
+     vo:'होटल, ऑफ़िस, PG — हर जगह एक copy: पूरा नंबर, पता, जन्मतिथि और फ़ोटो।'},
     // RE-HOOK (10–15 s)
-    {id:'twist',fn:sTwist,dur:7.0,min:6.0,voLead:0.15,title:'FIR, Automatically',key:'Automatically',
-     cap:'The twist: in many states, a 1930 complaint of ₹5 lakh or more becomes an FIR on its own.',capKey:'fir',
-     stings:[0.02],impacts:[[0.05,0.9,16],[1.75,0.6,8]],risers:[0.0],pops:[[1.7,600],[3.6,640],[4.5,700],[5.0,680],[5.3,900,0.08],[5.45,720],[5.7,700],[6.3,620]],
-     vo:'Twist: कई राज्यों में पाँच लाख या ज़्यादा की ठगी पर, 1930 की शिकायत ख़ुद FIR बन जाती है।'},
-    {id:'law',fn:sLaw,dur:7.2,min:6.0,voLead:0.15,title:'The Law Says',key:'Law',
-     cap:'Less? Section 173: wherever the fraud happened, you can complain at any police station.',capKey:'any',
-     stings:[0.02],impacts:[[0.15,0.8,12],[4.1,0.5,6]],pops:[[0.1,560],[2.6,700],[4.1,640],[4.35,680],[4.6,720],[5.0,600]],typing:[[0.3,3.4]],
-     vo:'कम रकम? क़ानून, धारा 173: ठगी कहीं भी हुई हो, शिकायत किसी भी थाने में दी जा सकती है।'},
+    {id:'law',fn:sLaw,dur:6.6,min:6.0,voLead:0.15,title:'Can’t Keep It',key:'Keep',
+     cap:'The twist: the law says whoever checks your Aadhaar offline cannot store your number.',capKey:'store',
+     stings:[0.02],impacts:[[0.25,0.9,16]],risers:[0.0],pops:[[0.2,600],[2.6,700],[2.9,740],[3.2,780],[5.05,700]],typing:[[0.35,2.6]],
+     vo:'पर twist: क़ानून कहता है — जो Aadhaar offline चेक करे, वो आपका Aadhaar नंबर store नहीं कर सकता।'},
+    {id:'mask',fn:sMask,dur:5.8,min:4.6,voLead:0.15,title:'Mask The Number',key:'Mask',
+     cap:'Must keep a copy? The Aadhaar number has to be masked. That’s UIDAI’s rule.',capKey:'masked.',
+     stings:[0.02],pops:[[0.1,560],[1.9,700],[2.9,760,0.08],[3.3,620]],impacts:[[2.9,0.6,8]],risers:[1.5],
+     vo:'Copy रखनी ही पड़े, तो Aadhaar नंबर mask करना होगा — ये UIDAI का नियम है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:10.6,min:9.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
-     cap:'“Not our area”? Say two words: Zero FIR. And put the cybercrime site on your home screen.',capKey:'zero|fir.',
-     stings:[0.02],pops:[[0.1,560],[0.7,900,0.08],[2.55,600],[4.55,620],[5.1,660],[5.2,700],[5.6,700],[6.0,740],[6.15,900,0.08],[6.4,780]],impacts:[[0.75,0.5,8],[3.6,0.95,16]],risers:[2.75],
-     vo:'तो थाना कहे "हमारे इलाके का नहीं" — बोलिए दो शब्द: Zero FIR। और cybercrime की site, home screen पर रखिए।'},
+    {id:'close',fn:sClose,dur:11.2,min:10.0,voLead:0.1,title:'Your Aadhaar Copy',key:'Copy',
+     cap:'Who sees it? Whoever gets the file. So give a masked Aadhaar. Choose it on myAadhaar.',capKey:'masked',
+     stings:[0.02],pops:[[0.1,560],[1.33,640],[3.28,600],[5.55,760,0.1],[7.14,620],[7.39,660],[7.77,700],[8.04,900,0.08],[8.15,740],[8.53,780]],impacts:[[5.29,0.9,14]],risers:[4.3],
+     vo:'तो कौन देखता है? जिसके हाथ फ़ाइल लगे। इसलिए जहाँ पूरा नंबर ज़रूरी नहीं, वहाँ दीजिए masked Aadhaar। myAadhaar पर masked चुनिए।'},
     {id:'outro',fn:sOut,dur:2.9,min:2.9,voLead:0.1,title:'Send This',key:'Send',
-     cap:'Send this to your parents.',capKey:'parents',
+     cap:'Send this to your HR team.',capKey:'HR',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
-     vo:'ये अपने मम्मी-पापा को भेजिए।'},
+     vo:'ये अपनी HR team को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
-    {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Your Complaint',key:'Complaint',
-     cap:'Your complaint: “Not our area.” Now what? At the end: the two words to say right there.',capKey:'area',
+    {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Your Aadhaar Copy',key:'Copy',
+     cap:'Your Aadhaar copy: who else sees it? At the end: the copy without your full number.',capKey:'sees',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();

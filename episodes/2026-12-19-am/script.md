@@ -1,63 +1,60 @@
-# EP46 — Your complaint: “Not our area.” Now what?
+# EP45 — Your Aadhaar copy. Who else sees it?
 
-**Series:** KNOW YOUR RIGHTS · **Primary audience:** everyday families and UPI users who could lose money online, and the
-parents they look after (second: law students). Send line: "Send this to your parents."
-Slot: 2026-12-19 am (7:00 AM IST, Sat) · on-screen text English · voice **Hindi** (AI voice: the ElevenLabs voice set in
-the owner's account) · dark format, this repo's engine (owner's voice + the engine's own music and sounds) · **38.9 s** (voice not sped up) · **open hook / close hook** (owner's instruction, 13 Dec 2026), `EPISODE.loop = true`.
+**Series:** CORPORATE CYBER BRIEF · **Primary audience:** HR and admin teams, hotel / clinic / PG front desks and small
+businesses that collect ID copies — and every employee or guest who hands one over (second: law students). Send line:
+"Send this to your HR team."
+Slot: 2026-12-18 pm (8:00 PM IST, Fri) · on-screen text English · voice **Hindi** (AI voice: the ElevenLabs voice set in
+the owner's account) · dark format, this repo's engine (owner's voice + the engine's own music and sounds) · **40.1 s**
+(voice not sped up) · **open hook / close hook** (owner's instruction, 13 Dec 2026), `EPISODE.loop = true`.
 
-**One idea:** when you go to complain about an online fraud, "not our area" is not a reason to turn you away. The law
-lets you give information about a cognizable offence at any police station, whatever the area (BNSS s.173(1)) — the Zero
-FIR. For big frauds, in many states, a 1930 / cybercrime.gov.in complaint now becomes an FIR on its own (e-Zero FIR).
+**One idea:** a full photocopy of your Aadhaar sits in hotel, office and PG files, and you don't control who sees them.
+The law already says an entity that checks your Aadhaar offline (QR, e-Aadhaar or paper) may not collect, use or store
+your Aadhaar number, and a kept copy must have the number masked. So where the full number isn't needed, give a masked
+Aadhaar: only the last 4 digits show.
 
-**The loop (written first):** frame 1 opens the question "Your complaint: “Not our area.” Now what?" over a dramatised
-sample complaint that slides to a plain police-station building and is stamped NOT OUR AREA. The payoff is promised
-without being given: on screen at 2.0 s (pill "THE TWO WORDS TO SAY · AT THE END") and in the voice at ≈ 3 s ("आख़िर में:
-वो दो शब्द, जो वहीं बोलने हैं"). **Re-hook** at the start of scene 3 (≈ 12–13 s): "Twist: in many states, for a fraud of
-₹5 lakh or more, the 1930 complaint becomes an FIR on its own" — new visual, the data card. **Close hook** (scene 5): the
-hook's words echoed ("थाना कहे 'हमारे इलाके का नहीं'") → the answer, **"Zero FIR"**, in the last ≈ 9–10 s; the red
-NOT OUR AREA stamp is overruled by a green ZERO FIR stamp on the same complaint, same station. Straight into the
-one-minute check (cybercrime site on your home screen), the send line and the FOLLOW pill; the last 0.8 s cuts back to
-frame 1.
+**The loop:** frame 1 opens the question "Your Aadhaar copy — who else sees it?" (title "Your Aadhaar Copy" + hook line
+"Who else sees it?") over a dramatised copy sliding into a "GUEST ID COPIES" file, with eyes popping round it. The payoff
+is promised without being given: on screen at 2.0 s (chip "THE SAFER COPY · AT THE END") and in the voice at ≈ 3.3 s
+("आख़िर में: वो copy, जिसमें पूरा नंबर होता ही नहीं"). **Re-hook at 13.37 s** (voice 13.52 s): "The twist: the law says
+whoever checks your Aadhaar offline cannot store your number" — new visual, the law card. **Close hook at 26.0 s (the
+question echoed: "Who else sees it?" → "Whoever gets hold of the file."); answer at ≈ 31.3 s ("masked Aadhaar") — the
+last ≈ 8.8 s of 40.1 s.** The answer echoes frame 1 (same title, same question, the same copy — now masked, glowing
+green) and leads straight into the one-minute check (mock myAadhaar screen + steps: myaadhaar.uidai.gov.in · Download
+Aadhaar · tick "masked Aadhaar" · keep it on your phone), held ≈ 3.2 s; then the send line and the FOLLOW pill; the last
+0.8 s cuts back to frame 1.
 
-| # | Scene | Role | Title (key in red) | On screen | Caption (English, word by word) | Voiceover (Hindi) |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | hook | **OPEN HOOK** + **OPEN LOOP** (payoff promised by ≈ 3 s) | Your **Complaint** | "“Not our area.” Now what?" (the quote in red) · YOU (plain silhouette) · a sample complaint (Online fraud (UPI) · ₹ 85,000 · name and phone masked · SAMPLE) slides to a plain building labelled POLICE STATION (no emblem, no uniform) · stamp NOT OUR AREA + bubble "Not our area." · the complaint slides back · DRAMATISED · sample complaint, no real case · from 2.0 s pill THE TWO WORDS TO SAY · AT THE END | Your complaint: “Not our area.” Now what? At the end: the two words to say right there. | आपसे थाना कहे — "हमारे इलाके का नहीं"? आख़िर में: वो दो शब्द, जो वहीं बोलने हैं। |
-| 2 | area | why "area" is confusing online | Whose **Area?** | Abstract map, no real places: YOUR CITY (you), ANOTHER STATE (THE CALL, dashed line to you), A THIRD STATE (THE MONEY, a bank, coins moving) · a "?" pops over each zone | You're in one city, the call came from another state, the money went to a third. Whose area? | आप एक शहर में, call दूसरे राज्य से, पैसा तीसरे में — इलाका किसका? |
-| 3 | twist | **RE-HOOK** (new visual: the **data card**) | FIR, **Automatically** | Pill THE TWIST · BIG FRAUDS · **data card** "₹5 lakh+ — a 1930 / cybercrime.gov.in complaint becomes an FIR on its own, in many states" · source "I4C system, 18 states/UTs (Jul 2026) · Maharashtra, 17 Dec 2026 · Rajasthan: ₹1 lakh+" · flow: phone 1930 COMPLAINT → FIR (stamp AUTOMATIC) → CYBER POLICE STATION · "Then sign it at the cyber police station within 3 days." · sources line PIB (MHA) 19 May 2025 · News On AIR 28 Jul 2026 · UNI 17 Dec 2026 · the amount differs by state | The twist: in many states, a 1930 complaint of ₹5 lakh or more becomes an FIR on its own. | Twist: कई राज्यों में पाँच लाख या ज़्यादा की ठगी पर, 1930 की शिकायत ख़ुद FIR बन जाती है। |
-| 4 | law | the one **law card** | The **Law** Says | **Law card** BNSS, 2023 · Section 173(1) · information in cognizable cases: “Every information relating to the commission of a cognizable offence, **irrespective of the area** where the offence is committed, may be given … to an officer in charge of **a police station** …” · three plain buildings (YOUR AREA · ANOTHER AREA · ANY AREA), each ticked · "Whatever the area: any police station." · "Text: BNSS 2023, s.173(1) · online cheating is a cognizable offence (BNS s.318(4))" | Less? Section 173: wherever the fraud happened, you can complain at any police station. | कम रकम? क़ानून, धारा 173: ठगी कहीं भी हुई हो, शिकायत किसी भी थाने में दी जा सकती है। |
-| 5 | close | **CLOSE HOOK** (loop paid off; echoes frame 1) + the **one-minute check** | Your **Complaint** | Frame 1's picture again: "“Not our area”?" in red, the stamp NOT OUR AREA → overruled by a green **ZERO FIR** stamp, the station lights up · "Say two words: **ZERO FIR**" · "Any police station · whatever the area · BNSS s.173(1)" → check card CHECK NOW · UNDER A MINUTE: mock phone, address bar cybercrime.gov.in (text only, no logo), ⋮ menu › **Add to Home screen** highlighted, a home-screen icon appears; steps 1 Open cybercrime.gov.in 2 ⋮ menu (iPhone: Share) 3 "Add to Home screen" ✓ The real site, one tap away · "Type the address yourself — don't search for it" | “Not our area”? Say two words: Zero FIR. And put the cybercrime site on your home screen. | तो थाना कहे "हमारे इलाके का नहीं" — बोलिए दो शब्द: Zero FIR। और cybercrime की site, home screen पर रखिए। |
-| 6 | outro | send line (in the last 5 s) | **Send** This | Send chip "Your parents" · logo · "“Not our area”? Say: Zero FIR. Refused? Write to the SP." · Legal awareness only · Not legal advice · Law cited: BNSS 2023, s.173(1), (2), (4) · e-Zero FIR (I4C, MHA) · Lost money online? Report: 1930 · cybercrime.gov.in · pill FOLLOW · A NEW CYBER CASE EVERY DAY | Send this to your parents. | ये अपने मम्मी-पापा को भेजिए। |
-| 7 | loop | loop back | Your **Complaint** | Frame 1's picture fades back in (no voice) | (frame 1's caption, not yet spoken) | — |
+| # | Scene | Starts at | Role | Title (key in red) | On screen | Caption (English, word by word) | Voiceover (Hindi) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | hook | 0.0 s (voice 0.1 s) | **OPEN HOOK** + **OPEN LOOP** (payoff promised by ≈ 3.3 s) | Your Aadhaar **Copy** | "Who else **sees it?**" · a sample ID copy (no emblem, no logo, number blurred) slides into a GUEST ID COPIES file · three eyes with "?" pop round it (1.15–1.75 s) · DRAMATISED · sample copy, no real data · from 2.0 s red chip THE SAFER COPY · AT THE END | Your Aadhaar copy: who else sees it? At the end: the copy without your full number. | आपकी Aadhaar copy — और कौन देखता है? आख़िर में: वो copy, जिसमें पूरा नंबर होता ही नहीं। |
+| 2 | full | 7.43 s | what's on it | The **Full** Copy | Folders HOTEL · OFFICE · PG / HOSTEL, a copy dropping into each · the big sample copy; red boxes + chips FULL 12-DIGIT NUMBER · ADDRESS · DATE OF BIRTH · PHOTO in time with the voice | Hotel, office, PG: a copy at each, with your full number, address, date of birth and photo. | होटल, ऑफ़िस, PG — हर जगह एक copy: पूरा नंबर, पता, जन्मतिथि और फ़ोटो। |
+| 3 | law | 13.37 s (voice 13.52 s) | **RE-HOOK** (new visual: the one **law card**) | Can't **Keep** It | Pill THE TWIST · IT'S ALREADY THE LAW · **Law card** AADHAAR ACT, 2016 · Section 8A(4)(b) · offline verification: “No offline verification-seeking entity shall … **collect, use, or store** an Aadhaar number … **for any purpose.**” · OFFLINE CHECK, FOR EXAMPLE: QR CODE · e-AADHAAR · **PAPER COPY** · "They may not keep your number." · "Text: Aadhaar Act 2016, s.8A(4)(b) · paper is an offline mode: Aadhaar Regulations 2021, reg. 3A" | The twist: the law says whoever checks your Aadhaar offline cannot store your number. | पर twist: क़ानून कहता है — जो Aadhaar offline चेक करे, वो आपका Aadhaar नंबर store नहीं कर सकता। |
+| 4 | mask | 20.66 s | the rule for a kept copy (the **data card**) | **Mask** The Number | The copy's number: a bar sweeps over the first 8 digits → XXXX XXXX 9012 · chip XXXX XXXX + LAST 4 DIGITS · **data card** "8 of 12 — digits hidden in a masked copy (xxxx-xxxx)" · source "UIDAI FAQ · kept copies: number masked (UIDAI circular, Oct 2022; reg. 14(1)(mb))" | Must keep a copy? The Aadhaar number has to be masked. That's UIDAI's rule. | Copy रखनी ही पड़े, तो Aadhaar नंबर mask करना होगा — ये UIDAI का नियम है। |
+| 5 | close | 26.0 s → answer ≈ 31.3 s → check ≈ 33.1 s | **CLOSE HOOK** (loop paid off; echoes frame 1) + the **one-minute check** | Your Aadhaar **Copy** | The copy with eyes + "**Who else sees it?**" → "Whoever gets hold of the file." → the copy moves to the centre: "Where the full number isn't needed:" → "**A masked Aadhaar** · only the last 4 digits show" as the bar masks its first 8 digits; the copy glows green, chip THE SAFER COPY → check card CHECK NOW · UNDER A MINUTE: mock phone (site name as text, no logo) Download Aadhaar · ☑ "Do you want a masked Aadhaar?" · Verify & Download + steps 1 myaadhaar.uidai.gov.in 2 Download Aadhaar 3 Tick "masked Aadhaar" ✓ Keep it on your phone · "Your own OTP, on the official site only" | Who sees it? Whoever gets the file. So give a masked Aadhaar. Choose it on myAadhaar. | तो कौन देखता है? जिसके हाथ फ़ाइल लगे। इसलिए जहाँ पूरा नंबर ज़रूरी नहीं, वहाँ दीजिए masked Aadhaar। myAadhaar पर masked चुनिए। |
+| 6 | outro | 36.35 s | send line (voice 36.45–38.03 s, inside the last 5 s) | **Send** This | Send chip "Your HR team" · logo · "A masked copy where the full number isn't needed." · Legal awareness only · Not legal advice · Law cited: Aadhaar Act 2016, s.8A(4)(b) · Aadhaar (Authentication & Offline Verification) Regulations 2021 · Aadhaar misused? Report: cybercrime.gov.in · 1930 · pill FOLLOW · A NEW CYBER CASE EVERY DAY | Send this to your HR team. | ये अपनी HR team को भेजिए। |
+| 7 | loop | 39.25 s | loop back | Your Aadhaar **Copy** | Frame 1's file and sliding copy fade back in (no voice) | (frame 1's caption, not yet spoken) | — |
 
-Structure notes: the open hook and the payoff were written first. The middle is why "area" is confusing in an online
-fraud (you, the call and the money in three places), the fresh twist (e-Zero FIR for big frauds, the data card) and the
-law (BNSS s.173(1), the one law card). No court quote card (no verified judgment needed). One idea: where your complaint
-can be given.
+Voice: 6 lines, 95 words (render.py's count); 40.1 s. Four takes: take 1 (103 words) put the answer ≈ 11.6 s from the end;
+take 2 shortened the check line but its close clip came out longer (43.8 s, answer ≈ 11.4 s from the end); take 3 dropped
+"सिर्फ़ आख़िरी 4 अंक" from the voice (it stays on screen, big, under "A masked Aadhaar") — 40.1 s, answer ≈ 8.9 s from the
+end; take 4 changed only the mask line after the independent fact-check ("पहले 8 अंक छुपाने होंगे" → "Aadhaar नंबर mask
+करना होगा": the 8-digit rule in reg. 14(1)(mb) is for requesting entities; the circular for offline verifiers says "masked",
+no digit count) — 40.1 s, answer ≈ 8.8 s from the end. The open and close hooks were never cut; the voice was not sped up.
+Beat times inside scenes 2–5 are set from take 4's clip lengths (estimated word positions within each clip).
 
-Lawful, educational only: the reel does **not** say police must register an FIR at once (s.173(3) allows a preliminary
-enquiry for some offences; online cheating, up to 7 years, falls outside its 3-to-under-7 band), that a Zero FIR must be transferred within a fixed time (that is a state
-circular / MHA SOP, not s.173), or that the e-Zero FIR threshold is the same everywhere (it differs by state: "in many
-states", "₹5 lakh or more", Rajasthan ₹1 lakh on screen). The police-station building is a plain icon with a text label:
-no emblem, badge, uniform, vehicle marking or agency logo; the complaint is a sample with masked name and phone and an
-invented amount. I4C, MHA and the Maharashtra Council appear only as credited sources; nothing presents the reel as a
-police or government notice. Nothing about the owner's practice; the FOLLOW pill is on screen only.
+Structure notes: the open hook and the payoff were written first. The middle is what a full copy carries (number, address,
+date of birth, photo, in three places), the law (s.8A(4)(b) — offline checks include paper) and the rule for a kept copy
+(number masked). One law card; one data card (8 of 12 digits hidden in a masked copy); no court quote card (no judgment
+needed or used).
 
-Covers (open hook = cover hook): A "SCAMMED? POLICE SAY / “NOT OUR AREA.”" (cover.jpg) · B "“NOT OUR AREA”? / SAY THESE
-2 WORDS." · C "YOUR COMPLAINT. / ANY POLICE STATION." Written and dropped: "LOST MONEY ONLINE? / ANY STATION MUST LISTEN."
-(overstates) · "₹5 LAKH SCAM? / YOUR CALL = FIR" (the threshold differs by state). Photo: black_suit_glasses (least
-recently used; EP45 black_suit_front, EP44 black_suit_side).
+Lawful, educational only: the reel does **not** say UIDAI has "banned photocopies" (the notified 2025 amendment doesn't),
+that every hotel must register with UIDAI (reports disagree), or that a masked Aadhaar is accepted everywhere (no UIDAI
+source) — it says "where the full number isn't needed". Nothing on how a copy can be misused (explain, never enable). The
+ID copy is a sample drawn for the reel: no State Emblem, no UIDAI logo, no "Government of India" text, number blurred or
+shown as XXXX XXXX 9012; the mock myAadhaar screen shows the site name as text only. UIDAI and MeitY appear only as
+credited sources; nothing presents the reel as a government or UIDAI notice. Nothing about the owner's practice; the FOLLOW
+pill is on screen only.
 
-Timing (take 3): scene starts hook 0 · area 6.45 · twist 11.65 (**re-hook**, voice 11.8 s) · law 18.99 · close 25.77 ·
-outro 35.17 (send line 35.27–36.8 s, inside the last 5 s) · loop 38.07 · T = 38.87 s. The voice promises the payoff at
-≈ 2.8 s ("आख़िर में"); the answer "Zero FIR" lands at ≈ 29.4 s (≈ 9.5 s from the end). Voice: three takes, 95 words
-(render.py's count). Take 1 (43.1 s) opened "आपकी शिकायत, और थाना कहे…" and put "आख़िर में" at ≈ 4 s; take 2 opened "आपसे थाना
-कहे…" (payoff promised inside 4 s; 39.8 s); take 3 changed the law line from "अपराध कहीं भी हुआ हो" to "ठगी कहीं भी हुई हो"
-after the independent fact-check (s.173(1) covers cognizable offences; online cheating is one) — 38.9 s. Hooks never cut;
-voice never sped up.
-
-Independent fact-check (separate agent, before review): s.173(1)–(3) and BNS s.318(4) confirmed; voice line narrowed to
-the fraud (above); caption made exact (s.173(4) "in writing and by post" to the SP, then the Magistrate; e-Zero FIR in 18
-states/UTs, limit varies by state, "often ₹5 lakh or more"); s.173(3) left out of the final caption (140 words) — the reel never promises an instant FIR. Framing: "Say two words:
-Zero FIR" is shown with "Any police station · whatever the area · BNSS s.173(1)", and the outro says "Refused? Write to the
-SP." Chrome may show "Install app" instead of "Add to Home screen" for some sites (9to5Google) — the check card's sub-line
-names both browsers' paths.
+Covers (open hook = cover hook): A "YOUR AADHAAR COPY. / WHO ELSE SEES IT?" (cover.jpg) · B "HANDING OVER AADHAAR? / SHOW
+ONLY 4 DIGITS." · C "YOUR OFFICE KEEPS AADHAAR? / MASK THE NUMBER." (was "MASK 8 DIGITS" — changed after the fact-check) Written and dropped: "HOTELS CAN'T KEEP AADHAAR" (overstates
+the Act) · "YOUR AADHAAR IS EVERYWHERE" (fear beyond the facts). Photo: black_suit_front (least recently used; EP44
+black_suit_side, EP43 grey_blazer).

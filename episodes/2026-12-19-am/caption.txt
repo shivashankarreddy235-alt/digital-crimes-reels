@@ -1,11 +1,11 @@
-Your complaint: “Not our area.” Now what?
+Your Aadhaar copy. Who else sees it?
 ⚖️ For educational purposes only. Not legal advice.
 
-The two words: Zero FIR. Information about a cognizable offence, like online cheating, can be given at any police station, “irrespective of the area where the offence is committed” (BNSS s.173(1)); a copy of what is recorded is free (s.173(2)). Refused? Send it in writing, by post, to the SP (s.173(4)), then the Magistrate. In 18 states/UTs, a large 1930 / cybercrime.gov.in fraud complaint becomes an e-Zero FIR automatically (often ₹5 lakh or more; the limit varies by state); visit the cyber police station within 3 days to make it a regular FIR.
+A full photocopy shows your 12-digit number, address, date of birth and photo. The law: an entity that checks your Aadhaar offline (QR, e-Aadhaar or paper) may not collect, use or store your Aadhaar number (Aadhaar Act 2016, s.8A(4)(b); paper is an offline mode under the Aadhaar Regulations 2021, reg. 3A). A copy that is kept must have the Aadhaar number masked (UIDAI circular to offline verifiers, Oct 2022; for requesting entities, the first 8 digits: reg. 14(1)(mb)).
 
-Lost money online? Call 1930 or report on cybercrime.gov.in at once.
+Where the full number isn't needed, give a masked Aadhaar (only the last 4 digits show): myaadhaar.uidai.gov.in › Download Aadhaar › tick "Do you want a masked Aadhaar?"
 
 Save this and send it to someone who needs it.
 Voiceover: AI-generated.
 
-#CyberCrime #CyberSecurityAwareness #OnlineFraud #CyberSafety #DigitalCrimes
+#Privacy #DataProtection #DataPrivacy #SmallBusiness #DigitalCrimes

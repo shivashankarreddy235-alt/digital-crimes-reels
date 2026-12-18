@@ -1,0 +1,27 @@
+{
+  "episode": 46,
+  "date": "2026-12-19",
+  "slot": "pm",
+  "topic": "Your complaint: “Not our area.” Now what? — Know Your Rights, open hook / close hook: a dramatised sample complaint about an online fraud is stamped NOT OUR AREA at a plain police-station building; whose area, when you, the call and the money are in three places? RE-HOOK: in many states a 1930 / cybercrime.gov.in complaint of ₹5 lakh or more becomes an FIR on its own (e-Zero FIR; the data card; Maharashtra Council, 17 Dec 2026; Rajasthan ₹1 lakh+); the law: information about a cognizable offence can be given at any police station, irrespective of the area (BNSS s.173(1), the one law card); CLOSE HOOK: the two words — Zero FIR; one-minute check: put cybercrime.gov.in on your home screen (Chrome ⋮ › Add to Home screen; iPhone Share › Add to Home Screen); send line 'Send this to your parents'",
+  "series": "Know Your Rights",
+  "audience": "Everyday families and UPI users who could lose money online, and their parents; second: law students; send line: your parents",
+  "language": "English text, Hindi voice",
+  "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
+  "status": "approved",
+  "approved_at": "2026-12-18T20:53:59+05:30",
+  "posted_at": null,
+  "media_id": null,
+  "voice": "AI voice (ElevenLabs), Hindi",
+  "length_s": 38.9,
+  "cover": "A: SCAMMED? POLICE SAY / “NOT OUR AREA.” (cover.jpg, = the open hook); B “NOT OUR AREA”? / SAY THESE 2 WORDS. and C YOUR COMPLAINT. / ANY POLICE STATION. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
+  "note": "Evening build 18 Dec 2026 (6:40 PM run). No planned row for 19 Dec 7 AM (Saturday = Know Your Rights); trend scan 24/25: Maharashtra MoS Home on Zero FIR for cyber frauds above ₹5 lakh (UNI, 17 Dec 2026) + BNSS s.173(1) (trends.md). Facts verified (sources.md). Voice: three takes (take 2 shortened the open hook so the payoff is promised inside 4 s; take 3 tied the s.173 line to the fraud — a cognizable offence — after the independent fact-check; hooks never cut, voice not sped up); 38.9 s; re-hook 11.7 s; answer 'Zero FIR' ≈ 29.4 s (≈ 9.5 s from the end). Caption made exact after the fact-check (s.173(4) by post, then the Magistrate; e-Zero FIR in 18 states/UTs, limit varies). Built and passed the pre-post checklist 2026-12-18T19:12+05:30. | Review emailed 18 Dec 2026, 7:11 PM IST, evening build (thread 1a28962fb9c643e0), asking for POST. | Owner's email reply (1a289b43ceb5aea9, 18 Dec 2026, 8:40 PM IST): \"Post tomorrow evening\" — approved and moved to the 8:00 PM Sat 19 Dec slot (folder episodes/2026-12-19-am → episodes/2026-12-19-pm).",
+  "review_thread_id": "1a28962fb9c643e0",
+  "review_message_ids": [
+    "1a28962fb9c643e0"
+  ],
+  "handled_reply_ids": [
+    "1a289b43ceb5aea9"
+  ],
+  "reminder_sent": false,
+  "rescheduled_from": "2026-12-19-am"
+}

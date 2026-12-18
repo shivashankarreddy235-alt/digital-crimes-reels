@@ -1,44 +1,123 @@
-# EP46 sources — "Scammed? Police say: not our area." (Zero FIR)
+# EP45 sources — Your Aadhaar copy. Who else sees it?
 
-Every page below was opened this run (18 Dec 2026, evening build). Third-party bare-Act sites were used for BNSS s.173
-because the India Code PDF is not reachable from this workspace; the three sites agree word for word.
+Every legal section, technical claim and number in the reel and caption, with the pages opened (18 Dec 2026, morning
+build). Pages were read through the web-fetch tool; quotes below are short extracts.
 
-| Claim used in the reel or caption | Source(s) opened | Where it is used |
-| --- | --- | --- |
-| BNSS 2023 s.173(1): every information relating to the commission of a cognizable offence, "irrespective of the area where the offence is committed", may be given orally or by electronic communication to an officer in charge of a police station; oral → reduced to writing, read over, signed; electronic → taken on record when signed within three days | writinglaw.com/section-173-bnss/ (2 Sep 2026); advocatetanmoy.com BNSS s.173 (21 Apr 2025); apnilaw.com bare act s.173 (updated 11 Mar 2025) — same text on all three | Law card (the one law card), scene 4; close; caption |
-| s.173(2): a copy of the information as recorded is given forthwith, free of cost, to the informant or the victim | same three pages | Caption |
-| s.173(3): for offences punishable with 3 years or more but less than 7 years, with a DSP's prior permission, a preliminary enquiry within 14 days | same three pages | Checked; left out of the final caption (140-word limit). The reel never promises an instant FIR |
-| s.173(4): if the officer in charge refuses to record the information, the person may send the substance in writing by post to the Superintendent of Police; then the Magistrate | same three pages | Caption; outro line "Refused? Write to the SP (s.173(4))" |
-| "Zero FIR": a person can file an FIR at any police station, regardless of jurisdiction (new criminal laws) | PIB, "Highlights of new criminal laws", 30 Jul 2024 (PRID 2039055); PIB 20 Aug 2025 (PRID 2158411); PIB 1 Jul 2024 (PRID 2030088: "Zero-FIR, e-FIR and charge sheet will all be digital") | Close ("Zero FIR"); law card footer; caption |
-| Transfer of an ordinary Zero FIR is in MHA's SOP, not in s.173 itself | LiveLaw article by Justice V. Ramkumar, 13 Nov 2024 ("no provision obligating the SHO to transfer"; SOP steps 4–5); LegalKart, 17 Jul 2024 | Not claimed in the reel for ordinary Zero FIRs |
-| e-Zero FIR: 1930 / NCRP complaints above a threshold are automatically registered as a Zero FIR and routed to the territorial cybercrime police station; complainant can visit within 3 days to convert it into a regular FIR; began as a Delhi pilot at ₹10 lakh | PIB, 19 May 2025 (PRID 2129715): "initially above the threshold limit of ₹10 lakh"; "within 3 days" | Re-hook (scene 3); data card source; caption |
-| e-Zero FIR in 18 states and UTs, over 12,000 cases registered (MoS Home); transferred to the territorial cybercrime police station; "within three days to convert the Zero FIR into a regular FIR" | News On AIR, 28 Jul 2026 | Data card source line; scene 3 small print |
-| ₹5 lakh or more: "In eligible cases involving fraud of Rs 5 lakh or more, an E-Zero FIR will be generated automatically" (central system linking I4C, NCRP, CCTNS) | Free Press Journal (Pune), 28 Jul 2026; Navbharat Live, 21 Jul 2026 ("5 लाख या उससे अधिक") | Re-hook voice + data card "₹5 lakh+" |
-| Rajasthan: e-Zero FIR from ₹1 lakh (DGP order; in force from 8 Jan 2026); complainant signs within 72 hours | Free Press Journal, 23 Jul 2026 | Data card source ("Rajasthan: from ₹1 lakh"); caption note "threshold varies by state" |
-| Fresh peg: Maharashtra MoS Home Yogesh Kadam told the Legislative Council (17 Dec 2026) that a Zero FIR is registered and investigation begun for cyber frauds above ₹5 lakh; report at once on 1930 or the nearest police station | UNI, 17 Dec 2026 (uniindia.com/west-india/crime-maha-council/280351; lede read, rest paywalled) | Data card source "Maharashtra Council, 17 Dec 2026"; review email "why today" |
-| Online cheating (BNS 2023 s.318(4)): up to 7 years and fine; cognizable, non-bailable | iPleaders, 22 Jun 2026; LawSikho, 15 Jun 2026 (both: "cognizable, non-bailable"); EP12's sources.md (AdvocateKhoj BNSS First Schedule) | Caption ("a cognizable offence") |
-| Chrome on Android: ⋮ menu › "Add to Home screen" › Add (Install only for web apps); iPhone Safari: Share › "Add to Home Screen" › Add | Tom's Guide, 22 May 2025; MacRumors (modified 21 Mar 2024); How-To Geek (4 May 2020, older wording) | One-minute check (mock phone + steps) |
-| 1930 and cybercrime.gov.in are the national helpline and portal for cyber fraud | PIB 19 May 2025; UNI 17 Dec 2026; earlier episodes' sources (EP39) | Re-hook, check, outro |
+## Law
 
-Not used (could not be verified, or overstates):
-- "The police station must transfer a Zero FIR within 24 hours" — that limit is from a Kerala police circular (2020), not
-  national law or the MHA SOP (LiveLaw, 13 Nov 2024).
-- "Police must register an FIR at once" — s.173(3) allows a preliminary enquiry for some offences; the reel says the
-  complaint "can be given at any police station".
-- BNS s.199(c) (public servant failing to record information) — limited to listed sexual offences; not relevant here.
-- A single national e-Zero FIR threshold — reports differ by state and date; the reel says "₹5 lakh or more, in many
-  states".
+**Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 — Section 8A(4)(b)**
+(the one law card; re-hook; caption; outro)
+- The Aadhaar and Other Laws (Amendment) Act, 2019 (No. 14 of 2019), Gazette of India:
+  https://egazette.gov.in/WriteReadData/2019/207897.pdf — opened. Section 9 inserts s.8A "Offline verification of Aadhaar
+  number". As printed: "(4) No offline verification-seeking entity shall—" … "(b) collect, use, or store an Aadhaar number or
+  biometric information of any individual for any purpose;". Also 8A(2)(a) consent before offline verification; 8A(2)(b)
+  information "is only used for the purpose of such verification"; 8A(3) the entity must tell the person the nature of
+  information shared, its uses and "alternatives to submission of information requested for"; 8A(4)(a) no authentication;
+  8A(4)(c) no action contrary to obligations in the regulations.
+- Bare Act, AdvocateKhoj: https://www.advocatekhoj.com/library/bareacts/aadhaar2016/8a.php — opened; same text, "Ins. by
+  s. 9, ibid, (w.e.f. 25-7-2019)".
+  Supports the law card: "No offline verification-seeking entity shall … collect, use, or store an Aadhaar number … for any
+  purpose."
 
-Scenario: dramatised and generic (invented sample complaint, plain building icon labelled POLICE STATION, abstract map with
-no real places, no uniforms, badges, emblems or agency logos). No real case, victim or officer. I4C, MHA and the
-Maharashtra Council appear only as credited sources.
+**Aadhaar (Authentication and Offline Verification) Regulations, 2021** (UIDAI; "[Updated as on 15.2.2024]")
+- https://www.uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021.pdf — opened
+  (partly; the rest summarised by the tool).
+  - Reg. 3A(1), modes of offline verification: "(i) QR Code verification, (ii) Aadhaar Paperless Offline e-KYC verification,
+    (iii) e-Aadhaar verification, (iv) Offline Paper based verification, and (v) Any other type of Offline verification
+    introduced by the Authority from time to time." → supports the on-screen "Offline check = QR · e-Aadhaar · paper".
+  - Reg. 2(1)(ma): "Offline Verification" means "the process of verifying the identity of the Aadhaar number holder without
+    authentication, through such offline modes as may be specified by regulations".
+  - Reg. 14A(1)(b): an OVSE "shall not collect, use or store Aadhaar number or biometric information of any individual for any
+    purpose" (repeats the Act).
+  - Reg. 14(1)(mb) (requesting entities): photocopies or physical forms "shall be masked by the requesting entity by redacting
+    the first 8 digits" … "before storing the physical copies." → supports the data card "8 of 12 digits masked on a kept copy".
+- MediaNama explainer (published 8 Dec 2025, updated 13 Nov 2026):
+  https://www.medianama.com/2025/12/223-explained-uidais-new-rule-aadhaar-based-verification/ — opened. The 2025 amendment
+  (notified 9 Dec 2025) lists "five offline modes, QR code, paperless offline e-KYC, verifiable credential, e-Aadhaar and
+  paper"; "it does not itself ban photocopies, which the Aadhaar Act already restricts"; registration as an OVSE is required
+  for checks through the Aadhaar app (the article's update). → Why the reel claims **no** photocopy "ban" and **no**
+  registration duty.
 
-## Independent fact-check (separate agent, 18 Dec 2026, before review)
-- Confirmed: s.173(1) text ("irrespective of the area"), s.173(2) free copy, s.173(3) (3 to under 7 years, DSP permission,
-  14 days), BNS s.318(4) up to 7 years, cognizable, non-bailable (LawSikho, citing the BNSS First Schedule).
-- Changed: the voice line "अपराध कहीं भी हुआ हो" → "ठगी कहीं भी हुई हो" (s.173(1) covers cognizable offences; for a
-  non-cognizable offence, s.174 applies); caption: s.173(4) is "in writing and by post" to the SP, then the Magistrate;
-  e-Zero FIR runs in 18 states/UTs and each sets its own limit (often ₹5 lakh; Punjab above ₹5 lakh, GKToday 29 Jul 2026;
-  ClarityUPSC 30 Jul 2026: thresholds set by each State/UT).
-- Noted: Chrome may show "Install app" instead of "Add to Home screen" for installable sites (9to5Google, 29 Jan 2024);
-  Apple iOS 26 guide: Share › Add to Home Screen (Edit Actions if missing).
+**UIDAI circular to offline verification-seeking entities, October 2022** ("Do's and Don'ts", ref. o-15035/4/2021/AU-HQ)
+- https://www.uidai.gov.in/images/DosandDon_ts_for_Offline_Verification_Seeking_entities.pdf — opened (OCR text). Don't 4: "Do
+  not collect, use or store Aadhaar number or biometric information of the resident after having conducted offline
+  verification of Aadhaar." "Post verification, if the OVSE finds it necessary for any reason, to store a copy of Aadhaar
+  letter/ e-Aadhaar, the OVSE must ensure that Aadhaar number is redacted/ masked and irretrievable through any means by any
+  entity" (including the OVSE itself). Dos 4/6: offer other viable means of identification; no service denied if the person
+  can identify themselves another way. → supports "Keeping a copy? The number must be masked" (with reg. 14(1)(mb)).
+- UIDAI OVSE FAQ (last reviewed 14 Dec 2026): https://www.uidai.gov.in/ovse-faq — opened. Registration through
+  ovse.uidai.gov.in ("may submit", "may register"); a registered OVSE "may collect and store verifiable credentials" with
+  explicit consent, which "may contain the last 4 digits of the Aadhaar number". Consistent with masking: the last 4 digits
+  are not the Aadhaar number.
+
+## Masked Aadhaar (the close-hook answer and the one-minute check)
+- UIDAI FAQ "What is Masked Aadhaar?": https://uidai.gov.in/en/my-aadhaar/about-your-aadhaar/aadhaar-services/1887-lock-unlock-biometrics.html
+  — opened: "replacing of first 8 digits of Aadhaar number with “xxxx-xxxx” while only last 4 digits" are visible.
+  (The same FAQ at uidai.gov.in/283-faqs/…/1887-what-is-masked-aadhaar.html would not open.)
+- Download steps (UIDAI's own FAQ page on downloading would not open; three independent pages agree):
+  - Zerodha support: https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar
+    — "Visit myaadhaar.uidai.gov.in" › Login (Aadhaar number, captcha, OTP) › "Click on Download Aadhaar" › "Click on "Do you
+    want a masked Aadhaar?"" › Download; "In the masked Aadhaar, only the last 4 digits are visible."
+  - ClearTax: https://cleartax.in/s/masked-aadhaar-uidai — myAadhaar › Download Aadhaar › "Select the 'Do you want a Masked
+    Aadhaar?' checkbox" › Send OTP › Verify & Download; "the first 8 digits of your Aadhaar number are hidden while the last 4
+    digits remain visible".
+  - Airtel: https://www.airtel.in/blog/personal-loan/how-to-download-masked-aadhaar-card-online-explained/ — "Tick 'Do you want a
+    masked Aadhaar?' checkbox"; "Enter OTP and click 'Verify & Download'".
+  - Axis Bank: https://www.axis.bank.in/blogs/generic/how-to-download-masked-aadhaar-card — opened (summary): "Do you want a masked
+    Aadhaar?" – Yes.
+  → The mock screen shows the site name as text (myaadhaar.uidai.gov.in), Download Aadhaar, the checkbox "Do you want a masked
+  Aadhaar?", OTP and Download — no UIDAI logo, emblem or official styling.
+- Acceptance: no UIDAI page found that says a masked Aadhaar is accepted everywhere (ClearTax/Airtel say it works where the
+  full number isn't required; some KYC needs the full number). → The reel says "where the full number isn't needed" and does
+  not promise acceptance.
+
+## The new Aadhaar app and the Nov 2026 numbers (small chip in scene 4; caption)
+- PIB release, 28 Jan 2026 (hosted by UIDAI): https://www.uidai.gov.in/images/New_Aadhaar_App_Dedicated_to_the_Nation.pdf —
+  opened: "Residents can share only the specific identity fields required for a particular use case"; "This ensures that
+  Aadhaar numbers are not stored by verifiers"; "hotel check-ins through Offline Verification Seeking Entity's (OVSE) QR code
+  scanning".
+- News On AIR, 5 Nov 2026: https://newsonair.gov.in/uidai-onboards-300-entities-for-aadhaar-offline-verification/ — opened: UIDAI
+  "has onboarded 300 Offline Verification Seeking Entities, OVSE since its rollout in January this year"; "nearly 7.5 crore
+  downloads".
+- Elets eGov, 12 Nov 2026: https://egov.eletsonline.com/2026/11/uidai-aadhaar-ovse-partners/ — opened: 300 OVSEs onboarded
+  "since the framework rolled out in January" (figures attributed to the PIB release of 5 Nov 2026).
+  → supports the chip "Aadhaar app: a QR check shares only the fields you choose · 300 verifiers onboarded (MeitY, 5 Nov 2026)".
+
+## What a full copy shows (scene 2)
+- An Aadhaar letter / card carries the 12-digit Aadhaar number, name, date of birth, gender, address and photograph
+  (the masked-Aadhaar sources above describe the same document with only the number masked; the OVSE circular's "Aadhaar
+  letter/ e-Aadhaar"). The reel shows these as labels on a blurred sample — no real number.
+
+## Context only (not on screen)
+- Business Today, 30 Aug 2026: https://www.businesstoday.in/india/story/do-you-still-need-aadhaar-for-hotel-check-ins-heres-what-is-changing-552102-2026-08-30
+  — "Under the proposed framework, hotels and other private establishments … will have to register with UIDAI as authorised
+  Offline Verification Seeking Entities (OVSEs)" (reported as proposed; MediaNama says the notified text is narrower).
+- BOOM, 22 Dec 2025: https://www.boomlive.in/explainers/uidai-to-ban-aadhaar-photocopies-but-does-it-really-reduce-risk-30305 —
+  "planning a new rule to stop hotels, event organisers and other businesses from collecting photocopies" (superseded by the
+  notified text).
+- Penalty for an OVSE using information in breach of s.8A(2): s.40 as substituted in 2019 (Gazette above) — not used.
+
+## Dropped
+- "UIDAI has banned Aadhaar photocopies" — not what the notified regulation says (MediaNama).
+- "Every hotel must register with UIDAI" — reports disagree; not used.
+- How a photocopy can be misused (SIMs, loans) — not needed for the loop, and the details would edge towards "how to".
+- "Masked Aadhaar is valid everywhere" — no UIDAI source.
+
+## Independent fact-check (a separate agent that hadn't seen the work, 18 Dec 2026, before review)
+- Supported: s.8A(4)(b) text and sub-section (Gazette 2019; AdvocateKhoj); reg. 3A modes (QR, paperless offline e-KYC,
+  e-Aadhaar, offline paper-based, + any other UIDAI adds); "whoever checks your Aadhaar offline cannot store your number"
+  as a fair summary (the Act also bars collecting and using it); masked Aadhaar = first 8 digits "xxxx-xxxx", last 4
+  visible (UIDAI FAQ); download steps (secondary sources only — no official page with the steps could be opened); the
+  "where the full number isn't needed" qualifier (full number is still needed for e.g. Aadhaar authentication for
+  benefits under s.7); no notified photocopy "ban" (MediaNama, updated 13 Nov 2026; Business Today calls hotel
+  registration a "proposed framework").
+- **Fixed before review:** reg. 14(1)(mb)'s "first 8 digits" applies to **requesting entities** (reg. 14 = roles of
+  requesting entities); for offline verifiers the Oct 2022 circular says a kept copy must have the "Aadhaar number …
+  redacted/ masked and irretrievable", with no digit count. So the voice line now says "Copy रखनी ही पड़े, तो Aadhaar
+  नंबर mask करना होगा — ये UIDAI का नियम है" (was "पहले 8 अंक छुपाने होंगे"; voice take 4), the title is "Mask The
+  Number" (was "Mask 8 Digits"), the data card reads "8 of 12 — digits hidden in a masked copy (xxxx-xxxx)"
+  (UIDAI FAQ) with the kept-copy rule credited to the circular and reg. 14(1)(mb), and the caption says "for requesting
+  entities, the first 8 digits: reg. 14(1)(mb)". The on-screen "OFFLINE CHECK =" became "OFFLINE CHECK, FOR EXAMPLE:" (the
+  list in reg. 3A is open).
+- Caveat: the UIDAI regulations PDF read is "Updated as on 15.2.2024"; the Dec 2025 amendment (per MediaNama) inserted
+  reg. 13A — no report says 3A or 14(1)(mb) changed, but the consolidated 2026 text could not be opened.
