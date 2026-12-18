@@ -598,7 +598,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.022);
 
 // ---- 4: the law — BNSS s.173(1): whatever the area, any police station (the one law card) ----
 const LAW=[['“Every information relating to the commission of a cognizable offence, ',false],['irrespective of the area',true],[' where the offence is committed, may be given … to an officer in charge of ',false],['a police station',true],[' …”',false]];
-const T_AREA=2.6,T_ANY=4.3;
+const T_AREA=2.6,T_ANY=4.1;
 function sLaw(lt,D){ctx.save();push(lt,D,0.022);
   const c=eOut(p(lt,0.1,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,480,920,560,{edge:'rgba(255,59,78,0.5)'});ctx.fillStyle=RED;rr(80,504,8,512,4);ctx.fill();
     txt('BNSS, 2023',130,552,{size:30,weight:800,ls:3,color:RED});
@@ -615,9 +615,9 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.022);
 
 // ---- 5: CLOSE HOOK — “Not our area”? Say two words: ZERO FIR. Then the one-minute check ----
 const T_ECHO=0.15;  // "तो थाना कहे 'हमारे इलाके का नहीं'"
-const T_SAY=2.8;     // "बोलिए दो शब्द"
-const T_ANS=4.0;    // the voice says "Zero FIR"
-const T_CHK=5.0;    // "और अभी, cybercrime dot gov dot in…"
+const T_SAY=2.55;     // "बोलिए दो शब्द"
+const T_ANS=3.65;    // the voice says "Zero FIR"
+const T_CHK=4.55;    // "और अभी, cybercrime dot gov dot in…"
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const mOut=eOut(p(lt,T_CHK,0.3));
   // beats 1–2: the hook's picture again; the red stamp is overruled by a green ZERO FIR stamp
@@ -707,12 +707,12 @@ window.EPISODE={
      vo:'Twist: कई राज्यों में पाँच लाख या ज़्यादा की ठगी पर, 1930 की शिकायत ख़ुद FIR बन जाती है।'},
     {id:'law',fn:sLaw,dur:7.2,min:6.0,voLead:0.15,title:'The Law Says',key:'Law',
      cap:'Less? Section 173: wherever the fraud happened, you can complain at any police station.',capKey:'any',
-     stings:[0.02],impacts:[[0.15,0.8,12],[4.3,0.5,6]],pops:[[0.1,560],[2.6,700],[4.3,640],[4.55,680],[4.8,720],[5.2,600]],typing:[[0.3,3.4]],
+     stings:[0.02],impacts:[[0.15,0.8,12],[4.1,0.5,6]],pops:[[0.1,560],[2.6,700],[4.1,640],[4.35,680],[4.6,720],[5.0,600]],typing:[[0.3,3.4]],
      vo:'कम रकम? क़ानून, धारा 173: ठगी कहीं भी हुई हो, शिकायत किसी भी थाने में दी जा सकती है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:10.6,min:9.4,voLead:0.1,title:'Your Complaint',key:'Complaint',
      cap:'“Not our area”? Say two words: Zero FIR. And put the cybercrime site on your home screen.',capKey:'zero|fir.',
-     stings:[0.02],pops:[[0.1,560],[0.7,900,0.08],[2.8,600],[5.0,620],[5.55,660],[5.65,700],[6.05,700],[6.45,740],[6.6,900,0.08],[6.85,780]],impacts:[[0.75,0.5,8],[3.95,0.95,16]],risers:[3.1],
+     stings:[0.02],pops:[[0.1,560],[0.7,900,0.08],[2.55,600],[4.55,620],[5.1,660],[5.2,700],[5.6,700],[6.0,740],[6.15,900,0.08],[6.4,780]],impacts:[[0.75,0.5,8],[3.6,0.95,16]],risers:[2.75],
      vo:'तो थाना कहे "हमारे इलाके का नहीं" — बोलिए दो शब्द: Zero FIR। और cybercrime की site, home screen पर रखिए।'},
     {id:'outro',fn:sOut,dur:2.9,min:2.9,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents',
