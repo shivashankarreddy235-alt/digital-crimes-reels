@@ -522,7 +522,7 @@ function idCopy(x,y,w,o={}){const a=o.alpha??1;if(a<=0)return w*0.63;const R=cop
   const fs=50*s,cy=R.num[1]+46*s;ctx.save();ctx.font=font(800,fs,MONO);const full='1234 5678 9012',tw=ctx.measureText(full).width;const nx=x+w/2-tw/2;ctx.restore();
   const firstW=(()=>{ctx.save();ctx.font=font(800,fs,MONO);const v=ctx.measureText('1234 5678 ').width;ctx.restore();return v;})();
   const rd=clamp(o.redact??(o.mask?1:0));
-  if(rd>=1){txt('XXXX XXXX ',nx,cy,{size:fs,weight:800,font:MONO,color:'#2a2d33'});txt('1234',nx+firstW,cy,{size:fs,weight:800,font:MONO,color:o.lastC||'#0e7a4a'});}
+  if(rd>=1){txt('XXXX XXXX ',nx,cy,{size:fs,weight:800,font:MONO,color:'#2a2d33'});txt('9012',nx+firstW,cy,{size:fs,weight:800,font:MONO,color:o.lastC||'#0e7a4a'});}
   else{ctx.save();ctx.filter=`blur(${Math.max(3,7*s)}px)`;txt(full,nx,cy,{size:fs,weight:800,font:MONO,color:'#2a2d33'});ctx.restore();
     if(rd>0){ctx.save();ctx.fillStyle='#16171b';rr(nx-8*s,cy-fs*0.9,(firstW+4*s)*rd,fs*1.15,8*s);ctx.fill();ctx.restore();
       stroke(RED,4*s);ctx.shadowColor=RED;ctx.shadowBlur=16;ctx.beginPath();ctx.moveTo(nx-8*s+(firstW+4*s)*rd,cy-fs*1.05);ctx.lineTo(nx-8*s+(firstW+4*s)*rd,cy+fs*0.4);ctx.stroke();ctx.shadowBlur=0;}}
@@ -591,7 +591,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.022);
     const pulse=lt>T_STORE?0.5+0.5*Math.sin((lt-T_STORE)*7):0;
     richTypeR(LAW,130,738,820,48,66,Math.max(0,(lt-0.35)*48),{cursor:false,glow:pulse*20});ctx.restore();}
   // what "offline" covers: QR, e-Aadhaar, paper (reg. 3A)
-  const m=eOut(p(lt,T_MODES-0.2,0.3));if(m>0){ctx.save();ctx.globalAlpha*=m;txt('OFFLINE CHECK =',80,1062,{size:26,weight:800,ls:3,color:DIM});ctx.restore();}
+  const m=eOut(p(lt,T_MODES-0.2,0.3));if(m>0){ctx.save();ctx.globalAlpha*=m;txt('OFFLINE CHECK, FOR EXAMPLE:',80,1062,{size:26,weight:800,ls:3,color:DIM});ctx.restore();}
   [['QR CODE',WH],['e-AADHAAR',WH],['PAPER COPY',RED]].forEach(([lab,col],i)=>{const e=eOut(p(lt,T_MODES+i*0.3,0.25));if(e<=0)return;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*14);
     pill([215,525,840][i],1140,lab,col,{size:30,ls:2,fillA:i===2?'33':'22'});ctx.restore();});
   const n=eOut(p(lt,T_STORE,0.3));if(n>0)txt('They may not keep your number.',540,1250,{size:fit('They may not keep your number.',800,BODY,900,46),weight:800,align:'center',alpha:n});
@@ -604,7 +604,7 @@ function sMask(lt,D){ctx.save();push(lt,D,0.025);
   const c=eOut(p(lt,0,0.3));const rd=eInOut(p(lt,T_MASK,1.0));
   idCopy(190,460,700,{alpha:c,redact:rd,hl:{num:lt>T_MASK-0.3?1:0},lastC:'#0e7a4a'});
   const e=eOut(p(lt,T_MASK+1.0,0.3));if(e>0)pill(540,950,'XXXX XXXX + LAST 4 DIGITS',GRN,{size:24,ls:2,fillA:'2a',alpha:e});
-  const d=eOut(p(lt,T_MASK+1.4,0.35));dataCard(80,1000,920,230,{value:'8 of 12',label:'digits masked before a copy is kept',source:'Aadhaar Regulations 2021, reg. 14(1)(mb) · UIDAI circular to offline verifiers, Oct 2022',c:RED,alpha:d,size:92,labelSize:36});
+  const d=eOut(p(lt,T_MASK+1.4,0.35));dataCard(80,1000,920,250,{value:'8 of 12',label:'digits hidden in a masked copy: xxxx-xxxx + last 4',source:'UIDAI FAQ · kept copies: number masked (UIDAI circular, Oct 2022; reg. 14(1)(mb))',c:RED,alpha:d,size:92,labelSize:36});
   ctx.restore();
   sub('Sample copy · masked = first 8 digits hidden, last 4 shown',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
@@ -701,13 +701,13 @@ window.EPISODE={
      cap:'The twist: the law says whoever checks your Aadhaar offline cannot store your number.',capKey:'store',
      stings:[0.02],impacts:[[0.25,0.9,16]],risers:[0.0],pops:[[0.2,600],[2.5,700],[2.8,740],[3.1,780],[4.85,700]],typing:[[0.35,2.6]],
      vo:'पर twist: क़ानून कहता है — जो Aadhaar offline चेक करे, वो आपका Aadhaar नंबर store नहीं कर सकता।'},
-    {id:'mask',fn:sMask,dur:5.8,min:4.6,voLead:0.15,title:'Mask 8 Digits',key:'Mask',
-     cap:'Must keep a copy? The first 8 digits have to be masked. That’s UIDAI’s rule.',capKey:'masked.',
+    {id:'mask',fn:sMask,dur:5.8,min:4.6,voLead:0.15,title:'Mask The Number',key:'Mask',
+     cap:'Must keep a copy? The Aadhaar number has to be masked. That’s UIDAI’s rule.',capKey:'masked.',
      stings:[0.02],pops:[[0.1,560],[1.35,700],[2.35,760,0.08],[2.75,620]],impacts:[[2.35,0.6,8]],risers:[1.0],
-     vo:'Copy रखनी ही पड़े, तो पहले 8 अंक छुपाने होंगे — ये UIDAI का नियम है।'},
+     vo:'Copy रखनी ही पड़े, तो Aadhaar नंबर mask करना होगा — ये UIDAI का नियम है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:11.2,min:10.0,voLead:0.1,title:'Your Aadhaar Copy',key:'Copy',
-     cap:'Who sees it? Whoever gets the file. So where the full number isn’t needed, give a masked Aadhaar.',capKey:'masked',
+     cap:'Who sees it? Whoever gets the file. So give a masked Aadhaar. Choose it on myAadhaar.',capKey:'masked',
      stings:[0.02],pops:[[0.1,560],[1.35,640],[3.35,600],[5.7,760,0.1],[7.35,620],[7.6,660],[7.98,700],[8.25,900,0.08],[8.36,740],[8.74,780]],impacts:[[5.45,0.9,14]],risers:[4.4],
      vo:'तो कौन देखता है? जिसके हाथ फ़ाइल लगे। इसलिए जहाँ पूरा नंबर ज़रूरी नहीं, वहाँ दीजिए masked Aadhaar। myAadhaar पर masked चुनिए।'},
     {id:'outro',fn:sOut,dur:2.9,min:2.9,voLead:0.1,title:'Send This',key:'Send',
