@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "\"मैं आपके bank से बोल रहा हूँ।\" सच में? आख़िर में: वो चार digits, जो सच बता देंगे।"
+  },
+  {
+   "scene": "myth",
+   "text": "Myth: bank किसी भी number से call कर सकता है — आम mobile number से भी।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर twist: दो हज़ार छब्बीस से rule बदल गया। अब bank, किसी भी number से call नहीं कर सकता।"
+  },
+  {
+   "scene": "law",
+   "text": "TRAI का direction: bank के service calls, सिर्फ़ एक ख़ास number series से — जो सिर्फ़ banks, financial companies और सरकार को मिलती है।"
+  },
+  {
+   "scene": "close",
+   "text": "वो चार digits: सोलह सौ। Bank के service calls, सोलह सौ से आते हैं। Mobile number से \"bank\"? Call काटिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "अपना call log देखिए, और ये video अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
