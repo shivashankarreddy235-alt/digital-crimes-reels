@@ -90,6 +90,28 @@ Every page below was opened this run (19 Dec 2026), and what it supports is note
 - "Call the number on the back of your card / in your bank's own app": standard bank advice (AU blog above; Lapaas:
   contact the bank through "its official app, website or published customer-care number").
 
+## Independent fact-check (separate agent, 19 Dec 2026, before review)
+Confirmed: the 1600 rule and wording of para 8(iii); deadlines (commercial banks 1 Jan 2026; large NBFCs, payments and small
+finance banks 1 Feb; other NBFCs, co-operative banks, RRBs 1 Mar 2026); 1600 allotted only to BFSI and government (DoT letter
+of 23 Dec 2024, recited again in TRAI's Direction of 27 Nov 2026: "the exclusivity of the 1600 numbering series for entities in
+the BFSI and Government sectors"); no later change to the 1600 deadlines (TRAI directions list to 10 Dec 2026); BNS s.319;
+IT Act s.66D ("communication device" includes cell phones, s.2(1)(ha)); 1930 and cybercrime.gov.in (PIB, 21 Jul 2026,
+https://pib.gov.in/PressReleasePage.aspx?PRID=2287039). Extra primary sources it found:
+- RBI circular RBI/2024-25/105, 17 Jan 2025 — https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12770&Mode=0 —
+  transactional / service calls only from 1600xx "when operationalized", promotional calls only from 140xx.
+- TRAI PR 91/2026, 10 Jul 2026 — https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf — 140xx mandated for
+  promotional calls by entities of any sector → "Promotional calls: 140 series (RBI, TRAI)".
+- DoT corrigendum, 21 Jan 2026 — https://www.dot.gov.in/static/uploads/2026/02/e28d3972d7afcdf1352a78c52903c5fc.pdf —
+  1600 numbers are ten digits, 1600-ABC-XXX (the masked "1600 XX XXXX" in the mock is ten digits).
+Changed after the check: (1) the mock call log no longer shows "Your bank ✓" for the 1600 row — it says "Registered finance /
+govt line" with a lock icon, and the line under it reads "1600: a registered finance or govt line" (a 1600 call shows a
+registered BFSI/government line, not that it is your bank); (2) "must start / must come from" instead of "starts / come
+from"; (3) the insurers' date is credited to the 16 Dec 2025 Direction (data card, sub-line, outro, caption); (4) the myth
+card says "may call me" (permission), the twist caption "may no longer make service calls"; (5) the hook caption ends
+"the 4 digits that tell you"; (6) caption: scope made exact ("banks, NBFCs, insurers and other listed financial firms"),
+"a 1600 call shows a registered line, not that it is your bank", "posing as a bank's staff". Kept: the law card masks the
+series as ████ until the close (a redaction for the reveal, not an insertion).
+
 ## Dropped (could not verify, or not needed)
 - The exact digit format of 1600 numbers (e.g. "1600ABCXXX"): not in TRAI's text, so the mock call log shows only a masked
   "1600 XX XXXX". TRAI's 27 Nov 2026 direction says 1601 numbers are assigned as ten-digit numbers.

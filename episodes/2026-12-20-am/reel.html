@@ -509,11 +509,12 @@ function bubble(x,y,w,h,s,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;c
   const L=wrap(s,w-50,font(800,o.size||36));L.forEach((l,i)=>txt(l,x+26,y+h/2+(o.size||36)*0.36+(i-(L.length-1)/2)*(o.size||36)*1.22,{size:o.size||36,weight:800}));ctx.restore();}
 // ---------- small call chip: number + label, ✓ or ✗ ----------
 function callChip(x,y,w,num,label,ok,a,o={}){if(a<=0)return;const h=o.h||104;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*-30,0);
-  rr(x,y,w,h,22);ctx.fillStyle=ok===true?'rgba(53,242,154,0.08)':ok===false?'rgba(255,59,78,0.08)':'rgba(255,255,255,0.04)';ctx.fill();stroke(ok===true?GRN:ok===false?RED:'rgba(255,255,255,0.18)',ok==null?2:3);ctx.stroke();
+  rr(x,y,w,h,22);ctx.fillStyle=ok===true||ok==='reg'?'rgba(53,242,154,0.08)':ok===false?'rgba(255,59,78,0.08)':'rgba(255,255,255,0.04)';ctx.fill();stroke(ok===true||ok==='reg'?GRN:ok===false?RED:'rgba(255,255,255,0.18)',ok==null?2:3);ctx.stroke();
   ctx.fillStyle='#2a3352';ctx.beginPath();ctx.arc(x+56,y+h/2,30,0,7);ctx.fill();handset(x+56,y+h/2+3,16,ok===true?GRN:'#c9d1e6',0);
   txt(num,x+104,y+h*0.45,{size:fit(num,700,MONO,w-250,o.size||34),weight:700,font:MONO,color:WH});
   txt(label,x+104,y+h*0.8,{size:fit(label,600,BODY,w-250,24),weight:600,color:DIM});
   if(ok===true){ctx.fillStyle='rgba(53,242,154,0.2)';ctx.beginPath();ctx.arc(x+w-54,y+h/2,28,0,7);ctx.fill();iCheck(x+w-54,y+h/2,26,GRN,clamp(o.k??1));}
+  if(ok==='reg'){ctx.fillStyle='rgba(53,242,154,0.2)';ctx.beginPath();ctx.arc(x+w-54,y+h/2,28,0,7);ctx.fill();iLock(x+w-54,y+h/2-2,16,GRN);}
   if(ok===false){ctx.fillStyle='rgba(255,59,78,0.2)';ctx.beginPath();ctx.arc(x+w-54,y+h/2,28,0,7);ctx.fill();iCross(x+w-54,y+h/2,22,RED);}
   ctx.restore();}
 // ---------- the one-minute check: your call log (masked sample numbers, no bank name) ----------
@@ -522,10 +523,10 @@ function callLog(x,y,w,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;c
   txt('CHECK NOW · YOUR CALL LOG',x+40,y+58,{size:24,weight:800,ls:3,color:DIM});txt('Recents',x+w-40,y+58,{size:24,weight:700,color:DIM,align:'right'});
   ctx.fillStyle='rgba(255,255,255,0.12)';ctx.fillRect(x+40,y+80,w-80,2);
   const r1=eOut(p(lt,o.t1??0.2,0.3)),r2=eOut(p(lt,o.t2??0.6,0.3));
-  callChip(x+30,y+104,w-60,'1600 XX XXXX','Your bank · service call',true,r1,{k:clamp((lt-(o.t1??0.2))*2)});
+  callChip(x+30,y+104,w-60,'1600 XX XXXX','Registered finance / govt line',  'reg',r1);
   callChip(x+30,y+228,w-60,'+91 9XXXX XXX47','“Calling from your bank…”',false,r2);
   const hs=p(lt,(o.t2??0.6)+0.35,0.3);if(hs>0)stamp(x+w-210,y+262,'HANG UP',RED,hs,-0.1,30);
-  const n=eOut(p(lt,o.t3??1.0,0.3));if(n>0)txt('Starts with 1600? A bank’s service line. A mobile number? Hang up.',x+w/2,y+392,{size:fit('Starts with 1600? A bank’s service line. A mobile number? Hang up.',700,BODY,w-70,27),weight:700,align:'center',color:WH,alpha:n});
+  const n=eOut(p(lt,o.t3??1.0,0.3));const LN='1600: a registered finance or govt line. A “bank” on a mobile number? Hang up.';if(n>0)txt(LN,x+w/2,y+392,{size:fit(LN,700,BODY,w-70,27),weight:700,align:'center',color:WH,alpha:n});
   ctx.restore();}
 
 // ---- 1: OPEN HOOK — "“I'm calling from your bank.” Really?" — a call from a masked mobile number, four hidden digits ----
@@ -551,7 +552,7 @@ const NUMS=[['+91 9XXXX XXX47','“Your bank, KYC desk”'],['+91 8XXXX XXX12','
 function sMyth(lt,D){ctx.save();push(lt,D,0.03);
   const c=eOut(p(lt,0.1,0.3));if(c>0){ctx.save();ctx.globalAlpha*=c;ctx.translate(0,(1-c)*16);panel(80,480,920,330,{edge:'rgba(255,59,78,0.45)'});ctx.fillStyle=RED;rr(80,504,8,282,4);ctx.fill();
     txt('MYTH',130,552,{size:30,weight:900,ls:6,color:RED});
-    const qs='“My bank can call me from any number — even a mobile number.”';para(qs,130,622,820,{size:44,weight:800,lh:58,alpha:eOut(p(lt,T_Q,0.35))});ctx.restore();}
+    const qs='“My bank may call me from any number — even a mobile number.”';para(qs,130,622,820,{size:44,weight:800,lh:58,alpha:eOut(p(lt,T_Q,0.35))});ctx.restore();}
   NUMS.forEach(([n,l],i)=>callChip(120,880+i*130,840,n,l,null,eOut(p(lt,T_NUMS+i*0.3,0.3)),{h:108}));
   ctx.restore();
   stamp(850,770,'MYTH',RED,p(lt,T_MYTH,0.35),-0.12,54);
@@ -576,10 +577,10 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.022);
     const x=eOut(p(lt,T_FLIP+0.4,0.35));if(x>0){stroke(RED,7);ctx.beginPath();ctx.moveTo(552,668);ctx.lineTo(552+430*x,668);ctx.stroke();}
     const n=eOut(p(lt,T_FLIP+0.6,0.3));if(n>0){txt('Not any more.',560,770,{size:44,weight:900,font:DISP,color:RED,alpha:n});}ctx.restore();}
   // data card
-  dataCard(80,930,920,300,{value:'1 JAN 2026',label:'commercial banks: service calls only from one special number series',source:'TRAI Direction, 19 Nov 2025 · other banks and NBFCs: 1 Feb / 1 Mar 2026 · insurers: 15 Feb 2026',c:RED,alpha:eOut(p(lt,T_CARD,0.35)),size:100,labelSize:32});
+  dataCard(80,930,920,300,{value:'1 JAN 2026',label:'commercial banks: service and transaction calls only from one special number series',source:'TRAI Directions, 19 Nov & 16 Dec 2025 · other banks, NBFCs: by 1 Mar 2026',c:RED,alpha:eOut(p(lt,T_CARD,0.35)),size:100,labelSize:32});
   ctx.restore();
   stamp(820,860,'NEW RULE',GRN,p(lt,T_NEW,0.35),-0.08,38);
-  sub('Source: TRAI Direction of 19 Nov 2025 (deadlines in its Annexure-I)',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
+  sub('Sources: TRAI Directions of 19 Nov 2025 (Annexure-I) and 16 Dec 2025 (insurers)',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 4: the law — TRAI's words, the series still masked (the one law card) ----
 const LAW=[['“… shall not be permitted to initiate any ',false],['service or transactional voice calls',true],[' … from numbers other than those allocated under the ',false],['████-series',true],[' …”',false]];
@@ -612,7 +613,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   if(big>0){ctx.save();ctx.globalAlpha*=big;
     txt('THE 4 DIGITS',540,600,{size:30,weight:800,ls:5,color:DIM,align:'center'});
     tiles(540,ty,170,230,lt,{flip:i=>p(lt,T_ANS+i*0.14,0.3)});
-    const s=eOut(p(lt,T_ANS+0.8,0.3));if(s>0)txt('A bank’s service call starts with 1600.',540,960,{size:fit('A bank’s service call starts with 1600.',800,BODY,920,46),weight:800,align:'center',alpha:s});
+    const s=eOut(p(lt,T_ANS+0.8,0.3));if(s>0)txt('A bank’s service call must start with 1600.',540,960,{size:fit('A bank’s service call must start with 1600.',800,BODY,920,46),weight:800,align:'center',alpha:s});
     const m=eOut(p(lt,T_ANS+1.4,0.3));if(m>0){callChip(150,1040,780,'+91 9XXXX XXX47','“Calling from your bank…”',false,m);}
     ctx.restore();}
   if(mv>0){pill(80,470,'THE 4 DIGITS: 1600',GRN,{size:26,ls:3,align:'left',fillA:'2a',alpha:mv});}
@@ -622,7 +623,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     txt('DO THIS',120,1076,{size:24,weight:900,ls:4,color:AMB});
     para('Call back on the number on your card or in your bank’s app. Even on a 1600 call: never share an OTP, PIN or CVV.',120,1128,840,{size:32,weight:700,lh:42});ctx.restore();}
   ctx.restore();
-  sub(lt<T_CHK?'TRAI Direction, 19 Nov 2025: banks’ service and transaction calls only from the 1600 series':'Promotional bank calls: 140 series (RBI) · lost money? 1930 · cybercrime.gov.in',1372,1,{size:20,maxW:960});}
+  sub(lt<T_CHK?'TRAI Directions, 19 Nov & 16 Dec 2025: service and transaction calls only from the 1600 series':'Promotional calls: 140 series (RBI, TRAI) · lost money? 1930 · cybercrime.gov.in',1372,1,{size:20,maxW:960});}
 
 // ---- 6: outro — send line (spoken + caption + title), the check still on screen, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -633,7 +634,7 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   logoMark(540,1080,52,a);
   const da=eOut(p(lt,0.1,0.3));
   txt('Legal awareness only · Not legal advice',540,1180,{size:34,weight:700,color:WH,align:'center',alpha:da});
-  const l='Law cited: TRAI Direction, 19 Nov 2025 · BNS s.319 · IT Act s.66D';
+  const l='Law cited: TRAI Directions, 19 Nov & 16 Dec 2025 · BNS s.319 · IT Act s.66D';
   txt(l,540,1226,{size:fit(l,500,BODY,940,26),weight:500,color:DIM,align:'center',alpha:da});
   pill(540,1300,'FOLLOW · A NEW CYBER CASE EVERY DAY',RED,{size:22,ls:2,fillA:'33',alpha:eOut(p(lt,0.4,0.3))});}
 
@@ -645,7 +646,7 @@ window.EPISODE={
   voice:'Hindi',            // voiceover language; on-screen text is always English
   aiVoice:false,            // set by render.py when the AI voice track is used
   series:'Myth vs Fact',ep:47,
-  laws:'TRAI Direction 19 Nov 2025 (TRAI Act 1997 s.13; TCCCPR 2018); BNS s.319; IT Act s.66D',
+  laws:'TRAI Directions 19 Nov & 16 Dec 2025 (TRAI Act 1997 s.13; TCCCPR 2018); BNS s.319; IT Act s.66D',
   loop:true,               // open hook / close hook (13 Dec 2026): the end cuts back to the hook
   cover:[0,3.2],
   coverSpec:{lines:[['YOUR BANK IS CALLING.',COL.white],['IS IT YOUR BANK?',COL.red]],
@@ -656,7 +657,7 @@ window.EPISODE={
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
     {id:'hook',fn:sHook,dur:6.6,min:3.6,voLead:0.1,title:'Your Bank Calling?',key:'Bank',
-     cap:'“I’m calling from your bank.” Really? At the end: the 4 digits that tell you the truth.',capKey:'bank.”|4|digits',
+     cap:'“I’m calling from your bank.” Really? At the end: the 4 digits that tell you.',capKey:'bank.”|4|digits',
      pops:[[0.05,520,0.1],[0.35,800,0.08],[2.0,700,0.06],[2.6,640,0.07],[2.75,680,0.07],[2.9,720,0.07],[3.05,760,0.08],[3.4,600,0.06]],impacts:[[0.05,0.85,14]],ring:[[0.0,2.4]],risers:[0.0,2.6],
      vo:'"मैं आपके bank से बोल रहा हूँ।" सच में? आख़िर में: वो चार digits, जो सच बता देंगे।'},
     {id:'myth',fn:sMyth,dur:5.4,min:4.6,voLead:0.15,title:'Myth vs Fact',key:'Myth',
@@ -665,7 +666,7 @@ window.EPISODE={
      vo:'Myth: bank किसी भी number से call कर सकता है — आम mobile number से भी।'},
     // RE-HOOK (10–15 s)
     {id:'twist',fn:sTwist,dur:6.4,min:4.6,voLead:0.15,title:'The Rule Changed',key:'Changed',
-     cap:'The twist: in 2026 the rule changed. Banks can no longer call you from just any number.',capKey:'changed.|twist:',
+     cap:'The twist: in 2026 the rule changed. Banks may no longer make service calls from just any number.',capKey:'changed.|twist:',
      stings:[0.02],impacts:[[0.05,0.9,16],[1.15,0.7,10],[3.9,0.6,8]],risers:[0.0],pops:[[0.4,600],[0.9,700],[1.3,640],[1.5,820,0.08],[2.2,680]],
      vo:'पर twist: दो हज़ार छब्बीस से rule बदल गया। अब bank, किसी भी number से call नहीं कर सकता।'},
     {id:'law',fn:sLaw,dur:7.0,min:6.4,voLead:0.15,title:'The Rule Says',key:'Rule',
@@ -674,7 +675,7 @@ window.EPISODE={
      vo:'TRAI का rule: bank के service calls, सिर्फ़ एक ख़ास series से — जो आम आदमी को मिलती ही नहीं।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:7.0,min:6.0,voLead:0.1,title:'Your Bank Calling?',key:'Bank',
-     cap:'The 4 digits: 1600. A bank’s service calls come from these. A “bank” on a mobile number? Hang up.',capKey:'1600.|hang',
+     cap:'The 4 digits: 1600. Bank service calls must come from these. A “bank” on a mobile? Hang up.',capKey:'1600.|hang',
      stings:[0.02],pops:[[1.2,700],[1.34,740],[1.48,780],[1.62,820,0.09],[2.6,620],[3.3,600],[3.55,660],[3.95,700],[4.2,900,0.08],[4.7,620]],impacts:[[1.25,0.95,16],[4.0,0.5,8]],risers:[0.4],
      vo:'वो चार digits: सोलह सौ — bank के service calls इन्हीं से। Mobile number से "bank"? काटिए।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
@@ -683,7 +684,7 @@ window.EPISODE={
      vo:'Call log देखिए, और ये अपने parents को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.8,min:0.8,voLead:99,title:'Your Bank Calling?',key:'Bank',
-     cap:'“I’m calling from your bank.” Really? At the end: the 4 digits that tell you the truth.',capKey:'bank.”|4|digits',
+     cap:'“I’m calling from your bank.” Really? At the end: the 4 digits that tell you.',capKey:'bank.”|4|digits',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();
