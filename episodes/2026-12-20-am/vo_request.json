@@ -16,15 +16,15 @@
   },
   {
    "scene": "law",
-   "text": "TRAI का direction: bank के service calls, सिर्फ़ एक ख़ास number series से — जो सिर्फ़ banks, financial companies और सरकार को मिलती है।"
+   "text": "TRAI का rule: bank के service calls, सिर्फ़ एक ख़ास series से — जो आम आदमी को मिलती ही नहीं।"
   },
   {
    "scene": "close",
-   "text": "वो चार digits: सोलह सौ। Bank के service calls, सोलह सौ से आते हैं। Mobile number से \"bank\"? Call काटिए।"
+   "text": "वो चार digits: सोलह सौ — bank के service calls इन्हीं से। Mobile number से \"bank\"? काटिए।"
   },
   {
    "scene": "outro",
-   "text": "अपना call log देखिए, और ये video अपने parents को भेजिए।"
+   "text": "Call log देखिए, और ये अपने parents को भेजिए।"
   },
   {
    "scene": "loop",
