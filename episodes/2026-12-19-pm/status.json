@@ -7,14 +7,14 @@
   "audience": "Everyday families and UPI users who could lose money online, and their parents; second: law students; send line: your parents",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-18T20:53:59+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-19T20:01:27+05:30",
+  "media_id": "18105271856549282",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 38.9,
   "cover": "A: SCAMMED? POLICE SAY / “NOT OUR AREA.” (cover.jpg, = the open hook); B “NOT OUR AREA”? / SAY THESE 2 WORDS. and C YOUR COMPLAINT. / ANY POLICE STATION. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg)",
-  "note": "Evening build 18 Dec 2026 (6:40 PM run). No planned row for 19 Dec 7 AM (Saturday = Know Your Rights); trend scan 24/25: Maharashtra MoS Home on Zero FIR for cyber frauds above ₹5 lakh (UNI, 17 Dec 2026) + BNSS s.173(1) (trends.md). Facts verified (sources.md). Voice: three takes (take 2 shortened the open hook so the payoff is promised inside 4 s; take 3 tied the s.173 line to the fraud — a cognizable offence — after the independent fact-check; hooks never cut, voice not sped up); 38.9 s; re-hook 11.7 s; answer 'Zero FIR' ≈ 29.4 s (≈ 9.5 s from the end). Caption made exact after the fact-check (s.173(4) by post, then the Magistrate; e-Zero FIR in 18 states/UTs, limit varies). Built and passed the pre-post checklist 2026-12-18T19:12+05:30. | Review emailed 18 Dec 2026, 7:11 PM IST, evening build (thread 1a28962fb9c643e0), asking for POST. | Owner's email reply (1a289b43ceb5aea9, 18 Dec 2026, 8:40 PM IST): \"Post tomorrow evening\" — approved and moved to the 8:00 PM Sat 19 Dec slot (folder episodes/2026-12-19-am → episodes/2026-12-19-pm).",
+  "note": "Evening build 18 Dec 2026 (6:40 PM run). No planned row for 19 Dec 7 AM (Saturday = Know Your Rights); trend scan 24/25: Maharashtra MoS Home on Zero FIR for cyber frauds above ₹5 lakh (UNI, 17 Dec 2026) + BNSS s.173(1) (trends.md). Facts verified (sources.md). Voice: three takes (take 2 shortened the open hook so the payoff is promised inside 4 s; take 3 tied the s.173 line to the fraud — a cognizable offence — after the independent fact-check; hooks never cut, voice not sped up); 38.9 s; re-hook 11.7 s; answer 'Zero FIR' ≈ 29.4 s (≈ 9.5 s from the end). Caption made exact after the fact-check (s.173(4) by post, then the Magistrate; e-Zero FIR in 18 states/UTs, limit varies). Built and passed the pre-post checklist 2026-12-18T19:12+05:30. | Review emailed 18 Dec 2026, 7:11 PM IST, evening build (thread 1a28962fb9c643e0), asking for POST. | Owner's email reply (1a289b43ceb5aea9, 18 Dec 2026, 8:40 PM IST): \"Post tomorrow evening\" — approved and moved to the 8:00 PM Sat 19 Dec slot (folder episodes/2026-12-19-am → episodes/2026-12-19-pm). | Posted 19 Dec 2026, 8:01 PM IST (Run B, 8:00 PM slot), tagged adv.shivashankar.",
   "review_thread_id": "1a28962fb9c643e0",
   "review_message_ids": [
     "1a28962fb9c643e0",
@@ -24,5 +24,6 @@
     "1a289b43ceb5aea9"
   ],
   "reminder_sent": false,
-  "rescheduled_from": "2026-12-19-am"
+  "rescheduled_from": "2026-12-19-am",
+  "permalink": "https://www.instagram.com/reel/DhIjA5xJH-I/"
 }
