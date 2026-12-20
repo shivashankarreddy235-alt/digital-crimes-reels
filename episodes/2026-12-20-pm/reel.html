@@ -549,9 +549,9 @@ function sHook(lt,D){ctx.save();push(lt,D,0.05);hookArt(lt);ctx.restore();
 // ---- 2: how it started — AI chat search → a link with a "SEBI number" → a WhatsApp group of 98 → the app ----
 const NODES=[
   {x:80, y:500,t:0.2,ic:iChat, head:'AI CHAT SEARCH', sub:'“Stock market tips?”'},
-  {x:560,y:700,t:1.3,ic:iLinkIcon,head:'A TRADING LINK',sub:'“SEBI Reg. No. IN•••••”'},
-  {x:80, y:900,t:2.6,ic:iGroup,head:'WHATSAPP GROUP',sub:'98 members · “institutional trades”'},
-  {x:560,y:1100,t:3.8,ic:iChart,head:'A TRADING APP',sub:'profit on screen ▲'}];
+  {x:560,y:700,t:1.4,ic:iLinkIcon,head:'A TRADING LINK',sub:'“SEBI Reg. No. IN•••••”'},
+  {x:80, y:900,t:3.1,ic:iGroup,head:'WHATSAPP GROUP',sub:'98 members · “institutional trades”'},
+  {x:560,y:1100,t:4.2,ic:iChart,head:'A TRADING APP',sub:'profit on screen ▲'}];
 function node(n,lt,i){const e=eOut(p(lt,n.t,0.35));if(e<=0)return;const w=440,h=150;ctx.save();ctx.globalAlpha*=e;ctx.translate(0,(1-e)*18);
   const hot=i===1;panel(n.x,n.y,w,h,{edge:hot?'rgba(255,182,39,0.6)':'rgba(255,255,255,0.22)',fill:'#17191e',lw:hot?3:2});
   ctx.fillStyle=hot?'rgba(255,182,39,0.14)':'rgba(255,255,255,0.06)';ctx.beginPath();ctx.arc(n.x+78,n.y+h/2,46,0,7);ctx.fill();n.ic(n.x+78,n.y+h/2,30,hot?AMB:WH);
@@ -567,7 +567,7 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.03);
     if(k>=1){const q=((lt-B.t)*0.9)%1;coin(x0,y0,x1,y1,eInOut(q),i===2?GRN:RED,7);}}
   NODES.forEach((n,i)=>node(n,lt,i));
   // the SEBI number "looked real"
-  const lr=eOut(p(lt,2.0,0.3));if(lr>0)pill(780,885,'LOOKED REAL',AMB,{size:20,ls:3,fillA:'2a',alpha:lr});
+  const lr=eOut(p(lt,2.3,0.3));if(lr>0)pill(780,885,'LOOKED REAL',AMB,{size:20,ls:3,fillA:'2a',alpha:lr});
   ctx.restore();
   sub('DRAMATISED · steps as reported in the Hyderabad case, 19 Dec 2026 · no real app or link shown',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
@@ -616,8 +616,8 @@ function sTrap(lt,D){ctx.save();push(lt,D,0.02);
   sub('SEBI press release 76/2026 · reported case: ₹2 lakh paid out first, ₹18 lakh demanded “to release” the balance',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — "Is the profit real? The one check: SEBI Check." Then the check screen (one-minute check) ----
-const T_ANS=2.4;   // the voice reaches "SEBI Check" (the hidden card opens)
-const T_CHK=4.4;   // the check screen slides in
+const T_ANS=2.5;   // the voice reaches "SEBI Check" (the hidden card opens)
+const T_CHK=3.9;   // the check screen slides in
 function resRow(x,y,w,id,label,ok,a){if(a<=0)return;const h=104;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*-30,0);
   rr(x,y,w,h,22);ctx.fillStyle=ok?'rgba(53,242,154,0.08)':'rgba(255,59,78,0.08)';ctx.fill();stroke(ok?GRN:RED,3);ctx.stroke();
   txt(id,x+34,y+46,{size:fit(id,700,MONO,w-170,32),weight:700,font:MONO,color:WH});
@@ -691,24 +691,24 @@ window.EPISODE={
      cap:'Your trading app shows a profit. Is it real? At the end: the one check before you pay.',capKey:'real?|check',
      pops:[[0.05,520,0.1],[0.6,660,0.06],[1.2,700,0.06],[1.5,740,0.06],[2.0,700,0.06],[2.2,620,0.08],[2.6,600,0.06]],impacts:[[0.05,0.85,14]],risers:[0.0,2.2],
      vo:'आपका trading app profit दिखा रहा है — असली है? आख़िर में: पैसा भेजने से पहले का वो एक check।'},
-    {id:'trail',fn:sTrail,dur:6.0,min:4.8,voLead:0.15,title:'How It Started',key:'Started',
-     cap:'It started with an AI chat search: a link with a SEBI number, then a WhatsApp group of 98.',capKey:'AI|98.',
-     stings:[0.02],pops:[[0.2,560],[1.3,620],[2.0,760,0.07],[2.6,680],[3.8,740]],impacts:[[3.8,0.6,8]],
-     vo:'शुरुआत एक AI chat search से: एक link, उस पर सेबी number, फिर अट्ठानवे लोगों का WhatsApp group।'},
+    {id:'trail',fn:sTrail,dur:6.0,min:5.0,voLead:0.15,title:'How It Started',key:'Started',
+     cap:'An AI chat search, a link with a SEBI number, then a WhatsApp group.',capKey:'AI|WhatsApp',
+     stings:[0.02],pops:[[0.2,560],[1.4,620],[2.3,760,0.07],[3.1,680],[4.2,740]],impacts:[[4.2,0.6,8]],
+     vo:'एक AI chat search, एक link — उस पर सेबी number — फिर WhatsApp group।'},
     // RE-HOOK (10–15 s)
     {id:'case',fn:sCase,dur:6.6,min:4.6,voLead:0.15,title:'This Week',key:'Week',
-     cap:'And it came to light this week: a retired father and his daughter in Hyderabad lost ₹15.35 lakh.',capKey:'week:|₹15.35',
+     cap:'And this came to light this week: a retired father and daughter in Hyderabad lost ₹15.35 lakh.',capKey:'week:|₹15.35',
      stings:[0.02],impacts:[[0.05,0.9,16],[1.75,0.7,10],[3.6,0.6,8]],risers:[0.0],pops:[[0.45,600],[2.4,680],[3.1,640]],
-     vo:'और ये इसी हफ़्ते सामने आया: Hyderabad में एक retired पिता और बेटी के, पंद्रह लाख पैंतीस हज़ार रुपये गए।'},
+     vo:'और ये इसी हफ़्ते सामने आया: Hyderabad में retired पिता-बेटी के, पंद्रह लाख पैंतीस हज़ार गए।'},
     {id:'trap',fn:sTrap,dur:7.2,min:6.0,voLead:0.15,title:'The Trap',key:'Trap',
      cap:'First ₹2 lakh was paid out, then they demanded more. SEBI: such apps show money that was never invested.',capKey:'more.|never',
      stings:[0.02],impacts:[[1.3,0.8,12],[1.9,0.6,8]],pops:[[0.15,560],[0.5,820,0.07],[1.3,640],[2.9,600],[5.0,660]],typing:[[3.1,5.0]],
-     vo:'पहले दो लाख निकलने दिए, फिर और माँगे। सेबी की चेतावनी: ऐसे apps वो पैसा दिखाते हैं, जो invest हुआ ही नहीं।'},
+     vo:'पहले दो लाख निकलने दिए, फिर और माँगे। सेबी: ऐसे apps वो पैसा दिखाते हैं, जो invest हुआ ही नहीं।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:8.0,min:6.6,voLead:0.1,title:'Profit Real?',key:'Real?',
-     cap:'Is the profit real? The one check: SEBI Check. Before you pay, see if the account is a registered broker’s.',capKey:'SEBI|Check.',
-     stings:[0.02],pops:[[0.1,600],[2.4,700],[2.55,760],[2.7,820,0.09],[4.4,600],[4.6,660],[5.0,700],[5.4,900,0.08],[5.8,620]],impacts:[[2.45,0.95,16],[5.4,0.5,8]],risers:[0.6],
-     vo:'तो, profit असली है? वो एक check: सेबी Check — पैसा भेजने से पहले देखिए, account किसी registered broker का है या नहीं।'},
+    {id:'close',fn:sClose,dur:7.4,min:6.0,voLead:0.1,title:'Profit Real?',key:'Real?',
+     cap:'Is the profit real? The one check: SEBI Check. Check the account before you pay.',capKey:'SEBI|Check.',
+     stings:[0.02],pops:[[0.1,600],[2.5,700],[2.65,760],[2.8,820,0.09],[3.9,600],[4.1,660],[4.5,700],[4.9,900,0.08],[5.3,620]],impacts:[[2.55,0.95,16],[4.9,0.5,8]],risers:[0.6],
+     vo:'तो, profit असली है? वो एक check: सेबी Check — पैसा भेजने से पहले, account जाँचिए।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to whoever in your family puts money into shares.',capKey:'shares.',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
