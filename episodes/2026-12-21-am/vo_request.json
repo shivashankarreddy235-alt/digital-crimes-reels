@@ -12,7 +12,7 @@
   },
   {
    "scene": "case",
-   "text": "पर गलती bank के system में हो तो? इसी हफ़्ते, एक bank के server से चार दिन में साढ़े बानवे करोड़ निकले।"
+   "text": "पर पैसा bank के अपने system से निकल जाए तो? पिछले हफ़्ते यही हुआ: चार दिन में, साढ़े बानवे करोड़।"
   },
   {
    "scene": "else",
@@ -20,7 +20,7 @@
   },
   {
    "scene": "close",
-   "text": "तो, bank hack हो जाए — कौन भरेगा? गलती bank की हो, तो report किया हो या नहीं — आपकी liability ज़ीरो। फिर भी, bank app में ‘Report fraud’ अभी ढूँढ लीजिए।"
+   "text": "तो, bank hack हो जाए — कौन भरेगा? गलती bank की हो, तो report किया हो या नहीं — आपकी liability ज़ीरो। फिर भी, अपने bank का ‘Report fraud’ option अभी ढूँढ लीजिए।"
   },
   {
    "scene": "outro",
