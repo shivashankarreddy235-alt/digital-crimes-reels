@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका trading app profit दिखा रहा है — असली है? आख़िर में: पैसा भेजने से पहले का वो एक check।"
+  },
+  {
+   "scene": "trail",
+   "text": "शुरुआत एक AI chat search से: एक link, उस पर सेबी number, फिर अट्ठानवे लोगों का WhatsApp group।"
+  },
+  {
+   "scene": "case",
+   "text": "और ये इसी हफ़्ते सामने आया: Hyderabad में एक retired पिता और बेटी के, पंद्रह लाख पैंतीस हज़ार रुपये गए।"
+  },
+  {
+   "scene": "trap",
+   "text": "पहले दो लाख निकलने दिए, फिर और माँगे। सेबी की चेतावनी: ऐसे apps वो पैसा दिखाते हैं, जो invest हुआ ही नहीं।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, profit असली है? वो एक check: सेबी Check — पैसा भेजने से पहले देखिए, account किसी registered broker का है या नहीं।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उसे भेजिए, जो आपके घर में shares में पैसा लगाता है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
