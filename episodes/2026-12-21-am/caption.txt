@@ -1,11 +1,11 @@
-Your bank gets hacked. Who pays?
+Your trading app's profit. Is it real?
 ⚖️ For educational purposes only. Not legal advice.
 
-RBI's rule: if money leaves your account through the bank's negligence or deficiency, your liability is zero, reported or not, and the bank must prove any fault was yours (RBI Directions 2025, paras 67, 75). From 1 Jan 2027, security breaches count as the bank's negligence (paras 4(20B), 76L). A breach elsewhere: zero if you tell the bank within 3 working days of its alert. Shared your OTP? Your loss until you report. Last week about ₹92.5 crore left corporate accounts through a bank's payments system (police: no money taken from ordinary citizens' accounts). Hacking: IT Act s.66.
+Reported 19 Dec: a retired father and daughter in Hyderabad lost ₹15.35 lakh after an AI chatbot search led to a trading link with a purported SEBI number, a WhatsApp group and an app showing profits. ₹2 lakh was paid out first; then more was demanded "to release" the balance. SEBI warns that such apps "display the supposedly invested funds" while the money goes to third-party accounts. Cheating by impersonation online is an offence (IT Act s.66D; BNS s.318(4)).
 
-Find your bank's "Report fraud" option now. Report at once: your bank, then 1930 / cybercrime.gov.in.
+Before you pay, check the bank account or UPI ID on SEBI Check (siportal.sebi.gov.in or the Saarthi app). Asked to pay to withdraw? Stop. 1930 / cybercrime.gov.in.
 
 Save this and send it to someone who needs it.
 Voiceover: AI-generated.
 
-#CyberCrime #CyberSecurityAwareness #CyberFraud #OnlineSafety #DigitalCrimes
+#Fraud #CyberSecurityAwareness #InvestmentScam #CyberSafety #DigitalCrimes

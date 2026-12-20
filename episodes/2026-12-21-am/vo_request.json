@@ -4,27 +4,27 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "आपका bank hack हो जाए — पैसा कौन भरेगा? आख़िर में: RBI का जवाब।"
+   "text": "आपका trading app profit दिखा रहा है — असली है? आख़िर में: पैसा भेजने से पहले का वो एक check।"
   },
   {
-   "scene": "fault",
-   "text": "जवाब इस पर है: गलती किसकी? OTP आपने दिया — तो report करने तक नुकसान आपका।"
+   "scene": "trail",
+   "text": "एक AI chat search, एक link — उस पर सेबी number — फिर WhatsApp group।"
   },
   {
    "scene": "case",
-   "text": "पर पैसा bank के अपने system से निकल जाए तो? पिछले हफ़्ते यही हुआ: चार दिन में, साढ़े बानवे करोड़।"
+   "text": "और ये इसी हफ़्ते सामने आया: Hyderabad में retired पिता-बेटी के, पंद्रह लाख पैंतीस हज़ार गए।"
   },
   {
-   "scene": "else",
-   "text": "न आपकी गलती, न bank की? तीन working days में बताइए — liability ज़ीरो।"
+   "scene": "trap",
+   "text": "पहले दो लाख निकलने दिए, फिर और माँगे। सेबी: ऐसे apps वो पैसा दिखाते हैं, जो invest हुआ ही नहीं।"
   },
   {
    "scene": "close",
-   "text": "तो, bank hack हो जाए — कौन भरेगा? गलती bank की हो, तो report किया हो या नहीं — आपकी liability ज़ीरो। फिर भी, अपने bank का ‘Report fraud’ option अभी ढूँढ लीजिए।"
+   "text": "तो, profit असली है? वो एक check: सेबी Check — पैसा भेजने से पहले, account जाँचिए।"
   },
   {
    "scene": "outro",
-   "text": "ये उसे भेजिए, जो घर का bank account संभालता है।"
+   "text": "ये उसे भेजिए, जो आपके घर में shares में पैसा लगाता है।"
   },
   {
    "scene": "loop",
