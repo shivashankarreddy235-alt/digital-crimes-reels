@@ -588,23 +588,23 @@ function sFault(lt,D){ctx.save();push(lt,D,0.025);
   sub('RBI rule on unauthorised e-banking transactions (first issued 6 Jul 2017)',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — it happened this week: about ₹92.5 crore out through a bank's own system (the data card) ----
-const T_Q=0.0,T_DC=2.7,T_STRIP=4.8,T_POL=6.9,T_REV=7.6;
+const T_Q=0.0,T_DC=2.7,T_STRIP=4.4,T_POL=5.9,T_REV=6.6;
 function sCase(lt,D){ctx.save();push(lt,D,0.022);
   // beat 0: the question as a new visual — the bank's own system, alarm on
   const q=1-eOut(p(lt,T_DC-0.25,0.35));if(q>0){ctx.save();ctx.globalAlpha*=q;const cx=540,cy=820;
     for(let k=0;k<2;k++){const ph=(lt*0.9+k/2)%1;ctx.save();ctx.globalAlpha*=(1-ph)*0.5;stroke(RED,4);ctx.beginPath();ctx.arc(cx,cy,130+ph*110,0,7);ctx.stroke();ctx.restore();}
     iServer(cx,cy,150,'rgba(255,255,255,0.65)',lt,true);txt('THE BANK’S OWN SYSTEM?',cx,cy+230,{size:40,weight:900,ls:2,color:WH,align:'center'});ctx.restore();}
   const h=eOut(p(lt,T_DC-0.2,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'IT HAPPENED LAST WEEK',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
-  const k=p(lt,T_DC+0.2,4.2);
+  const k=p(lt,T_DC+0.2,3.7);
   dataCard(80,530,920,330,{value:'₹'+(92.54*eOut(k)).toFixed(2)+' crore',label:'taken from corporate accounts through a bank’s online payments system, in 4 days (14–17 Dec)',
-    source:'Reported: PTI, 20 Dec 2026 · Pune Police FIR · investigation on',c:RED,alpha:eOut(p(lt,T_DC,0.35)),size:120,labelSize:32});
+    source:'Reported: PTI, Outlook India, 20 Dec 2026 · Pune Police FIR · investigation on',c:RED,alpha:eOut(p(lt,T_DC,0.35)),size:120,labelSize:32});
   // strip: 1,113 transactions · 57 banks
   const s=eOut(p(lt,T_STRIP,0.35));if(s>0){ctx.save();ctx.globalAlpha*=s;ctx.translate(0,(1-s)*14);
     panel(80,885,450,110,{fill:'#16181c'});txt('1,113',110,955,{size:52,weight:900,font:DISP,color:WH});txt('transactions',265,952,{size:28,weight:700,color:DIM});
     panel(550,885,450,110,{fill:'#16181c'});txt('57',580,955,{size:52,weight:900,font:DISP,color:WH});txt('banks received it',660,952,{size:28,weight:700,color:DIM});ctx.restore();}
   // police: ordinary citizens' accounts not hit
   const pl=eOut(p(lt,T_POL,0.3));if(pl>0){ctx.save();ctx.globalAlpha*=pl;rr(80,1020,920,74,37);ctx.fillStyle='rgba(53,242,154,0.10)';ctx.fill();stroke('rgba(53,242,154,0.6)',2);ctx.stroke();
-    iCheck(122,1057,22,GRN);const t='Police: no money taken from ordinary citizens’ accounts (Outlook India)';txt(t,156,1068,{size:fit(t,700,BODY,820,29),weight:700,color:WH});ctx.restore();}
+    iCheck(122,1057,22,GRN);const t='Police: no money taken from ordinary citizens’ accounts';txt(t,156,1068,{size:fit(t,700,BODY,820,29),weight:700,color:WH});ctx.restore();}
   // the turn: one account holder — reversed in full
   const r=eOut(p(lt,T_REV,0.3));if(r>0){ctx.save();ctx.globalAlpha*=r;ctx.translate(0,(1-r)*16);panel(80,1115,920,190,{edge:'rgba(53,242,154,0.55)',fill:'rgba(53,242,154,0.06)',lw:3});
     txt('ONE ACCOUNT HOLDER',120,1164,{size:24,weight:900,ls:4,color:GRN});
@@ -651,7 +651,7 @@ function lawCardRBI(x,y,w,h,lt,a,compact=false,zk=1){if(a<=0)return;ctx.save();c
   else{ctx.fillStyle='rgba(255,255,255,0.16)';rr(x+380,y+186,200,60,14);ctx.fill();}
   if(!compact){txt('The bank must prove any fault was yours.',x+50,y+298,{size:fit('The bank must prove any fault was yours.',700,BODY,w-100,30),weight:700,color:DIM});
     const s2='From 1 Jan 2027: security breaches count as the bank’s negligence.';txt(s2,x+50,y+340,{size:fit(s2,700,BODY,w-100,28),weight:700,color:GRN});
-    const s3='RBI Directions 2025, paras 67(1), 75 (first issued 2017) · from 1 Jan 2027, paras 76L, 76K, 4(20B)(v)';txt(s3,x+50,y+h-18,{size:fit(s3,500,BODY,w-100,22),weight:500,color:DIM});}
+    const s3='RBI Directions 2025, paras 67(1), 75 · from 1 Jan 2027: 76L, 76K, 4(20B)(v)';txt(s3,x+50,y+h-18,{size:fit(s3,500,BODY,w-100,22),weight:500,color:DIM});}
   ctx.restore();}
 // the one-minute check: find "Report fraud" in your bank app (generic mock)
 function reportScreen(x,y,w,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);const h=400;
@@ -666,7 +666,7 @@ function reportScreen(x,y,w,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;c
   // ring the Report fraud tile
   const rg=eOut(p(lt,0.7,0.35));if(rg>0){const tx=x+40+3*(tw+18);ctx.save();ctx.globalAlpha*=rg*(0.6+0.4*Math.sin(lt*6));stroke(RED,5);ctx.shadowColor=RED;ctx.shadowBlur=18;rr(tx-10,ty-10,tw+20,th+20,28);ctx.stroke();ctx.restore();}
   const f=eOut(p(lt,1.0,0.3));if(f>0){ctx.save();ctx.globalAlpha*=f;
-    para('Find it now, before you need it. RBI: banks must take fraud reports 24x7, with a link on the website’s home page (in the app too, from 2027).',x+40,y+312,w-80,{size:26,weight:700,lh:34,color:WH});ctx.restore();}
+    para('Find it now. RBI: 24x7 fraud reporting, with a link on the bank’s website home page (app too, from 2027).',x+40,y+318,w-80,{size:27,weight:700,lh:36,color:WH});ctx.restore();}
   ctx.restore();}
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const op=eOut(p(lt,T_ANS,0.45));const mv=eInOut(p(lt,T_CHK-0.25,0.5));
@@ -699,7 +699,7 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   logoMark(540,1048,46,a);
   const da=eOut(p(lt,0.1,0.3));
   txt('Legal awareness only · Not legal advice',540,1150,{size:34,weight:700,color:WH,align:'center',alpha:da});
-  const l='Law cited: RBI Directions 2025, paras 67, 75 (from 2017) · from 1 Jan 2027, paras 4(20B), 76K–76M · IT Act s.66';
+  const l='Law cited: RBI Directions 2025, paras 67, 75 · from 1 Jan 2027: 4(20B), 76K–76M · IT Act s.66';
   txt(l,540,1196,{size:fit(l,500,BODY,940,24),weight:500,color:DIM,align:'center',alpha:da});
   txt('Cyber fraud: your bank + 1930 · cybercrime.gov.in',540,1236,{size:26,weight:600,color:DIM,align:'center',alpha:da});
   pill(540,1302,'FOLLOW · A NEW CYBER CASE EVERY DAY',RED,{size:22,ls:2,fillA:'33',alpha:eOut(p(lt,0.4,0.3))});}
@@ -730,9 +730,9 @@ window.EPISODE={
      stings:[0.02],pops:[[0.15,560],[0.4,600],[0.65,640],[2.7,700],[4.0,420,0.08],[4.9,880,0.07]],impacts:[[4.0,0.6,8]],
      vo:'जवाब इस पर है: गलती किसकी? OTP आपने दिया — तो report करने तक नुकसान आपका।'},
     // RE-HOOK (10–15 s)
-    {id:'case',fn:sCase,dur:9.6,min:9.6,voLead:0.15,title:'Last Week',key:'Week',
+    {id:'case',fn:sCase,dur:8.6,min:8.6,voLead:0.15,title:'Last Week',key:'Week',
      cap:'But what if money leaves through the bank’s own system? Last week it did: ₹92.5 crore in 4 days.',capKey:'own|₹92.5',
-     stings:[0.02],impacts:[[0.05,0.9,16],[2.8,0.8,12],[8.1,0.7,10]],risers:[0.0,6.4],pops:[[2.7,600],[4.8,640],[5.0,680],[6.9,760,0.07],[7.6,820,0.08],[8.1,900,0.09]],
+     stings:[0.02],impacts:[[0.05,0.9,16],[2.8,0.8,12],[7.1,0.7,10]],risers:[0.0,5.4],pops:[[2.7,600],[4.4,640],[4.6,680],[5.9,760,0.07],[6.6,820,0.08],[7.1,900,0.09]],
      vo:'पर पैसा bank के अपने system से निकल जाए तो? पिछले हफ़्ते यही हुआ: चार दिन में, साढ़े बानवे करोड़।'},
     {id:'else',fn:sElse,dur:5.8,min:4.8,voLead:0.15,title:'Whose Fault?',key:'Fault?',
      cap:'Not your fault, not the bank’s? Tell the bank within 3 working days: zero liability.',capKey:'days:|zero',
