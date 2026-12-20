@@ -569,7 +569,7 @@ const personIc=(cx,cy,s,c)=>avatar(cx,cy+s*0.35,s*1.0,c,1);
 const bankIc=(cx,cy,s,c)=>iBank(cx,cy+s*0.1,s*0.95,c);
 
 // ---- 2: whose fault decides it — YOU shared the OTP: your loss until you report ----
-const T_YOU=2.3,T_LOSS=3.4,T_AFTER=5.0;
+const T_YOU=2.7,T_LOSS=4.0,T_AFTER=4.9;
 function sFault(lt,D){ctx.save();push(lt,D,0.025);
   const y1=470,h1=330;
   lane(y1,h1,personIc,'YOU','shared the OTP or PIN',RED,eOut(p(lt,0.15,0.3)),{hot:lt>T_YOU,iy:80,subW:700});
@@ -588,7 +588,7 @@ function sFault(lt,D){ctx.save();push(lt,D,0.025);
   sub('RBI rule on unauthorised e-banking transactions (6 Jul 2017), para 7(i)',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — it happened this week: about ₹92.5 crore out through a bank's own system (the data card) ----
-const T_Q=0.0,T_DC=2.2,T_STRIP=4.8,T_POL=6.9,T_REV=7.6;
+const T_Q=0.0,T_DC=2.7,T_STRIP=4.8,T_POL=6.9,T_REV=7.6;
 function sCase(lt,D){ctx.save();push(lt,D,0.022);
   // beat 0: the question as a new visual — the bank's own system, alarm on
   const q=1-eOut(p(lt,T_DC-0.25,0.35));if(q>0){ctx.save();ctx.globalAlpha*=q;const cx=540,cy=820;
@@ -615,7 +615,7 @@ function sCase(lt,D){ctx.save();push(lt,D,0.022);
   sub(lt<T_REV?'Bank of Maharashtra case · reported facts only · no accused named':'BCCI statement, 20 Dec 2026: the bank “reversed the entire amount” · “no financial loss”',1372,eOut(p(lt,0.5,0.3)),{size:20,maxW:960});}
 
 // ---- 4: SOMEONE ELSE — a breach elsewhere: tell the bank within 3 working days → zero ----
-const T_ELSE=0.4,T_DAYS=1.8,T_ZERO=3.8;
+const T_ELSE=0.4,T_DAYS=1.95,T_ZERO=3.8;
 function sElse(lt,D){ctx.save();push(lt,D,0.02);
   lane(470,160,personIc,'YOU','shared the OTP: your loss until you report',RED,0.55,{subW:700});
   lane(660,160,bankIc,'THE BANK','a lapse in its own system',RED,1,{});
@@ -725,16 +725,16 @@ window.EPISODE={
      vo:'आपका bank hack हो जाए — पैसा कौन भरेगा? आख़िर में: RBI का जवाब।'},
     {id:'fault',fn:sFault,dur:6.4,min:5.6,voLead:0.15,title:'Whose Fault?',key:'Fault?',
      cap:'It depends on whose fault it is. You shared the OTP? Your loss, until you report.',capKey:'fault|report.',
-     stings:[0.02],pops:[[0.15,560],[0.4,600],[0.65,640],[2.3,700],[3.4,420,0.08],[5.0,880,0.07]],impacts:[[3.4,0.6,8]],
+     stings:[0.02],pops:[[0.15,560],[0.4,600],[0.65,640],[2.7,700],[4.0,420,0.08],[4.9,880,0.07]],impacts:[[4.0,0.6,8]],
      vo:'जवाब इस पर है: गलती किसकी? OTP आपने दिया — तो report करने तक नुकसान आपका।'},
     // RE-HOOK (10–15 s)
     {id:'case',fn:sCase,dur:9.6,min:9.6,voLead:0.15,title:'This Week',key:'Week',
      cap:'But if the fault is in the bank’s system? This week, about ₹92.5 crore left one bank in 4 days.',capKey:'bank’s|₹92.5',
-     stings:[0.02],impacts:[[0.05,0.9,16],[2.3,0.8,12],[8.1,0.7,10]],risers:[0.0,6.4],pops:[[2.2,600],[4.8,640],[5.0,680],[6.9,760,0.07],[7.6,820,0.08],[8.1,900,0.09]],
+     stings:[0.02],impacts:[[0.05,0.9,16],[2.8,0.8,12],[8.1,0.7,10]],risers:[0.0,6.4],pops:[[2.7,600],[4.8,640],[5.0,680],[6.9,760,0.07],[7.6,820,0.08],[8.1,900,0.09]],
      vo:'पर गलती bank के system में हो तो? इसी हफ़्ते, एक bank के server से चार दिन में साढ़े बानवे करोड़ निकले।'},
     {id:'else',fn:sElse,dur:5.8,min:4.8,voLead:0.15,title:'Whose Fault?',key:'Fault?',
      cap:'Not your fault, not the bank’s? Tell the bank within 3 working days: zero liability.',capKey:'days:|zero',
-     stings:[0.02],pops:[[0.05,560],[1.8,640],[3.8,880,0.09],[4.4,600]],impacts:[[3.8,0.6,8]],
+     stings:[0.02],pops:[[0.05,560],[1.95,640],[3.8,880,0.09],[4.4,600]],impacts:[[3.8,0.6,8]],
      vo:'न आपकी गलती, न bank की? तीन working days में बताइए — liability ज़ीरो।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:10.4,min:9.4,voLead:0.1,title:'Who Pays?',key:'Pays?',
