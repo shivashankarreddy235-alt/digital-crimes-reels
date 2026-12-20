@@ -7,14 +7,14 @@
   "audience": "Everyone with a bank account, above all parents and senior citizens, reached through their children; second: everyday UPI users; send line: your parents",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-20T21:55:00+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-20T21:54:14+05:30",
+  "media_id": "18127603645935303",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 37.4,
   "cover": "A: YOUR BANK IS CALLING. / IS IT YOUR BANK? (cover.jpg, = the open hook); B “I'M FROM YOUR BANK.” / CHECK 4 DIGITS. and C BANK CALLS FROM / ANY NUMBER? MYTH. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer_tie (not used since 17 Dec)",
-  "note": "Evening build 19 Dec 2026 (6:40 PM run). No planned row for 20 Dec 7 AM (Sunday = Myth vs Fact); trend scan 23/25: TRAI's 1600 series for banks' service calls, fresh peg TRAI's 27 Nov 2026 1601 Phase-II (trends.md). Facts verified (sources.md). Voice: two takes (take 1 ran 44.7 s with the answer ≈ 12.7 s from the end; law and close lines shortened, hooks kept, voice not sped up); 37.4 s; re-hook 12.0 s; answer 'सोलह सौ' ≈ 27 s (≈ 10 s from the end). Independent fact-check before review: on-screen 1600 row changed from 'Your bank ✓' to 'Registered finance / govt line' (a 1600 call shows a registered line, not that it is your bank); insurers' date credited to the 16 Dec 2025 Direction; caption scope made exact. Built and passed the pre-post checklist 2026-12-19T19:15+05:30. | Review emailed 19 Dec 2026, 7:18 PM IST, evening build (thread 1a28e8f359fb8084), asking for POST. | Owner's email reply (1a294298fe439391, 20 Dec 2026, 9:24 PM IST, after the 7:00 AM slot): \"Post now\" — approved; publishing now (same date).",
+  "note": "Evening build 19 Dec 2026 (6:40 PM run). No planned row for 20 Dec 7 AM (Sunday = Myth vs Fact); trend scan 23/25: TRAI's 1600 series for banks' service calls, fresh peg TRAI's 27 Nov 2026 1601 Phase-II (trends.md). Facts verified (sources.md). Voice: two takes (take 1 ran 44.7 s with the answer ≈ 12.7 s from the end; law and close lines shortened, hooks kept, voice not sped up); 37.4 s; re-hook 12.0 s; answer 'सोलह सौ' ≈ 27 s (≈ 10 s from the end). Independent fact-check before review: on-screen 1600 row changed from 'Your bank ✓' to 'Registered finance / govt line' (a 1600 call shows a registered line, not that it is your bank); insurers' date credited to the 16 Dec 2025 Direction; caption scope made exact. Built and passed the pre-post checklist 2026-12-19T19:15+05:30. | Review emailed 19 Dec 2026, 7:18 PM IST, evening build (thread 1a28e8f359fb8084), asking for POST. | Owner's email reply (1a294298fe439391, 20 Dec 2026, 9:24 PM IST, after the 7:00 AM slot): \"Post now\" — approved; publishing now (same date). | Posted 20 Dec 2026, 9:54 PM IST (Run C, after the owner's \"Post now\"), tagged adv.shivashankar.",
   "review_thread_id": "1a28e8f359fb8084",
   "review_message_ids": [
     "1a28e8f359fb8084",
@@ -23,5 +23,6 @@
   "handled_reply_ids": [
     "1a294298fe439391"
   ],
-  "reminder_sent": true
+  "reminder_sent": true,
+  "permalink": "https://www.instagram.com/reel/DhLUudeC9il/"
 }
