@@ -17,8 +17,9 @@
   "note": "Morning build 20 Dec 2026 (9:40 AM run, Sunday). No planned row for 20 Dec 8 PM (Sunday = This Week in Cyber Crime); trend scan 23/25: the Hyderabad AI-chatbot trading-app case reported 19 Dec + Cyberabad 2026 figures (trends.md). Facts verified (sources.md); BNS s.319 dropped (bare text not reachable). Voice: two takes (take 1 ran ≈ 47.6 s with the re-hook at 15.8 s; middle lines cut, hooks kept, voice not sped up); 40.1 s; re-hook 14.1 s; answer 'सेबी Check' ≈ 31.6 s (≈ 8.5 s from the end). Sunday learning loop written to content/insights.md first. Built and passed the pre-post checklist 2026-12-20T10:10+05:30. | Review emailed 20 Dec 2026, 10:12 AM IST, morning build (thread 1a291be25df47a96), asking for POST.",
   "review_thread_id": "1a291be25df47a96",
   "review_message_ids": [
-    "1a291be25df47a96"
+    "1a291be25df47a96",
+    "1a293d43529c769e"
   ],
   "handled_reply_ids": [],
-  "reminder_sent": false
+  "reminder_sent": true
 }
