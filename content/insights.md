@@ -3,6 +3,63 @@
 Written by the Sunday 9:40 AM build run (strategy doc, trend scan step 7). Source: Windsor.ai `get_data`,
 connector `instagram`, account 17841412954133912. Newest week first.
 
+## Week of 13–20 Dec 2026 (pulled Sun 20 Dec 2026, 9:50 AM IST)
+
+Windsor returned live data (no cache age). Every reel this week used the open hook / close hook format ("OH/CH",
+owner's instruction, 13 Dec 2026). Reels missing from the week: none built for 14 Dec or the 15 Dec 7 AM slot; EP43
+(17 Dec pm) was never approved, so never posted; EP47 (20 Dec 7 AM) was not approved by its slot. EP46 was under a day
+old when pulled. Instagram's per-reel follows field came back empty for every reel. Targets (Reach fixes, 25 Nov):
+skip rate under 50%, average watch over 15 s.
+
+| EP | Posted | Slot | Series | OH/CH | Reach | Views | Skip rate (first 3 s) | Avg watch | Likes | Saves | Shares | Open hook | Re-hook (new visual) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 38 | Sun 13, 7:00 AM | am | Myth vs Fact | yes | 435 | 511 | 70.2% | 5.6 s | 6 | 5 | 2 | Your son calls, crying: "Ma, I'm in police custody." | 11.1 s: "And it really happened" — ₹18.5 lakh data card |
+| 39 | Tue 15, 6:52 PM | pm (13 Dec) | This Week in Cyber Crime | yes | 326 | 418 | 68.2% | 6.3 s | 11 | 0 | 0 | Your money's gone. Can police find who took it? | 14.9 s: 61 arrested this week (data card) |
+| 40 | Wed 16, 8:52 AM | am | Know Your Rights | yes | 343 | 434 | 68.0% | 6.8 s | 4 | 3 | 3 | Your Instagram account disabled? Is it over? | 11.8 s: Delhi HC quote card |
+| 41 | Wed 16, 8:53 PM | pm | Corporate Cyber Brief | yes | 352 | 428 | 73.9% | 4.3 s | 4 | 0 | 1 | A tax notice in your inbox. Real or fake? | 13.4 s: ₹6,000 fake notice (data card) |
+| 42 | Thu 17, 7:00 AM | am | Tech Decoded | yes | **2,838** | **3,467** | 52.9% | 10.6 s | 24 | **20** | **25** | Update: 1 January. Does your WhatsApp stop? | 14.95 s: "the government changed how it applies" (order card) |
+| 44 | Fri 18, 8:52 PM | am (18 Dec) | Forensics File | yes | 1,514 | 1,843 | **48.2%** | **16.9 s** | **29** | 17 | 6 | Your screenshot. Is it proof? | 13.2 s: Supreme Court quote card |
+| 45 | Sat 19, 7:01 AM | am | Corporate Cyber Brief | yes | 1,406 | 1,711 | 57.1% | 9.1 s | 15 | 18 | 4 | Your Aadhaar copy. Who else sees it? | 13.5 s: "The twist: it's already the law" (law card) |
+| 46 | Sat 19, 8:01 PM | pm | Know Your Rights | yes | 1,240 | 1,499 | 50.8% | 9.1 s | 16 | 6 | 4 | Your complaint: "Not our area." Now what? | ≈ 12.5 s: "Twist" — e-Zero FIR data card |
+
+Account: profile reach by day 2,591 (13 Dec), 2,623, 1,867, 3,880, 1,698, 3,504, 2,310 (19 Dec); new followers by day
+80, 68, 52, 53, 47, 63, 0 (19 Dec, probably incomplete); **3,572 followers on 20 Dec** (3,186 on 13 Dec: +386 in the week).
+
+### What it says (small numbers: read as direction, not proof)
+
+- **OH/CH vs the reels before it.** This week's 8 OH/CH reels against last week's 11 (EP25–37, pulled at a similar
+  age): reach 1,057 vs 772, skip 61.2% vs 61.4%, average watch 8.6 s vs 8.8 s, saves 8.6 vs 9.8, shares 5.6 vs 10.2.
+  On averages the format alone hasn't moved skip or watch time.
+- **But two halves again.** 13–16 Dec (EP38–41): reach 364, skip 70.1%, watch 5.8 s. 17–19 Dec (EP42–46): reach 1,750,
+  skip 52.3%, watch 11.4 s. EP39 and EP40 went out late (EP39 two days late), which costs reach, but the bigger
+  difference is the hook.
+- **EP44 ("Your screenshot. Is it proof?") is the first reel since EP17 to meet both targets**: 48.2% skip and 16.9 s
+  average watch, with a Supreme Court quote card as the re-hook at 13 s and a concrete payoff ("the original chat").
+  **EP42 ("Update: 1 January. Does your WhatsApp stop?") had the week's most reach and shares** (2,838, 25), riding on
+  EP26's SIM-binding story.
+- **Open hooks that held:** 5–7 words in the shape "Your <thing you already have>. <short question>?" — your
+  screenshot, your Aadhaar copy, your WhatsApp, your complaint. **Open hooks that failed:** a situation the viewer isn't
+  in right now ("Your Instagram account disabled?", "A tax notice in your inbox", "Your son calls, crying…") or 9 words
+  or more (EP38, EP39, EP41: 68–74% skip, 4–6 s).
+- **Re-hooks:** Instagram gives no per-second retention, so a re-hook's own effect can't be isolated. Of the four reels
+  that held best, the re-hook was an authority card at 12.5–15 s that turned the story (court quote, "it's already the
+  law", "the government changed it", a data card with a rule). The same kind of card didn't save EP40 or EP41, so the
+  open hook decides first.
+- **Slots this week:** morning (EP38, 40, 42, 45) reach 1,256, skip 62.1%, watch 8.0 s; evening (EP39, 41, 44, 46) reach
+  858, skip 60.3%, watch 9.1 s. Evening is still behind on reach but level or better on skip and watch; EP44 and EP46
+  show an evening reel can reach 1,200–1,500 when the hook works.
+- **Missed slots cost most:** EP43 and EP47 never went out on time and 14–15 Dec had no reels. A reel that doesn't post
+  can't reach anyone.
+
+### For next week
+
+- Open hook: "Your <thing you already have or do>. <4–5 word question>?" (7 words at most), about something on the
+  viewer's own phone or in their own life today, not a crisis they might face one day.
+- Re-hook at 12–15 s: an authority card that turns the story (a verified court quote, "it's already the law", a rule
+  change), then a payoff that is one concrete word, number or place the viewer can check.
+- Updates to a story the channel already told (EP42 after EP26) travel well: when a past reel's topic gets a real new
+  development, use the "Update:" hook.
+
 ## Week of 6–13 Dec 2026 (pulled Sun 13 Dec 2026, 9:45 AM IST)
 
 Windsor returned live data (no cache age; on-request refresh isn't in the plan). EP38 was under 3 hours old when
