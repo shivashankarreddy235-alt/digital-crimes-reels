@@ -8,8 +8,10 @@
  "approved_at": null,
  "posted_at": null,
  "media_id": null,
- "review_thread_id": null,
- "review_message_ids": [],
+ "review_thread_id": "1a293c533757eb5d",
+ "review_message_ids": [
+  "1a293c533757eb5d"
+ ],
  "handled_reply_ids": [],
  "reminder_sent": false
 }
