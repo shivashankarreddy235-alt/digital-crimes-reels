@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका bank hack हो जाए — पैसा कौन भरेगा? आख़िर में: RBI का जवाब।"
+  },
+  {
+   "scene": "fault",
+   "text": "जवाब इस पर है: गलती किसकी? OTP आपने दिया — तो report करने तक नुकसान आपका।"
+  },
+  {
+   "scene": "case",
+   "text": "पर गलती bank के system में हो तो? इसी हफ़्ते, एक bank के server से चार दिन में साढ़े बानवे करोड़ निकले।"
+  },
+  {
+   "scene": "else",
+   "text": "न आपकी गलती, न bank की? तीन working days में बताइए — liability ज़ीरो।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, bank hack हो जाए — कौन भरेगा? गलती bank की हो, तो आप नहीं: liability ज़ीरो, report किया हो या नहीं। फिर भी, bank app में ‘Report fraud’ अभी ढूँढ लीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उसे भेजिए, जो घर का bank account संभालता है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
