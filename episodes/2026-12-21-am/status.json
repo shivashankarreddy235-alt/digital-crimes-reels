@@ -12,6 +12,8 @@
  "review_message_ids": [
   "1a293c533757eb5d"
  ],
- "handled_reply_ids": [],
+ "handled_reply_ids": [
+  "1a29429f5281de7f"
+ ],
  "reminder_sent": false
 }
