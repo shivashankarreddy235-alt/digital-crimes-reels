@@ -4,10 +4,10 @@
  "slot": "pm",
  "topic": "Your bank gets hacked. Who pays?",
  "language": "Hindi",
- "status": "approved",
+ "status": "posted",
  "approved_at": "2026-12-20T21:58:00+05:30",
- "posted_at": null,
- "media_id": null,
+ "posted_at": "2026-12-21T14:01:29+05:30",
+ "media_id": "18102861146451083",
  "review_thread_id": "1a293c533757eb5d",
  "review_message_ids": [
   "1a293c533757eb5d",
@@ -20,6 +20,7 @@
  "reminder_sent": false,
  "rescheduled_from": "2026-12-21-am",
  "post_at": "2026-12-21T14:00:00+05:30",
- "note": "Owner's email reply (1a29429f5281de7f, 20 Dec 2026, 9:25 PM IST): \"Post tomorrow afternoon\" — approved for Mon 21 Dec afternoon; folder moved episodes/2026-12-21-am → episodes/2026-12-21-pm (EP48 took the 7:00 AM slot). There is no afternoon slot, so a one-off post is set for 2:00 PM IST Mon 21 Dec (post_at; a scheduled wake-up in Run C's session of 20 Dec 9:50 PM). It takes Monday's second slot: if it hasn't been posted by 7:59 PM, Run B posts it at 8:00 PM as usual; if it has, Run B stops (never twice).",
- "post_at_wakeup": "trig_01Uhb4Y4PcuzC1N7h1LVVSaY"
+ "note": "Owner's email reply (1a29429f5281de7f, 20 Dec 2026, 9:25 PM IST): \"Post tomorrow afternoon\" — approved for Mon 21 Dec afternoon; folder moved episodes/2026-12-21-am → episodes/2026-12-21-pm (EP48 took the 7:00 AM slot). There is no afternoon slot, so a one-off post is set for 2:00 PM IST Mon 21 Dec (post_at; a scheduled wake-up in Run C's session of 20 Dec 9:50 PM). It takes Monday's second slot: if it hasn't been posted by 7:59 PM, Run B posts it at 8:00 PM as usual; if it has, Run B stops (never twice). | Posted 21 Dec 2026, 2:01 PM IST (one-off afternoon post, owner's \"Post tomorrow afternoon\"), tagged adv.shivashankar; no reply to the 9:43 AM accuracy note, so posted as approved.",
+ "post_at_wakeup": "trig_01Uhb4Y4PcuzC1N7h1LVVSaY",
+ "permalink": "https://www.instagram.com/reel/DhNDcxltwG4/"
 }
