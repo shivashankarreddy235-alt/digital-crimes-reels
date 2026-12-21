@@ -7,14 +7,14 @@
   "audience": "Everyday people who invest in shares or want to (salaried, retirees, young earners) and look for stock tips online, on AI chatbots or in WhatsApp groups, and their families; second: parents who invest their savings; send line: whoever in your family puts money into shares",
   "language": "English text, Hindi voice",
   "format": "Dark format (owner's instruction, 4 Dec 2026), built with this repo's engine: owner's ElevenLabs voice + the engine's own music and sounds · open hook / close hook (owner's instruction, 13 Dec 2026)",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-20T21:58:00+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-21T07:01:19+05:30",
+  "media_id": "17902890774654754",
   "voice": "AI voice (ElevenLabs), Hindi",
   "length_s": 40.1,
   "cover": "A: YOUR APP SHOWS PROFIT. / IS IT REAL? (cover.jpg, = the open hook); B AN AI SEARCH, A FAKE APP. / ₹15.35 LAKH GONE. and C BEFORE YOU PAY: / ONE SEBI CHECK. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer (not used in the last 7 reels)",
-  "note": "Morning build 20 Dec 2026 (9:40 AM run, Sunday). No planned row for 20 Dec 8 PM (Sunday = This Week in Cyber Crime); trend scan 23/25: the Hyderabad AI-chatbot trading-app case reported 19 Dec + Cyberabad 2026 figures (trends.md). Facts verified (sources.md); BNS s.319 dropped (bare text not reachable). Voice: two takes (take 1 ran ≈ 47.6 s with the re-hook at 15.8 s; middle lines cut, hooks kept, voice not sped up); 40.1 s; re-hook 14.1 s; answer 'सेबी Check' ≈ 31.6 s (≈ 8.5 s from the end). Sunday learning loop written to content/insights.md first. Built and passed the pre-post checklist 2026-12-20T10:10+05:30. | Review emailed 20 Dec 2026, 10:12 AM IST, morning build (thread 1a291be25df47a96), asking for POST. | Owner's email reply (1a29429bed74a44a, 20 Dec 2026, 9:24 PM IST, after the 8:00 PM slot): \"Post morning\" — approved and moved to the 7:00 AM Mon 21 Dec slot (folder episodes/2026-12-20-pm → episodes/2026-12-21-am).",
+  "note": "Morning build 20 Dec 2026 (9:40 AM run, Sunday). No planned row for 20 Dec 8 PM (Sunday = This Week in Cyber Crime); trend scan 23/25: the Hyderabad AI-chatbot trading-app case reported 19 Dec + Cyberabad 2026 figures (trends.md). Facts verified (sources.md); BNS s.319 dropped (bare text not reachable). Voice: two takes (take 1 ran ≈ 47.6 s with the re-hook at 15.8 s; middle lines cut, hooks kept, voice not sped up); 40.1 s; re-hook 14.1 s; answer 'सेबी Check' ≈ 31.6 s (≈ 8.5 s from the end). Sunday learning loop written to content/insights.md first. Built and passed the pre-post checklist 2026-12-20T10:10+05:30. | Review emailed 20 Dec 2026, 10:12 AM IST, morning build (thread 1a291be25df47a96), asking for POST. | Owner's email reply (1a29429bed74a44a, 20 Dec 2026, 9:24 PM IST, after the 8:00 PM slot): \"Post morning\" — approved and moved to the 7:00 AM Mon 21 Dec slot (folder episodes/2026-12-20-pm → episodes/2026-12-21-am). | Posted 21 Dec 2026, 7:01 AM IST (Run B), tagged adv.shivashankar.",
   "review_thread_id": "1a291be25df47a96",
   "review_message_ids": [
     "1a291be25df47a96",
@@ -25,5 +25,6 @@
     "1a29429bed74a44a"
   ],
   "reminder_sent": true,
-  "rescheduled_from": "2026-12-20-pm"
+  "rescheduled_from": "2026-12-20-pm",
+  "permalink": "https://www.instagram.com/reel/DhMTXvlOE_c/"
 }
