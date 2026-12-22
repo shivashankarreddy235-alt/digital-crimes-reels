@@ -734,9 +734,9 @@ window.EPISODE={
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, in the voice and on screen)
     {id:'hook',fn:sHook,dur:5.6,min:3.4,voLead:0.1,title:'Who Loses?',key:'Loses?',
-     cap:'Your cash. His UPI. Who loses? The answer, at the end.',capKey:'loses?|answer,',
+     cap:'A stranger’s UPI, your cash. Who loses? The answer, at the end.',capKey:'loses?|answer,',
      pops:[[0.05,520,0.1],[0.4,640,0.07],[0.8,420,0.06],[1.0,440,0.06],[1.2,460,0.06],[2.4,620,0.08]],impacts:[[0.05,0.85,14]],risers:[0.0,2.2],chimes:[0.4],
-     vo:'कोई अजनबी UPI भेजे, आप cash दे दें — नुकसान किसका? जवाब आख़िर में।'},
+     vo:'अजनबी का UPI, आपका cash — नुकसान किसका? जवाब आख़िर में।'},
     {id:'story',fn:sStory,dur:7.2,min:6.2,voLead:0.15,title:'The Emergency',key:'Emergency',
      cap:'Always an emergency: “Dad’s in hospital. Take UPI, give cash.” And the money really arrives.',capKey:'emergency:|really',
      stings:[0.02],pops:[[0.6,560],[2.9,600],[5.15,700],[5.75,820,0.08],[6.05,520]],impacts:[[5.75,0.6,8]],chimes:[5.15],
@@ -761,7 +761,7 @@ window.EPISODE={
      vo:'ये अपने मोहल्ले के दुकान वाले को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.6,min:0.6,voLead:99,title:'Who Loses?',key:'Loses?',
-     cap:'Your cash. His UPI. Who loses? The answer, at the end.',capKey:'loses?|answer,',
+     cap:'A stranger’s UPI, your cash. Who loses? The answer, at the end.',capKey:'loses?|answer,',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();
