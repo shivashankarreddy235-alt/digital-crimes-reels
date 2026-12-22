@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके UPI का SMS — एक जनवरी से बंद? जवाब आख़िर में।"
+  },
+  {
+   "scene": "story",
+   "text": "छोटा सा UPI payment… और SMS नहीं आया। कई banks ग्राहकों को बता रहे हैं — पाँच सौ तक, SMS बंद।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर twist: RBI के नए नियम में ही ये छूट है। लेकिन पाँच सौ से ऊपर हर payment पर तुरंत SMS ज़रूरी — ना भेजे, तो bank की लापरवाही।"
+  },
+  {
+   "scene": "why",
+   "text": "क्योंकि alert से ही पता चलता है — ये payment मैंने नहीं किया।"
+  },
+  {
+   "scene": "close",
+   "text": "तो आपका UPI SMS, बंद? पाँच सौ तक, हो सकता है। पर हर payment का email alert ज़रूरी है — अगर bank के पास आपका email है। अभी bank app में email देखिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
