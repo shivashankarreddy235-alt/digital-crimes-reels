@@ -524,7 +524,7 @@ function hiddenAnswer(x,y,w,h,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a
 function hookLine(a,y=455){if(a<=0)return;const s='Gone from 1 January?';const sz=fit(s,800,TITLE,940,66);txt(s,540,y,{size:sz,weight:800,font:TITLE,align:'center',color:WH,alpha:a});}
 
 // ---- the hook visual (frame 1, the close's echo and the loop) ----
-const T_FLIP=0.9,T_GHOST=1.5,T_CARD=2.3,T_TEASE=2.0;
+const T_FLIP=1.0,T_GHOST=1.6,T_CARD=2.45,T_TEASE=2.2;
 function hookVisual(lt){msgPhone(325,890,420,760,lt,{k:[1,eOut(p(lt,0.15,0.35)),eOut(p(lt,0.3,0.35))],ghost:[eOut(p(lt,T_GHOST,0.4)),eOut(p(lt,T_GHOST+0.15,0.4)),eOut(p(lt,T_GHOST+0.3,0.4))]});
   calFlip(610,520,390,300,eInOut(p(lt,T_FLIP,0.5)),1);
   hiddenAnswer(610,850,390,400,lt,eOut(p(lt,T_CARD,0.35)));}
@@ -537,7 +537,7 @@ function sHook(lt,D){ctx.save();push(lt,D,0.04);hookVisual(lt);ctx.restore();
   const tz=eOut(p(lt,T_TEASE,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(540,1372,'THE ANSWER + ONE CHECK IN YOUR BANK APP · AT THE END',RED,{size:21,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: the small payment with no SMS — what banks are telling customers ----
-const T_NOSMS=1.6,T_B=[3.0,3.45,3.9],T_STAMP=5.0;
+const T_NOSMS=2.0,T_B=[3.3,3.75,4.2],T_STAMP=6.2;
 function bankTile(x,y,w,h,name,when,rule,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*18);
   panel(x,y,w,h,{fill:'#16181c',edge:'rgba(255,255,255,0.20)'});iBank(x+44,y+48,22,DIM);
   txt(name,x+76,y+58,{size:fit(name,800,BODY,w-96,30),weight:800,color:WH});
@@ -564,7 +564,7 @@ function sStory(lt,D){ctx.save();push(lt,D,0.03);
   sub(lt<T_B[0]?'DRAMATISED · an invented ₹350 payment, masked':'Reported: Business Today, 14 & 22 Dec 2026; Gizbot, 14 Dec · bank names only, no logos',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — the twist: it's RBI's own new rule (the one law card) ----
-const T_RBI=1.1,T_LAW=2.9,T_R1=5.0,T_R2=5.8,T_R3=7.2;
+const T_RBI=1.1,T_LAW=3.4,T_R1=5.9,T_R2=6.7,T_R3=7.4,T_NEG=8.7;
 function lawRow(x,y,w,h,left,right,c,para,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*-30,0);
   rr(x,y,w,h,18);ctx.fillStyle=c+'14';ctx.fill();stroke(c,o.lw||2.5);ctx.stroke();
   txt(left,x+28,y+h*0.42,{size:fit(left,800,BODY,w*0.4,32),weight:800,color:WH});
@@ -572,6 +572,11 @@ function lawRow(x,y,w,h,left,right,c,para,a,o={}){if(a<=0)return;ctx.save();ctx.
   const rs=fit(right,900,BODY,w*0.56-30,o.rsize||34);txt(right,x+w-28,y+h*0.6,{size:rs,weight:900,align:'right',color:c,glow:o.glow?14:0});ctx.restore();}
 function sTwist(lt,D){ctx.save();push(lt,D,0.02);
   const h0=eOut(p(lt,0.05,0.25));if(h0>0){ctx.save();ctx.globalAlpha*=h0;pill(80,470,'THE TWIST',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
+  // the re-hook beat: a big TWIST card on the spoken line (new visual), handing over to the authority card
+  const bt=eOut(p(lt,0.05,0.25))*(1-eOut(p(lt,T_RBI-0.15,0.3)));if(bt>0){ctx.save();ctx.globalAlpha*=bt;const sc=0.8+0.2*eBack(clamp(lt/0.35));ctx.translate(540,860);ctx.scale(sc,sc);ctx.translate(-540,-860);
+    panel(120,640,840,440,{edge:RED,fill:'rgba(255,59,78,0.08)',lw:4});iWarn(540,750,54,RED);
+    txt('THE TWIST',540,930,{size:120,weight:900,font:DISP,align:'center',color:RED,glow:26});
+    txt('who allowed it?',540,1020,{size:40,weight:700,align:'center',color:WH});ctx.restore();}
   // the authority card: credited text only (no emblem, seal or letterhead)
   const ra=eOut(p(lt,T_RBI,0.35));if(ra>0){ctx.save();ctx.globalAlpha*=ra;ctx.translate(0,(1-ra)*20);panel(80,510,920,190,{fill:'#16181c',edge:'rgba(255,182,39,0.55)',lw:3});
     ctx.fillStyle=AMB;rr(80,532,8,146,4);ctx.fill();
@@ -583,12 +588,13 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
     txt('THE LAW · YOUR BANK’S ALERTS',120,790,{size:24,weight:900,ls:3,color:DIM});ctx.restore();}
   lawRow(110,820,860,128,'Above ₹500','instant SMS: a MUST',GRN,'para 76D',eOut(p(lt,T_R1,0.3)),{glow:true});
   lawRow(110,964,860,128,'Up to ₹500','your bank decides',AMB,'para 76D · free if sent',eOut(p(lt,T_R2,0.3)));
-  lawRow(110,1108,860,150,'No mandatory alert?','= the bank’s negligence',RED,'para 4(20B)(ii)',eOut(p(lt,T_R3,0.3)),{lw:4,glow:true,rsize:36});
+  lawRow(110,1108,860,150,'No mandatory alert?','= the bank’s negligence',RED,'para 4(20B)(ii)',eOut(p(lt,T_R3,0.3)),{lw:4,glow:lt>T_NEG,rsize:36});
+  const fl=p(lt,T_NEG,0.5);if(fl>0&&fl<1){ctx.save();ctx.globalAlpha*=0.5*(1-fl);stroke(RED,8);ctx.shadowColor=RED;ctx.shadowBlur=30;rr(100,1098,880,170,22);ctx.stroke();ctx.restore();}
   ctx.restore();
   sub('RBI (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026',1372,eOut(p(lt,T_LAW,0.3)),{size:20,maxW:960});}
 
 // ---- 4: why it matters — the alert is how you find out ----
-const T_NOTME=2.6,T_76G=3.3;
+const T_NOTME=2.75,T_76G=3.15;
 function sWhy(lt,D){ctx.save();push(lt,D,0.03);
   const k=eOut(p(lt,0.05,0.4));
   const hh=smsCard(80,520,920,{sender:'VM-YRBANK',time:'10:41 PM',text:'A/c XX4821 debited ₹2,400 on 23-Dec, 10:41 PM · UPI · to R**** K****. Not you? SMS NOTME to 56XXX',size:40,k,alpha:k});
@@ -601,14 +607,14 @@ function sWhy(lt,D){ctx.save();push(lt,D,0.03);
   sub('Sample alert · invented amount and names · masked',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — "Your UPI SMS, gone? Up to ₹500, maybe. But every payment: an email alert." Then the one-minute check ----
-const T_TILE1=1.7,T_TILE2=2.7,T_ANS=4.3,T_CHK=7.6,T_RING=8.3,T_ADD=9.3;
+const T_TILE1=1.9,T_TILE2=2.9,T_ANS=4.7,T_CHK=8.4,T_RING=9.3,T_ADD=10.3;
 function ruleTile(x,y,w,h,head,line,c,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);
   panel(x,y,w,h,{edge:c,fill:'#17191d',lw:3});txt(head,x+36,y+h/2-8,{size:fit(head,900,BODY,w*0.4,34),weight:900,ls:2,color:c});
   txt(line,x+w-36,y+h/2+14,{size:fit(line,800,BODY,w*0.55,34),weight:800,align:'right',color:WH});ctx.restore();}
 function iMail(cx,cy,s,c){ctx.save();stroke(c,s*0.12);rr(cx-s,cy-s*0.68,s*2,s*1.36,s*0.18);ctx.stroke();ctx.beginPath();ctx.moveTo(cx-s*0.92,cy-s*0.55);ctx.lineTo(cx,cy+s*0.12);ctx.lineTo(cx+s*0.92,cy-s*0.55);ctx.stroke();ctx.restore();}
 function answerCard(x,y,w,h,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.72+0.28*eBack(a);ctx.translate(x+w/2,y+h/2);ctx.scale(sc,sc);ctx.translate(-(x+w/2),-(y+h/2));
   panel(x,y,w,h,{edge:GRN,fill:'rgba(53,242,154,0.08)',lw:4});txt('EVERY PAYMENT',x+w/2,y+62,{size:30,weight:900,ls:4,align:'center',color:DIM});
-  iMail(x+150,y+h*0.56,46,GRN);txt('EMAIL ALERT',x+w/2+50,y+h*0.56+30,{size:fit('EMAIL ALERT',900,DISP,w-300,96),weight:900,font:DISP,align:'center',color:GRN,glow:22});
+  iMail(x+112,y+h*0.56-28,44,GRN);txt('EMAIL ALERT',x+w/2+56,y+h*0.56+30,{size:fit('EMAIL ALERT',900,DISP,w-300,96),weight:900,font:DISP,align:'center',color:GRN,glow:22});
   const s='a MUST — if your bank has your email · para 76E';txt(s,x+w/2,y+h-30,{size:fit(s,700,BODY,w-80,28),weight:700,align:'center',color:WH});ctx.restore();}
 // the one-minute check: a generic bank app's profile screen (masked)
 function profileScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);
@@ -683,27 +689,27 @@ window.EPISODE={
     // OPEN HOOK (+ the payoff promised inside the first 4 s, on screen at 2.0 s and in the voice)
     {id:'hook',fn:sHook,dur:5.0,min:3.4,voLead:0.1,title:'Your UPI SMS',key:'SMS',
      cap:'Your UPI SMS. Gone from 1 January? The answer, at the end.',capKey:'gone|answer,',
-     pops:[[0.05,520,0.1],[0.2,600,0.06],[0.35,640,0.06],[0.9,460,0.07],[1.5,420,0.07],[1.65,420,0.06],[1.8,420,0.06],[2.3,620,0.08]],impacts:[[0.05,0.85,14]],risers:[0.0,2.0],chimes:[0.05],
+     pops:[[0.05,520,0.1],[0.2,600,0.06],[0.35,640,0.06],[1.0,460,0.07],[1.6,420,0.07],[1.75,420,0.06],[1.9,420,0.06],[2.45,620,0.08]],impacts:[[0.05,0.85,14]],risers:[0.0,2.1],chimes:[0.05],
      vo:'आपके UPI का SMS — एक जनवरी से बंद? जवाब आख़िर में।'},
-    {id:'story',fn:sStory,dur:6.8,min:6.0,voLead:0.15,title:'No SMS?',key:'SMS?',
+    {id:'story',fn:sStory,dur:7.7,min:7.2,voLead:0.15,title:'No SMS?',key:'SMS?',
      cap:'A small UPI payment… and no SMS. Banks are telling customers: up to ₹500, no SMS.',capKey:'no|₹500,',
-     stings:[0.02],chimes:[0.3],pops:[[0.1,560],[1.3,420,0.08],[1.9,520],[3.0,600],[3.45,640],[3.9,680],[5.0,820,0.09]],impacts:[[5.05,0.7,10]],
+     stings:[0.02],chimes:[0.3],pops:[[0.1,560],[1.95,420,0.08],[2.3,520],[3.3,600],[3.75,640],[4.2,680],[6.2,820,0.09]],impacts:[[6.25,0.7,10]],
      vo:'छोटा सा UPI payment… और SMS नहीं आया। कई banks ग्राहकों को बता रहे हैं — पाँच सौ तक, SMS बंद।'},
     // RE-HOOK (10–15 s): the twist — it's RBI's own rule, and above ₹500 the SMS becomes a must
-    {id:'twist',fn:sTwist,dur:9.0,min:8.4,voLead:0.15,title:'RBI’s Rule',key:'Rule',
+    {id:'twist',fn:sTwist,dur:10.5,min:9.8,voLead:0.15,title:'RBI’s Rule',key:'Rule',
      cap:'Twist: RBI’s new rule allows it. Above ₹500, SMS is a must. Not sent? The bank’s negligence.',capKey:'RBI’s|must.|negligence.',
-     stings:[0.02],impacts:[[0.05,0.9,16],[1.15,0.6,8],[7.25,0.85,14]],risers:[0.0,6.2],pops:[[0.05,420,0.09],[1.1,600],[2.9,560],[5.0,700],[5.8,640],[7.2,880,0.1]],
+     stings:[0.02],impacts:[[0.05,0.9,16],[1.15,0.6,8],[8.72,0.85,14]],risers:[0.0,7.4],pops:[[0.05,420,0.09],[1.1,600],[3.4,560],[5.9,700],[6.7,640],[7.4,600],[8.7,880,0.1]],
      vo:'पर twist: RBI के नए नियम में ही ये छूट है। लेकिन पाँच सौ से ऊपर हर payment पर तुरंत SMS ज़रूरी — ना भेजे, तो bank की लापरवाही।'},
     {id:'why',fn:sWhy,dur:4.4,min:4.0,voLead:0.15,title:'Why It Matters',key:'Matters',
      cap:'Because the alert is how you find out: I didn’t make this payment.',capKey:'alert|didn’t',
-     chimes:[0.1],pops:[[0.1,600],[2.6,820,0.09],[3.3,640]],impacts:[[2.65,0.7,10]],
+     chimes:[0.1],pops:[[0.1,600],[2.75,820,0.09],[3.15,640]],impacts:[[2.8,0.7,10]],
      vo:'क्योंकि alert से ही पता चलता है — ये payment मैंने नहीं किया।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:10.8,min:10.2,voLead:0.1,title:'Your UPI SMS',key:'SMS',
+    {id:'close',fn:sClose,dur:11.4,min:10.9,voLead:0.1,title:'Your UPI SMS',key:'SMS',
      cap:'Up to ₹500, the SMS may stop. But every payment: an email alert, if your bank has your email.',capKey:'email|alert,',
-     stings:[0.02],pops:[[0.1,600],[1.7,560],[2.7,600],[4.3,880,0.1],[4.6,700],[7.6,600],[8.3,820,0.08],[9.3,700],[9.6,760]],impacts:[[4.32,0.95,16]],risers:[0.4,3.2],chimes:[9.3],
+     stings:[0.02],pops:[[0.1,600],[1.9,560],[2.9,600],[4.7,880,0.1],[5.0,700],[8.4,600],[9.3,820,0.08],[10.3,700],[10.5,760]],impacts:[[4.72,0.95,16]],risers:[0.4,3.6],chimes:[10.3],
      vo:'तो आपका UPI SMS, बंद? पाँच सौ तक, हो सकता है। पर हर payment का email alert ज़रूरी है — अगर bank के पास आपका email है। अभी bank app में email देखिए।'},
-    {id:'outro',fn:sOut,dur:3.4,min:2.7,voLead:0.1,title:'Send This',key:'Send',
+    {id:'outro',fn:sOut,dur:2.6,min:2.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
      vo:'ये अपने parents को भेजिए।'},
