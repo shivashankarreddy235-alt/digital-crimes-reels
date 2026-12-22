@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "कोई अजनबी UPI भेजे, आप cash दे दें — नुकसान किसका? जवाब आख़िर में।"
+  },
+  {
+   "scene": "story",
+   "text": "कहानी emergency की: ‘पापा hospital में हैं, UPI ले लो, cash दे दो।’ पैसा सच में आता है।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर twist: ये अक्सर scam का पैसा होता है। Police के मुताबिक़, एक petrol pump पर पचास लाख से ज़्यादा ऐसे cash बने।"
+  },
+  {
+   "scene": "trail",
+   "text": "Scam का पैसा घूमकर किसी के UPI पर आता है, cash बनता है — और trail टूट जाता है। जानबूझकर करना, अपराध है।"
+  },
+  {
+   "scene": "close",
+   "text": "तो नुकसान किसका? Cash उसके साथ गया, hold आपके account पर — नुकसान आपका। अभी UPI history देखिए: अनजान पैसा? उसके बदले cash नहीं, bank को बताइए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने मोहल्ले के दुकान वाले को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
