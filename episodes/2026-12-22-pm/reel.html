@@ -555,7 +555,7 @@ function bubble(x,y,w,s,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx
   ctx.fillStyle=o.fill||'#262a33';ctx.beginPath();ctx.moveTo(x+28,y+h-2);ctx.lineTo(x-6,y+h+30);ctx.lineTo(x+70,y+h-2);ctx.closePath();ctx.fill();
   L.forEach((l,i)=>txt(l,x+fs*0.7,y+fs*1.25+i*fs*1.3,{size:fs,weight:700,color:o.color||WH}));ctx.restore();return h;}
 function iMedCross(cx,cy,s,c){ctx.save();ctx.fillStyle=c;ctx.fillRect(cx-s*0.22,cy-s*0.7,s*0.44,s*1.4);ctx.fillRect(cx-s*0.7,cy-s*0.22,s*1.4,s*0.44);ctx.restore();}
-const T_B1=0.6,T_B2=2.9,T_REAL=5.15;
+const T_B1=0.6,T_B2=3.5,T_REAL=5.9;
 function sStory(lt,D){ctx.save();push(lt,D,0.03);
   stranger(210,720,120,eOut(p(lt,0.05,0.3)));
   // urgency glyph
@@ -572,7 +572,7 @@ function sStory(lt,D){ctx.save();push(lt,D,0.03);
   sub(lt<T_REAL?'DRAMATISED · based on a reported case: Mysuru, May 2026':'Reported pattern: Star of Mysore, 8 Jun 2026 · invented names, masked numbers',1372,eOut(p(lt,0.4,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — the twist: such money is often from a scam; last week's case (the data card) ----
-const T_FLAG=1.5,T_DC=3.1,T_PUMP=4.7,T_TILES=6.8;
+const T_FLAG=1.5,T_DC=3.2,T_PUMP=4.4,T_TILES=6.9;
 function txRow(x,y,w,lt,a,flag){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const h=150;
   panel(x,y,w,h,{fill:flag>0?'rgba(255,59,78,0.10)':'#16181c',edge:flag>0?'rgba(255,59,78,0.75)':'rgba(255,255,255,0.18)',lw:flag>0?4:2});
   ctx.fillStyle=flag>0?'rgba(255,59,78,0.20)':'rgba(53,242,154,0.16)';ctx.beginPath();ctx.arc(x+75,y+75,44,0,7);ctx.fill();iRupee(x+75,y+62,30,flag>0?RED:GRN);
@@ -601,7 +601,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.022);
     stamp(780,600,'FLAGGED',RED,p(lt,T_FLAG+0.4,0.35),-0.1,36);
     ctx.restore();}
   const h=eOut(p(lt,T_DC-0.2,0.25));if(h>0){ctx.save();ctx.globalAlpha*=h;pill(80,470,'IT HAPPENED LAST WEEK',RED,{size:24,ls:3,align:'left',fillA:'33'});ctx.restore();}
-  const k=p(lt,3.4,2.4);
+  const k=p(lt,3.5,2.6);
   dataCard(80,530,920,330,{value:'₹'+Math.round(50*eOut(k))+' lakh+',label:'cyber-fraud money allegedly turned into cash through QR payments at one petrol pump in Agra, over two years',
     source:'Delhi Police (IFSO), via PTI / UNI, 17 Dec 2026 · allegations, not yet tested in court',c:RED,alpha:eOut(p(lt,T_DC,0.35)),size:120,labelSize:32});
   pumpQR(300,1010,120,lt,eOut(p(lt,T_PUMP,0.4)));
@@ -613,7 +613,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.022);
 
 // ---- 4: FOLLOW THE MONEY — scam money hops accounts, lands on someone's UPI, turns to cash: the trail breaks. Then the law card ----
 const N={A:[190,590],B:[540,590],C:[880,590],D:[880,860],E:[540,860],F:[165,860]};
-const T_AB=0.4,T_BC=0.9,T_CD=1.5,T_DE=2.8,T_BREAK=4.1,T_LAW=5.4;
+const T_AB=0.4,T_BC=0.9,T_CD=1.8,T_DE=3.2,T_BREAK=4.7,T_LAW=6.5;
 function fnode(id,label,subl,c,a,o={}){if(a<=0)return;const[x,y]=N[id],w=o.w||250,h=o.h||130;ctx.save();ctx.globalAlpha*=a;const sc=0.85+0.15*a;ctx.translate(x,y);ctx.scale(sc,sc);ctx.translate(-x,-y);
   rr(x-w/2,y-h/2,w,h,18);ctx.fillStyle=o.fill||'rgba(30,32,38,0.96)';ctx.fill();stroke(c,o.lw||3);if(o.glow){ctx.shadowColor=c;ctx.shadowBlur=24;}ctx.stroke();ctx.shadowBlur=0;
   if(o.icon)o.icon(x,y-(subl?16:0));else txt(label,x,y+(subl?-4:14),{size:fit(label,800,BODY,w-24,36),weight:800,align:'center',color:o.tc||WH});
@@ -659,7 +659,7 @@ function lawCard317(x,y,w,h,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;c
   ctx.restore();}
 
 // ---- 5: CLOSE HOOK — "Who loses? The cash went with him, the hold is on your account: you." Then the one-minute check ----
-const T_GONE=1.45,T_HOLD=2.2,T_ANS=3.85,T_CHK=4.85,T_RING=6.5,T_DO=8.0;
+const T_GONE=1.5,T_HOLD=2.3,T_ANS=4.0,T_CHK=5.4,T_RING=6.4,T_DO=7.7;
 function lockIc(cx,cy,s,c){ctx.save();stroke(c,s*0.14);ctx.beginPath();ctx.arc(cx,cy-s*0.25,s*0.38,Math.PI,0);ctx.stroke();ctx.fillStyle=c;rr(cx-s*0.6,cy-s*0.25,s*1.2,s*0.95,s*0.15);ctx.fill();ctx.fillStyle='#14161a';ctx.beginPath();ctx.arc(cx,cy+s*0.15,s*0.13,0,7);ctx.fill();ctx.restore();}
 function lossTile(x,y,w,h,head,line,c,a,icon){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);
   panel(x,y,w,h,{edge:c,fill:'#17191d',lw:3});ctx.fillStyle=c+'22';ctx.beginPath();ctx.arc(x+70,y+h/2,46,0,7);ctx.fill();icon(x+70,y+h/2);
@@ -739,21 +739,21 @@ window.EPISODE={
      vo:'अजनबी का UPI, आपका cash — नुकसान किसका? जवाब आख़िर में।'},
     {id:'story',fn:sStory,dur:7.2,min:6.2,voLead:0.15,title:'The Emergency',key:'Emergency',
      cap:'Always an emergency: “Dad’s in hospital. Take UPI, give cash.” And the money really arrives.',capKey:'emergency:|really',
-     stings:[0.02],pops:[[0.6,560],[2.9,600],[5.15,700],[5.75,820,0.08],[6.05,520]],impacts:[[5.75,0.6,8]],chimes:[5.15],
+     stings:[0.02],pops:[[0.6,560],[3.5,600],[5.9,700],[6.5,820,0.08],[6.8,520]],impacts:[[6.5,0.6,8]],chimes:[5.9],
      vo:'कहानी emergency की: ‘पापा hospital में हैं, UPI ले लो, cash दे दो।’ पैसा सच में आता है।'},
     // RE-HOOK (10–15 s)
     {id:'twist',fn:sTwist,dur:8.6,min:7.6,voLead:0.15,title:'The Twist',key:'Twist',
      cap:'The twist: it’s often scam money. Last week, police said ₹50 lakh+ was cashed out at one petrol pump.',capKey:'scam|₹50',
-     stings:[0.02],impacts:[[0.05,0.9,16],[1.9,0.7,10],[3.2,0.8,12],[5.8,0.6,8]],risers:[0.0,2.6],pops:[[1.5,420,0.09],[3.1,600],[4.7,640],[6.8,700],[7.0,760]],
+     stings:[0.02],impacts:[[0.05,0.9,16],[1.9,0.7,10],[3.3,0.8,12],[6.1,0.6,8]],risers:[0.0,2.7],pops:[[1.5,420,0.09],[3.2,600],[4.4,640],[6.9,700],[7.1,760]],
      vo:'पर twist: ये अक्सर scam का पैसा होता है। Police के मुताबिक़, एक petrol pump पर पचास लाख से ज़्यादा ऐसे cash बने।'},
     {id:'trail',fn:sTrail,dur:8.8,voLead:0.15,title:'Follow the Money',key:'Money',
      cap:'Scam money lands on someone’s UPI, turns to cash, and the trail breaks. Knowingly? A crime.',capKey:'cash.|crime.',
-     stings:[0.02],pops:[[0.1,520],[0.7,560],[1.2,600],[1.8,680,0.08],[3.1,760],[3.3,600],[4.1,420,0.09],[5.4,600],[6.3,880,0.09]],impacts:[[4.15,0.6,8],[6.35,0.7,10]],risers:[4.8],min:7.6,
+     stings:[0.02],pops:[[0.1,520],[0.7,560],[1.2,600],[2.1,680,0.08],[3.5,760],[3.7,600],[4.7,420,0.09],[6.5,600],[7.4,880,0.09]],impacts:[[4.75,0.6,8],[7.45,0.7,10]],risers:[5.9],min:7.8,
      vo:'Scam का पैसा घूमकर किसी के UPI पर आता है, cash बनता है — और trail टूट जाता है। जानबूझकर करना, अपराध है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:9.6,min:8.6,voLead:0.1,title:'Who Loses?',key:'Loses?',
      cap:'Who loses? Cash gone, hold on your account: you. Unknown money in your UPI history? No cash for it.',capKey:'you.|hold',
-     stings:[0.02],pops:[[0.1,600],[1.45,520],[2.2,560],[3.85,880,0.1],[4.25,600],[4.85,600],[5.0,660],[5.15,700],[6.5,820,0.08],[8.0,700],[8.15,760]],impacts:[[2.25,0.6,8],[3.87,0.95,16]],risers:[0.6,2.6],
+     stings:[0.02],pops:[[0.1,600],[1.5,520],[2.3,560],[4.0,880,0.1],[4.4,600],[5.4,600],[5.55,660],[5.7,700],[6.4,820,0.08],[7.7,700],[7.85,760]],impacts:[[2.35,0.6,8],[4.02,0.95,16]],risers:[0.6,2.8],
      vo:'तो नुकसान किसका? Cash उसके साथ गया, hold आपके account पर — नुकसान आपका। UPI history में अनजान पैसा? उसके बदले cash नहीं, bank को बताइए।'},
     {id:'outro',fn:sOut,dur:3.8,min:2.7,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your neighbourhood shopkeeper.',capKey:'shopkeeper.',
