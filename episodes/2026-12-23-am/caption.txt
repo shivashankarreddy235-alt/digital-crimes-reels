@@ -1,0 +1,11 @@
+Your UPI SMS. Gone from 1 January?
+⚖️ For educational purposes only. Not legal advice.
+
+From 1 Jan 2027, RBI's new rules let a bank decide whether to send an SMS for payments of ₹500 or less (free if sent). Above ₹500, an instant SMS is a must, and every payment gets an email alert if you've given your bank an email (RBI Third Amendment Directions 2026, paras 76D, 76E). No mandatory alert = the bank's negligence (para 4(20B)); not updating your email or mobile = yours (para 4(20C)). Reported: HDFC Bank (1 Jan) and ICICI Bank (7 Jan) are stopping SMS up to ₹500.
+
+Check your email in your bank app. A payment you didn't make? Tell your bank at once; 1930 / cybercrime.gov.in.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #CyberSecurityAwareness #UPIFraud #CyberSafety #DigitalCrimes
