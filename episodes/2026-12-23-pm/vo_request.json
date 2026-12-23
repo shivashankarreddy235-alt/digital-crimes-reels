@@ -4,15 +4,15 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "आपके boss का WhatsApp — क्या ये सच में वही हैं? आख़िर में: वो एक check, जो सच बता देगा।"
+   "text": "आपके boss का WhatsApp, क्या सच में वही हैं? आख़िर में, वो एक check जो सच बता देगा।"
   },
   {
    "scene": "story",
-   "text": "नया number, वही नाम, वही photo। \"Meeting में हूँ, payment अभी भेजो।\" ऐसे ही मुंबई की एक company के दस करोड़ गए।"
+   "text": "नया number, वही नाम, वही photo। \"Meeting में हूँ, payment भेजो।\" ऐसे ही एक company के दस करोड़ गए।"
   },
   {
    "scene": "twist",
-   "text": "पर असली twist: message उनके असली number से भी आ सकता है — एक zip file, और WhatsApp Web पर क़ब्ज़ा।"
+   "text": "पर असली twist: message उनके असली number से भी आ सकता है, zip file से WhatsApp Web पर क़ब्ज़ा करके।"
   },
   {
    "scene": "law",
@@ -20,7 +20,7 @@
   },
   {
    "scene": "close",
-   "text": "तो क्या ये सच में वही हैं? Photo, नाम, number — सब धोखा हो सकता है। एक check: उन्हें खुद call कीजिए, saved number पर — chat में नहीं। अभी देखिए: उनका number save है?"
+   "text": "तो, सच में वही हैं? Photo, नाम, number, सब नकली हो सकता है। एक check: उन्हें सीधे call कीजिए, chat में नहीं। उनका number save है? अभी देखिए।"
   },
   {
    "scene": "outro",
