@@ -681,7 +681,7 @@ window.EPISODE={
     person:'people/grey_blazer.png',
     personShift:120,
     visual:P=>{const ox=P?280:540,oy=1250,s=P?0.82:1.0;ctx.save();ctx.translate(ox,oy);ctx.scale(s,s);ctx.translate(-ox,-oy);
-      bossChat(ox,oy,440,770,9,{});ctx.restore();}},
+      bossChat(ox,oy,440,770,9,{msgs:HOOK_MSGS.slice(0,3)});ctx.restore();}},
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, on screen at 2.3–2.45 s and in the voice)
     {id:'hook',fn:sHook,dur:5.2,min:3.6,voLead:0.1,title:'Your Boss',key:'Boss',
