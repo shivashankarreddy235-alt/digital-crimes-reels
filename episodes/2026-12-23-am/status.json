@@ -4,10 +4,10 @@
   "slot": "am",
   "topic": "Your UPI SMS. Gone from 1 January? — Know Your Rights, open hook / close hook (bank SMS alerts up to ₹500 may stop from 1 Jan 2027; email alert for every payment)",
   "language": "Hindi",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-23T20:51:46+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-23T20:52:58+05:30",
+  "media_id": "18111702532991209",
   "review_thread_id": "1a29dfa48fa61ed2",
   "review_message_ids": [
     "1a29dfa48fa61ed2",
@@ -16,5 +16,6 @@
   "handled_reply_ids": [
     "1a2a360309c859b8"
   ],
-  "reminder_sent": true
+  "reminder_sent": true,
+  "permalink": "https://www.instagram.com/reel/DhS8Hnii_MV/"
 }
