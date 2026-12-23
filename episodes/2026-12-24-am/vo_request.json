@@ -8,7 +8,7 @@
   },
   {
    "scene": "how",
-   "text": "हर महीने Android में नई कमियाँ मिलती हैं। Google fix बनाता है, आपकी phone company भेजती है। सिर्फ़ नवंबर में, दो सौ से ज़्यादा।"
+   "text": "हर महीने नई कमियाँ मिलती हैं; Google fix बनाता है, phone company भेजती है। नवंबर में, दो सौ से ज़्यादा।"
   },
   {
    "scene": "twist",
@@ -20,11 +20,11 @@
   },
   {
    "scene": "close",
-   "text": "तो, आपका security update कितना पुराना है? Settings, About phone में तारीख़ देखिए। नवंबर दो हज़ार छब्बीस से पहले की? तो critical fixes आपके फ़ोन में नहीं हैं। अभी update कीजिए।"
+   "text": "तो, आपका security update कितना पुराना है? About phone में तारीख़ देखिए। नवंबर दो हज़ार छब्बीस से पहले की? तो critical fixes आपके फ़ोन में नहीं हैं।"
   },
   {
    "scene": "outro",
-   "text": "ये अपने parents को भेजिए।"
+   "text": "अभी update कीजिए, और ये अपने parents को भेजिए।"
   },
   {
    "scene": "loop",
