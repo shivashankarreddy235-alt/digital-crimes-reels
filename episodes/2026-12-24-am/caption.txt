@@ -1,0 +1,11 @@
+Your phone's security update. How old is it?
+⚖️ For educational purposes only. Not legal advice.
+
+Every month Google fixes new Android flaws: its November 2026 update alone fixed 200+, about two dozen of them critical. On 4 Nov 2026 CERT-In rated flaws in Android 14, 15, 16 and 17 critical (note CIVN-2026-0536, as reported), and a December note flagged Android 17 again. Issuing such vulnerability notes is CERT-In's job under IT Act s.70B(4)(e). A warning is not proof that your phone was hacked.
+
+Check now: Settings › About phone › Android version › "Android security update" (Samsung: About phone › Software information). Dated before November 2026? Go to Settings › System › Software update.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #CyberSecurityAwareness #MobileSecurity #OnlineSafety #DigitalCrimes
