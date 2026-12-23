@@ -10,8 +10,9 @@
   "media_id": null,
   "review_thread_id": "1a29dfa48fa61ed2",
   "review_message_ids": [
-    "1a29dfa48fa61ed2"
+    "1a29dfa48fa61ed2",
+    "1a2a07cab837a4f8"
   ],
   "handled_reply_ids": [],
-  "reminder_sent": false
+  "reminder_sent": true
 }
