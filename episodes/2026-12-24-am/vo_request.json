@@ -4,15 +4,15 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "आपके फ़ोन का security update, कितना पुराना है? आख़िर में: वो एक तारीख़ जो सच बता देगी।"
+   "text": "आपके फ़ोन का security update, कितना पुराना है? आख़िर में: वो तारीख़ जो सच बताएगी।"
   },
   {
    "scene": "how",
-   "text": "हर महीने नई कमियाँ मिलती हैं; Google fix बनाता है, phone company भेजती है। नवंबर में, दो सौ से ज़्यादा।"
+   "text": "हर महीने नई कमियाँ, नया fix: Google बनाता है, phone company भेजती है। नवंबर में, दो सौ से ज़्यादा।"
   },
   {
    "scene": "twist",
-   "text": "पर असली twist: CERT-In ने इन्हें critical बताया। Android चौदह से सत्रह तक, सबसे नया भी।"
+   "text": "पर twist: CERT-In ने इन्हें critical बताया, Android चौदह से सत्रह तक, सबसे नया भी।"
   },
   {
    "scene": "law",

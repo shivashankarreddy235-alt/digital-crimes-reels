@@ -706,18 +706,18 @@ window.EPISODE={
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s, on screen at 2.6 s and in the voice)
     {id:'hook',fn:sHook,dur:5.2,min:3.6,voLead:0.1,title:'Your Phone',key:'Phone',
-     cap:'Your phone’s security update. How old is it? At the end: the one date that tells you.',capKey:'old|date',
+     cap:'Your phone’s security update. How old is it? At the end: the date that tells you.',capKey:'old|date',
      pops:[[0.05,520,0.1],[1.1,620,0.08],[2.6,600,0.07]],impacts:[[0.05,0.85,14]],risers:[0.0,2.4],
-     vo:'आपके फ़ोन का security update, कितना पुराना है? आख़िर में: वो एक तारीख़ जो सच बता देगी।'},
+     vo:'आपके फ़ोन का security update, कितना पुराना है? आख़िर में: वो तारीख़ जो सच बताएगी।'},
     {id:'how',fn:sHow,dur:8.6,min:7.7,voLead:0.15,title:'Monthly Fix',key:'Fix',
-     cap:'Every month, new flaws are found. Google makes the fix, your phone’s maker sends it. In November: over 200.',capKey:'flaws|fix,|200.',
+     cap:'Every month, new flaws, a new fix: Google makes it, your phone’s maker sends it. In November: over 200.',capKey:'flaws|fix,|200.',
      stings:[0.02],pops:[[0.3,520],[2.6,600],[3.9,640],[5.0,700],[5.6,760,0.08],[6.3,700,0.09],[6.9,880,0.1]],impacts:[[6.92,0.85,14]],risers:[5.9],
-     vo:'हर महीने नई कमियाँ मिलती हैं; Google fix बनाता है, phone company भेजती है। नवंबर में, दो सौ से ज़्यादा।'},
+     vo:'हर महीने नई कमियाँ, नया fix: Google बनाता है, phone company भेजती है। नवंबर में, दो सौ से ज़्यादा।'},
     // RE-HOOK (10–15 s): the twist — CERT-In rated them critical, even the newest Android
     {id:'twist',fn:sTwist,dur:7.4,min:6.6,voLead:0.15,title:'The Twist',key:'Twist',
-     cap:'The real twist: CERT-In rated them critical. Android 14 to 17, even the newest.',capKey:'twist:|critical.|newest.',
+     cap:'The twist: CERT-In rated them critical, Android 14 to 17, even the newest.',capKey:'twist:|critical.|newest.',
      stings:[0.02],impacts:[[0.2,0.9,16],[1.62,0.9,16],[4.82,0.7,10]],risers:[0.0,2.9],pops:[[0.2,420,0.09],[1.6,820,0.1],[2.85,600],[3.1,560],[3.38,600],[3.66,640],[3.94,680],[4.22,720],[4.8,880,0.09],[5.6,600]],
-     vo:'पर असली twist: CERT-In ने इन्हें critical बताया। Android चौदह से सत्रह तक, सबसे नया भी।'},
+     vo:'पर twist: CERT-In ने इन्हें critical बताया, Android चौदह से सत्रह तक, सबसे नया भी।'},
     {id:'law',fn:sLaw,dur:4.8,min:4.0,voLead:0.15,title:'The Law',key:'Law',
      cap:'IT Act section 70B: issuing such warnings is CERT-In’s job.',capKey:'70B:|CERT-In’s',
      stings:[0.02],pops:[[0.1,560],[0.9,760,0.09],[1.6,640],[3.0,700]],impacts:[[0.95,0.7,10]],
@@ -733,7 +733,7 @@ window.EPISODE={
      vo:'अभी update कीजिए, और ये अपने parents को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.6,min:0.6,voLead:99,title:'Your Phone',key:'Phone',
-     cap:'Your phone’s security update. How old is it? At the end: the one date that tells you.',capKey:'old|date',
+     cap:'Your phone’s security update. How old is it? At the end: the date that tells you.',capKey:'old|date',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();
