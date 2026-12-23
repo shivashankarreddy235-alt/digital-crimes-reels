@@ -549,7 +549,7 @@ function hiddenAnswer(x,y,w,h,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a
 function hookLine(a,y=452){if(a<=0)return;const s='Its security update. How old?';const sz=fit(s,800,TITLE,940,62);txt(s,540,y,{size:sz,weight:800,font:TITLE,align:'center',color:WH,alpha:a});}
 
 // ---- the hook visual (frame 1, the close's echo and the loop) ----
-const T_CARD=1.1,T_TEASE=2.6;
+const T_CARD=1.1,T_TEASE=3.1;
 function hookVisual(lt,o={}){versionScreen(310,905,470,830,lt,{date:null,flag:o.flag??(0.5+0.5*Math.sin(lt*3))});
   hiddenAnswer(600,560,400,520,lt,o.card??eOut(p(lt,T_CARD,0.35)));}
 // ---- 1: OPEN HOOK — "Your phone's security update. How old is it?" ----
@@ -560,7 +560,7 @@ function sHook(lt,D){ctx.save();push(lt,D,0.04);hookVisual(lt);ctx.restore();
   const tz=eOut(p(lt,T_TEASE,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(800,1135,'THE ONE DATE · AT THE END',RED,{size:21,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: how it works — flaw found → Google's fix → phone maker → your phone; November: 200+ fixes ----
-const T_F1=0.25,T_F2=1.55,T_F3=2.75,T_F4=3.75,T_DATE2=4.25,T_DATA=4.75,T_NUM=5.2;
+const T_F1=0.2,T_F2=1.55,T_F3=3.5,T_F4=4.35,T_DATE2=4.8,T_DATA=5.2,T_NUM=5.6;
 function sHow(lt,D){ctx.save();push(lt,D,0.03);
   const y=650,xs=[150,390,630,870],w=200,h=250;
   const lp=eOut(p(lt,T_F1,0.3));if(lp>0){ctx.save();ctx.globalAlpha*=lp;pill(540,480,'EVERY MONTH',RED,{size:24,ls:4,fillA:'26'});ctx.restore();}
@@ -582,7 +582,7 @@ function sHow(lt,D){ctx.save();push(lt,D,0.03);
   sub('How security updates reach your phone · concept',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — the twist: CERT-In rated them critical, Android 14 to 17, even the newest ----
-const T_CRIT=1.6,T_STRIP=2.85,T_C0=3.1,T_CSTEP=0.28,T_NEWEST=4.8,T_SRC=5.6;
+const T_CRIT=2.2,T_STRIP=3.0,T_C0=3.15,T_CSTEP=0.28,T_NEWEST=4.8,T_SRC=5.6;
 const VERS=['Android 14','Android 15','Android 16','16 QPR2','Android 17'];
 function verChip(cx,cy,w,h,label,a,hot,lt){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.8+0.2*eBack(a);ctx.translate(cx,cy);ctx.scale(sc,sc);ctx.translate(-cx,-cy);
   rr(cx-w/2,cy-h/2,w,h,20);ctx.fillStyle=hot?'rgba(255,59,78,0.16)':'#16181c';ctx.fill();stroke(RED,hot?5:3);if(hot){ctx.shadowColor=RED;ctx.shadowBlur=24;}ctx.stroke();ctx.shadowBlur=0;
@@ -637,7 +637,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
 
 // ---- 5: CLOSE HOOK — "So, how old is your security update? Settings, About phone: see the date. Before November 2026?
 //          Then the critical fixes aren't on your phone. Update now." ----
-const T_E2=2.2,T_CR1=2.4,T_CR2=2.9,T_CR3=3.4,T_DATE=3.8,T_RULE=4.6,T_MISS=6.7,T_UPD=8.6,T_FLIP=9.2;
+const T_E2=3.0,T_CR1=3.15,T_CR2=3.6,T_CR3=4.05,T_DATE=4.5,T_RULE=5.4,T_MISS=7.9,T_UPD=10.3,T_FLIP=10.8;
 function ruleCard(x,y,w,h,a,miss){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.8+0.2*eBack(a);ctx.translate(x+w/2,y+h/2);ctx.scale(sc,sc);ctx.translate(-(x+w/2),-(y+h/2));
   panel(x,y,w,h,{edge:RED,fill:'rgba(255,59,78,0.08)',lw:4});
   txt('IS THE DATE',x+w/2,y+62,{size:28,weight:900,ls:3,align:'center',color:DIM});
@@ -707,25 +707,25 @@ window.EPISODE={
     // OPEN HOOK (+ the payoff promised inside the first 4 s, on screen at 2.6 s and in the voice)
     {id:'hook',fn:sHook,dur:5.2,min:3.6,voLead:0.1,title:'Your Phone',key:'Phone',
      cap:'Your phone’s security update. How old is it? At the end: the date that tells you.',capKey:'old|date',
-     pops:[[0.05,520,0.1],[1.1,620,0.08],[2.6,600,0.07]],impacts:[[0.05,0.85,14]],risers:[0.0,2.4],
+     pops:[[0.05,520,0.1],[1.1,620,0.08],[3.1,600,0.07]],impacts:[[0.05,0.85,14]],risers:[0.0,2.9],
      vo:'आपके फ़ोन का security update, कितना पुराना है? आख़िर में: वो तारीख़ जो सच बताएगी।'},
-    {id:'how',fn:sHow,dur:6.4,min:6.0,voLead:0.15,title:'Monthly Fix',key:'Fix',
+    {id:'how',fn:sHow,dur:7.0,min:7.0,voLead:0.15,title:'Monthly Fix',key:'Fix',
      cap:'Every month, new flaws, a new fix: Google makes it, your phone’s maker sends it.',capKey:'flaws,|fix:|sends',
-     stings:[0.02],pops:[[0.25,520],[1.55,600],[2.75,640],[3.75,700],[4.25,760,0.08],[4.75,700,0.09],[5.2,880,0.1]],impacts:[[5.22,0.85,14]],risers:[4.3],
+     stings:[0.02],pops:[[0.2,520],[1.55,600],[3.5,640],[4.35,700],[4.8,760,0.08],[5.2,700,0.09],[5.6,880,0.1]],impacts:[[5.62,0.85,14]],risers:[4.7],
      vo:'हर महीने नई कमियाँ, नया fix: Google बनाता है, phone company भेजती है।'},
     // RE-HOOK (10–15 s): the twist — CERT-In rated them critical, even the newest Android
-    {id:'twist',fn:sTwist,dur:7.4,min:6.6,voLead:0.15,title:'The Twist',key:'Twist',
+    {id:'twist',fn:sTwist,dur:7.0,min:7.0,voLead:0.15,title:'The Twist',key:'Twist',
      cap:'The twist: CERT-In rated them critical, Android 14 to 17, even the newest.',capKey:'twist:|critical.|newest.',
-     stings:[0.02],impacts:[[0.2,0.9,16],[1.62,0.9,16],[4.82,0.7,10]],risers:[0.0,2.9],pops:[[0.2,420,0.09],[1.6,820,0.1],[2.85,600],[3.1,560],[3.38,600],[3.66,640],[3.94,680],[4.22,720],[4.8,880,0.09],[5.6,600]],
+     stings:[0.02],impacts:[[0.2,0.9,16],[2.22,0.9,16],[4.82,0.7,10]],risers:[0.0,1.6],pops:[[0.2,420,0.09],[2.2,820,0.1],[3.0,600],[3.15,560],[3.43,600],[3.71,640],[3.99,680],[4.27,720],[4.8,880,0.09],[5.6,600]],
      vo:'पर twist: CERT-In ने इन्हें critical बताया, Android चौदह से सत्रह तक, सबसे नया भी।'},
     {id:'law',fn:sLaw,dur:4.8,min:4.0,voLead:0.15,title:'The Law',key:'Law',
      cap:'IT Act section 70B: issuing such warnings is CERT-In’s job.',capKey:'70B:|CERT-In’s',
      stings:[0.02],pops:[[0.1,560],[0.9,760,0.09],[1.6,640],[3.0,700]],impacts:[[0.95,0.7,10]],
      vo:'IT Act धारा सत्तर B: ऐसी चेतावनी देना CERT-In का काम है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:11.2,min:10.2,voLead:0.1,title:'Your Phone',key:'Phone',
+    {id:'close',fn:sClose,dur:11.8,min:11.8,voLead:0.1,title:'Your Phone',key:'Phone',
      cap:'So, how old is your security update? About phone: see the date. Before November 2026? Then the critical fixes aren’t on your phone.',capKey:'date.|before|critical',
-     stings:[0.02],pops:[[0.1,600],[2.4,560],[2.9,600],[3.4,640],[3.8,760,0.08],[4.6,820,0.09],[6.7,880,0.1],[8.6,700,0.09],[9.2,900,0.1]],impacts:[[4.62,0.8,12],[6.72,0.9,14]],risers:[0.4,4.2,8.2],chimes:[9.25],
+     stings:[0.02],pops:[[0.1,600],[3.15,560],[3.6,600],[4.05,640],[4.5,760,0.08],[5.4,820,0.09],[7.9,880,0.1],[10.3,700,0.09],[10.8,900,0.1]],impacts:[[5.42,0.8,12],[7.92,0.9,14]],risers:[0.4,5.0,9.9],chimes:[10.85],
      vo:'तो, आपका security update कितना पुराना है? About phone में तारीख़ देखिए। नवंबर दो हज़ार छब्बीस से पहले की? तो critical fixes आपके फ़ोन में नहीं हैं।'},
     {id:'outro',fn:sOut,dur:2.8,min:2.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Update now, and send this to your parents.',capKey:'update|parents.',
