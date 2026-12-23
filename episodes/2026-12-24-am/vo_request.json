@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके फ़ोन का security update, कितना पुराना है? आख़िर में: वो एक तारीख़ जो सच बता देगी।"
+  },
+  {
+   "scene": "how",
+   "text": "हर महीने Android में नई कमियाँ मिलती हैं। Google fix बनाता है, आपकी phone company भेजती है। सिर्फ़ नवंबर में, दो सौ से ज़्यादा।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर असली twist: CERT-In ने इन्हें critical बताया। Android चौदह से सत्रह तक, सबसे नया भी।"
+  },
+  {
+   "scene": "law",
+   "text": "IT Act धारा सत्तर B: ऐसी चेतावनी देना CERT-In का काम है।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, आपका security update कितना पुराना है? Settings, About phone में तारीख़ देखिए। नवंबर दो हज़ार छब्बीस से पहले की? तो critical fixes आपके फ़ोन में नहीं हैं। अभी update कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
