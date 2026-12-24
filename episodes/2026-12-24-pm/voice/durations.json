@@ -1,0 +1,6 @@
+{
+ "request_hash": "141c448f2456c4c7",
+ "ok": false,
+ "durations": [],
+ "error": "ElevenLabs HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"3be834dea8bc8c3d81c45dd787d1b412\"}}"
+}
