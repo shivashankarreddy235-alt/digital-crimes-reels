@@ -567,8 +567,8 @@ function sHow(lt,D){ctx.save();push(lt,D,0.025);
   result(80,532,920,186,{a:eOut(p(lt,T_R1,0.3)),fake:true,title:RESORT+' – Book Now · 20% Off',url:FAKE_URL,lt});
   result(80,734,920,140,{a:eOut(p(lt,T_R2,0.3)),fake:false,title:RESORT+' – the hotel’s own site',url:REAL_URL,lt});
   // the same photos, copied
-  const ck=eOut(p(lt,T_COPY,0.45));if(ck>0){arrowTo(170,770,170,700,AMB,ck,5);const ca=eOut(p(lt,T_COPY+0.3,0.3));if(ca>0)pill(300,742+60,'same photos',AMB,{size:20,alpha:ca,fillA:'2a'});}
-  stamp(700,668,'DIFFERENT ADDRESS',RED,p(lt,T_ADDR,0.35),-0.06,30);
+  const ck=eOut(p(lt,T_COPY,0.45));if(ck>0){arrowTo(170,770,170,700,AMB,ck,5);const ca=eOut(p(lt,T_COPY+0.3,0.3));if(ca>0)pill(173,684,'same photos',AMB,{size:20,alpha:ca,fillA:'cc',textColor:'#05070d'});}
+  stamp(790,668,'DIFFERENT ADDRESS',RED,p(lt,T_ADDR,0.35),-0.06,30);
   // then "reception" calls
   const cl=eOut(p(lt,T_CALL,0.3));if(cl>0){ctx.save();ctx.translate(0,(1-cl)*30);callScreen(275,1125,290,440,{name:'Reception',number:'+91 9●●●● ●●●●●',label:'Incoming call',lt:lt-T_CALL,alpha:cl,ringing:lt<T_MSG+0.4});ctx.restore();}
   const ma=eOut(p(lt,T_MSG,0.3));if(ma>0){ctx.save();ctx.globalAlpha*=ma;ctx.translate((1-ma)*30,0);
@@ -667,12 +667,12 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     ctx.save();ctx.globalAlpha*=na;ctx.translate(0,(1-na)*-12);pill(785,500,'THE NAME YOUR BANK HAS',RED,{size:22,ls:2,fillA:'33'});ctx.restore();arrowTo(785,525,785,560,RED,na,4);}
   const sm=eOut(p(lt,T_SAME,0.3));if(sm>0){ctx.save();ctx.globalAlpha*=sm;rr(605,950,360,64,32);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(AMB,3);ctx.stroke();
     txt('= who gets your money',785,992,{size:fit('= who gets your money',800,BODY,330,30),weight:800,align:'center',color:AMB});ctx.restore();}
-  stamp(785,1180,'NOT THE HOTEL? STOP',RED,p(lt,T_STOP,0.35),-0.08,34);
+  stamp(770,1185,'NOT THE HOTEL? STOP',RED,p(lt,T_STOP,0.35),-0.07,30);
   // the hook line comes back with frame 1's echo
   if(card>0)hookLine(card);
   ctx.restore();
   sub(lt<T_STOP?'NPCI rule since 30 Jun 2025: UPI apps show the receiver’s bank-registered name':'Mock screen · invented, masked name · some hotels collect under a company name: check it first',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
-function h_cmp(){return 590;}
+function h_cmp(){return 640;}
 
 // ---- 7: outro — send line, the check, disclaimer, laws cited, FOLLOW pill ----
 function checkCard(x,y,w,h){panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:30});
