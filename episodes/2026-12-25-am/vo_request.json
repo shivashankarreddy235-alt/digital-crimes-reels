@@ -8,11 +8,11 @@
   },
   {
    "scene": "how",
-   "text": "ये है SIM box: एक मशीन, ढेरों SIM। इंटरनेट की call, आपके फ़ोन पर normal mobile call बनकर आती है।"
+   "text": "SIM box: एक मशीन, ढेरों SIM। इंटरनेट की call, आपके फ़ोन पर normal call बनकर आती है।"
   },
   {
    "scene": "twist",
-   "text": "और ये सच में हुआ: Mumbai Police ने चार SIM box पकड़े। उनसे जुड़ीं चार हज़ार से ज़्यादा शिकायतें।"
+   "text": "और ये सच में हुआ: Mumbai Police ने चार SIM box पकड़े, चार हज़ार से ज़्यादा शिकायतें।"
   },
   {
    "scene": "trail",
@@ -24,7 +24,7 @@
   },
   {
    "scene": "close",
-   "text": "तो, बोल कौन रहा है? नंबर सिर्फ़ SIM बताता है: कौन बोल रहा है, कहाँ से, ये नहीं। धमकी वाली call? काटिए, Sanchar Saathi पर report कीजिए।"
+   "text": "तो, बोल कौन रहा है? नंबर सिर्फ़ SIM बताता है; कौन बोल रहा है, कहाँ से, ये नहीं। धमकी? call काटिए, Sanchar Saathi पर report कीजिए।"
   },
   {
    "scene": "outro",
