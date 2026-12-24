@@ -562,7 +562,7 @@ function sHow(lt,D){ctx.save();push(lt,D,0.025);
   sub('Concept only · how police describe a SIM box',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
 
 // ---- 3: RE-HOOK — "And it really happened: Mumbai Police seized 4 SIM boxes, linked to over 4,000 complaints." ----
-const T_BAN=0.05,T_STRIP=1.3,T_ICONS=1.5,T_BANK=2.3,T_DATA=2.8;
+const T_BAN=0.05,T_STRIP=1.3,T_ICONS=1.3,T_BANK=2.1,T_DATA=2.8;
 function miniBox(cx,cy,a,lt,bank){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const s=0.7+0.3*eBack(a);ctx.translate(cx,cy);ctx.scale(s,s);ctx.translate(-cx,-cy);
   const w=bank?200:150,h=96;rr(cx-w/2,cy-h/2,w,h,14);ctx.fillStyle='#1d2027';ctx.fill();stroke(bank?AMB:RED,3);ctx.stroke();
   const cols=bank?8:5;for(let i=0;i<cols*2;i++){const c=i%cols,r=Math.floor(i/cols);ctx.fillStyle=bank?'rgba(255,182,39,0.8)':'rgba(255,182,39,0.65)';rr(cx-w/2+14+c*((w-28)/cols),cy-h/2+20+r*32,(w-28)/cols-6,22,3);ctx.fill();}
@@ -634,19 +634,19 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
 
 // ---- 6: CLOSE HOOK — "So, who's really calling? The number only shows the SIM: not who's speaking, or from where.
 //          Threatening call? Hang up, report it on Sanchar Saathi." ----
-const T_DEC=1.0,T_ANS=2.4,T_RING=2.9,T_REP=5.4,T_FORM=6.4,T_STOP=7.6;
+const T_DEC=1.0,T_ANS=2.4,T_RING=2.9,T_REP=4.4,T_FORM=5.2,T_STOP=6.0;
 function reportScreen(cx,cy,w,h,lt,a,form){if(a<=0)return;const S=phoneFrame(cx,cy,w,h,{alpha:a,time:'10:43'});ctx.save();ctx.globalAlpha*=a;const x=S.x+24,ww=S.w-48;let y=S.y+16;
   if(!form){txt('Recent calls',x,y+34,{size:34,weight:800,color:WH});y+=74;
     const rows=[[NUM,'Incoming · 10:42',true],['Maa','Outgoing · 9:15',false],['Office','Missed · Yesterday',false]];
     rows.forEach((r,i)=>{const yy=y+i*118;if(r[2]){rr(x-10,yy-6,ww+20,106,16);ctx.fillStyle='rgba(255,59,78,0.12)';ctx.fill();stroke(RED,2);ctx.stroke();}
       ctx.fillStyle='#2a3352';ctx.beginPath();ctx.arc(x+34,yy+46,30,0,7);ctx.fill();
-      txt(r[0],x+80,yy+40,{size:fit(r[0],800,BODY,ww-90-(r[2]?120:0),28),weight:800,color:WH});txt(r[1],x+80,yy+76,{size:20,weight:600,color:DIM});
-      if(r[2]){const pr=0.7+0.3*Math.sin(lt*5);pill(x+ww-56,yy+48,'Report',RED,{size:20,fillA:'55',alpha:pr});}});
+      txt(r[0],x+80,yy+40,{size:fit(r[0],800,BODY,ww-96,28),weight:800,color:WH});txt(r[1],x+80,yy+76,{size:20,weight:600,color:DIM});
+      if(r[2]){const pr=0.7+0.3*Math.sin(lt*5);pill(x+ww-44,yy+70,'Report',RED,{size:18,fillA:'55',alpha:pr});}});
     txt('Report a suspected fraud call',x,y+3*118+50,{size:fit('Report a suspected fraud call',700,BODY,ww,26),weight:700,color:DIM});}
   else{txt('Report suspected fraud',x,y+34,{size:fit('Report suspected fraud',800,BODY,ww,32),weight:800,color:WH});y+=70;
     const f=[['Medium','Call'],['Category','Impersonation as a government official'],['Number',NUM],['Date & time','25 Dec · 10:42']];
     f.forEach((r,i)=>{const yy=y+i*104;txt(r[0],x,yy+20,{size:20,weight:700,color:DIM});rr(x,yy+32,ww,52,12);ctx.fillStyle='rgba(255,255,255,0.08)';ctx.fill();
-      txt(r[1],x+16,yy+66,{size:fit(r[1],700,i==2?MONO:BODY,ww-30,22),weight:700,font:i==2?MONO:BODY,color:WH});});
+      txt(r[1],x+16,yy+66,{size:fit(r[1],700,i==2?MONO:BODY,ww-48,22),weight:700,font:i==2?MONO:BODY,color:WH});});
     const by=y+4*104+20;rr(x,by,ww,64,32);ctx.fillStyle=GRN;ctx.fill();txt('VERIFY WITH OTP · SUBMIT',x+ww/2,by+42,{size:fit('VERIFY WITH OTP · SUBMIT',900,BODY,ww-30,22),weight:900,align:'center',color:'#062414',ls:1});}
   ctx.restore();}
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
@@ -658,7 +658,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // right: the loop card flips to the answer
   const rev=clamp((lt-T_ANS)/0.5);loopCard(585,560,425,540,lt+2,1,rev);
   ring(585,560,425,540,24,RED,eOut(p(lt,T_RING,0.3))*(1-eOut(p(lt,T_RING+1.6,0.4))),lt);
-  const sm=eOut(p(lt,T_ANS+1.6,0.3));if(sm>0){ctx.save();ctx.globalAlpha*=sm;rr(585,1120,425,64,32);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(AMB,3);ctx.stroke();
+  const sm=eOut(p(lt,T_ANS+1.2,0.3));if(sm>0){ctx.save();ctx.globalAlpha*=sm;rr(585,1120,425,64,32);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(AMB,3);ctx.stroke();
     txt('not the caller',797,1162,{size:fit('not the caller',800,BODY,390,30),weight:800,align:'center',color:AMB});ctx.restore();}
   stamp(797,1262,'HANG UP · REPORT IT',RED,p(lt,T_STOP,0.35),-0.06,30);
   // the hook line comes back with frame 1's echo, then the answer line
@@ -719,7 +719,7 @@ window.EPISODE={
      cap:'And it really happened: Mumbai Police seized 4 SIM boxes. Over 4,000 complaints.',capKey:'really|4,000',
      stings:[0.02],impacts:[[0.1,0.9,16],[2.82,0.85,14]],risers:[0.0,2.2],pops:[[0.1,420,0.09],[1.3,600],[1.5,560],[1.65,600],[1.8,640],[1.95,680],[2.3,720],[2.8,880,0.1],[3.7,760,0.08]],
      vo:'और ये सच में हुआ: Mumbai Police ने चार SIM box पकड़े, चार हज़ार से ज़्यादा शिकायतें।'},
-    {id:'trail',fn:sTrail,dur:5.4,min:5.0,voLead:0.15,title:'The Trail',key:'Trail',
+    {id:'trail',fn:sTrail,dur:5.8,min:5.0,voLead:0.15,title:'The Trail',key:'Trail',
      cap:'The trail started with the complaints’ numbers: 1,030 numbers, across three states. 4 arrested.',capKey:'1,030|three',
      stings:[0.02],pops:[[0.1,560],[0.4,600],[0.62,620],[0.84,640],[1.06,660],[1.28,680],[2.0,800,0.09],[2.7,600],[2.9,620],[3.1,640],[3.6,700],[3.8,720],[4.0,740]],impacts:[[2.02,0.7,10],[4.52,0.85,14]],typing:[[0.4,1.6]],
      vo:'जाँच शिकायतों के नंबरों से चली: एक हज़ार तीस नंबर, तीन राज्यों तक। चार गिरफ़्तार।'},
@@ -728,9 +728,9 @@ window.EPISODE={
      stings:[0.02],pops:[[0.1,560],[0.8,760,0.09],[1.5,640],[2.9,700]],impacts:[[0.85,0.7,10],[2.92,0.6,8]],
      vo:'किसी और का रूप धरकर ठगना: BNS धारा 319, पाँच साल तक की सज़ा।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off; the answer leads into the one-minute check
-    {id:'close',fn:sClose,dur:9.6,min:9.0,voLead:0.1,title:'Your Caller',key:'Caller',
-     cap:'So, who’s really calling? The number only shows the SIM: not who, not where. Threats? Hang up, report it on Sanchar Saathi.',capKey:'SIM:|Hang',
-     stings:[0.02],ring:[[0.0,1.0]],pops:[[0.1,600],[1.0,500,0.08],[2.4,820,0.1],[4.0,760,0.08],[5.4,640],[6.4,700],[7.6,760,0.08]],impacts:[[2.45,0.9,14],[7.62,0.9,14]],risers:[0.4,1.9,6.9],
+    {id:'close',fn:sClose,dur:8.0,min:7.6,voLead:0.1,title:'Your Caller',key:'Caller',
+     cap:'So, who’s really calling? The number shows only the SIM. Not who, not where. Hang up and report it.',capKey:'SIM.|report',
+     stings:[0.02],ring:[[0.0,1.0]],pops:[[0.1,600],[1.0,500,0.08],[2.4,820,0.1],[3.6,760,0.08],[4.4,640],[5.2,700],[6.0,760,0.08]],impacts:[[2.45,0.9,14],[6.02,0.9,14]],risers:[0.4,1.9,5.6],
      vo:'तो, बोल कौन रहा है? नंबर सिर्फ़ SIM बताता है; कौन बोल रहा है, कहाँ से, ये नहीं। धमकी? call काटिए, Sanchar Saathi पर report कीजिए।'},
     {id:'outro',fn:sOut,dur:3.8,min:3.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
