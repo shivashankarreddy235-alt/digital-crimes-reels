@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Normal नंबर से call आया। पर बोल कौन रहा है? आख़िर में: वो बात, जो नंबर कभी नहीं बताता।"
+  },
+  {
+   "scene": "how",
+   "text": "ये है SIM box: एक मशीन, ढेरों SIM। इंटरनेट की call, आपके फ़ोन पर normal mobile call बनकर आती है।"
+  },
+  {
+   "scene": "twist",
+   "text": "और ये सच में हुआ: Mumbai Police ने चार SIM box पकड़े। उनसे जुड़ीं चार हज़ार से ज़्यादा शिकायतें।"
+  },
+  {
+   "scene": "trail",
+   "text": "जाँच शिकायतों के नंबरों से चली: एक हज़ार तीस नंबर, तीन राज्यों तक। चार गिरफ़्तार।"
+  },
+  {
+   "scene": "law",
+   "text": "किसी और का रूप धरकर ठगना: BNS धारा 319, पाँच साल तक की सज़ा।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, बोल कौन रहा है? नंबर सिर्फ़ SIM बताता है: कौन बोल रहा है, कहाँ से, ये नहीं। धमकी वाली call? काटिए, Sanchar Saathi पर report कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
