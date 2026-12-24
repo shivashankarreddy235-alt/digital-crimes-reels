@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपकी New Year बुकिंग: पैसा किसको जा रहा है? आख़िर में, वो एक नाम जो सच बताएगा।"
+  },
+  {
+   "scene": "how",
+   "text": "नकली website, असली होटल की photos। फिर \"reception\" का call: UPI से advance दो, बीस percent छूट।"
+  },
+  {
+   "scene": "twist",
+   "text": "और ये सच में हुआ: एक सौ छब्बीस नकली साइटें, क़रीब बाईस हज़ार लोग, पुलिस के मुताबिक।"
+  },
+  {
+   "scene": "trail",
+   "text": "पैसा गया, होटल पहुँचे: कोई बुकिंग नहीं।"
+  },
+  {
+   "scene": "law",
+   "text": "होटल बनकर ठगना: IT Act धारा 66D, तीन साल तक की सज़ा।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, पैसा किसको जा रहा है? PIN से पहले UPI ऐप बैंक में दर्ज असली नाम दिखाता है: पैसा उसी को जाता है। होटल का नहीं? रुक जाइए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये New Year trip plan करने वाले दोस्त को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
