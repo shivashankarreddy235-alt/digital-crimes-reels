@@ -1,0 +1,16 @@
+{
+  "episode": 54,
+  "date": "2026-12-24",
+  "slot": "pm",
+  "topic": "Your New Year booking. Who gets the money? — Scam Alert, open hook / close hook (fake hotel booking pages and the 'reception' advance; the one check: before the UPI PIN, read the receiver's bank-registered name — not the hotel? stop)",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), attempts 1 and 2 on 24 Dec 2026"
+}
