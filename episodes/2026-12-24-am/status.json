@@ -4,10 +4,10 @@
   "slot": "am",
   "topic": "Your phone's security update. How old is it? — Tech Decoded, open hook / close hook (how a monthly Android fix reaches your phone; CERT-In rated Android 14–17 flaws critical; the one date: Settings › About phone › Android version › Android security update — before Nov 2026 means the critical fixes are missing, so update)",
   "language": "Hindi",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-23T20:51:46+05:30",
-  "posted_at": null,
-  "media_id": null,
+  "posted_at": "2026-12-24T07:01:08+05:30",
+  "media_id": "18125470654961413",
   "review_thread_id": "1a2a31c1c79c0b40",
   "review_message_ids": [
     "1a2a31c1c79c0b40",
@@ -16,5 +16,6 @@
   "handled_reply_ids": [
     "1a2a360b25ea4182"
   ],
-  "reminder_sent": false
+  "reminder_sent": false,
+  "permalink": "https://www.instagram.com/reel/DhUBvJ1sFzN/"
 }
