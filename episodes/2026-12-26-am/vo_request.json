@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका bank account freeze — पूरा का पूरा? आख़िर में: कितनी रकम रुक सकती है।"
+  },
+  {
+   "scene": "trail",
+   "text": "दूर किसी की complaint, पैसों का trail आपके account तक — और bank ने hold लगाया।"
+  },
+  {
+   "scene": "case",
+   "text": "और ये सच में हुआ: तीन complaints, कुल ग्यारह हज़ार छह सौ — और पूरा account freeze।"
+  },
+  {
+   "scene": "law",
+   "text": "BNSS एक सौ छह: police शक वाली property रोक सकती है — पर Magistrate को तुरंत बताना ज़रूरी।"
+  },
+  {
+   "scene": "ask",
+   "text": "Freeze हो तो bank से लिखित में पूछिए: कौन सी complaint, कौन सा थाना, कितनी रकम।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, पूरा का पूरा? High Court: नहीं — रोक सिर्फ़ ग्यारह हज़ार छह सौ पर, बाक़ी उसका। अपने app में देखिए: Hold या Lien amount।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए जिसकी दुकान है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
