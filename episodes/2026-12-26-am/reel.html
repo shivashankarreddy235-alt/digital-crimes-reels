@@ -538,8 +538,8 @@ function bankApp(cx,cy,w,h,lt,o={}){const a=o.alpha??1;if(a<=0)return;const S=ph
     iWarn(x+30,y+48,20,RED);txt('Debit freeze on your account',x+64,y+42,{size:fit('Debit freeze on your account',800,BODY,ww-74,24),weight:800,color:WH});
     txt('Reason: cyber complaint',x+64,y+74,{size:fit('Reason: cyber complaint',600,BODY,ww-74,20),weight:600,color:DIM});ctx.restore();}
   ctx.restore();
-  if(mode==='frozen')frost(cx-w/2+12,cy-h/2+12,w-24,h-24,k,lt,{r:w*0.12-8,lx:cx,ly:S.y+190,lr:50});
-  if(mode==='lien'&&m<1)frost(cx-w/2+12,cy-h/2+12,w-24,h-24,1-m,lt,{r:w*0.12-8,lx:cx,ly:S.y+190,lr:50});}
+  if(mode==='frozen')frost(cx-w/2+12,cy-h/2+12,w-24,h-24,k,lt,{r:w*0.12-8,lock:false});
+  if(mode==='lien'&&m<1)frost(cx-w/2+12,cy-h/2+12,w-24,h-24,1-m,lt,{r:w*0.12-8,lock:false});}
 
 // ---------- the open loop: how much can stay frozen (rev 0..1 flips to the answer) ----------
 function loopCard(x,y,w,h,lt,a,rev=0){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*30,0);
@@ -568,7 +568,7 @@ function hookLine(a,y=452,s='Your account frozen. All of it?',c=WH){if(a<=0)retu
 const T_FR=0.15,T_CARD=1.1,T_TEASE=3.0;
 function hookVisual(lt,o={}){const k=o.k??eOut(clamp((lt-T_FR)/1.1));
   bankApp(300,905,440,770,lt,{mode:'frozen',k,banner:o.ban??eOut(p(lt,1.4,0.35)),alpha:o.alpha??1});
-  stamp(300,1215,'FROZEN',ICE,o.st??p(lt,1.0,0.35),-0.07,36);
+  stamp(300,770,'FROZEN',ICE,o.st??p(lt,1.0,0.35),-0.07,44);
   loopCard(585,560,425,540,lt,o.card??eOut(p(lt,T_CARD,0.35)),o.rev||0);}
 function sHook(lt,D){ctx.save();push(lt,D,0.04);hookVisual(lt);ctx.restore();
   dram(300,1312,{label:'DRAMATISED · sample account',size:18,ls:2});
@@ -642,7 +642,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
     rr(80,1150,440,150,22);ctx.fillStyle='rgba(255,182,39,0.08)';ctx.fill();stroke(AMB,2);ctx.stroke();
     txt('SUSPECTED MONEY',300,1206,{size:24,weight:900,ls:2,color:AMB,align:'center'});txt('can be held',300,1256,{size:34,weight:800,color:WH,align:'center'});
     rr(560,1150,440,150,22);ctx.fillStyle='rgba(255,255,255,0.04)';ctx.fill();stroke('rgba(255,255,255,0.25)',2);ctx.stroke();
-    txt('EVERYTHING ELSE?',780,1206,{size:24,weight:900,ls:2,color:DIM,align:'center'});txt('hold on…',780,1256,{size:34,weight:800,color:DIM,align:'center'});ctx.restore();}
+    txt('EVERYTHING ELSE?',780,1206,{size:24,weight:900,ls:2,color:DIM,align:'center'});txt('→ at the end',780,1256,{size:34,weight:800,color:RED,align:'center',alpha:0.6+0.4*Math.sin(lt*4)});ctx.restore();}
   ctx.restore();
   sub('Bare text: BNSS 2023 s.106(1), (3) · old law: CrPC s.102',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
 
@@ -671,7 +671,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // left: frame 1's bank app (echo) → only ₹11,600 held → your own app (the check)
   const ca=1-eOut(p(lt,T_CHK-0.2,0.35));
   if(ca>0){const m=eOut(clamp((lt-T_ANS-0.1)/0.9));bankApp(300,905,440,770,lt,{mode:'lien',m,alpha:ca,banner:1-m,hiRow:1,hiA:m*clamp((T_CHK-0.4-lt)*2),hiC:RED});
-    if(m<0.5)stamp(300,1215,'FROZEN',ICE,1-m*2,-0.07,36);}
+    if(m<0.5)stamp(300,770,'FROZEN',ICE,1-m*2,-0.07,44);}
   const ka=eOut(p(lt,T_CHK,0.35));if(ka>0){ctx.save();ctx.translate((1-ka)*-40,0);
     bankApp(300,905,440,770,lt,{mode:'check',alpha:ka,app:'YOUR bank app',acct:'Balance details',hiRow:1,hiA:eOut(p(lt,T_CHK+0.4,0.3)),hiC:GRN});ctx.restore();}
   if(lt<T_CHK)dram(300,1312,{label:'DRAMATISED · sample account',size:18,ls:2});else dram(300,1312,{label:'MOCK SCREEN · sample',size:18,ls:2});
@@ -679,14 +679,14 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const rev=clamp((lt-T_ANS)/0.5);loopCard(585,560,425,540,lt+2,1,rev);
   ring(585,560,425,540,24,RED,eOut(p(lt,T_RING,0.3))*(1-eOut(p(lt,T_RING+1.4,0.4))),lt);
   const qk=eOut(p(lt,T_QUO,0.35))*(1-eOut(p(lt,T_CHK,0.3)));if(qk>0){ctx.save();ctx.globalAlpha*=qk;ctx.translate(0,(1-qk)*16);
-    panel(585,1120,425,200,{fill:'rgba(255,182,39,0.08)',edge:AMB,lw:2});ctx.fillStyle=AMB;rr(605,1144,6,150,3);ctx.fill();
-    txt('“it is not reasonable to',628,1176,{size:fit('“it is not reasonable to',700,BODY,370,30),weight:700,color:WH});
-    txt('freeze the Bank Account',628,1214,{size:fit('freeze the Bank Account',700,BODY,370,30),weight:700,color:WH});
+    panel(585,1120,395,200,{fill:'rgba(255,182,39,0.08)',edge:AMB,lw:2});ctx.fillStyle=AMB;rr(605,1144,6,150,3);ctx.fill();
+    txt('“it is not reasonable to',628,1176,{size:fit('“it is not reasonable to',700,BODY,335,30),weight:700,color:WH});
+    txt('freeze the Bank Account',628,1214,{size:fit('freeze the Bank Account',700,BODY,335,30),weight:700,color:WH});
     txt('totally”',628,1252,{size:30,weight:700,color:WH});
-    txt('— the court, as quoted by LiveLaw',628,1294,{size:fit('— the court, as quoted by LiveLaw',600,BODY,370,20),weight:600,color:DIM});ctx.restore();}
-  const tk=eOut(p(lt,T_CHK+0.3,0.3));if(tk>0){ctx.save();ctx.globalAlpha*=tk;rr(585,1140,425,150,24);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(GRN,3);ctx.stroke();
-    txt('Check yours now:',797,1196,{size:fit('Check yours now:',800,BODY,380,32),weight:800,align:'center',color:GRN});
-    txt('Hold / Lien amount',797,1248,{size:fit('Hold / Lien amount',800,BODY,380,34),weight:800,align:'center',color:WH});ctx.restore();}
+    txt('— the court, as quoted by LiveLaw',628,1294,{size:fit('— the court, as quoted by LiveLaw',600,BODY,335,20),weight:600,color:DIM});ctx.restore();}
+  const tk=eOut(p(lt,T_CHK+0.3,0.3));if(tk>0){ctx.save();ctx.globalAlpha*=tk;rr(585,1140,395,150,24);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(GRN,3);ctx.stroke();
+    txt('Check yours now:',782,1196,{size:fit('Check yours now:',800,BODY,350,32),weight:800,align:'center',color:GRN});
+    txt('Hold / Lien amount',782,1248,{size:fit('Hold / Lien amount',800,BODY,350,34),weight:800,align:'center',color:WH});ctx.restore();}
   // the hook line comes back (echo of frame 1), then the answer line
   const hl=1-eOut(p(lt,T_ANS,0.3));if(hl>0)hookLine(hl);
   const al=eOut(p(lt,T_ANS+0.2,0.3));if(al>0)hookLine(al,452,'No. Only the disputed ₹11,600.');
@@ -729,7 +729,7 @@ window.EPISODE={
     person:'people/grey_blazer.png',
     personShift:120,
     visual:P=>{const ox=P?300:540,oy=1270,s=P?0.82:1.0;ctx.save();ctx.translate(ox,oy);ctx.scale(s,s);ctx.translate(-ox,-oy);
-      bankApp(ox,oy,440,770,0.6,{mode:'frozen',k:1,banner:1});stamp(ox,oy+310,'FROZEN',ICE,1,-0.07,36);ctx.restore();}},
+      bankApp(ox,oy,440,770,0.6,{mode:'frozen',k:1,banner:1});stamp(ox,oy-135,'FROZEN',ICE,1,-0.07,44);ctx.restore();}},
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s: on screen at 1.1 / 3.0 s, in the voice)
     {id:'hook',fn:sHook,dur:5.4,min:3.8,voLead:0.1,title:'All Of It?',key:'It?',
