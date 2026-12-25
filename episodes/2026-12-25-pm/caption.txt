@@ -1,0 +1,10 @@
+Your data leaks. Will anyone tell you?
+⚖️ For educational purposes only. Not legal advice.
+
+At least 8 listed companies told the stock exchanges of a cyber incident in December 2026; one filing said employees' information may have been accessed. Today, CERT-In's Directions of 28 April 2022 (IT Act Section 70B(6)) make a company report a cyber incident, a data breach included, to CERT-In within 6 hours. The duty to tell each affected person (what happened, the risk, what you can do, whom to ask) comes with DPDP Act Section 8(6) and Rule 7 of the DPDP Rules 2025, in force from 13 May 2027.
+
+Till then, check yourself: passwords.google.com › Password Checkup, or the Passwords app on iPhone. Lost money? 1930 / cybercrime.gov.in.
+
+Save this and send it to someone who needs it.
+
+#CyberSecurity #DataProtection #CyberLaw #InfoSec #DigitalCrimes

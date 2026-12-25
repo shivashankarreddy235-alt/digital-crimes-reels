@@ -1,0 +1,20 @@
+{
+  "episode": 56,
+  "date": "2026-12-25",
+  "slot": "pm",
+  "topic": "Your data leaks. Will anyone tell you? — Corporate Cyber Brief, open hook / close hook (December's company cyber incidents; CERT-In must be told within 6 hours, not you; the DPDP duty to tell each affected person starts 13 May 2027; the check: Password Checkup)",
+  "series": "Corporate Cyber Brief",
+  "audience": "Salaried employees whose details sit with their employer, and the HR and IT teams who hold them; second: compliance staff and law students",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 41.6,
+  "cover": "A: YOUR DATA LEAKS. / WILL ANYONE TELL YOU? (B and C rendered for review)",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 25 Dec 2026 morning build"
+}

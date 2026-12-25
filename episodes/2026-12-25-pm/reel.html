@@ -563,7 +563,6 @@ const T_TAB=0.1,T_ROW=0.35,T_CNT=1.7,T_HI=3.0,T_QUO=3.4;
 function sCase(lt,D){ctx.save();push(lt,D,0.02);
   const ta=eOut(p(lt,T_TAB,0.3));if(ta>0){ctx.save();ctx.globalAlpha*=ta;panel(80,440,920,520,{fill:'#121419',edge:'rgba(255,255,255,0.22)'});
     txt('STOCK-EXCHANGE FILINGS · 1–22 DEC 2026',110,490,{size:fit('STOCK-EXCHANGE FILINGS · 1–22 DEC 2026',900,BODY,700,22),weight:900,ls:3,color:DIM});
-    txt('as reported · names masked',970,490,{size:18,weight:600,color:DIM,align:'right'});
     ctx.fillStyle='rgba(255,255,255,0.14)';ctx.fillRect(110,508,860,2);
     FIL.forEach((f,i)=>{const ra=eOut(p(lt,T_ROW+i*0.15,0.25));if(ra<=0)return;const y=556+i*50;const hi=i===6&&lt>T_HI;
       if(hi){ctx.save();ctx.globalAlpha*=0.6+0.3*Math.sin(lt*5);rr(96,y-34,888,46,10);ctx.fillStyle='rgba(255,59,78,0.22)';ctx.fill();stroke(RED,2);ctx.stroke();ctx.restore();}
@@ -575,13 +574,13 @@ function sCase(lt,D){ctx.save();push(lt,D,0.02);
     txt(String(n),170,1086,{size:140,weight:900,font:DISP,color:RED,align:'center',glow:22});
     txt('listed companies',260,1040,{size:44,weight:800,font:TITLE,color:WH});
     txt('told the stock exchanges of a cyber incident',260,1086,{size:fit('told the stock exchanges of a cyber incident',600,BODY,720,30),weight:600,color:DIM});ctx.restore();}
-  const qa=eOut(p(lt,T_QUO,0.35));if(qa>0){ctx.save();ctx.globalAlpha*=qa;ctx.translate(0,(1-qa)*20);panel(80,1130,920,200,{fill:'rgba(255,59,78,0.08)',edge:RED,lw:3});
+  const qa=eOut(p(lt,T_QUO,0.35));if(qa>0){ctx.save();ctx.globalAlpha*=qa;ctx.translate(0,(1-qa)*20);panel(80,1130,900,200,{fill:'rgba(255,59,78,0.08)',edge:RED,lw:3});
     ctx.fillStyle=RED;rr(110,1160,6,140,3);ctx.fill();
     txt('ONE FILING, 21 DEC',140,1184,{size:22,weight:900,ls:3,color:RED});
     txt('“information of employees”',140,1246,{size:fit('“information of employees”',800,TITLE,830,48),weight:800,font:TITLE,color:WH});
     txt('may have been accessed',140,1300,{size:36,weight:700,color:WH});ctx.restore();}
   ctx.restore();
-  sub('Reported: Trade Brains (21 Dec), Business Today (22 Dec 2026) · the companies’ own filings',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
+  sub('Reported: Trade Brains (21 Dec), Business Today (22 Dec 2026) · companies’ own filings · names masked',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
 
 // ---- 3: RE-HOOK — "The twist: the law says 6 hours. But not to you. To CERT-In." (the one law card) ----
 const T_BAN=0.05,T_LAWC=1.15,T_BIG=1.5,T_Q=2.1,T_TO=3.4;
@@ -602,9 +601,9 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
     txt('Issued under IT Act s.70B(6) · for companies, service providers,',150,980,{size:fit('Issued under IT Act s.70B(6) · for companies, service providers,',600,BODY,810,26),weight:600,color:DIM});
     txt('data centres, intermediaries, government bodies',150,1016,{size:fit('data centres, intermediaries, government bodies',600,BODY,810,26),weight:600,color:DIM});ctx.restore();}
   const tk=eOut(p(lt,T_TO,0.35));if(tk>0){ctx.save();ctx.globalAlpha*=tk;ctx.translate(0,(1-tk)*18);
-    panel(80,1100,445,190,{fill:'rgba(53,242,154,0.08)',edge:GRN,lw:3});panel(555,1100,445,190,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});
+    panel(80,1100,430,190,{fill:'rgba(53,242,154,0.08)',edge:GRN,lw:3});panel(545,1100,435,190,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});
     iCheck(140,1196,40,GRN,clamp((lt-T_TO)*3));txt('TO: CERT-In',190,1180,{size:fit('TO: CERT-In',900,BODY,310,40),weight:900,color:WH});txt('within 6 hours',190,1224,{size:26,weight:600,color:DIM});
-    const k2=eOut(p(lt,T_TO+0.5,0.3));if(k2>0){ctx.save();ctx.globalAlpha*=k2;xMark(615,1196,40,RED);txt('TO: YOU',665,1180,{size:40,weight:900,color:WH});txt('not in this rule',665,1224,{size:26,weight:600,color:DIM});ctx.restore();}
+    const k2=eOut(p(lt,T_TO+0.5,0.3));if(k2>0){ctx.save();ctx.globalAlpha*=k2;xMark(605,1196,40,RED);txt('TO: YOU',655,1180,{size:40,weight:900,color:WH});txt('not in this rule',655,1224,{size:26,weight:600,color:DIM});ctx.restore();}
     ctx.restore();}
   ctx.restore();
   sub('Sources: Mondaq (NovoJuris), Baker McKenzie, KPMG on the CERT-In Directions',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
@@ -619,9 +618,9 @@ function sWho(lt,D){ctx.save();push(lt,D,0.025);
   flowNode(xs[0],y1,290,210,GRN,eOut(p(lt,T_N1,0.3)),'CERT-In','within 6 hours',(x,yy)=>shield(x,yy,36,GRN,1));
   flowNode(xs[1],y1,290,210,GRN,eOut(p(lt,T_N2,0.3)),'INVESTORS','stock-exchange filing',(x,yy)=>iDoc(x,yy,36,GRN));
   const ya=eOut(p(lt,T_N3,0.3));if(ya>0){flowNode(xs[2],y1,290,210,DIM,ya,'YOU','?',(x,yy)=>avatar(x,yy+6,64,'#8b95b8'));
-    txt('?',xs[2]+110,y1-60,{size:72,weight:900,font:DISP,color:RED,align:'center',alpha:ya*(0.55+0.45*Math.sin(lt*4)),glow:20});}
+    ctx.save();ctx.globalAlpha*=ya*(0.7+0.3*Math.sin(lt*4));ctx.fillStyle=RED;ctx.beginPath();ctx.arc(xs[2]+120,y1-90,26,0,7);ctx.fill();txt('?',xs[2]+120,y1-78,{size:34,weight:900,color:'#fff',align:'center'});ctx.restore();}
   for(const [i,t] of [[0,T_N1+0.3],[1,T_N2+0.3]]){const k=eOut(p(lt,t,0.3));if(k>0){ctx.save();ctx.globalAlpha*=k;ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(xs[i]+120,y1-90,26,0,7);ctx.fill();iCheck(xs[i]+120,y1-90,26,'#062414',clamp((lt-t)*3));ctx.restore();}}
-  const yk=eOut(p(lt,T_YOU,0.35));if(yk>0){ctx.save();ctx.globalAlpha*=yk;ctx.translate(0,(1-yk)*20);panel(80,1080,920,230,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});
+  const yk=eOut(p(lt,T_YOU,0.35));if(yk>0){ctx.save();ctx.globalAlpha*=yk;ctx.translate(0,(1-yk)*20);panel(80,1080,900,230,{fill:'rgba(255,59,78,0.10)',edge:RED,lw:3});
     iLock(160,1180,46,RED);txt('YOU: the rule to tell you',240,1170,{size:fit('YOU: the rule to tell you',800,TITLE,720,48),weight:800,font:TITLE,color:WH});
     txt('isn’t in force yet',240,1238,{size:fit('isn’t in force yet',800,TITLE,720,48),weight:800,font:TITLE,color:RED});ctx.restore();}
   ctx.restore();
@@ -636,12 +635,12 @@ function sCount(lt,D){ctx.save();push(lt,D,0.025);
   stroke(AMB,6);ctx.shadowColor=AMB;ctx.shadowBlur=14;ctx.beginPath();ctx.moveTo(X,Y0);ctx.lineTo(X,Y0+dy*3*lk);ctx.stroke();ctx.restore();
   MS.forEach((m,i)=>{const a=eOut(p(lt,T_M[i],0.3));if(a<=0)return;const y=Y0+i*dy,last=i===3;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*30,0);
     ctx.fillStyle=last?RED:AMB;ctx.shadowColor=last?RED:AMB;ctx.shadowBlur=18;ctx.beginPath();ctx.arc(X,y,last?22:18,0,7);ctx.fill();ctx.shadowBlur=0;
-    panel(250,y-86,750,172,{fill:last?'rgba(255,59,78,0.10)':'#16181c',edge:last?RED:'rgba(255,255,255,0.18)',lw:last?3:2});
-    if(!last){txt(m[0],290,y-26,{size:30,weight:900,font:MONO,color:AMB});iCheck(950,y-28,30,GRN,clamp((lt-T_M[i])*3));}
-    else{shimmer(290,y-60,300,48,lt);iLock(950,y-36,30,RED);}
+    panel(250,y-86,730,172,{fill:last?'rgba(255,59,78,0.10)':'#16181c',edge:last?RED:'rgba(255,255,255,0.18)',lw:last?3:2});
+    if(!last){txt(m[0],290,y-26,{size:30,weight:900,font:MONO,color:AMB});iCheck(935,y-28,30,GRN,clamp((lt-T_M[i])*3));}
+    else{shimmer(290,y-60,300,48,lt);iLock(935,y-36,30,RED);}
     txt(m[1],290,y+28,{size:fit(m[1],800,BODY,640,38),weight:800,color:WH});
     txt(m[2],290,y+66,{size:24,weight:600,color:DIM});ctx.restore();});
-  if(lt>T_M[3]+0.4)ring(250,Y0+dy*3-86,750,172,24,RED,1,lt);
+  if(lt>T_M[3]+0.4)ring(250,Y0+dy*3-86,730,172,24,RED,1,lt);
   ctx.restore();
   sub('Digital Personal Data Protection Act, 2023 · Rules notified 13 Nov 2025 (Bar & Bench)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
 
@@ -674,13 +673,13 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const ha=1-eOut(p(lt,T_MAIL-0.2,0.35));if(ha>0){hrServer(70,560,480,690,lt+2,ha,1);stamp(310,1190,'DATA ACCESSED',RED,ha,-0.06,30);}
   const ma=eOut(p(lt,T_MAIL,0.35))*(1-eOut(p(lt,T_CHK-0.2,0.3)));if(ma>0){ctx.save();ctx.translate((1-ma)*-40,0);mailScreen(300,905,440,830,lt,ma);ctx.restore();}
   const ka=eOut(p(lt,T_CHK,0.35));if(ka>0){ctx.save();ctx.translate((1-ka)*-40,0);checkupScreen(300,905,440,830,lt,ka);ctx.restore();}
-  if(lt>T_MAIL&&lt<T_CHK)dram(300,1352,{label:'DRAMATISED · sample notice',size:18,ls:2});
-  if(lt>=T_CHK)dram(300,1352,{label:'MOCK SCREEN · sample',size:18,ls:2});
+  if(lt>T_MAIL&&lt<T_CHK)dram(300,1282,{label:'DRAMATISED · sample notice',size:18,ls:2});
+  if(lt>=T_CHK)dram(300,1282,{label:'MOCK SCREEN · sample',size:18,ls:2});
   // right: the loop card flips to the answer
   const rev=clamp((lt-T_ANS)/0.5);loopCard(585,560,425,540,lt+2,1,rev);
   ring(585,560,425,540,24,RED,eOut(p(lt,T_RING,0.3))*(1-eOut(p(lt,T_RING+1.6,0.4))),lt);
-  const tk=eOut(p(lt,T_CHK,0.3));if(tk>0){ctx.save();ctx.globalAlpha*=tk;rr(585,1130,425,70,35);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(GRN,3);ctx.stroke();
-    txt('Till then: check yourself',797,1176,{size:fit('Till then: check yourself',800,BODY,390,30),weight:800,align:'center',color:GRN});ctx.restore();}
+  const tk=eOut(p(lt,T_CHK,0.3));if(tk>0){ctx.save();ctx.globalAlpha*=tk;rr(585,1130,390,70,35);ctx.fillStyle='rgba(3,5,11,0.9)';ctx.fill();stroke(GRN,3);ctx.stroke();
+    txt('Till then: check yourself',780,1176,{size:fit('Till then: check yourself',800,BODY,350,30),weight:800,align:'center',color:GRN});ctx.restore();}
   // the hook line comes back (echo of frame 1), then the answer line
   const hl=1-eOut(p(lt,T_ANS,0.3));if(hl>0)hookLine(hl);
   const al=eOut(p(lt,T_ANS+0.2,0.3));if(al>0)hookLine(al,452,'From 13 May 2027: yes. They must tell you.');
@@ -731,7 +730,7 @@ window.EPISODE={
      pops:[[0.05,520,0.1],[1.1,620,0.08],[1.9,700,0.08],[3.0,600,0.07]],impacts:[[0.05,0.85,14],[1.95,0.6,8]],risers:[0.0,2.8],typing:[[0.3,1.8]],
      vo:'आपका data leak हो जाए — क्या कोई आपको बताएगा? आख़िर में: वो तारीख़, जो जवाब देती है।'},
     {id:'case',fn:sCase,dur:6.6,min:5.4,voLead:0.15,title:'This December',key:'December',
-     cap:'This December, 8 listed companies reported a cyber incident. One: employees’ data may have been accessed.',capKey:'8|employees’',
+     cap:'This December, 8 listed companies reported cyber incidents. One: employees’ data.',capKey:'8|employees’',
      stings:[0.02],pops:[[0.1,520],[0.35,560],[0.5,580],[0.65,600],[0.8,620],[0.95,640],[1.1,660],[1.25,680],[1.4,700],[1.7,800,0.09],[3.0,760,0.08],[3.4,700]],impacts:[[1.72,0.7,10],[3.42,0.75,10]],typing:[[0.35,1.6]],
      vo:'इसी दिसंबर, आठ listed companies ने cyber incident बताया। एक ने कहा: employees का data शायद access हुआ।'},
     // RE-HOOK (10–15 s): the twist — 6 hours, but not to you (the one law card)
