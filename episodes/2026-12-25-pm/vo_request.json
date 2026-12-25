@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका data leak हो जाए — क्या कोई आपको बताएगा? आख़िर में: वो तारीख़, जो जवाब देती है।"
+  },
+  {
+   "scene": "case",
+   "text": "इसी दिसंबर, आठ listed companies ने cyber incident बताया। एक ने कहा: employees का data शायद access हुआ।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर twist: क़ानून छह घंटे में बताने को कहता है — पर आपको नहीं, Cert-In को।"
+  },
+  {
+   "scene": "who",
+   "text": "Cert-In को पता, investors को पता — और आपको? वो नियम अभी लागू नहीं।"
+  },
+  {
+   "scene": "count",
+   "text": "Data protection का क़ानून बन चुका, rules भी आ गए — बस ये हिस्सा बाद में लागू होगा।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, क्या कोई बताएगा? तेरह मई दो हज़ार सत्ताईस से — हाँ, company को बताना होगा। तब तक: Password Checkup चलाइए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपनी HR team को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
