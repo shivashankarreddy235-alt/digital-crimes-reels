@@ -1,0 +1,42 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "New Year की wish आई है — खोलें? आख़िर में: वो तीन अक्षर, जो सच बता देंगे।"
+  },
+  {
+   "scene": "myth",
+   "text": "सब सोचते हैं: दोस्त ने भेजी है, तो safe है।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर twist: police के मुताबिक, ऐसी wish अक्सर दोस्तों से ही आती है — जिनका account पहले से hacked हो सकता है।"
+  },
+  {
+   "scene": "how",
+   "text": "खोलने पर ये install माँगती है। Install किया, तो OTP, contacts और bank details तक उनकी पहुँच हो सकती है।"
+  },
+  {
+   "scene": "week",
+   "text": "इस हफ़्ते भी Hyderabad cybercrime police ने चेताया: New Year party के नकली invite, अंदर file।"
+  },
+  {
+   "scene": "law",
+   "text": "ऐसा program किसी के phone में डालना अपराध है — IT Act धारा 66, तीन साल तक।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, खोलें? file के नाम के आख़िर में देखिए — dot APK, यानी wish नहीं, app है। अभी Settings में Install unknown apps खोजिए: WhatsApp — Not allowed।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
