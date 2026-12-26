@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका bank account — बानवे करोड़ के hack में? आख़िर में: पुलिस पहले किसके नाम तक पहुँची।"
+  },
+  {
+   "scene": "what",
+   "text": "चौदह से सत्रह दिसंबर: एक bank से साढ़े बानवे करोड़ — सत्तावन banks में।"
+  },
+  {
+   "scene": "accounts",
+   "text": "पर इतने accounts आए कहाँ से? पहले ग्यारह सौ, फिर दस हज़ार से ज़्यादा — सब लोगों के नाम पर।"
+  },
+  {
+   "scene": "driver",
+   "text": "पुणे में एक auto driver ने commission के वादे पर account की details दीं। ढाई लाख आए, और निकल गए।"
+  },
+  {
+   "scene": "law",
+   "text": "कानून पूछता है: पता था — या शक की वजह थी?"
+  },
+  {
+   "scene": "close",
+   "text": "तो, पुलिस पहले किसके नाम तक पहुँची? जिनके account में पैसा आया। account आपका, नाम आपका। अभी app में Cards देखिए: हर card आपके पास है?"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने छोटे भाई-बहन को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
