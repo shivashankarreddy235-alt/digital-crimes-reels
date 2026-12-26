@@ -663,9 +663,9 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
     para('Dishonestly receiving or keeping stolen property —',120,596,840,{size:40,weight:700,color:WH,lh:52});ctx.restore();}
   const q1=eOut(p(lt,T_Q1,0.3));if(q1>0){ctx.save();ctx.globalAlpha*=q1;ctx.translate((1-q1)*-24,0);
     txt('knowing it is stolen,',120,724,{size:46,weight:800,color:WH});ctx.restore();}
-  const q2=eOut(p(lt,T_Q2,0.3));if(q2>0){ctx.save();ctx.globalAlpha*=q2;ctx.translate((1-q2)*-24,0);ctx.fillStyle=RED;rr(110,752,6,120,3);ctx.fill();
-    txt('or having',134,800,{size:46,weight:800,color:WH});txt('REASON TO BELIEVE',134,858,{size:fit('REASON TO BELIEVE',900,DISP,820,64),weight:900,font:DISP,color:RED,glow:18});ctx.restore();}
-  const pu=eOut(p(lt,T_PUN,0.3));if(pu>0){ctx.save();ctx.globalAlpha*=pu;txt('up to 3 years, or fine, or both',120,950,{size:fit('up to 3 years, or fine, or both',800,BODY,840,38),weight:800,color:AMB});ctx.restore();}
+  const q2=eOut(p(lt,T_Q2,0.3));if(q2>0){ctx.save();ctx.globalAlpha*=q2;ctx.translate((1-q2)*-24,0);ctx.fillStyle=RED;rr(110,756,6,138,3);ctx.fill();
+    txt('or having',134,800,{size:46,weight:800,color:WH});txt('REASON TO BELIEVE',134,880,{size:fit('REASON TO BELIEVE',900,DISP,820,64),weight:900,font:DISP,color:RED,glow:18});ctx.restore();}
+  const pu=eOut(p(lt,T_PUN,0.3));if(pu>0){ctx.save();ctx.globalAlpha*=pu;txt('up to 3 years, or fine, or both',120,960,{size:fit('up to 3 years, or fine, or both',800,BODY,840,38),weight:800,color:AMB});ctx.restore();}
   const nk=eOut(p(lt,T_N,0.35));if(nk>0){ctx.save();ctx.globalAlpha*=nk;ctx.translate(0,(1-nk)*16);
     panel(80,1040,440,180,{fill:'rgba(255,255,255,0.04)',edge:'rgba(255,255,255,0.25)'});
     txt('s.317(1)',112,1090,{size:24,weight:900,font:MONO,color:AMB});para('Money got by cheating counts as stolen property.',112,1132,390,{size:28,weight:700,color:WH,lh:36});
@@ -696,9 +696,9 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   if(ca>0){ctx.save();ctx.globalAlpha*=ca;const nm=eOut(p(lt,T_ANS+0.2,0.5)),yn=lt>T_NAME?1:0;
     serverNode(lt,1);acctFan(lt,{k:1,your:1,named:nm,youName:yn,more:0});
     stamp(300,1222,'6 DETAINED · QUESTIONING',AMB,p(lt,T_ANS+0.5,0.35),-0.05,26);
-    stamp(300,1000,'YOUR NAME',RED,p(lt,T_NAME,0.35),-0.08,40);ctx.restore();}
+    ctx.restore();}
   const ka=eOut(p(lt,T_CHK,0.35));if(ka>0){ctx.save();ctx.translate((1-ka)*-40,0);cardsApp(300,920,440,780,lt,{alpha:ka,hiA:eOut(p(lt,T_CHK+0.6,0.3))});ctx.restore();}
-  if(lt<T_CHK)dram(300,1268,{label:'ILLUSTRATION · masked sample accounts',size:17,ls:2});else dram(300,1330,{label:'MOCK SCREEN · sample',size:17,ls:2});
+  if(lt<T_CHK)dram(300,1300,{label:'ILLUSTRATION · masked sample accounts',size:17,ls:2});else dram(300,1330,{label:'MOCK SCREEN · sample',size:17,ls:2});
   // right: the loop card flips to the answer, then the check
   const rev=clamp((lt-T_ANS)/0.5);const lc=1-eOut(p(lt,T_CHK-0.1,0.3));if(lc>0)loopCard(585,600,425,560,lt+2,lc,rev);
   ring(585,600,425,560,24,RED,eOut(p(lt,T_ANS+0.4,0.3))*(1-eOut(p(lt,T_ANS+1.8,0.4))),lt);
