@@ -93,9 +93,11 @@ warning, in the source line, never on screen as a person; no police or agency lo
     both." (substituted w.e.f. 27-10-2009) LawX: https://lawx.in/acts/section/17/224/2227
   - A mobile phone is a "computer" / "computer resource" for these sections (as used in EP34, 11 Dec 2026, from the same
     bare text). Used: law card ("up to 3 years, or a fine up to ₹5 lakh, or both"); voice ("…तीन साल तक" — up to).
-  - Caption only: s.66C (fraudulently using another person's password or other unique identification feature, e.g. an
-    OTP) and s.66D (cheating by personation using a computer resource) — bare text verified by the EP33 run (10 Dec 2026,
-    episodes/2026-12-10-pm/sources.md, SHERLOC/UNODC text); not re-opened this run, kept to the caption.
+  - Caption only: s.66C — whoever "fraudulently or dishonestly make use of the electronic signature, password or any
+    other unique identification feature of any other person": up to 3 years and fine up to ₹1 lakh; s.66D — whoever "by
+    means of any communication device or computer resource cheats by personation": up to 3 years and fine up to ₹1 lakh.
+    SHERLOC (UNODC) text, opened this run:
+    https://sherloc.unodc.org/cld/fr/legislation/ind/the_information_technology_act_2000/chapter_xi/sections_66c66d/sections_66c-66d.html
 
 ## Helplines (caption, outro)
 - 1930 and cybercrime.gov.in for reporting — named in The Hans India, Siasat and Telangana Today pieces above.
