@@ -646,8 +646,8 @@ function sRecord(lt,D){ctx.save();push(lt,D,0.02);
     txt(d,104,y+58,{size:fit(d,700,MONO,350,30),weight:700,font:MONO,color:WH});
     txt(m,470,y+58,{size:fit(m,800,BODY,160,30),weight:800,color:last?RED:WH});
     txt(by,640,y+58,{size:fit(by,700,BODY,200,28),weight:700,color:'#cfd6e6'});
-    pill(980,y+48,'✓ SUCCESS',GRN,{size:20,ls:1,align:'right',fillA:'22'});ctx.restore();});
-  if(lt>T_HI){const ya=eOut(p(lt,T_HI,0.3));ctx.save();ctx.globalAlpha*=ya;const sc=0.7+0.3*eBack(ya);ctx.translate(880,990);ctx.scale(sc,sc);
+    if(!hi)pill(980,y+48,'✓ SUCCESS',GRN,{size:20,ls:1,align:'right',fillA:'22'});ctx.restore();});
+  if(lt>T_HI){const ya=eOut(p(lt,T_HI,0.3));ctx.save();ctx.globalAlpha*=ya;const sc=0.7+0.3*eBack(ya);ctx.translate(912,976);ctx.scale(sc,sc);
     rr(-80,-34,160,68,34);ctx.fillStyle=RED;ctx.fill();txt('YOU?',0,14,{size:36,weight:900,font:DISP,color:'#fff',align:'center'});ctx.restore();}
   const fa=eOut(p(lt,T_FLD,0.35));if(fa>0){ctx.save();ctx.globalAlpha*=fa;ctx.translate(0,(1-fa)*16);
     [['WHEN',150],['HOW',380],['WHO ASKED',640],['YES / NO',890]].forEach(([l,x],i)=>{const e=eOut(p(lt,T_FLD+i*0.18,0.3));ctx.save();ctx.globalAlpha*=e;
@@ -677,28 +677,28 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
 
 // ---- 6: CLOSE HOOK — "So — was it you? Now you'll know every time: add your email in the Aadhaar app.
 //      An email for every check — free till 31 December." ----
-function appScreen(lt,a,o={}){if(a<=0)return;const S=phoneFrame(DV.cx,DV.cy,DV.w,DV.h,{alpha:a,time:'7:02',top:'#16181d',bottom:'#0e0f13'});ctx.save();ctx.globalAlpha*=a;const x=S.x+22,ww=S.w-44;let y=S.y+14;
+function appScreen(lt,a,o={}){if(a<=0)return;const S=phoneFrame(DV.cx,DV.cy,DV.w,DV.h,{alpha:a,time:'7:02',top:'#16181d',bottom:'#0e0f13'});ctx.save();ctx.globalAlpha*=a;const x=S.x+22,ww=S.w-44,sh=o.shift||0;let y=S.y+14+sh;
   txt('‹  Services',x,y+26,{size:28,weight:800,color:WH});y+=70;
-  const rows=[['Email Add/Update','FREE'],['Authentication History',''],['Lock / Unlock Biometrics','']];
+  const rows=[['Email Add/Update','FREE'],['Authentication History','']];
   rows.forEach(([l,b],i)=>{const hi=i===0&&lt>(o.hiAt??99);rr(x,y,ww,74,16);ctx.fillStyle=hi?'rgba(53,242,154,0.16)':'rgba(255,255,255,0.05)';ctx.fill();stroke(hi?GRN:'rgba(255,255,255,0.14)',hi?3:2);ctx.stroke();
     txt(l,x+20,y+46,{size:fit(l,700,BODY,ww-(b?150:60),26),weight:700,color:WH});
     if(b)pill(x+ww-18,y+37,b,GRN,{size:20,ls:2,align:'right',fillA:'33'});else txt('›',x+ww-24,y+48,{size:32,weight:700,color:DIM,align:'right'});y+=88;});
-  o.hiAt!=null&&tap(x+ww/2,S.y+84+37+0,lt,o.hiAt,GRN);
+  o.hiAt!=null&&tap(x+ww/2,S.y+14+sh+70+37,lt,o.hiAt,GRN);
   // the steps
   const st=eOut(p(lt,o.stepsAt??99,0.3));if(st>0){ctx.save();ctx.globalAlpha*=st;y+=10;
     txt('ADD YOUR EMAIL',x,y,{size:22,weight:900,ls:3,color:GRN});y+=16;
     ['Enter your email','OTP sent to that email','Face check · Submit'].forEach((s,i)=>{const e=eOut(p(lt,(o.stepsAt??0)+i*0.25,0.3));ctx.save();ctx.globalAlpha*=e;
       ctx.fillStyle='rgba(53,242,154,0.2)';ctx.beginPath();ctx.arc(x+20,y+30,18,0,7);ctx.fill();txt(String(i+1),x+20,y+39,{size:22,weight:900,color:GRN,align:'center'});
-      txt(s,x+52,y+40,{size:fit(s,700,BODY,ww-60,26),weight:700,color:WH});ctx.restore();y+=50;});ctx.restore();}
+      txt(s,x+52,y+40,{size:fit(s,700,BODY,ww-60,26),weight:700,color:WH});ctx.restore();y+=46;});ctx.restore();}
   ctx.restore();return S;}
 const T_ANS=1.2,T_APP=2.4,T_HL=3.0,T_STEPS=3.5,T_BAN=4.6;
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const rev=clamp((lt-T_ANS)/0.5);
   const da=1-eOut(p(lt,T_APP-0.2,0.35));if(da>0){ctx.save();ctx.globalAlpha*=da;checkDevice(lt,{yes:1});ctx.restore();}
-  const sa=eOut(p(lt,T_APP,0.35));let S=null;if(sa>0){ctx.save();ctx.translate((1-sa)*-40,0);S=appScreen(lt,sa,{hiAt:T_HL,stepsAt:T_STEPS});ctx.restore();}
+  const sa=eOut(p(lt,T_APP,0.35));let S=null;if(sa>0){ctx.save();ctx.translate((1-sa)*-40,0);S=appScreen(lt,sa,{hiAt:T_HL,stepsAt:T_STEPS,shift:135*eInOut(p(lt,T_BAN,0.45))});ctx.restore();}
   // the alert itself arrives on the phone (mock)
-  if(S){const bk=p(lt,T_BAN,0.45);if(bk>0){ctx.save();ctx.translate((1-sa)*-40,0);notificationBanner(DV.cx-DV.w/2+18,DV.cy-DV.h/2+60,DV.w-36,{k:bk,app:'Email',time:'now',c:GRN,glyph:'mail',size:26,
-    title:'Aadhaar authentication alert',body:'An authentication on your Aadhaar was just done.'});ctx.restore();}}
+  if(S){const bk=p(lt,T_BAN,0.45);if(bk>0){ctx.save();ctx.translate((1-sa)*-40,0);notificationBanner(DV.cx-DV.w/2+20,DV.cy-DV.h/2+62,DV.w-40,{k:bk,app:'Email',time:'now',c:GRN,glyph:'mail',size:22,
+    title:'Aadhaar authentication alert',body:'Your Aadhaar was just authenticated.'});ctx.restore();}}
   if(lt<T_APP)dram(300,1312,{label:'DRAMATISED · sample number',size:17,ls:2});else dram(300,1312,{label:'MOCK SCREEN · labels may differ',size:17,ls:2});
   loopCard(lt+2,1,rev);
   ring(LC.x,LC.y,LC.w,LC.h,24,GRN,eOut(p(lt,T_ANS+0.4,0.3))*(1-eOut(p(lt,T_ANS+1.6,0.4))),lt);
@@ -746,7 +746,7 @@ window.EPISODE={
     visual:P=>{ctx.save();ctx.translate(P?-20:240,P?330:300);checkDevice(6,{yes:1,clock:'11:42 PM · somewhere'});ctx.restore();}},
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s: on the card from frame 1, the pill at 3.0 s, in the voice)
-    {id:'hook',fn:sHook,dur:5.2,min:4.2,voLead:0.1,title:'Your Aadhaar',key:'Aadhaar',
+    {id:'hook',fn:sHook,dur:5.2,min:4.2,voLead:0.1,title:'Aadhaar Check',key:'Check',
      cap:'Your Aadhaar was checked — was it you? At the end: the one alert that tells you every time.',capKey:'you?|alert',
      pops:[[0.05,520,0.1],[0.5,700,0.09],[3.0,600,0.07]],impacts:[[0.05,0.85,14],[0.52,0.6,8]],risers:[0.0,2.8],
      vo:'आपका Aadhaar check हुआ… क्या वो आप थे? आख़िर में: वो एक alert, जो हर बार सच बता देगा।'},
@@ -762,22 +762,22 @@ window.EPISODE={
     {id:'record',fn:sRecord,dur:5.6,min:4.8,voLead:0.15,title:'The Record',key:'Record',
      cap:'When, how and who asked — it is all recorded, and kept for 6 months.',capKey:'who|6',
      stings:[0.02],pops:[[0.1,520],[0.5,560],[0.85,600],[1.2,640],[1.55,680],[3.3,600],[3.5,640],[3.7,680],[3.9,720]],impacts:[[2.42,0.85,12]],
-     vo:'कब, किस तरीके से, और किसने check किया — सब दर्ज होता है, छह महीने तक।'},
+     vo:'कब, कैसे, किसने check किया — सब दर्ज, छह महीने तक।'},
     {id:'law',fn:sLaw,dur:5.2,min:4.6,voLead:0.15,title:'The Law',key:'Law',
      cap:'Aadhaar Act, Section 32: you are entitled to your authentication record.',capKey:'32:|record.',
      stings:[0.02],pops:[[0.1,520],[0.6,600],[1.6,640],[3.0,560]],impacts:[[1.62,0.85,12]],
-     vo:'और Aadhaar Act की धारा 32 कहती है — ये record पाना आपका हक़ है।'},
+     vo:'Aadhaar Act धारा 32: ये record पाना आपका हक़ है।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off (answer at 1.2 s); the answer is the one-minute check
-    {id:'close',fn:sClose,dur:7.0,min:6.4,voLead:0.1,title:'Your Aadhaar',key:'Aadhaar',
-     cap:'So, was it you? Now you’ll know every time: add your email in the Aadhaar app — free till 31 December.',capKey:'email|free',
+    {id:'close',fn:sClose,dur:7.0,min:6.4,voLead:0.1,title:'Aadhaar Check',key:'Check',
+     cap:'Was it you? Now you’ll know: add your email in the Aadhaar app — free till 31 Dec.',capKey:'email|free',
      stings:[0.02],pops:[[0.1,600],[1.2,820,0.1],[2.4,640],[3.0,760,0.09],[3.5,600],[3.75,640],[4.0,680]],impacts:[[1.25,0.9,14],[4.65,0.6,8]],risers:[0.4,1.0],chimes:[4.6],
-     vo:'तो, क्या वो आप थे? अब हर बार पता चलेगा: Aadhaar app में email जोड़िए — हर check पर email आएगा। इकतीस December तक free।'},
+     vo:'तो, क्या वो आप थे? अब हर बार पता चलेगा: Aadhaar app में email जोड़िए — हर check पर email। इकतीस December तक free।'},
     {id:'outro',fn:sOut,dur:3.6,min:3.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents — today, before 31 December.',capKey:'parents',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
-     vo:'ये अपने parents को भेजिए — आज ही, इकतीस December से पहले।'},
+     vo:'ये अपने parents को भेजिए — इकतीस December से पहले।'},
     // LOOP: back to frame 1 (no voice)
-    {id:'loop',fn:sLoop,dur:0.6,min:0.6,voLead:99,title:'Your Aadhaar',key:'Aadhaar',
+    {id:'loop',fn:sLoop,dur:0.6,min:0.6,voLead:99,title:'Aadhaar Check',key:'Check',
      cap:'Your Aadhaar was checked — was it you? At the end: the one alert that tells you every time.',capKey:'you?|alert',
      pops:[[0.05,520,0.1]],vo:''},
   ]};

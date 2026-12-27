@@ -1,0 +1,10 @@
+Your Aadhaar was checked. Was it you?
+⚖️ For educational purposes only. Not legal advice.
+
+Banks, loan apps and pension offices check your Aadhaar by OTP, fingerprint or face, and every check leaves a record: when, how and who asked (Aadhaar Act s.2(d)). Under s.32(2) you are entitled to your authentication record; UIDAI keeps it for 6 months. UIDAI says a linked email brings an alert whenever your Aadhaar is authenticated.
+
+Adding your email in the Aadhaar app (Services › Email Add/Update) is free till 31 Dec 2026, then the regular fee (₹75, as reported). Check Authentication History too. A check that wasn't you? Lock your biometrics and call UIDAI on 1947.
+
+Save this and send it to someone who needs it.
+
+#Privacy #CyberSecurityAwareness #IdentityTheft #CyberSafety #DigitalCrimes

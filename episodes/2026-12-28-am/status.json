@@ -1,0 +1,20 @@
+{
+  "episode": 61,
+  "date": "2026-12-28",
+  "slot": "am",
+  "topic": "Your Aadhaar was checked. Was it you? — Tech Decoded, open hook / close hook (how Aadhaar authentication works: OTP, fingerprint or face → UIDAI answers yes or no; 231 crore checks in Nov 2025; every check leaves a record — Authentication History, 6 months; Aadhaar Act s.32(2): you are entitled to your authentication record; the answer: link your email in the Aadhaar app and UIDAI emails you whenever your Aadhaar is authenticated — free till 31 Dec 2026)",
+  "series": "Tech Decoded",
+  "audience": "Everyday Aadhaar holders — above all parents and senior citizens, reached through their children; second: students and young earners setting up bank and loan apps",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.0,
+  "cover": "A: YOUR AADHAAR WAS CHECKED. / WAS IT YOU? (cover.jpg, = the open hook); B ONE EMAIL TELLS YOU / EVERY TIME IT'S USED and C 231 CRORE CHECKS A MONTH. / ONE WAS YOURS? rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_glasses",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 27 Dec 2026 evening build (attempt 1, request d7b0833b5c0f78b4)"
+}
