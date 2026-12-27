@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका Aadhaar check हुआ… क्या वो आप थे? आख़िर में: वो एक alert, जो हर बार सच बता देगा।"
+  },
+  {
+   "scene": "how",
+   "text": "Bank, loan app, pension — OTP, fingerprint या face से Aadhaar check होता है। जवाब: हाँ या ना।"
+  },
+  {
+   "scene": "month",
+   "text": "एक महीने में दो सौ इकतीस करोड़ बार। पर असली twist — हर check का record बनता है।"
+  },
+  {
+   "scene": "record",
+   "text": "कब, किस तरीके से, और किसने check किया — सब दर्ज होता है, छह महीने तक।"
+  },
+  {
+   "scene": "law",
+   "text": "और Aadhaar Act की धारा 32 कहती है — ये record पाना आपका हक़ है।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, क्या वो आप थे? अब हर बार पता चलेगा: Aadhaar app में email जोड़िए — हर check पर email आएगा। इकतीस December तक free।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए — आज ही, इकतीस December से पहले।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
