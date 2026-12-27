@@ -72,7 +72,7 @@ Person: assets/people/black_suit_glasses.png (rotated: EP60 used black_suit_fron
 - Explain, never enable: nothing on how anyone could misuse another person's Aadhaar or biometrics.
 
 ## Voice
-The voice request (attempt 1, request hash d7b0833b5c0f78b4) failed: ElevenLabs HTTP 401 payment_required — "Your
+The voice request (request hash d7b0833b5c0f78b4, and again after trimming to 110 words, feefe43f25b703cf) failed: ElevenLabs HTTP 401 payment_required — "Your
 subscription has a failed or incomplete payment. Complete the latest invoice to continue usage." (same error as every
 build since 24 Dec evening). This build is music-only: the engine's own score and sounds; the English captions reveal
 word by word on their own timing. To add the voice later: once the ElevenLabs invoice is paid, change `"attempt"` in
