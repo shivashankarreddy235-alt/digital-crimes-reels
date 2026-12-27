@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपका अगला payment — किसी reported scammer को? आख़िर में: वो एक search, जो सच बता देगा।"
+  },
+  {
+   "scene": "how",
+   "text": "शिकायतों के number, UPI ID और account एक list में जाते हैं — I4C की Suspect Registry, जिसे banks देखते हैं।"
+  },
+  {
+   "scene": "week",
+   "text": "और ये list छोटी नहीं: इसी हफ़्ते सरकार ने बताया — इससे अड़तीस हज़ार करोड़ से ज़्यादा के payment रुके।"
+  },
+  {
+   "scene": "trap",
+   "text": "आम trap: online seller — पहले advance भेजो। भेजा… और block।"
+  },
+  {
+   "scene": "law",
+   "text": "नकली seller बनकर phone से ठगी — IT Act धारा 66D, तीन साल तक।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, अगला payment — reported scammer को? पहले cybercrime.gov.in पर Suspect Search कीजिए। मिला? मत भेजिए। नहीं मिला? तब भी clean chit नहीं।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए, जो Instagram पर shopping करता है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
