@@ -12,10 +12,11 @@
   "media_id": null,
   "review_thread_id": "1a2b5ca625b80b9b",
   "review_message_ids": [
-    "1a2b5ca625b80b9b"
+    "1a2b5ca625b80b9b",
+    "1a2b7e07b2d5d06d"
   ],
   "handled_reply_ids": [],
-  "reminder_sent": false,
+  "reminder_sent": true,
   "length_s": 42.0,
   "cover": "A: YOUR NEXT PAYMENT. / TO A REPORTED SCAMMER? (B and C rendered for review)",
   "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 27 Dec 2026 morning build (attempt 1)"
