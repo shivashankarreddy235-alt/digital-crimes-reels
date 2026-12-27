@@ -3,6 +3,59 @@
 Written by the Sunday 9:40 AM build run (strategy doc, trend scan step 7). Source: Windsor.ai `get_data`,
 connector `instagram`, account 17841412954133912. Newest week first.
 
+## Week of 20–27 Dec 2026 (pulled Sun 27 Dec 2026, 9:50 AM IST)
+
+Windsor returned live data (no cache age). Every reel this week used the open hook / close hook format ("OH/CH",
+owner's instruction, 13 Dec 2026). Not posted, so not in the table: EP52 (23 Dec pm), EP54 (24 Dec pm), EP55 (25 Dec am)
+and EP56 (25 Dec pm) were never approved; there was no 22 Dec 7 AM reel; EP59 (27 Dec 7 AM) was still pending. Several
+reels went out hours after their slot (posted times below). From EP54 the ElevenLabs voice failed (HTTP 401
+payment_required, a failed or incomplete subscription payment), so EP57 and EP58 went out **music-only**. EP57 and EP58
+were under a day old when pulled (reach undercounted; skip and watch are ratios, so less affected). Per-reel follows came
+back empty again. Targets (Reach fixes, 25 Nov): skip rate under 50%, average watch over 15 s.
+
+| EP | Posted | Slot | Series | Voice | Reach | Views | Skip rate (first 3 s) | Avg watch | Likes | Saves | Shares | Open hook | Re-hook (new visual) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 47 | Sun 20, 9:54 PM | am (20 Dec) | Myth vs Fact | Hindi AI | **1,582** | **1,953** | **63.5%** | **8.6 s** | **10** | **4** | **12** | Your bank is calling. Is it your bank? | ≈ 11.5 s: "The rule changed" (calendar flip, TRAI 1600 rule) |
+| 48 | Mon 21, 7:01 AM | am | This Week in Cyber Crime | Hindi AI | 322 | 389 | 79.2% | 4.0 s | 3 | 0 | 0 | Your trading app's profit. Is it real? | ≈ 13 s: "This week" — ₹15,35,000 data card |
+| 49 | Mon 21, 2:01 PM | pm (21 Dec) | Know Your Rights | Hindi AI | 454 | 564 | 65.7% | 7.3 s | 4 | 2 | 6 | Your bank gets hacked. Who pays? | 12.3 s: "It happened last week" (bank's own server) |
+| 50 | Tue 22, 10:52 AM | pm (22 Dec) | Follow the Money | Hindi AI | 433 | 520 | 65.4% | 7.3 s | 3 | 2 | 1 | Your cash. His UPI. Who loses? | 12.1 s: "The twist" — last week's case (data card) |
+| 51 | Wed 23, 8:52 PM | am (23 Dec) | Know Your Rights | Hindi AI | 285 | 352 | 70.1% | 4.4 s | 3 | 0 | 0 | Your UPI SMS. Gone from 1 January? | 11.8 s: "The twist" — RBI's rule (law card) |
+| 53 | Thu 24, 7:01 AM | am | Tech Decoded | Hindi AI | 367 | 472 | 64.9% | 6.2 s | 7 | 4 | 7 | Your phone's security update. How old is it? | 13.0 s: "The twist" — CRITICAL, CERT-In rating |
+| 57 | Sat 26, 1:52 PM | am (26 Dec) | Know Your Rights | **none (music-only)** | 184 | 243 | 88.5% | 3.6 s | 1 | 0 | 0 | Your account frozen. All of it? | 11.4 s: "It happened" — Gauhati HC case record |
+| 58 | Sat 26, 8:01 PM | pm | Real Case Breakdown | **none (music-only)** | 231 | 300 | 74.0% | 4.3 s | 4 | 0 | 0 | Your bank account. In a ₹92 crore hack? | 10.4 s: "Whose accounts?" — layer-1/layer-2 trail |
+
+Account: profile reach by day 4,235 (20 Dec), 2,784, 2,104, 2,880, 2,369, 1,450, 1,739 (26 Dec); new followers by day
+100, 95, 83, 90, 70, 65, 0 (26 Dec, probably incomplete); **4,075 followers on 27 Dec** (3,572 on 20 Dec: +503 in the week).
+
+### What it says (small numbers: read as direction, not proof)
+
+- **A weak week overall.** The 8 reels averaged reach 482, skip 71.4%, average watch 5.7 s — against 1,057 / 61.2% /
+  8.6 s for the 8 OH/CH reels of 13–19 Dec and 772 / 61.4% / 8.8 s for the 11 reels of 6–12 Dec (before OH/CH). No reel
+  met either target. Four of the week's slots never posted and four of the eight posted reels went out hours late.
+- **Music-only reels did worst.** EP57 and EP58 (no voice): skip 81.3%, watch 4.0 s on average, against 68.1% and 6.3 s
+  for the six voiced reels. Two reels and both under a day old, so not proof, but it is the clearest gap in the week:
+  **getting the Hindi voice back (the ElevenLabs subscription payment) is the first fix.**
+- **Open hooks that held best:** a thing everyone has, asked as a plain question — "Your bank is calling. Is it your
+  bank?" (EP47: the week's most reach and shares), "Your phone's security update. How old is it?" (EP53), "Your cash. His
+  UPI. Who loses?" (EP50). **Held worst:** a thing many viewers don't have ("Your trading app's profit", EP48: 79%), a date
+  rule ("Gone from 1 January?", EP51: 70%), and the two music-only reels. The "Your <thing>. <question>?" shape alone no
+  longer lifts skip; what the thing is decides.
+- **Re-hooks:** all landed at 10.4–13 s with a new visual. EP47's ("the rule changed", a calendar flip) is the one with
+  a reel that held; the "twist" card in EP50, EP51 and EP53 did not separate them. Instagram gives no per-second
+  retention, so the re-hook's own effect still can't be isolated.
+- **Slots this week:** 7 AM-slot reels (EP47, 48, 51, 53, 57) reach 548, skip 73.2%, watch 5.4 s; 8 PM-slot reels (EP49,
+  50, 58) reach 373, skip 68.4%, watch 6.3 s. Actual post times were scattered (7 AM to 10 PM), so this says little
+  about the slot itself. EP47, posted at 9:54 PM on a Sunday, still had the week's most reach.
+
+### For next week
+
+- Fix the voice first: every reel since 24 Dec evening has been built music-only because the ElevenLabs account's
+  payment failed.
+- Open hook about something nearly every viewer has today (a bank call, a phone, a UPI payment, a family WhatsApp
+  group), 5–7 words; skip narrow audiences (traders, investors) for the open hook.
+- Re-hook at 10–13 s: a rule or fact that turns the story ("the rule changed"), shown as one new visual.
+- Posting on time matters only if the reel is approved: four slots never went out this week.
+
 ## Week of 13–20 Dec 2026 (pulled Sun 20 Dec 2026, 9:50 AM IST)
 
 Windsor returned live data (no cache age). Every reel this week used the open hook / close hook format ("OH/CH",

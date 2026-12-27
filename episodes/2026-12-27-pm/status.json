@@ -1,0 +1,20 @@
+{
+  "episode": 60,
+  "date": "2026-12-27",
+  "slot": "pm",
+  "topic": "Your next payment. To a reported scammer? — This Week in Cyber Crime, open hook / close hook (this week: MHA written reply in the Lok Sabha, 22 Dec 2026 — ₹38,822 crore of suspect transactions declined through I4C's Suspect Registry, Sept 2024 – 30 Nov 2026; 36 lakh+ mule accounts shared with banks; IT Act s.66D; the check: cybercrime.gov.in › Report and Check Suspect › Suspect Search, before paying a stranger)",
+  "series": "This Week in Cyber Crime",
+  "audience": "Everyday UPI users who pay people they don't know online (Instagram / social-media sellers, rent deposits, 'pay an advance first' deals); second: their parents and families",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 42.0,
+  "cover": "A: YOUR NEXT PAYMENT. / TO A REPORTED SCAMMER? (B and C rendered for review)",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 27 Dec 2026 morning build (attempt 1)"
+}
