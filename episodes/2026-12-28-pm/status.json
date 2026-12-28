@@ -1,0 +1,20 @@
+{
+  "episode": 62,
+  "date": "2026-12-28",
+  "slot": "pm",
+  "topic": "Arrested on a video call? Are you, really? — Scam Alert, open hook / close hook (digital arrest: callers posing as officers say you or your family are caught in drugs or money laundering, keep your camera on, pay online to get out (I4C advisory); this week the IT Minister, citing NCRB, put digital-arrest and cyber-fraud complaints at about 66 lakh in five years, ≈ ₹55,000 crore lost, older people an easy target; draft online-safety paper (24 Dec 2026) proposes takedown and account closure, comments till 31 Jan 2027; the answer: BNSS s.43(1) — an arrest is made by actually touching or confining the person (or submission to custody), in person, not on a video call; I4C: police do not arrest you on a video call; check: WhatsApp › Settings › Privacy › Calls › Silence unknown callers)",
+  "series": "Scam Alert",
+  "audience": "Parents and senior citizens, reached through their children; second: everyday phone and WhatsApp users",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.0,
+  "cover": "A: ARRESTED ON A VIDEO CALL? / ARE YOU, REALLY? (cover.jpg, = the open hook); B “YOU’RE UNDER ARREST.” / ON A VIDEO CALL? and C A VIDEO CALL ARREST? / ONE LAW ANSWERS IT rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 28 Dec 2026 morning build — request a8d0be4e70bf54b7 refused"
+}
