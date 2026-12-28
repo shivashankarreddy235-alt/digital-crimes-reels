@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपकी photo वाला fake account — police trace कर पाएगी? आख़िर में: वो एक चीज़, जो trail बचाती है।"
+  },
+  {
+   "scene": "how",
+   "text": "आपकी public photos copy, नया account — फिर दोस्तों को: ‘urgent, पैसे भेजो, कल लौटा दूँगा।’"
+  },
+  {
+   "scene": "twist",
+   "text": "पर असली twist: पैसे आते ही — account delete।"
+  },
+  {
+   "scene": "trail",
+   "text": "पर हर account निशान छोड़ता है: email, phone, login IP — police के order पर platform को देना होता है।"
+  },
+  {
+   "scene": "law",
+   "text": "किसी और का रूप लेकर online ठगी — IT Act धारा 66D: तीन साल तक की जेल।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, trace होगा? हाँ — अगर link के साथ, जल्दी report हो।"
+  },
+  {
+   "scene": "outro",
+   "text": "आज ही account private कीजिए — और ये अपने दोस्तों को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
