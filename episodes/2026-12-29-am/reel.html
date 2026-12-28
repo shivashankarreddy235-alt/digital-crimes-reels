@@ -561,11 +561,11 @@ function profilePhone(lt,o={}){const a=o.alpha??1;if(a<=0)return;const cx=o.cx??
 function privacyScreen(lt,a,o={}){if(a<=0)return;const S=phoneFrame(DV.cx,DV.cy,DV.w,DV.h,{alpha:a,time:'9:46',top:'#14161b',bottom:'#0e0f13'});ctx.save();ctx.globalAlpha*=a;
   const x=S.x+22,ww=S.w-44;let y=S.y+14;
   txt('‹  Who can see your',x,y+28,{size:28,weight:800,color:WH});txt('    content',x,y+64,{size:28,weight:800,color:WH});
-  txt('Profile › Menu › Who can see your content',x,y+100,{size:fit('Profile › Menu › Who can see your content',600,BODY,ww,20),weight:600,color:DIM});y+=130;
+  txt('from: Profile › Menu',x,y+100,{size:22,weight:600,color:DIM});y+=130;
   txt('ACCOUNT PRIVACY',x,y+26,{size:20,weight:900,ls:3,color:DIM});y+=44;
   const on=eOut(p(lt,o.toggleAt??99,0.3));
   rr(x,y,ww,120,18);ctx.fillStyle=`rgba(53,242,154,${0.04+0.12*on})`;ctx.fill();stroke(on>0.5?GRN:'rgba(255,255,255,0.16)',on>0.5?3:2);ctx.stroke();
-  iLock(x+40,y+62,22,on>0.5?GRN:WH);txt('Private account',x+76,y+72,{size:28,weight:800,color:WH});
+  iLock(x+40,y+62,22,on>0.5?GRN:WH);txt('Private account',x+76,y+72,{size:fit('Private account',800,BODY,ww-196,28),weight:800,color:WH});
   const tx=x+ww-96,ty=y+60;rr(tx,ty-22,76,44,22);ctx.fillStyle=on>0.5?GRN:'rgba(255,255,255,0.22)';ctx.fill();
   ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(lerp(tx+22,tx+54,on),ty,17,0,7);ctx.fill();
   tap(tx+38,ty,lt,(o.toggleAt??99)-0.15,GRN);
