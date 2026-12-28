@@ -13,7 +13,8 @@
   "review_thread_id": "1a2b7b01d9b281ed",
   "review_message_ids": [
     "1a2b7b01d9b281ed",
-    "1a2ba3c9c978f39e"
+    "1a2ba3c9c978f39e",
+    "1a2bd44090c21935"
   ],
   "handled_reply_ids": [
     "1a2bd089a635b401"
@@ -21,5 +22,5 @@
   "reminder_sent": true,
   "length_s": 40.0,
   "cover": "A: YOUR AADHAAR WAS CHECKED. / WAS IT YOU? (cover.jpg, = the open hook); B ONE EMAIL TELLS YOU / EVERY TIME IT'S USED and C 231 CRORE CHECKS A MONTH. / ONE WAS YOURS? rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_glasses",
-  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 27 Dec 2026 evening build — request d7b0833b5c0f78b4 and the trimmed 110-word request feefe43f25b703cf both refused"
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 27 Dec 2026 evening build — request d7b0833b5c0f78b4 and the trimmed 110-word request feefe43f25b703cf both refused | 28 Dec 2026, 8:51 PM IST: owner replied (1a2bd089a635b401) that the reel has no voice, only sound effects, and asked for the voice as in earlier reels. Retried at 8:53 PM (vo_request attempt 2; the Action retried the newest failing request, EP63, and ElevenLabs again refused: payment_required). Replied in the thread: pay the latest ElevenLabs invoice, then reply 'CHANGES: add the voice', or attach his own recording."
 }
