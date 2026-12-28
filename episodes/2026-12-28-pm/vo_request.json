@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Video call पर ‘आप arrest हैं’… क्या सच में? आख़िर में: वो एक कानून, जो सच बताएगा।"
+  },
+  {
+   "scene": "how",
+   "text": "‘Officer’ बनकर video call: आप या परिवार drugs, money laundering में फँसे हैं — camera on रखो।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर असली twist: पाँच साल में छियासठ लाख शिकायतें — digital arrest और cyber fraud।"
+  },
+  {
+   "scene": "demand",
+   "text": "फिर: ‘online पैसे भेजो, छूट जाओगे।’ डर में लोग भेज देते हैं।"
+  },
+  {
+   "scene": "draft",
+   "text": "अब सरकार का draft: ऐसा content हटे, accounts बंद हों।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, क्या आप arrest हैं? नहीं। BNSS धारा 43: arrest आमने-सामने होता है — video call पर नहीं।"
+  },
+  {
+   "scene": "outro",
+   "text": "WhatsApp पर unknown calls silence कीजिए — और ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
