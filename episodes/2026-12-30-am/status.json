@@ -1,0 +1,20 @@
+{
+  "episode": 65,
+  "date": "2026-12-30",
+  "slot": "am",
+  "topic": "You shared the OTP. Is your money gone? — Know Your Rights, open hook / close hook (dramatised phone: an OTP SMS during a 'KYC update' call, then a ₹20,000 debit; until now, a customer who shared the OTP bore the loss until reporting (RBI circular 6 Jul 2017 para 7(i)); re-hook: from 1 Jan 2027 this changes — even if the mistake was yours (calendar flip); who pays: RBI, your bank, the receiving bank; data card 1 YEAR (frauds from 1 Jan to 31 Dec 2027, para 76U); law card RBI Third Amendment Directions 2026 para 76T (bona fide individual victim, loss up to ₹50,000, once in a lifetime); the answer: not all of it — up to ₹17,000 of ₹20,000 back (85%, max ₹25,000) if reported within 5 days to 1930 / cybercrime.gov.in AND the bank; check: save 1930 and your bank's helpline)",
+  "series": "Know Your Rights",
+  "audience": "Everyone with a bank account who could be tricked into sharing an OTP — above all parents and older relatives, reached through their children; second: everyday UPI users and law students",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.8,
+  "cover": "A: SHARED THE OTP? / IS YOUR MONEY GONE? (cover.jpg, = the open hook); B ₹20,000 LOST TO AN OTP? / UP TO ₹17,000 CAN COME BACK and C SHARED THE OTP? / 5 DAYS DECIDE YOUR MONEY rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_side",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 29 Dec 2026 evening build — request 2a0355e5752fdc2b refused"
+}
