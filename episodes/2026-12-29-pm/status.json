@@ -1,0 +1,20 @@
+{
+  "episode": 64,
+  "date": "2026-12-29",
+  "slot": "pm",
+  "topic": "₹27,000 came ‘by mistake’. Send it back? — Follow the Money, open hook / close hook (a caller says money was sent to you by mistake and a credit SMS backs it up — from a personal mobile number, not the bank (The Quint, Apr 2025; SBI: 'Unexpected credit in your account? It's a Trap!', Oct 2026); the twist: no money came, so what you 'return' is your own money, and it moves on (dramatised trail); data card 19.45 lakh UPI fraud cases in Apr–Nov 2026, more than all of FY26's 17.25 lakh (MoS Finance, Lok Sabha, 21 Dec 2026); law card Indian Contract Act s.72 (money paid by mistake must be repaid — the honesty the trick counts on); the answer: check your bank app, not the SMS; a real mistake goes back only through the bank (reversal with the receiver's consent); check: who sent your last bank SMS — a header like XX-BANK-T, never a +91 number (TRAI, Feb 2025))",
+  "series": "Follow the Money",
+  "audience": "Everyday UPI users who get bank SMS alerts — above all honest people who'd send money straight back; second: their parents and shopkeepers who take UPI",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.0,
+  "cover": "A: ₹27,000 ‘BY MISTAKE’? / SEND IT BACK? (cover.jpg, = the open hook); B THE SMS SAYS ₹27,000. / YOUR BANK SAYS ₹0. and C NEVER RETURN MONEY / BEFORE THIS CHECK rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer_tie",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 29 Dec 2026 morning build — request a4cfec098b80823f refused"
+}

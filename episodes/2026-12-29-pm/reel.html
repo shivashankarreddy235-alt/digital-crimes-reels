@@ -590,7 +590,7 @@ const T_TEASE=3.0,T_CALL=1.0;
 function sHook(lt,D){ctx.save();push(lt,D,0.04);smsPhone(lt,{call:eOut(p(lt,T_CALL,0.4))});loopCard(lt,1,0);ctx.restore();
   dram(300,1312,{label:'DRAMATISED · sample SMS',size:17,ls:2});
   hookLines(1);
-  const tz=eOut(p(lt,T_TEASE,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(797,1262,'THE ONE CHECK · AT THE END',RED,{size:22,ls:2,fillA:'33'});ctx.restore();}}
+  const tz=eOut(p(lt,T_TEASE,0.3));if(tz>0){ctx.save();ctx.globalAlpha*=tz;ctx.translate(0,(1-tz)*10);pill(775,1262,'THE ONE CHECK · AT THE END',RED,{size:20,ls:2,fillA:'33'});ctx.restore();}}
 
 // ---- 2: the call — "Sent it by mistake — please send it back. It's for my mother's treatment." ----
 function inCall(lt,o={}){const a=o.alpha??1;if(a<=0)return;const {cx,cy,w,h}=DV;
@@ -616,7 +616,7 @@ function sCall(lt,D){ctx.save();push(lt,D,0.02);
   stamp(790,1150,'URGENT',RED,p(lt,T_URG,0.35),-0.1,50);
   ctx.restore();
   dram(300,1312,{label:'DRAMATISED · sample call',size:17,ls:2});
-  sub('SBI warns of “emotional blackmail or emergency UPI requests” (on X; Outlook Money, 12 Oct 2026)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
+  sub('SBI warns of “emotional blackmail or emergency UPI requests” (Outlook Money, 12 Oct 2026)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:900});}
 
 // ---- 3: RE-HOOK — "The real twist: no money came at all. The SMS was from a mobile number." ----
 const T_BANK=0.2,T_ZERO=1.3,T_SND=2.6,T_FAKE=3.7;
@@ -646,7 +646,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
     ctx.restore();}
   ctx.restore();
   dram(540,1330,{label:'DRAMATISED · sample screens · illustrative amounts',size:17,ls:2});
-  sub('Fake credit alerts come from personal numbers, not the bank’s sender ID (The Quint, Apr 2025)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
+  sub('Fake credit alerts come from personal numbers, not the bank’s sender ID (The Quint, 2025)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:900});}
 
 // ---- 4: the money trail — "You 'return' your own money, and it moves on. This year: over 19 lakh UPI frauds." ----
 const TRAIL={boxW:200,boxH:96,layerT:[0.1,0.8,1.5,2.2],layerNames:['YOU “RETURN” IT','THEIR ACCOUNT','SPLIT','CASH-OUT'],
@@ -665,7 +665,7 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.015);
       label:'UPI fraud cases, Apr–Nov 2026 (₹1,701 crore) — more than all of last year: 17.25 lakh',source:'MoS Finance, Lok Sabha written reply, 21 Dec 2026 (RBI data) · all UPI fraud, not only this trick'});ctx.restore();}
   ctx.restore();
   if(lt<T_DATA)dram(540,1330,{label:'DRAMATISED · illustrative accounts and amounts',size:17,ls:2});
-  sub('A UPI payment “cannot be stopped” once sent (NPCI UPI FAQ)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
+  sub('A UPI payment “cannot be stopped” once sent (NPCI UPI FAQ)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:900});}
 
 // ---- 5: the law — "They count on your honesty. The law says: money paid by mistake must be returned." ----
 const LAW_SEGS=[['“A person to whom money has been paid, or anything delivered, by mistake',0],[' … ',0],['must repay or return it.”',1]];
@@ -677,7 +677,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
     pill(540,1010,'THAT’S THE HONESTY THEY COUNT ON',RED,{size:32,ls:2,fillA:'33'});ctx.restore();
     txt('So how do you return it safely? At the end.',540,1110,{size:30,weight:700,color:DIM,align:'center',alpha:eOut(p(lt,T_HON+0.5,0.3))});}
   ctx.restore();
-  sub('Indian Contract Act 1872, s.72 (bare text, AdvocateKhoj) · quoted with commentary',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
+  sub('Indian Contract Act 1872, s.72 (bare text) · quoted with commentary',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:900});}
 
 // ---- 6: CLOSE HOOK — "So, send it back? First check your bank app — not the SMS. Real? Return it only through your bank." ----
 const T_ANS=2.0,T_SW=3.4,T_REAL=4.6;
@@ -688,12 +688,12 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   if(lt<T_SW)dram(300,1312,{label:'DRAMATISED · sample SMS',size:17,ls:2});else dram(300,1312,{label:'MOCK SCREEN · sample balance',size:17,ls:2});
   loopCard(lt+2,1,rev);
   ring(LC.x,LC.y,LC.w,LC.h,24,GRN,eOut(p(lt,T_ANS+0.4,0.3))*(1-eOut(p(lt,T_ANS+1.6,0.4))),lt);
-  const ra=eOut(p(lt,T_REAL,0.35));if(ra>0){ctx.save();ctx.globalAlpha*=ra;ctx.translate(0,(1-ra)*10);pill(797,1262,'REAL? ONLY THROUGH YOUR BANK',GRN,{size:21,ls:1,fillA:'33'});ctx.restore();}
+  const ra=eOut(p(lt,T_REAL,0.35));if(ra>0){ctx.save();ctx.globalAlpha*=ra;ctx.translate(0,(1-ra)*10);pill(775,1262,'REAL? ONLY THROUGH YOUR BANK',GRN,{size:19,ls:1,fillA:'33'});ctx.restore();}
   // the opening lines come back (echo of frame 1), then the answer
   const hl=1-eOut(p(lt,T_ANS,0.3));if(hl>0)hookLines(hl);
   const al=eOut(p(lt,T_ANS+0.2,0.3));if(al>0)hookLines(al,'Send it back?','First, check your bank app.',GRN);
   ctx.restore();
-  sub(lt<T_REAL?'An SMS is only a message. The balance in your bank’s own app is the record.':'A wrong transfer is reversed through the banks, with the receiver’s consent (PhonePe help; Business Standard)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:960});}
+  sub(lt<T_REAL?'An SMS is only a message. Your bank’s own app shows the real balance.':'A wrong transfer is reversed via the banks, with the receiver’s consent (PhonePe help)',1376,eOut(p(lt,0.3,0.3)),{size:22,maxW:900});}
 
 // ---- 7: outro — send line, the check (screenshot card), disclaimer, laws cited, FOLLOW pill ----
 function checkCard(x,y,w,h,lt){panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:30});
