@@ -471,7 +471,7 @@ function boot(){buildTimeline();const fonts=['700 100px "Poppins"','700 52px "Po
 
 
 /* =====================================================================================
-   EPISODE (rewrite per episode)  —  EP67 "Update: WhatsApp now checks your SIM. Will yours pass?" · Tech Decoded · dark format · open hook / close hook (13 Dec 2026)
+   EPISODE (rewrite per episode)  —  EP67 "Update: WhatsApp will check your SIM. Will yours pass?" · Tech Decoded · dark format · open hook / close hook (13 Dec 2026)
    Facts (sources.md): Ministry of Communications / DoT, 12 Dec 2026 (PTI via Business Standard): "Effective 1st January
    2027, the app providers are required to create new user accounts only with SIM binding"; existing accounts checked "in
    an automated manner"; "appropriate in-app notifications"; "phased restrictions"; "ultimately log out a non-compliant
@@ -523,8 +523,8 @@ function simSheet(S,k,lt){if(k<=0)return;const h=430,y=S.y+S.h-h*eOut(k);ctx.sav
   ctx.fillStyle='rgba(255,255,255,0.25)';rr(S.x+S.w/2-34,y+14,68,7,4);ctx.fill();
   const g=0.5+0.5*Math.sin(lt*5);ctx.save();ctx.shadowColor=RED;ctx.shadowBlur=10+14*g;sim(S.x+60,y+86,46,RED);ctx.restore();
   txt('SIM check',S.x+104,y+80,{size:36,weight:800});txt('ILLUSTRATIVE',S.x+104,y+112,{size:17,weight:800,ls:2,color:DIM});
-  para('Keep the SIM card for '+NUM+' in this phone.',S.x+30,y+176,S.w-60,{size:28,weight:700,lh:36});
-  para('WhatsApp will check your SIM card regularly.',S.x+30,y+268,S.w-60,{size:24,weight:500,lh:31,color:'#cfd6e6'});
+  const n1=para('Keep the SIM card for '+NUM+' in this phone.',S.x+30,y+172,S.w-60,{size:27,weight:700,lh:34});
+  para('WhatsApp will check your SIM card regularly.',S.x+30,y+172+n1*34+18,S.w-60,{size:23,weight:500,lh:29,color:'#cfd6e6'});
   rr(S.x+30,y+h-82,S.w-60,58,29);ctx.fillStyle=RED+'33';ctx.fill();stroke(RED,2);ctx.stroke();txt('OK',S.x+S.w/2,y+h-43,{size:26,weight:800,align:'center'});
   ctx.restore();}
 const ACC_ROWS=['Security notifications','Passkeys','Two-step verification','Scam Alert','SIM permission'];
@@ -542,8 +542,8 @@ function simScreen(S,lt,k){ctx.fillStyle='#1d1f25';ctx.fillRect(S.x,S.y,S.w,84);
   const a=eOut(clamp(k));ctx.save();ctx.globalAlpha*=a;rr(S.x+24,S.y+330,S.w-48,92,20);ctx.fillStyle='rgba(53,242,154,0.14)';ctx.fill();stroke(GRN,3);ctx.stroke();
   ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(S.x+70,S.y+376,22,0,7);ctx.fill();iCheck(S.x+70,S.y+378,18,'#062414',a);
   txt('SIM check permission',S.x+104,S.y+368,{size:fit('SIM check permission',800,BODY,S.w-140,28),weight:800});txt('allowed',S.x+104,S.y+404,{size:28,weight:800,color:GRN});ctx.restore();
-  para('Keep the SIM card for '+NUM+' in this phone.',S.x+30,S.y+484,S.w-60,{size:26,weight:700,lh:34});
-  para('If you remove or replace it, you may not be able to use WhatsApp.',S.x+30,S.y+578,S.w-60,{size:22,weight:500,lh:29,color:'#cfd6e6'});
+  const n1=para('Keep the SIM card for '+NUM+' in this phone.',S.x+30,S.y+484,S.w-60,{size:26,weight:700,lh:34});
+  para('If you remove or replace it, you may not be able to use WhatsApp.',S.x+30,S.y+484+n1*34+16,S.w-60,{size:22,weight:500,lh:29,color:'#cfd6e6'});
   txt('mock screen · wording as reported',S.x+S.w/2,S.y+S.h-26,{size:20,weight:600,color:DIM,align:'center'});}
 function chatPhone(cx,cy,w,h,lt,o={}){const a=o.alpha??1;if(a<=0)return;const S=phoneFrame(cx,cy,w,h,{alpha:a,time:'23:58',top:'#1a1d25',bottom:'#0f1116'});
   ctx.save();ctx.globalAlpha*=a;ctx.beginPath();ctx.rect(S.x,S.y,S.w,S.h);ctx.clip();
@@ -561,7 +561,7 @@ function hiddenAnswer(x,y,w,h,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a
   txt('?',x+w/2,y+h*0.6+30,{size:140,weight:900,font:DISP,color:RED,align:'center',alpha:0.55+0.45*Math.sin(lt*4),glow:24});
   ctx.fillStyle='rgba(255,255,255,0.16)';rr(x+50,y+h-108,w-100,18,9);ctx.fill();rr(x+80,y+h-76,w-160,18,9);ctx.fill();
   txt('at the end',x+w/2,y+h-28,{size:26,weight:700,color:WH,align:'center'});ctx.restore();}
-function hookLine(a,y=458){if(a<=0)return;const s1='WhatsApp checks ',s2='your SIM',s3='. Will yours pass?';
+function hookLine(a,y=458){if(a<=0)return;const s1='WhatsApp will check ',s2='your SIM',s3='. Will yours pass?';
   ctx.save();let sz=60;while(sz>34){ctx.font=font(800,sz,TITLE);if(ctx.measureText(s1+s2+s3).width<=960)break;sz-=2;}
   const w1=ctx.measureText(s1).width,w2=ctx.measureText(s2).width,w3=ctx.measureText(s3).width;ctx.restore();
   const x0=540-(w1+w2+w3)/2;txt(s1,x0,y,{size:sz,weight:800,font:TITLE,alpha:a});txt(s2,x0+w1,y,{size:sz,weight:800,font:TITLE,color:RED,alpha:a});txt(s3,x0+w1+w2,y,{size:sz,weight:800,font:TITLE,alpha:a});}
@@ -595,7 +595,7 @@ function sHow(lt,D){ctx.save();push(lt,D,0.03);
     rr(x-120,y-52,240,104,52);ctx.fillStyle='rgba(53,242,154,0.10)';ctx.fill();stroke(GRN,3);ctx.stroke();
     ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(x-66,y,26,0,7);ctx.fill();iCheck(x-66,y+2,20,'#062414',k);txt('CHECK',x-28,y+11,{size:30,weight:900,ls:2,color:GRN});ctx.restore();
     if(i<2)arrowTo(x+124,y,x+166,y,DIM,eOut(p(lt,t+0.2,0.3)),4);});
-  const ok=eOut(p(lt,T_OK,0.3));if(ok>0){ctx.save();ctx.globalAlpha*=ok;pill(540,1030,'SIM FOUND · THE APP KEEPS WORKING',GRN,{size:26,ls:2,fillA:'22',weight:800});ctx.restore();}
+  const ok=eOut(p(lt,T_OK,0.3));if(ok>0){ctx.save();ctx.globalAlpha*=ok;pill(540,1030,'SIM FOUND · CHECK PASSED',GRN,{size:26,ls:2,fillA:'22',weight:800});ctx.restore();}
   // the in-app line, as reported
   const q=eOut(p(lt,T_Q,0.35));if(q>0){ctx.save();ctx.globalAlpha*=q;ctx.translate(0,(1-q)*16);panel(80,1090,920,190,{fill:'#16181c',edge:'rgba(255,182,39,0.55)',lw:3});
     ctx.fillStyle=AMB;rr(80,1112,8,146,4);ctx.fill();
@@ -605,7 +605,7 @@ function sHow(lt,D){ctx.save();push(lt,D,0.03);
   sub('SIM binding: the app checks that your account’s number has its SIM in this phone',1372,eOut(p(lt,0.3,0.3)),{size:21,maxW:960});}
 
 // ---- 3: RE-HOOK — why: until now the account kept running without its SIM ----
-const T_WHY=0.05,T_RUN=1.0,T_R1=1.6,T_R2=2.4,T_R3=3.2,T_ANON=4.1,T_SRC=4.7;
+const T_WHY=0.05,T_RUN=1.05,T_R1=1.35,T_R2=2.15,T_R3=2.95,T_ANON=3.9,T_SRC=4.6;
 function tile3(x,y,w,h,label,a,draw,c=RED){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.84+0.16*eBack(a);ctx.translate(x+w/2,y+h/2);ctx.scale(sc,sc);ctx.translate(-(x+w/2),-(y+h/2));
   panel(x,y,w,h,{fill:'#16181c',edge:c+'99',lw:3});draw(x+w/2,y+h*0.42);txt(label,x+w/2,y+h-30,{size:fit(label,900,BODY,w-24,26,2),weight:900,ls:2,align:'center',color:c});ctx.restore();}
 function sTwist(lt,D){ctx.save();push(lt,D,0.02);
@@ -624,7 +624,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
     txt('no SIM',900,664,{size:20,weight:800,align:'center',color:RED});ctx.restore();}
   // three ways the SIM is gone — the account still works
   tile3(80,710,280,280,'REMOVED',eOut(p(lt,T_R1,0.3)),(x,y)=>{const f=eInOut(p(lt,T_R1+0.1,0.6));sim(x,lerp(y-70,y-20,f),40,WH,1-0.6*f);iTrash(x,y+40,46,DIM);});
-  tile3(400,710,280,280,'SWITCHED OFF',eOut(p(lt,T_R2,0.3)),(x,y)=>{sim(x,y,56,DIM);xMark(x,y,70,RED,eOut(p(lt,T_R2+0.2,0.3)));});
+  tile3(400,710,280,280,'DEACTIVATED',eOut(p(lt,T_R2,0.3)),(x,y)=>{sim(x,y,56,DIM);xMark(x,y,70,RED,eOut(p(lt,T_R2+0.2,0.3)));});
   tile3(720,710,280,280,'ABROAD',eOut(p(lt,T_R3,0.3)),(x,y)=>{iGlobe(x,y+4,62,COL.cyan);const f=eOut(p(lt,T_R3+0.1,0.6));sim(lerp(x-60,x+44,f),lerp(y+50,y-44,f),30,WH);});
   stamp(540,1044,'ANONYMOUS SCAMS',RED,p(lt,T_ANON,0.35),-0.05,46);
   const sa=eOut(p(lt,T_SRC,0.35));if(sa>0){ctx.save();ctx.globalAlpha*=sa;ctx.translate(0,(1-sa)*16);panel(80,1100,920,180,{fill:'#16181c',edge:'rgba(255,182,39,0.55)',lw:3});
@@ -650,10 +650,10 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
     const l2='Telecom Cyber Security Rules, 2024 (amended 2025)';txt(l2,320,686,{size:fit(l2,600,BODY,640,26),weight:600,color:DIM});ctx.restore();}
   calTile(200,600,170,eInOut(p(lt,T_FLIP+0.2,0.6)),lt);
   ruleRow(110,730,860,190,'NEW ACCOUNTS','only with SIM binding',RED,eOut(p(lt,T_NEW,0.3)),{glow:true,lw:4});
-  ruleRow(110,945,860,190,'EXISTING ACCOUNTS','in-app notice → limits in phases → logout last',AMB,eOut(p(lt,T_OLD,0.3)),{size:30});
-  const wa=eOut(p(lt,T_WEB,0.3));if(wa>0){const s='Laptop or desktop: no SIM needed in it, once linked to your phone';txt(s,540,1205,{size:fit(s,700,BODY,860,28),weight:700,align:'center',color:'#dfe5f2',alpha:wa});}
+  ruleRow(110,945,860,190,'EXISTING ACCOUNTS','checked automatically · SIM not found? in-app notice → limits in phases → logout last',AMB,eOut(p(lt,T_OLD,0.3)),{size:29});
+  const wa=eOut(p(lt,T_WEB,0.3));if(wa>0){const s='No sudden stop for existing accounts · a linked laptop needs no SIM';txt(s,540,1205,{size:fit(s,700,BODY,860,28),weight:700,align:'center',color:'#dfe5f2',alpha:wa});}
   ctx.restore();
-  sub('As set out by the Ministry of Communications, 12 Dec 2026 · reported: PTI (Business Standard), DD News',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub('As set out by DoT, 12 Dec 2026 · reported: PTI (Business Standard) · Voice&Data, Gizbot',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 5: CLOSE HOOK — "So, will yours pass? Settings › Account › SIM permission: allowed + that SIM in this phone." ----
 const T_PATH=2.6,T_ACCT=3.0,T_HL=3.6,T_TAP=4.2,T_SIMS=4.6,T_OKS=4.9,T_ANS=5.4,T_NOT=7.4,T_CODE=8.6;
@@ -669,9 +669,9 @@ function checkCard(x,y,w,h,o={}){ctx.save();ctx.globalAlpha*=(o.alpha??1);panel(
   txt('THE ONE-MINUTE CHECK',x+40,y+50,{size:22,weight:900,ls:3,color:GRN});
   const path='WhatsApp › Settings › Account › SIM permission';txt(path,x+40,y+98,{size:fit(path,800,BODY,w-80,32),weight:800,color:WH});
   ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(x+62,y+154,20,0,7);ctx.fill();iCheck(x+62,y+156,15,'#062414',1);
-  const l1='“allowed” + that number’s SIM in this phone';txt(l1,x+96,y+164,{size:fit(l1,700,BODY,w-140,28),weight:700,color:'#dfe5f2'});
-  const l2='No such option yet? Rolling out — keep that SIM in this phone.';txt(l2,x+40,y+214,{size:fit(l2,600,BODY,w-80,24),weight:600,color:DIM});
-  const l3='Never share your 6-digit WhatsApp code.';txt(l3,x+40,y+256,{size:fit(l3,800,BODY,w-80,26),weight:800,color:RED});ctx.restore();}
+  const l1='“allowed” + that number’s SIM in this phone';txt(l1,x+96,y+165,{size:fit(l1,700,BODY,w-140,31),weight:700,color:'#dfe5f2'});
+  const l2='No such option yet? Rolling out — keep that SIM in this phone.';txt(l2,x+40,y+216,{size:fit(l2,600,BODY,w-80,28),weight:600,color:DIM});
+  const l3='Never share your 6-digit WhatsApp code.';txt(l3,x+40,y+262,{size:fit(l3,800,BODY,w-80,30),weight:800,color:RED});ctx.restore();}
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // the phone: frame 1's chat + notice -> Account -> SIM permission
   let mode='chats',k=1;if(lt>=T_ACCT){mode='account';k=eInOut(p(lt,T_ACCT,0.4));}if(lt>=T_SIMS){mode='sim';k=eInOut(p(lt,T_SIMS,0.35));}
@@ -688,9 +688,9 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   const nt=eOut(p(lt,T_NOT,0.3));if(nt>0){ctx.save();ctx.globalAlpha*=nt;ctx.translate(0,(1-nt)*14);rr(590,1160,410,96,22);ctx.fillStyle='rgba(255,182,39,0.10)';ctx.fill();stroke(AMB,2);ctx.stroke();
     txt('No such option yet?',612,1198,{size:fit('No such option yet?',800,BODY,370,28),weight:800,color:WH});txt('Rolling out · keep that SIM in.',612,1236,{size:fit('Rolling out · keep that SIM in.',700,BODY,370,24),weight:700,color:AMB});ctx.restore();}
   const cd=eOut(p(lt,T_CODE,0.3));if(cd>0){ctx.save();ctx.globalAlpha*=cd;ctx.translate(0,(1-cd)*14);rr(590,1272,410,86,22);ctx.fillStyle='rgba(255,59,78,0.14)';ctx.fill();stroke(RED,3);ctx.stroke();
-    iLock(632,1308,26,RED);txt('Check is in the app.',672,1304,{size:fit('Check is in the app.',800,BODY,310,26),weight:800,color:WH});txt('Never share your code.',672,1340,{size:fit('Never share your code.',800,BODY,310,24),weight:800,color:RED});ctx.restore();}
+    iLock(632,1308,26,RED);txt('The check is automatic.',672,1304,{size:fit('The check is automatic.',800,BODY,310,26),weight:800,color:WH});txt('Never share your code.',672,1340,{size:fit('Never share your code.',800,BODY,310,24),weight:800,color:RED});ctx.restore();}
   ctx.restore();
-  sub(lt<T_SIMS?'Mock screens · menus vary · rolling out (reported on Android)':'WhatsApp Help: “Never share your 6-digit registration code … with anyone.”',1392,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub(lt<T_SIMS?'Mock screens · menus vary · rolling out (reported on Android)':'WhatsApp Help: “Never share your 6-digit registration code … with anyone.”',1384,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 6: outro — send line (spoken + caption + title), the check on screen, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -711,14 +711,14 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
 function sLoop(lt,D){const a=eOut(clamp(lt/0.3));ctx.save();ctx.globalAlpha*=a;sHook(0,4);ctx.restore();}
 
 window.EPISODE={
-  title:'Update: WhatsApp now checks your SIM. Will yours pass?',
+  title:'Update: WhatsApp will check your SIM. Will yours pass?',
   voice:'Hindi',            // voiceover language; on-screen text is always English
   aiVoice:false,            // set by render.py when the AI voice track is used
   series:'Tech Decoded',ep:67,
   laws:'DoT SIM-binding directions (28 Nov 2025) under the Telecommunications (Telecom Cyber Security) Rules, 2024, as amended 2025; Ministry of Communications statement, 12 Dec 2026',
   loop:true,               // open hook / close hook (13 Dec 2026): the end cuts back to the hook
   cover:[0,3.2],
-  coverSpec:{lines:[['WHATSAPP CHECKS YOUR SIM.',COL.white],['WILL YOURS PASS?',COL.red]],
+  coverSpec:{lines:[['WHATSAPP WILL CHECK YOUR SIM.',COL.white],['WILL YOURS PASS?',COL.red]],
     person:'people/grey_blazer.png',
     personShift:120,
     visual:P=>{const ox=P?290:540,oy=1250,s=P?0.82:1.0;ctx.save();ctx.translate(ox,oy);ctx.scale(s,s);ctx.translate(-ox,-oy);
@@ -726,34 +726,34 @@ window.EPISODE={
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s: card at 1.2 s, pill at 3.0 s, and in the voice)
     {id:'hook',fn:sHook,dur:5.4,min:3.6,voLead:0.1,title:'Update: SIM Check',key:'SIM',
-     cap:'Update: WhatsApp now checks your SIM. Will yours pass? At the end: the one screen that tells you.',capKey:'SIM.|pass?|screen',
+     cap:'Update: WhatsApp will check your SIM. Will yours pass? At the end: the one screen that tells you.',capKey:'SIM.|pass?|screen',
      chimes:[0.4],pops:[[0.05,520,0.1],[0.4,600,0.07],[0.9,640,0.07],[1.2,620,0.08],[3.0,560,0.07]],impacts:[[0.05,0.85,14]],risers:[0.0,2.8],
-     vo:'Update: WhatsApp अब आपका SIM check करता है। आपका pass होगा? आख़िर में: वो एक screen, जो बता देगी।'},
+     vo:'Update: WhatsApp अब आपका SIM check करेगा। आपका pass होगा? आख़िर में: वो एक screen, जो बता देगी।'},
     {id:'how',fn:sHow,dur:6.8,min:5.6,voLead:0.15,title:'How It Works',key:'Works',
-     cap:'Your account’s number. This phone. The app checks, again and again: is that number’s SIM in this phone?',capKey:'again|SIM',
+     cap:'The app will check, again and again: is your number’s SIM in this phone?',capKey:'again|SIM',
      stings:[0.02],pops:[[0.1,560],[0.6,600],[1.0,640,0.06],[1.9,700,0.08],[2.7,740,0.08],[3.5,780,0.08],[4.2,880,0.09],[4.9,600]],impacts:[[4.25,0.6,8]],risers:[3.9],
-     vo:'अब app बार-बार देखता है: आपके number का SIM, इसी phone में है या नहीं।'},
+     vo:'अब app बार-बार देखेगा: आपके number का SIM, इसी phone में है या नहीं।'},
     // RE-HOOK (10–15 s): why — the old loophole (new visual)
     {id:'twist',fn:sTwist,dur:6.8,min:5.8,voLead:0.1,title:'The Loophole',key:'Loophole',
-     cap:'Why? Until now: SIM taken out, switched off, sent abroad — the account kept running. Scammers hid behind it.',capKey:'Why?|running.|hid',
-     stings:[0.02],impacts:[[0.1,0.9,16],[4.15,0.8,12]],risers:[0.0,3.7],pops:[[0.1,420,0.09],[1.0,560],[1.6,640],[2.4,700],[3.2,760],[4.1,820,0.09],[4.7,600]],
-     vo:'क्यों? अब तक SIM निकालो, बंद करो, विदेश भेजो — account चलता रहता था। ठग इसी के पीछे छुपते थे।'},
+     cap:'Why? SIM removed, deactivated, taken abroad: the account kept running. Scammers hid behind it.',capKey:'Why?|running.|hid',
+     stings:[0.02],impacts:[[0.1,0.9,16],[3.95,0.8,12]],risers:[0.0,3.5],pops:[[0.1,420,0.09],[1.05,560],[1.35,640],[2.15,700],[2.95,760],[3.9,820,0.09],[4.6,600]],
+     vo:'क्यों? अब तक SIM निकाल दो, deactivate हो जाए, या विदेश चला जाए — account चलता रहता था। ठग इसी के पीछे छुपते थे।'},
     {id:'law',fn:sLaw,dur:6.2,min:5.0,voLead:0.15,title:'From 1 January',key:'1 January',
-     cap:'From 1 January, new accounts only with SIM binding. Existing ones: a notice in the app first, then limits in phases.',capKey:'new|notice',
+     cap:'From 1 January: new accounts only with SIM binding. Old ones: SIM not found? A notice first, then limits.',capKey:'new|notice',
      stings:[0.02],pops:[[0.1,560],[0.3,620,0.07],[1.0,760,0.09],[2.6,680],[4.0,600]],impacts:[[1.05,0.7,10]],risers:[2.2],
-     vo:'एक जनवरी से नए accounts सिर्फ़ SIM binding से बनेंगे। पुराने: पहले app में notice, फिर धीरे-धीरे रोक।'},
+     vo:'एक जनवरी से नए accounts सिर्फ़ SIM binding से बनेंगे। पुराने accounts में SIM न मिले, तो पहले app में notice, फिर कुछ पाबंदियाँ।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:11.4,min:10.4,voLead:0.1,title:'Update: SIM Check',key:'SIM',
-     cap:'So, will yours pass? Settings, Account, SIM permission. “Allowed”, and that number’s SIM in this phone: yes. The check is in the app — never share your code.',capKey:'pass?|Allowed”,|code.',
+     cap:'So, will yours pass? “Allowed” + that number’s SIM in this phone = yes. Never share your code.',capKey:'pass?|“Allowed”|code.',
      stings:[0.02],pops:[[0.1,600],[2.6,640],[3.0,560],[3.6,700,0.08],[4.2,760,0.06],[4.6,820],[4.9,880,0.1],[5.4,760,0.09],[7.4,700],[8.6,640]],impacts:[[4.95,0.95,16]],risers:[0.4,4.4],chimes:[4.9],
-     vo:'तो, आपका pass होगा? Settings, Account, SIM permission देखिए। Allowed लिखा है, और वही SIM इसी phone में है — तो हाँ। Check app के अंदर ही होता है: अपना code किसी को मत दीजिए।'},
+     vo:'तो, आपका pass होगा? Settings, Account, SIM permission देखिए। Allowed लिखा है, और वही SIM इसी phone में है — तो हाँ। Check app ख़ुद करता है: अपना code किसी को मत दीजिए।'},
     {id:'outro',fn:sOut,dur:3.2,min:2.6,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
      vo:'ये अपने parents को भेजिए।'},
     // LOOP: back to frame 1 (no voice)
     {id:'loop',fn:sLoop,dur:0.6,min:0.6,voLead:99,title:'Update: SIM Check',key:'SIM',
-     cap:'Update: WhatsApp now checks your SIM. Will yours pass? At the end: the one screen that tells you.',capKey:'SIM.|pass?|screen',
+     cap:'Update: WhatsApp will check your SIM. Will yours pass? At the end: the one screen that tells you.',capKey:'SIM.|pass?|screen',
      pops:[[0.05,520,0.1]],vo:''},
   ]};
 boot();
