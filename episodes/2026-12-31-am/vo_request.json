@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Update: WhatsApp अब आपका SIM check करता है। आपका pass होगा? आख़िर में: वो एक screen, जो बता देगी।"
+  },
+  {
+   "scene": "how",
+   "text": "अब app बार-बार देखता है: आपके number का SIM, इसी phone में है या नहीं।"
+  },
+  {
+   "scene": "twist",
+   "text": "क्यों? अब तक SIM निकालो, बंद करो, विदेश भेजो — account चलता रहता था। ठग इसी के पीछे छुपते थे।"
+  },
+  {
+   "scene": "law",
+   "text": "एक जनवरी से नए accounts सिर्फ़ SIM binding से बनेंगे। पुराने: पहले app में notice, फिर धीरे-धीरे रोक।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, आपका pass होगा? Settings, Account, SIM permission देखिए। Allowed लिखा है, और वही SIM इसी phone में है — तो हाँ। Check app के अंदर ही होता है: अपना code किसी को मत दीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
