@@ -20,26 +20,26 @@ Falcon · Confidential · 4 people" ("Rajiv (CEO)": "Confidential deal. Keep it 
 "Approved from my side." at 0.8 s → "Transfer ₹48,50,000 today. Details below." at 1.8 s → masked account at 2.9 s). The
 payoff is promised without being given: the hidden card "THE ONE LABEL · WHO'S REALLY IN IT? · ? · at the end" at 1.2 s,
 the pill "THE ONE LABEL · AT THE END" at 3.0 s, and the caption "At the end: the one label that tells you" (and, when the
-voice works, "आख़िर में: वो एक label, जो सच बता देगा"). **Re-hook at 13.0 s:** "And it really happened" — a new visual,
+voice works, "आख़िर में: वो एक label, जो बता देगा"). **Re-hook at 13.0 s:** "And it really happened" — a new visual,
 the big IT HAPPENED card, then the data card ₹1 crore and the 10 ARRESTED stamp. **Close hook at 25.6 s:** it echoes frame
 1 (the same group, the hidden card, the hook line; caption "So, who's really in it?"), then LOOK AT THE TOP (27.9 s), the
 **external label appears at 30.3 s** (at the top of the chat and beside the CEO's and finance head's names) and the answer
 card **EXTERNAL = someone from outside your company is in this chat at 31.0 s — 9.2 s before the end of 40.2 s**; "No
-label? Still call before you pay." (33.2 s); the one-minute check (34.2 s: Teams › Chat › open any group › People, mock
-list with two External tags), held through the outro (5.4 s on screen); the send line (36.6 s, inside the last 3.6 s) and
+label? Still call before you pay." (33.2 s); the one-minute check (34.2 s: Teams › open the group › tap the people count,
+mock list with two External tags), held through the outro (5.4 s on screen); the send line (36.6 s, inside the last 3.6 s) and
 the FOLLOW pill; the last 0.6 s cuts back to frame 1.
 
 | # | Scene | Starts at | Role | Title (key in red) | On screen | Caption (English, word by word) | Voiceover (Hindi) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | hook | 0.0 s (voLead 0.1 s) | **OPEN HOOK** + **OPEN LOOP** (payoff promised at 1.2 s and 3.0 s on screen) | Office **Teams** | "Who's really in your group?" · mock work-chat group "Project Falcon · Confidential · 4 people", invented CEO and finance head, ₹48,50,000 asked for, masked account · hidden card THE ONE LABEL · WHO'S REALLY IN IT? · at the end · pill THE ONE LABEL · AT THE END · DRAMATISED · invented names, masked numbers | Your office Teams group. Who's really in it? At the end: the one label that tells you. | आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो सच बता देगा। |
+| 1 | hook | 0.0 s (voLead 0.1 s) | **OPEN HOOK** + **OPEN LOOP** (payoff promised at 1.2 s and 3.0 s on screen) | Office **Teams** | "Who's really in your group?" · mock work-chat group "Project Falcon · Confidential · 4 people", invented CEO and finance head, ₹48,50,000 asked for, masked account · hidden card THE ONE LABEL · WHO'S REALLY IN IT? · at the end · pill THE ONE LABEL · AT THE END · DRAMATISED · invented names, masked numbers | Your office Teams group. Who's really in it? At the end: the one label that tells you. | आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो बता देगा। |
 | 2 | setup | 5.4 s | how it works (the scenario) | The **Setup** | banner "You were added to "Project Falcon"" · tiles CEO'S NAME (Rajiv, CEO) → HIS PHOTO (copied) → FINANCE HEAD (Neha, in the group too) · message "Confidential. Don't discuss outside. Transfer today." · stamp SECRET + URGENT · credited panel "The Boss Scam comes by email, WhatsApp — and Microsoft Teams · Source: SEBI caution, 17 Jul 2026 (from an I4C alert)" | A new group. Your CEO's name and photo, the finance head too. "Confidential. Transfer today." | अचानक एक नया group: CEO का नाम, उनकी photo, finance head भी। "Deal confidential है, आज ही transfer करो।" |
-| 3 | twist | 13.0 s | **RE-HOOK** (new visual) + the case (the one **data card**) | It **Happened** | big card IT HAPPENED · "a Teams group · a real company" → data card **₹1 crore** "one company's money, sent on a request made in a Microsoft Teams group · Reported: UNI, 27 Dec 2026 · PTI (via The420)" · stamp 10 ARRESTED · THE MONEY · AS REPORTED: the company (₹1 crore sent) → A/c ••••4417 (given for money, alleged) · "Reported case · Gurugram police, 27 Dec 2026 · allegations · company and people not named" | And it really happened: a Teams group, one company's ₹1 crore. Police have arrested 10. | और ये सच में हुआ: Gurugram में, Teams group के ज़रिए एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए। |
+| 3 | twist | 13.0 s | **RE-HOOK** (new visual) + the case (the one **data card**) | It **Happened** | big card IT HAPPENED · "a Teams group · staff identities" → data card **₹1 crore** "one company's money, sent on a request in a Microsoft Teams group carrying its own staff's identities · Reported: UNI, 27 Dec 2026 · PTI (via The420)" · stamp 10 ARRESTED · THE MONEY · AS REPORTED: the company (₹1 crore sent) → a bank account (given for money, alleged) · "Reported case · Gurugram police, 27 Dec 2026 · allegations · company and people not named" | And it really happened: a Teams group using staff identities, one company's ₹1 crore. Police have arrested 10. | और ये सच में हुआ: Gurugram में, staff की पहचान वाले Teams group से, एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए। |
 | 4 | law | 20.6 s | the law (the one **law card**) | The **Law** | THE LAW · PRETENDING TO BE SOMEONE ELSE · Cheating by personation "= posing as your CEO in a work chat to get the money" · **IT Act s.66D** cheating by personation, by phone or computer — up to 3 years + fine up to ₹1 lakh · **BNS s.319** cheating by personation — up to 5 years, or fine, or both | Posing as someone else online to cheat: IT Act section 66D, up to 3 years in jail. | किसी और बनकर online ठगी: IT Act धारा 66D, तीन साल तक की सज़ा। |
-| 5 | close | 25.6 s → answer 30.3–31.0 s | **CLOSE HOOK** (loop paid off; echoes frame 1) + the **one-minute check** (mock screen) | Office **Teams** | frame 1's group + hidden card + hook line → LOOK AT THE TOP (ring round the chat header) → the **External** label at the top ("people from outside your org") and beside "Rajiv (CEO)" and "Neha (Finance Head)" → answer card THE ONE LABEL **EXTERNAL** "= someone from outside your company is in this chat · at the top · beside the name" → "No label? Still call before you pay." → strip "Who's in it? [External] = from outside your company" + THE ONE-MINUTE CHECK "Teams › Chat › open any group › People" (You, Aman — Accounts; Rajiv (CEO) External; Neha (Finance Head) External) "External = from outside your company. Label or not: any payment ask in a chat — call first." · "Microsoft Teams Help: an external label marks people from outside your organisation" · "Mock screen · invented names · menus vary by app version" | So, who's really in it? An External label at the top means someone from outside your company. No label? Still call before you pay. | तो, group में असल में कौन है? ऊपर देखिए: External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए। |
+| 5 | close | 25.6 s → answer 30.3–31.0 s | **CLOSE HOOK** (loop paid off; echoes frame 1) + the **one-minute check** (mock screen) | Office **Teams** | frame 1's group + hidden card + hook line → LOOK AT THE TOP (ring round the chat header) → the **External** label at the top ("people from outside your org") and beside "Rajiv (CEO)" and "Neha (Finance Head)" → answer card THE ONE LABEL **EXTERNAL** "= someone outside your company · also: Guest · Unverified · Your colleagues get no label · at the top · beside the name" → "No label? Still call before you pay." → strip "Who's in it? [External] = from outside your company" + THE ONE-MINUTE CHECK "Teams › open the group › tap the people count" (You, Aman — Accounts; Rajiv (CEO) External; Neha (Finance Head) External) "A label by a name = not from your company. Label or not: before any payment, call a number you already have." · "Microsoft Teams: people outside your org get a label; your colleagues get none" · "Mock screen · invented names · labels: External, Guest, Unverified · menus vary" | So, who's really in it? An External label, at the top or by a name, means someone from outside your company. No label? Still call before you pay. | तो, group में असल में कौन है? देखिए: ऊपर या नाम के आगे External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए। |
 | 6 | outro | 36.6 s | send line (inside the last 3.6 s) | **Send** This | send chip "Your accounts team" · the one-minute check (compact) · logo · Legal awareness only · Not legal advice · Laws cited: IT Act, 2000, s.66D · BNS, 2023, s.319 · Money already sent? Call 1930 at once · cybercrime.gov.in · pill FOLLOW · A NEW CYBER CASE EVERY DAY | Send this to your accounts team. | ये अपनी accounts team को भेजिए। |
 | 7 | loop | 39.6 s | loop back | Office **Teams** | frame 1 fades back in (no voice) | (frame 1's caption, not yet spoken) | — |
 
-Voice: 6 lines, about 101 spoken words (render.py counts 112 tokens with punctuation) — about 40 s at 2.5 words a second,
+Voice: 6 lines, about 106 spoken words (render.py counts 118 tokens with punctuation) — about 40 s at 2.5 words a second,
 so a voiced rebuild stays inside 35–45 s; never speed it up. Numbers are spelled in Hindi words (एक करोड़, दस, तीन) so
 the voice reads them naturally. This build has no voice (ElevenLabs refused: payment); the on-screen captions carry
 every line, and scene lengths are the music-only `dur` values.
@@ -53,8 +53,10 @@ different payoff (the label), with "call before you pay" as the fallback.
 Accuracy notes: the case is stated as reported (UNI 27 Dec; PTI via The420): ₹1 crore, a Teams group carrying a junior
 HR employee's and the finance head's identities, 10 arrested — "allegations", no names, no company, masked account; the
 reel does not say how the accounts were made or taken over (the reports leave it open). The answer follows Microsoft's
-own help page ("An external label at the top of a chat indicates if there are any external participants in the chat";
-a label beside their names); the voice and caption say "external label", the mock shows it as "External". The reel never
+own help pages ("An external label at the top of a chat indicates if there are any external participants in the chat";
+labels beside names; the trust-indicators page: External-Familiar / External-Unfamiliar, Guest, Unverified, and
+"Internal colleagues have no badge"); the mock shows the label as "External" and the answer card adds "also: Guest ·
+Unverified · Your colleagues get no label", so no one looks for a single word only. The reel never
 says the label always appears or that no label means safe: "No label? Still call before you pay" (SEBI 17 Jul 2026:
 don't transfer funds solely on instructions received on such platforms; cross-check by calling; I4C: a direct voice
 call). SEBI and I4C appear only as a credited source line — no emblem, seal, letterhead or "official alert" framing.
@@ -75,7 +77,7 @@ EP64 grey_blazer_tie, EP63 black_suit_front).
    accounts. ✓
 5. Outro: "Legal awareness only · Not legal advice" + "Laws cited"; caption: educational line under the hook, no AI-voice
    line (no AI voice in this build), 5 hashtags per content/hashtags.md (#CyberSecurity #CyberSecurityAwareness #CEOFraud
-   #InfoSec #DigitalCrimes — a different set from EP65), no comment/DM prompts, no @mentions, 137 words; tags: owner's
+   #InfoSec #DigitalCrimes — a different set from EP65), no comment/DM prompts, no @mentions, 138 words; tags: owner's
    account only (the Approved list is empty). ✓
 6. Safe zones checked on the stills (key content 430–1372 px, captions ≤ 1504 px; nothing important right of x 980
    below y 1100); length 40.2 s (ffprobe); frame 1 is the hook; one law card; send line from 36.6 s (last 3.6 s);
@@ -84,3 +86,14 @@ EP64 grey_blazer_tie, EP63 black_suit_front).
 7. Open hook / close hook: question about the viewer's own work group; payoff promised at 1.2 s and 3.0 s on screen; held
    to 30.3–31.0 s (9.2 s before the end); re-hook at 13.0 s; the close echoes frame 1; `EPISODE.loop = true` and the last
    frame is the hook's scene; nothing presents the reel as the government, police or any official body. ✓
+
+## Independent fact-check (a separate agent that hadn't seen the work, 30 Dec 2026, morning)
+It opened UNI, The420 (PTI), SEBI PR 40/2026, ETV Bharat, DD News, Microsoft Support and Learn, SHERLOC, WritingLaw and
+Taxmann; legal rules: no problems. Fixed before review: (1) the re-hook implied the Gurugram case used a fake CEO — the
+reports name a junior HR employee's and the finance head's identities, so it now says "a Teams group using staff
+identities" (card, data card, caption, voice); (2) the caption grouped s.66C and s.318 under "cheating by personation" —
+now "IT Act s.66D (cheating by personation…), s.66C (identity theft); BNS s.319, s.318"; (3) Teams marks outsiders with
+several trust indicators (External-Familiar/-Unfamiliar, Guest, Unverified) and internal colleagues get none (Microsoft
+Learn, opened this run) — the answer card and check now say so; also "10 are under arrest" → "10 have been arrested",
+no invented account digits under "as reported", the check path softened to "tap the people count", "call a number you
+already have" added to the check, and the hook's Hindi softened ("जो बता देगा").

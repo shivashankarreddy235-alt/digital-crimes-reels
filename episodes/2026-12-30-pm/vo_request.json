@@ -4,7 +4,7 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो सच बता देगा।"
+   "text": "आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो बता देगा।"
   },
   {
    "scene": "setup",
@@ -12,7 +12,7 @@
   },
   {
    "scene": "twist",
-   "text": "और ये सच में हुआ: Gurugram में, Teams group के ज़रिए एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए।"
+   "text": "और ये सच में हुआ: Gurugram में, staff की पहचान वाले Teams group से, एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए।"
   },
   {
    "scene": "law",
@@ -20,7 +20,7 @@
   },
   {
    "scene": "close",
-   "text": "तो, group में असल में कौन है? ऊपर देखिए: External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए।"
+   "text": "तो, group में असल में कौन है? देखिए: ऊपर या नाम के आगे External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए।"
   },
   {
    "scene": "outro",
@@ -30,5 +30,6 @@
    "scene": "loop",
    "text": ""
   }
- ]
+ ],
+ "attempt": 2
 }

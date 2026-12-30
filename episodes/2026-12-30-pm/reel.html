@@ -590,18 +590,18 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
   const bt=eOut(p(lt,T_BIG,0.25))*(1-eOut(p(lt,T_DATA-0.25,0.3)));if(bt>0){ctx.save();ctx.globalAlpha*=bt;const sc=0.8+0.2*eBack(clamp(lt/0.35));ctx.translate(540,860);ctx.scale(sc,sc);ctx.translate(-540,-860);
     panel(120,640,840,440,{edge:RED,fill:'rgba(255,59,78,0.08)',lw:4});iWarn(540,745,54,RED);
     txt('IT HAPPENED',540,900,{size:fit('IT HAPPENED',900,DISP,760,110),weight:900,font:DISP,align:'center',color:RED,glow:26});
-    txt('a Teams group · a real company',540,1004,{size:40,weight:700,align:'center',color:WH});ctx.restore();}
+    txt('a Teams group · staff identities',540,1004,{size:40,weight:700,align:'center',color:WH});ctx.restore();}
   // the one data card (reported)
   ring(100,460,880,350,30,RED,eOut(p(lt,T_ARR,0.25))*(1-eOut(p(lt,T_ARR+1.1,0.4))),lt);
-  dataCard(110,470,860,330,{value:'₹1 crore',label:'one company’s money, sent on a request made in a Microsoft Teams group',source:'Reported: UNI, 27 Dec 2026 · PTI (via The420)',c:RED,size:108,labelSize:32,alpha:eOut(p(lt,T_DATA,0.35))});
+  dataCard(110,470,860,330,{value:'₹1 crore',label:'one company’s money, sent on a request in a Microsoft Teams group carrying its own staff’s identities',source:'Reported: UNI, 27 Dec 2026 · PTI (via The420)',c:RED,size:108,labelSize:30,alpha:eOut(p(lt,T_DATA,0.35))});
   stamp(810,560,'10 ARRESTED',RED,p(lt,T_ARR,0.35),-0.08,40);
   // the trail (reported, masked): the company -> an account allegedly given for money
   const y=1040;txt('THE MONEY · AS REPORTED',540,900,{size:24,weight:900,ls:4,align:'center',color:DIM,alpha:eOut(p(lt,T_N1-0.2,0.3))});
   flowNode(330,y,300,250,COL.cyan,eOut(p(lt,T_N1,0.3)),'the company','₹1 crore sent',(x,yy)=>iOffice(x,yy,50,COL.cyan));
   glowLine(485,y,595,y,RED,eOut(p(lt,T_L1,0.45)),lt);
-  flowNode(750,y,300,250,RED,eOut(p(lt,T_N2,0.3)),'A/c ••••4417','given for money (alleged)',(x,yy)=>iBank(x,yy,46,RED));
+  flowNode(750,y,300,250,RED,eOut(p(lt,T_N2,0.3)),'a bank account','given for money (alleged)',(x,yy)=>iBank(x,yy,46,RED));
   ctx.restore();
-  sub(lt<T_N1?'Reported case · Gurugram police, 27 Dec 2026 · allegations':'Reported case · company and people not named · masked account',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub(lt<T_N1?'Reported case · Gurugram police, 27 Dec 2026 · allegations':'Reported case · company and people not named',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 4: the one law card ----
 const T_LAWC=0.1,T_R1=1.6,T_R2=3.3;
@@ -629,13 +629,15 @@ function answerCard(x,y,w,h,a,lt){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;c
   txt('THE ONE LABEL',x+w/2,y+66,{size:fit('THE ONE LABEL',900,BODY,w-60,30),weight:900,ls:3,align:'center',color:DIM});
   txt('EXTERNAL',x+w/2,y+190,{size:fit('EXTERNAL',900,DISP,w-50,84),weight:900,font:DISP,align:'center',color:AMB,glow:22});
   ctx.fillStyle=AMB+'66';ctx.fillRect(x+40,y+236,w-80,2);
-  para('= someone from outside your company is in this chat',x+36,y+296,w-72,{size:32,weight:700,lh:42});
-  txt('at the top · beside the name',x+w/2,y+h-36,{size:fit('at the top · beside the name',700,BODY,w-60,24),weight:700,align:'center',color:DIM});ctx.restore();}
+  para('= someone outside your company',x+36,y+292,w-72,{size:30,weight:700,lh:40});
+  txt('also: Guest · Unverified',x+36,y+400,{size:fit('also: Guest · Unverified',800,BODY,w-72,28),weight:800,color:AMB});
+  txt('Your colleagues get no label',x+36,y+442,{size:fit('Your colleagues get no label',600,BODY,w-72,26),weight:600,color:WH});
+  txt('at the top · beside the name',x+w/2,y+h-30,{size:fit('at the top · beside the name',700,BODY,w-60,24),weight:700,align:'center',color:DIM});ctx.restore();}
 // the one-minute check: open a group in Teams, look at the top and beside each name (mock list, invented names)
 function checkScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);
   panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:34});const c=o.compact;
   txt('THE ONE-MINUTE CHECK',x+40,y+(c?48:56),{size:c?22:24,weight:900,ls:3,color:GRN});
-  const path='Teams › Chat › open any group › People';txt(path,x+40,y+(c?84:98),{size:fit(path,600,BODY,w-80,c?24:30),weight:600,color:DIM});
+  const path='Teams › open the group › tap the people count';txt(path,x+40,y+(c?84:98),{size:fit(path,600,BODY,w-80,c?24:30),weight:600,color:DIM});
   const rows=[['You','Accounts',false],['Aman','Accounts',false],[CEO,'',true],[FIN,'',true]];const r0=y+(c?104:128),rh=c?52:70;
   rows.forEach(([nm,role,ext],i)=>{const ry=r0+i*rh,k=o.still?1:eOut(p(lt,T_CHK+0.25+i*0.18,0.25));if(k<=0)return;ctx.save();ctx.globalAlpha*=k;
     rr(x+30,ry,w-60,rh-8,14);ctx.fillStyle=ext?'rgba(255,182,39,0.10)':'rgba(255,255,255,0.04)';ctx.fill();if(ext){stroke(AMB,2);ctx.stroke();}
@@ -644,8 +646,8 @@ function checkScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlph
     if(ext){ctx.save();ctx.font=font(700,c?26:30);const nw=ctx.measureText(nm).width;ctx.restore();extTag(x+124+nw,ry+(rh-8)/2,c?18:22,1,{glow:o.still?0:10});}
     else txt(role,x+w-56,ry+(rh-8)/2+(c?9:11),{size:c?22:26,weight:600,color:DIM,align:'right'});ctx.restore();});
   const y3=r0+rows.length*rh+(c?30:44);
-  const s1='External = from outside your company.';txt(s1,x+48,y3,{size:fit(s1,800,BODY,w-96,c?28:34),weight:800,color:WH});
-  const s2='Label or not: any payment ask in a chat — call first.';
+  const s1='A label by a name = not from your company.';txt(s1,x+48,y3,{size:fit(s1,800,BODY,w-96,c?28:34),weight:800,color:WH});
+  const s2='Label or not: before any payment, call a number you already have.';
   txt(s2,x+48,y3+(c?36:48),{size:fit(s2,600,BODY,w-96,c?22:28),weight:600,color:DIM});
   ctx.restore();}
 function sClose(lt,D){ctx.save();push(lt,D,0.015);
@@ -669,7 +671,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     extTag(410,518,30,1,{});const s2='= from outside your company';txt(s2,965,530,{size:fit(s2,700,BODY,400,28),weight:700,color:DIM,align:'right'});ctx.restore();}
   checkScreen(80,600,920,560,lt,eOut(p(lt,T_CHK,0.35)));
   ctx.restore();
-  sub(lt<T_CHK?'Microsoft Teams Help: an external label marks people from outside your organisation':'Mock screen · invented names · menus vary by app version',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub(lt<T_CHK?'Microsoft Teams: people outside your org get a label; your colleagues get none':'Mock screen · invented names · labels: External, Guest, Unverified · menus vary',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 6: outro — send line (spoken + caption + title), the check still on screen, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -707,25 +709,25 @@ window.EPISODE={
     {id:'hook',fn:sHook,dur:5.4,min:3.6,voLead:0.1,title:'Office Teams',key:'Teams',
      cap:'Your office Teams group. Who’s really in it? At the end: the one label that tells you.',capKey:'really|label',
      chimes:[0.05,0.8,1.8],typing:[[0.2,0.8],[1.2,1.8]],pops:[[0.05,520,0.1],[0.8,600,0.06],[1.2,620,0.08],[1.8,640,0.07],[2.9,600,0.05],[3.0,560,0.07]],impacts:[[0.05,0.85,14]],risers:[0.0,2.8],
-     vo:'आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो सच बता देगा।'},
+     vo:'आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो बता देगा।'},
     {id:'setup',fn:sSetup,dur:7.6,min:6.4,voLead:0.15,title:'The Setup',key:'Setup',
      cap:'A new group. Your CEO’s name and photo, the finance head too. “Confidential. Transfer today.”',capKey:'new|photo,|today.”',
      stings:[0.02],chimes:[0.2,3.6],pops:[[0.2,560],[1.3,600],[2.0,640],[2.7,680],[3.6,520],[4.6,820,0.09],[5.6,600]],impacts:[[4.65,0.7,10]],risers:[5.2],
      vo:'अचानक एक नया group: CEO का नाम, उनकी photo, finance head भी। "Deal confidential है, आज ही transfer करो।"'},
     // RE-HOOK (10–15 s): it really happened
     {id:'twist',fn:sTwist,dur:7.6,min:6.6,voLead:0.15,title:'It Happened',key:'Happened',
-     cap:'And it really happened: a Teams group, one company’s ₹1 crore. Police have arrested 10.',capKey:'happened:|₹1|10.',
+     cap:'And it really happened: a Teams group using staff identities, one company’s ₹1 crore. Police have arrested 10.',capKey:'happened:|₹1|10.',
      stings:[0.02],impacts:[[0.1,0.9,16],[3.15,0.8,12]],risers:[0.0,3.6],pops:[[0.1,420,0.09],[1.35,700,0.09],[3.1,820,0.09],[4.1,560],[4.6,620],[5.0,680]],
-     vo:'और ये सच में हुआ: Gurugram में, Teams group के ज़रिए एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए।'},
+     vo:'और ये सच में हुआ: Gurugram में, staff की पहचान वाले Teams group से, एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए।'},
     {id:'law',fn:sLaw,dur:5.0,min:4.0,voLead:0.15,title:'The Law',key:'Law',
      cap:'Posing as someone else online to cheat: IT Act section 66D, up to 3 years in jail.',capKey:'66D|3',
      stings:[0.02],pops:[[0.1,560],[1.6,760,0.09],[3.3,640]],impacts:[[1.65,0.7,10]],
      vo:'किसी और बनकर online ठगी: IT Act धारा 66D, तीन साल तक की सज़ा।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:11.0,min:10.2,voLead:0.1,title:'Office Teams',key:'Teams',
-     cap:'So, who’s really in it? An External label at the top means someone from outside your company. No label? Still call before you pay.',capKey:'External|outside|call',
+     cap:'So, who’s really in it? An External label, at the top or by a name, means someone from outside your company. No label? Still call before you pay.',capKey:'External|outside|call',
      stings:[0.02],pops:[[0.1,600],[2.3,560],[2.6,640],[4.7,880,0.1],[5.4,760,0.09],[7.6,700],[8.6,600],[8.85,620],[9.03,640],[9.21,660]],impacts:[[4.72,0.95,16]],risers:[0.4,4.2],chimes:[7.6],
-     vo:'तो, group में असल में कौन है? ऊपर देखिए: External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए।'},
+     vo:'तो, group में असल में कौन है? देखिए: ऊपर या नाम के आगे External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए।'},
     {id:'outro',fn:sOut,dur:3.0,min:2.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your accounts team.',capKey:'accounts',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],

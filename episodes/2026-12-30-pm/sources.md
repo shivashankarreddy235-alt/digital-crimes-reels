@@ -15,6 +15,8 @@ where it is used (reel / caption / email). Unverifiable points were dropped (lis
    **Microsoft Teams group**; the email identity of the **finance department head** was also in the group; the group was
    used to induce a transfer of ₹1 crore from the company; the article says it is not established whether the email
    accounts were compromised or only impersonated; a bank account of one accused was allegedly used, given for money.
+   (No account digits are reported: the reel shows "a bank account", no number.) The reported identities are a junior
+   HR employee's and the finance head's — so the re-hook says "a Teams group using staff identities", not "the CEO".
    https://the420.in/gurugram-microsoft-teams-corporate-cyber-fraud-10-arrested/ → reel (data card label "through a
    Microsoft Teams group"; the setup scene's "the finance head too" is the reported pattern), caption, email.
    ThePrint's copy of the same PTI story was blocked by a browser check:
@@ -60,9 +62,22 @@ where it is used (reel / caption / email). Unverifiable points were dropped (lis
    incoming chats from people outside the organization"; admins can control whether people with unmanaged (personal)
    Teams accounts can start chats. https://learn.microsoft.com/en-us/microsoftteams/manage-external-access
    → why a fake account made outside the company can reach staff at all (email background); not on screen.
+8b. **Microsoft Learn — "Trust indicators"** (last updated 20 Feb 2026): Teams marks people from outside your organisation
+   with trust indicators — External-Familiar, External-Unfamiliar (organisations you don't trust or recognise, and
+   unmanaged/personal accounts: "This person isn't using Teams with an org-managed account."), Guest and Unverified; a Group
+   Indicator on group chats with outside members ("This group has members that are not part of your organization.");
+   "Internal colleagues have no badge"; shown "wherever people's names appear, like in chat messages, participant lists,
+   calls, search results, notifications, activity list, and profile cards". The page shows the badges as images, so their
+   exact on-screen text is not printed. https://learn.microsoft.com/en-us/microsoftteams/trust-indicators
+   → reel (answer card "also: Guest · Unverified · Your colleagues get no label"; check line "A label by a name = not from
+   your company"; source line "people outside your org get a label; your colleagues get none"), caption. Found by the
+   independent fact-check; opened this run.
 9. **Microsoft Learn — native chat for external users**: native chat works with people in other Microsoft 365
    organisations and with "Teams users not managed by an organization (those using Microsoft accounts)".
    https://learn.microsoft.com/id-ID/microsoftteams/native-chat-for-external-users → background only.
+
+On-screen wording: the mock shows the label as "External" (Microsoft's own term for these people); the answer card adds
+"also: Guest · Unverified" and "Your colleagues get no label" so viewers don't look for one word only.
 
 Accuracy limit kept in the reel: a fake made **outside** your company carries the external label; a **hacked real
 account** inside your company does not (the Gurugram reports leave open which happened), so the close says "No label?
