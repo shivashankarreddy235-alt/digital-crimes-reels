@@ -1,0 +1,20 @@
+{
+  "episode": 67,
+  "date": "2026-12-31",
+  "slot": "am",
+  "topic": "Update: WhatsApp will check your SIM. Will yours pass? — Tech Decoded, open hook / close hook (dramatised chat-app screen with an in-app 'SIM check' sheet in PTI's reported wording, calendar 31 DEC → 1 JAN, hidden card THE ONE SCREEN; how it works: the app checks, again and again, that your number's SIM is in this phone ('WhatsApp will check your SIM card regularly', PTI 19 Dec 2026); re-hook at 12.2 s: why — accounts kept running after the SIM was removed, deactivated or moved abroad, anonymous scams (Ministry via AIR, 1 Dec 2025); law card: from 1 Jan 2027 new accounts only with SIM binding, existing accounts checked automatically, SIM not found → in-app notice → limits in phases → logout last (DoT, 12 Dec 2026; DoT directions 28 Nov 2025, Telecom Cyber Security Rules, 2024); the answer at 29.8–30.6 s of 40.4 s: Settings › Account › SIM permission — 'SIM check permission allowed' + that number's SIM in this phone = the check can find it; not there yet? rolling out, keep that SIM in; never share your 6-digit code (WhatsApp Help))",
+  "series": "Tech Decoded",
+  "audience": "Everyone in India who uses WhatsApp — above all families whose parents or older relatives run WhatsApp on a phone without that number's SIM; second: relatives abroad on an Indian number",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.4,
+  "cover": "A: WHATSAPP WILL CHECK YOUR SIM. / WILL YOURS PASS? (cover.jpg, = the open hook); B NO SIM IN THIS PHONE? / WHATSAPP WILL NOTICE. and C YOUR WHATSAPP'S SIM CHECK. / ONE SCREEN TELLS YOU. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 30 Dec 2026 evening build — requests 45543e04e2c650a7 and 404d4f1273862a44 refused"
+}

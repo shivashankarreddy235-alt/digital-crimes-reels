@@ -1,0 +1,10 @@
+Update: WhatsApp will check your SIM. Will yours pass?
+⚖️ For educational purposes only. Not legal advice.
+
+From 1 Jan 2027, chat apps may create new accounts only with SIM binding: the app checks that your number's SIM is in that phone. Existing accounts are checked automatically; if the SIM isn't found, in-app notices come first, then limits in phases, logout only after adequate opportunity (DoT, 12 Dec 2026). Why: accounts kept working after the SIM was removed, deactivated or moved abroad. Rule: DoT's SIM-binding directions (28 Nov 2025), Telecom Cyber Security Rules, 2024.
+
+Check: WhatsApp › Settings › Account › SIM permission (rolling out on Android). "Allowed" + that number's SIM in this phone. Never share your 6-digit code. Cyber fraud: 1930 or cybercrime.gov.in.
+
+Save this and send it to someone who needs it.
+
+#CyberSecurity #CyberSecurityAwareness #CyberFraud #CyberSafety #DigitalCrimes
