@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके office का Teams group — उसमें असल में कौन है? आख़िर में: वो एक label, जो सच बता देगा।"
+  },
+  {
+   "scene": "setup",
+   "text": "अचानक एक नया group: CEO का नाम, उनकी photo, finance head भी। \"Deal confidential है, आज ही transfer करो।\""
+  },
+  {
+   "scene": "twist",
+   "text": "और ये सच में हुआ: Gurugram में, Teams group के ज़रिए एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए।"
+  },
+  {
+   "scene": "law",
+   "text": "किसी और बनकर online ठगी: IT Act धारा 66D, तीन साल तक की सज़ा।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, group में असल में कौन है? ऊपर देखिए: External label — यानी company के बाहर का कोई इसमें है। Label न दिखे, तब भी: पैसे से पहले call कीजिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपनी accounts team को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
