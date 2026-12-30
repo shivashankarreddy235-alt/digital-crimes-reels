@@ -1,0 +1,20 @@
+{
+  "episode": 66,
+  "date": "2026-12-30",
+  "slot": "pm",
+  "topic": "Your office Teams group. Who's really in it? — Corporate Cyber Brief, open hook / close hook (dramatised work-chat group 'Project Falcon' with an invented CEO and finance head asking for a ₹48,50,000 transfer; the setup: a new group, the CEO's name and photo, the finance head too, 'confidential, transfer today' (SEBI caution 17 Jul 2026: email, WhatsApp, Microsoft Teams); re-hook at 13.0 s: it really happened — data card ₹1 crore through a Teams group, 10 arrested (Gurugram police, 27 Dec 2026; UNI, PTI); law card IT Act s.66D + BNS s.319; the answer at 30.3–31.0 s of 40.2 s: Teams' external label at the top of the chat and beside the name = someone from outside your company; no label? still call before you pay; check: Teams › Chat › open any group › People)",
+  "series": "Corporate Cyber Brief",
+  "audience": "Employees who get work instructions in a Microsoft Teams chat — above all accounts and finance staff who can move money, and HR and admin staff; second: small-business owners and office managers",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.2,
+  "cover": "A: YOUR TEAMS GROUP. / WHO'S REALLY IN IT? (cover.jpg, = the open hook); B A TEAMS GROUP. / ₹1 CRORE GONE. and C YOUR CEO ON TEAMS? / CHECK ONE LABEL. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_glasses",
+  "voice": "music-only: ElevenLabs HTTP 401 payment_required (failed or incomplete subscription payment), 30 Dec 2026 morning build — request 202e0a8f77cb30f0 refused"
+}

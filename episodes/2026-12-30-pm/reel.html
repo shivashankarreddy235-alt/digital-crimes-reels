@@ -514,7 +514,7 @@ function groupChat(cx,cy,w,h,lt,o={}){const a=o.alpha??1;if(a<=0)return;const S=
   txt('Confidential · 4 people',S.x+98,S.y+80,{size:22,weight:500,color:DIM});
   // the external label at the top of the chat (answer, close only)
   if(ext>0){const ly=S.y+bar+30;ctx.save();ctx.globalAlpha*=clamp(ext*1.4);rr(S.x+14,S.y+bar+8,S.w-28,46,14);ctx.fillStyle='rgba(255,182,39,0.12)';ctx.fill();stroke(AMB,2);ctx.stroke();ctx.restore();
-    extTag(S.x+26,ly+1,22,ext,{pop:true,glow:16});txt('people from outside your org',S.x+132,ly+9,{size:19,weight:700,color:'#f1d9a6',alpha:clamp(ext*1.4)});}
+    extTag(S.x+26,ly+1,22,ext,{pop:true,glow:16});txt('people from outside your org',S.x+152,ly+8,{size:18,weight:700,color:'#f1d9a6',alpha:clamp(ext*1.4)});}
   if(o.spot>0)ring(S.x+4,S.y+4,S.w-8,bar+(ext>0?60:0),16,AMB,o.spot,lt);
   ctx.save();const top=S.y+bar+(ext>0?62:8);ctx.beginPath();ctx.rect(S.x,top,S.w,S.y+S.h-top);ctx.clip();
   const ms=30,lh=38,pad=16,maxTW=S.w-140,blocks=[];
@@ -577,7 +577,7 @@ function sSetup(lt,D){ctx.save();push(lt,D,0.03);
   sub('DRAMATISED · the pattern in reported cases · invented names',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 3: RE-HOOK — "And it really happened": ₹1 crore through a Teams group, 10 arrested (reported) ----
-const T_BIG=0.05,T_DATA=1.35,T_ARR=3.1,T_N1=4.1,T_L1=4.6,T_N2=5.0,T_L2=5.55,T_N3=5.95;
+const T_BIG=0.05,T_DATA=1.35,T_ARR=3.1,T_N1=4.1,T_L1=4.6,T_N2=5.0;
 function iOffice(cx,cy,s,c){ctx.save();stroke(c,s*0.09);rr(cx-s*0.6,cy-s*0.85,s*1.2,s*1.7,s*0.06);ctx.stroke();for(let r=0;r<3;r++)for(let q=0;q<2;q++)ctx.strokeRect(cx-s*0.36+q*s*0.42,cy-s*0.62+r*s*0.42,s*0.3,s*0.24);ctx.restore();}
 function flowNode(x,y,w,h,c,a,title,line,icon){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.8+0.2*eBack(a);ctx.translate(x,y);ctx.scale(sc,sc);ctx.translate(-x,-y);
   rr(x-w/2,y-h/2,w,h,22);ctx.fillStyle='#16181c';ctx.fill();stroke(c,3);ctx.shadowColor=c;ctx.shadowBlur=18;ctx.stroke();ctx.shadowBlur=0;
@@ -593,15 +593,13 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
     txt('a Teams group · a real company',540,1004,{size:40,weight:700,align:'center',color:WH});ctx.restore();}
   // the one data card (reported)
   ring(100,460,880,350,30,RED,eOut(p(lt,T_ARR,0.25))*(1-eOut(p(lt,T_ARR+1.1,0.4))),lt);
-  dataCard(110,470,860,330,{value:'₹1 crore',label:'one company’s transfer, talked into through a Microsoft Teams group',source:'Reported: UNI, 27 Dec 2026 · PTI (via The420)',c:RED,size:108,labelSize:32,alpha:eOut(p(lt,T_DATA,0.35))});
-  stamp(800,742,'10 ARRESTED',RED,p(lt,T_ARR,0.35),-0.08,40);
-  // the trail (reported pattern, masked): company -> an account given for money -> moved on
-  const y=1040;txt('THE MONEY · AS REPORTED',540,880,{size:24,weight:900,ls:4,align:'center',color:DIM,alpha:eOut(p(lt,T_N1-0.2,0.3))});
-  flowNode(205,y,260,240,COL.cyan,eOut(p(lt,T_N1,0.3)),'the company','₹1 crore sent',(x,yy)=>iOffice(x,yy,48,COL.cyan));
-  glowLine(338,y,407,y,RED,eOut(p(lt,T_L1,0.4)),lt);
-  flowNode(540,y,260,240,RED,eOut(p(lt,T_N2,0.3)),'A/c ••••4417','given for money (alleged)',(x,yy)=>iBank(x,yy,44,RED));
-  glowLine(673,y,742,y,RED,eOut(p(lt,T_L2,0.4)),lt);
-  flowNode(875,y,260,240,RED,eOut(p(lt,T_N3,0.3)),'moved on','to more accounts',(x,yy)=>{for(const dx of[-40,0,40])acct(x+dx,yy+(dx===0?-12:8),'',RED,1,{w:52,h:34,lw:2});});
+  dataCard(110,470,860,330,{value:'₹1 crore',label:'one company’s money, sent on a request made in a Microsoft Teams group',source:'Reported: UNI, 27 Dec 2026 · PTI (via The420)',c:RED,size:108,labelSize:32,alpha:eOut(p(lt,T_DATA,0.35))});
+  stamp(810,560,'10 ARRESTED',RED,p(lt,T_ARR,0.35),-0.08,40);
+  // the trail (reported, masked): the company -> an account allegedly given for money
+  const y=1040;txt('THE MONEY · AS REPORTED',540,900,{size:24,weight:900,ls:4,align:'center',color:DIM,alpha:eOut(p(lt,T_N1-0.2,0.3))});
+  flowNode(330,y,300,250,COL.cyan,eOut(p(lt,T_N1,0.3)),'the company','₹1 crore sent',(x,yy)=>iOffice(x,yy,50,COL.cyan));
+  glowLine(485,y,595,y,RED,eOut(p(lt,T_L1,0.45)),lt);
+  flowNode(750,y,300,250,RED,eOut(p(lt,T_N2,0.3)),'A/c ••••4417','given for money (alleged)',(x,yy)=>iBank(x,yy,46,RED));
   ctx.restore();
   sub(lt<T_N1?'Reported case · Gurugram police, 27 Dec 2026 · allegations':'Reported case · company and people not named · masked account',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
@@ -658,8 +656,8 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     groupChat(310,905,470,830,lt+4,{ext:eOut(p(lt,T_LBL,0.35)),spot:eOut(p(lt,T_LOOK+0.2,0.3))*(1-eOut(p(lt,T_ANS+0.6,0.4)))});
     hiddenAnswer(600,560,400,520,lt+3,hidden);
     if(lt<T_LOOK+0.4)hookLine(1-eOut(p(lt,T_LOOK,0.4)));
-    const la=eOut(p(lt,T_LOOK+0.15,0.3))*(1-eOut(p(lt,T_ANS-0.3,0.3)));if(la>0){ctx.save();ctx.globalAlpha*=la;pill(800,640,'LOOK AT THE TOP',AMB,{size:26,ls:3,fillA:'2a'});
-      arrowTo(690,640,560,640,AMB,eOut(p(lt,T_LOOK+0.35,0.35)),5);ctx.restore();}
+    const la=eOut(p(lt,T_LOOK+0.15,0.3))*(1-eOut(p(lt,T_ANS-0.3,0.3)));if(la>0){ctx.save();ctx.globalAlpha*=la;pill(845,640,'LOOK AT THE TOP',AMB,{size:26,ls:3,fillA:'2a'});
+      arrowTo(666,640,556,640,AMB,eOut(p(lt,T_LOOK+0.35,0.35)),5);ctx.restore();}
     answerCard(590,560,410,540,eOut(p(lt,T_ANS,0.3)),lt);
     const nl=eOut(p(lt,T_NOL,0.3));if(nl>0){ctx.save();ctx.globalAlpha*=nl;ctx.translate(0,(1-nl)*14);rr(590,1130,410,150,26);ctx.fillStyle='rgba(53,242,154,0.10)';ctx.fill();stroke(GRN,3);ctx.stroke();
       ctx.fillStyle=GRN;ctx.beginPath();ctx.arc(642,1205,30,0,7);ctx.fill();handset(642,1209,17,'#062414',0);
@@ -717,7 +715,7 @@ window.EPISODE={
     // RE-HOOK (10–15 s): it really happened
     {id:'twist',fn:sTwist,dur:7.6,min:6.6,voLead:0.15,title:'It Happened',key:'Happened',
      cap:'And it really happened: a Teams group, one company’s ₹1 crore. Police have arrested 10.',capKey:'happened:|₹1|10.',
-     stings:[0.02],impacts:[[0.1,0.9,16],[3.15,0.8,12]],risers:[0.0,3.6],pops:[[0.1,420,0.09],[1.35,700,0.09],[3.1,820,0.09],[4.1,560],[4.6,620],[5.0,680],[5.55,640],[5.95,720]],
+     stings:[0.02],impacts:[[0.1,0.9,16],[3.15,0.8,12]],risers:[0.0,3.6],pops:[[0.1,420,0.09],[1.35,700,0.09],[3.1,820,0.09],[4.1,560],[4.6,620],[5.0,680]],
      vo:'और ये सच में हुआ: Gurugram में, Teams group के ज़रिए एक company का एक करोड़ गया। Police ने दस लोग गिरफ़्तार किए।'},
     {id:'law',fn:sLaw,dur:5.0,min:4.0,voLead:0.15,title:'The Law',key:'Law',
      cap:'Posing as someone else online to cheat: IT Act section 66D, up to 3 years in jail.',capKey:'66D|3',
