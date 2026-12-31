@@ -12,10 +12,11 @@
   "media_id": null,
   "review_thread_id": "1a2ca64a13bdd3ba",
   "review_message_ids": [
-    "1a2ca64a13bdd3ba"
+    "1a2ca64a13bdd3ba",
+    "1a2cc79c62fd98dc"
   ],
   "handled_reply_ids": [],
-  "reminder_sent": false,
+  "reminder_sent": true,
   "length_s": 42.8,
   "cover": "A: YOUR ₹2,500 GIFT. / WHO'S REALLY PAYING? (cover.jpg, = the open hook); B FORWARDED: ₹2,500 GIFT. / DON'T TAP IT YET. and C IN YOUR FAMILY GROUP: / A ₹2,500 TRAP. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_front",
   "voice": "AI voice (owner's ElevenLabs voice), Hindi — request 5a86625cb342f0b9 ok, mix 7e57cfec635e0c8f ok; ElevenLabs works again after the payment issue of 24–30 Dec"
