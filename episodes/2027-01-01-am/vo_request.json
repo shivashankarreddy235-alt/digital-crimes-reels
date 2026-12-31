@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके पैसे चोरी — क्या उनका पीछा हो सकता है? आख़िर में: बारह सौ का सुराग।"
+  },
+  {
+   "scene": "theft",
+   "text": "नकली e-challan app ने एक लाख उड़ाए — दूसरे account में, फिर ATM से cash।"
+  },
+  {
+   "scene": "gone",
+   "text": "Cash निकल गया, तो निशान ख़त्म? नहीं — police ने हर लेन-देन खंगाला।"
+  },
+  {
+   "scene": "trail",
+   "text": "हर entry: कितना, कब, कहाँ गया — और एक छोटी payment: बारह सौ।"
+  },
+  {
+   "scene": "law",
+   "text": "FIR में BNS धारा तीन सौ अठारह: ठगी, सात साल तक की सज़ा।"
+  },
+  {
+   "scene": "close",
+   "text": "वो बारह सौ — एक petrol pump पर। CCTV में बिना number plate की bike, फिर तीन गिरफ़्तार। तो, पीछा हो सकता है? हाँ — हर payment निशान छोड़ता है। अपना UPI Ref No. देखिए।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
