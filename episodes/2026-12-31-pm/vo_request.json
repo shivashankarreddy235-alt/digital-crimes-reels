@@ -4,31 +4,31 @@
  "segments": [
   {
    "scene": "hook",
-   "text": "आपके WhatsApp पर ढाई हज़ार का New Year gift। असल में पैसे कौन दे रहा है? जवाब — आख़िर में।"
+   "text": "आपका ढाई हज़ार का gift — असल में पैसे कौन दे रहा है? जवाब आख़िर में।"
   },
   {
    "scene": "link",
-   "text": "Link खोलते ही सरकारी portal जैसा page: नाम, नंबर, Aadhaar, bank details — और शायद OTP भी।"
+   "text": "Link खोलते ही सरकारी portal जैसा page: नाम, Aadhaar, bank details — शायद OTP भी।"
   },
   {
    "scene": "twist",
-   "text": "पर twist: message कहता है, forward करने वालों को पैसे मिल चुके — ताकि आप भरोसा करें, और आगे भेजें।"
+   "text": "पर twist: message कहता है — forward करने वालों को पैसे मिल चुके। ताकि आप भरोसा करें, और आगे भेजें।"
   },
   {
    "scene": "same",
-   "text": "ये नया नहीं: Diwali पर आठ हज़ार का bonus था, अब ढाई हज़ार का gift।"
+   "text": "Diwali पर आठ हज़ार, अब ढाई हज़ार — वही चाल।"
   },
   {
    "scene": "law",
-   "text": "किसी और के नाम पर online ठगी: IT Act धारा 66D, तीन साल तक की सज़ा।"
+   "text": "किसी और के नाम पर online ठगी: धारा 66D, तीन साल तक की सज़ा।"
   },
   {
    "scene": "close",
-   "text": "तो पैसे कौन दे रहा है? PIB Fact Check: ये दावा fake है। चुकाते आप हैं — अपनी details और OTP से। Link खोला? Linked devices देखिए।"
+   "text": "तो पैसे कौन दे रहा है? PIB Fact Check: ये दावा fake है। चुकाते आप — अपनी details और OTP से। अब Linked devices देखिए।"
   },
   {
    "scene": "outro",
-   "text": "ये आज रात अपने family group में भेजिए।"
+   "text": "आज रात family group में भेजिए।"
   },
   {
    "scene": "loop",
