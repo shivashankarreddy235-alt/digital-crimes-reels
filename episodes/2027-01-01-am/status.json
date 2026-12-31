@@ -1,0 +1,20 @@
+{
+  "episode": 69,
+  "date": "2027-01-01",
+  "slot": "am",
+  "topic": "Your money, stolen. Can it be traced? — Forensics File, open hook / close hook (dramatised lock screen: an e-challan SMS with a masked .apk link, then '₹1,00,000 debited'; hidden card THE ₹1,200 CLUE · at the end); the reported Delhi case (PTI, UNI, Amar Ujala, 29 Dec 2026): a fake e-challan app took ₹1 lakh into another person's account, about ₹60,000 out at ATMs; re-hook at 11.3 s: 'Cash gone? Trail gone? No — police went through the transactions'; the trail: every entry — how much, when, where — and one ₹1,200 payment; law card BNS s.318(4) (the e-FIR's section, UNI); close: the ₹1,200 was a Patel Nagar petrol pump → its CCTV → a bike with no number plate → 2 arrested, 3 in all (police say); answer OFTEN, YES — every digital payment leaves a record at 35.1 s of 43.9 s; check: UPI app › History › a payment › the 12-digit UPI Ref No./UTR; send line: your parents",
+  "series": "Forensics File",
+  "audience": "Everyday UPI and bank users — above all parents and older relatives who get 'pending challan' links; second: law students",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 43.9,
+  "cover": "A: YOUR MONEY, STOLEN. / CAN IT BE TRACED? (cover.jpg, = the open hook); B STOLEN FROM YOUR ACCOUNT? / FOLLOW THE ₹1,200 CLUE and C YOUR STOLEN ₹1 LAKH. / WHERE DID IT GO? rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer_tie",
+  "voice": "AI voice (owner's ElevenLabs voice), Hindi — request 7b14c70e4d895d25 ok"
+}

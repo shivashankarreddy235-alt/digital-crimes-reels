@@ -35,12 +35,19 @@ the officers appear in the reports; none is used anywhere in the reel, the capti
   - Attributed to the Additional DCP, East district.
 - ThePrint's copy of the PTI story was blocked by a bot check (see "Failed").
 
-How it is used: "Delhi · Dec 2026 · reported case · police say"; "a fake e-challan app took ₹1 lakh"; "into an account in
-someone else's name"; "about ₹60,000 out at ATMs"; "police went through every transaction"; "one small payment: ₹1,200 —
-at a petrol pump in Patel Nagar"; "CCTV: two men, a bike with no number plate"; "bike traced · 3 arrested (police say)".
-The mock bank statement in scenes 4 and 6 is an illustration: masked account, three summary rows (₹1,00,000 in, about
-₹60,000 out at ATMs, ₹1,200 at a fuel station) — the reports give no per-withdrawal split, so none is shown. The CCTV
-frame is an illustration (silhouettes, no faces, no plate, no real place). The reel says "police say" and names no one.
+How it is used: "Delhi · Dec 2026 · reported case · police say"; "a fake e-challan app took ₹1 lakh" (police say);
+"into another person's account" (its holder was later arrested); "about ₹60,000 out at ATMs"; "police went through the
+transactions" (PTI: "a detailed scrutiny of the transactions"); "one small payment: ₹1,200 — at a petrol pump in Patel
+Nagar"; "CCTV: two men, a bike with no number plate"; "bike traced · 2 arrested · 3 in all (police say)" — PTI: the bike
+and suspects were traced, two men were arrested while allegedly withdrawing money, the account holder was arrested later.
+The trail panel in scenes 4 and 6 is an illustration of the transactions (₹1,00,000 in, about ₹60,000 out at ATMs, a
+₹1,200 payment at a fuel station); the reports don't say which account or card paid the ₹1,200, or how, so the panel names
+no account and says so; no per-withdrawal split is shown. The CCTV frame is an illustration (silhouettes, no faces, no
+plate, no real place). The reel says "police say" and names no one.
+"Can it be traced? OFTEN, YES — every digital payment leaves a record": the general point that bank and UPI entries are
+recorded (amount, time, where the money went) is shown by this case's trail and by the UPI Ref No. sources below; "often",
+"digital" and "a trail — not a promise of money back" keep it from promising more (cash leaves no digital record; police
+are still probing a possible USDT route and a wider mule network, PTI).
 
 ## The law card: BNS s.318(4) (scene 5; caption; outro)
 - **devgan.in, BNS s.318** (bare text; updated 7 Nov 2024) — VERIFIED.
@@ -76,8 +83,8 @@ frame is an illustration (silhouettes, no faces, no plate, no real place). The r
   https://newschecker.in/scam-watch/got-scammed-online-heres-what-you-can-do
 - **Telangana Today, "Cyber talk"** (14 Feb 2023; older, consistent): call 1930 immediately; give the account, UPI,
   transaction ID, date. https://telanganatoday.com/cyber-talk-know-how-to-raise-complaints-regarding-online-transactions
-  How it is used: "UPI app › History › tap your last payment › the 12-digit UPI Ref No. (also UTR / Transaction ID; names
-  vary by app)"; "Cheated? Call 1930 at once — give this number"; caption: "with the 12-digit UPI Ref No./UTR". The reel
+  How it is used: "UPI app › History › tap a payment"; "Look for the 12-digit number: UPI Ref No. / UTR — names vary by
+  app" (the mock shows an invented ₹350 payment); "Cheated? Call 1930 at once — give this number"; caption: "with the 12-digit UPI Ref No./UTR". The reel
   promises no recovery: "a trail" is the claim, not "your money back".
 
 ## Challans: the official channel (caption)
@@ -92,6 +99,10 @@ frame is an illustration (silhouettes, no faces, no plate, no real place). The r
   through the official e-Challan portal"; "Download apps only from authorised app stores"; report on the National Cyber
   Crime Reporting Portal or 1930.
   https://www.business-standard.com/india-news/fake-traffic-challan-scam-pib-warning-whatsapp-sms-links-126071000400_1.html
+
+## Independent check
+A separate agent re-opened the PTI, Amar Ujala, UNI, devgan, SHERLOC, Paytm, Newschecker, Sanchar Saathi and The Week pages
+on 31 Dec evening and flagged eight wordings; all were fixed before the final render (listed in script.md).
 
 ## Dropped
 - BSA s.63 (CCTV and bank records proved with a certificate and hash value): the India Code text of s.63 and the Schedule
