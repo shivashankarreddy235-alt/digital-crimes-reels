@@ -1,0 +1,20 @@
+{
+  "episode": 68,
+  "date": "2026-12-31",
+  "slot": "pm",
+  "topic": "Your ₹2,500 New Year gift. Who's really paying? — Scam Alert, open hook / close hook (dramatised family WhatsApp group: a forwarded 'NEW YEAR GIFT ₹2,500 · every citizen' card with a masked link, hidden card WHO PAYS FOR THIS GIFT? · at the end); how it works: the link opens a page dressed like a government portal that takes your name, number, Aadhaar, bank details, maybe an OTP (Organiser, Udayavani, Revoi, 30 Dec 2026); re-hook at 11.8 s: the twist — the message claims forwarders already got their ₹2,500, so you trust it and send it on; same trick: a fake ₹8,000 'Diwali bonus' (Business Today, 3 Nov 2026); law card IT Act s.66D; close: PIB Fact Check, 28 Dec 2026 — 'This claim is fake!' (32.2 s), answer YOU DO — with your details and OTP at 34.6 s of 42.8 s; check: WhatsApp › Linked devices › log out a device you don't know; send line: your family group tonight",
+  "series": "Scam Alert",
+  "audience": "Families in WhatsApp groups — above all parents and older relatives who forward 'government gift' messages; second: everyday UPI users",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 42.8,
+  "cover": "A: YOUR ₹2,500 GIFT. / WHO'S REALLY PAYING? (cover.jpg, = the open hook); B FORWARDED: ₹2,500 GIFT. / DON'T TAP IT YET. and C IN YOUR FAMILY GROUP: / A ₹2,500 TRAP. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_front",
+  "voice": "AI voice (owner's ElevenLabs voice), Hindi — request 5a86625cb342f0b9 ok, mix 7e57cfec635e0c8f ok; ElevenLabs works again after the payment issue of 24–30 Dec"
+}
