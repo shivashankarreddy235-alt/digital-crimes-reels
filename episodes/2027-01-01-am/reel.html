@@ -520,10 +520,10 @@ function sHook(lt,D){ctx.save();push(lt,D,0.04);hookPhone(310,905,470,830,lt);
 
 // ---------- 2: how it happened (reported case): fake app -> his account -> someone else's account -> ATM cash ----------
 const NODES=[
-  {y:610,t:0.25,kind:'apk',title:'Fake e-challan app',sub:'an APK file on his phone',amt:'',c:RED},
-  {y:820,t:1.5,kind:'bank',title:'His account',sub:'the man who installed it',amt:'−₹1,00,000',c:CY},
-  {y:1030,t:2.7,kind:'acct',title:'Another person’s account',sub:'address found fake · police say',amt:'+₹1,00,000',c:AMB},
-  {y:1240,t:3.7,kind:'atm',title:'ATM cash',sub:'several withdrawals',amt:'≈ ₹60,000',c:AMB}];
+  {y:610,t:0.3,kind:'apk',title:'Fake e-challan app',sub:'an APK file on his phone',amt:'',c:RED},
+  {y:820,t:1.6,kind:'bank',title:'His account',sub:'the man who installed it',amt:'−₹1,00,000',c:CY},
+  {y:1030,t:2.9,kind:'acct',title:'Another person’s account',sub:'address found fake · police say',amt:'+₹1,00,000',c:AMB},
+  {y:1240,t:3.9,kind:'atm',title:'ATM cash',sub:'several withdrawals',amt:'≈ ₹60,000',c:AMB}];
 function flowNode(n,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const s=0.85+0.15*eBack(a);ctx.translate(540,n.y);ctx.scale(s,s);ctx.translate(-540,-n.y);
   rr(150,n.y-70,780,140,22);ctx.fillStyle='#17191e';ctx.fill();stroke(n.c,3);ctx.stroke();
   const ix=225,iy=n.y;if(n.kind==='apk')apkIcon(ix-6,iy+6,40);else if(n.kind==='bank')iBank(ix,iy,40,n.c);else if(n.kind==='atm')iATM(ix,iy,38,n.c);
@@ -566,7 +566,7 @@ function sGone(lt,D){ctx.save();push(lt,D,0.02);
   ctx.restore();}
 
 // ---------- 4: the trail — the transactions police scrutinised (illustration; the reports don't say which account paid the ₹1,200) ----------
-const T_C=[0.85,1.35,1.8],T_R3=2.8,T_RING=3.8;
+const T_C=[0.85,1.3,1.7],T_R3=2.6,T_RING=3.6;
 const ROWS=[['•• Dec','IN · to another person’s account','+₹1,00,000',AMB],['•• Dec','ATM CASH · several withdrawals','≈ −₹60,000',AMB],['•• Dec','PAYMENT · ? ? ? ? ?','−₹1,200',RED]];
 function statement(x,y,w,lt,o={}){const rh=96,h=160+ROWS.length*rh;panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:28});
   txt('THE MONEY TRAIL · TRANSACTIONS',x+36,y+56,{size:fit('THE MONEY TRAIL · TRANSACTIONS',800,BODY,w-290,28),weight:800,color:WH,ls:1});
@@ -597,7 +597,7 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.02);
     txt('ONE SMALL PAYMENT',540,1200,{size:30,weight:900,ls:4,align:'center',color:WH});
     txt('₹1,200',540,1284,{size:76,weight:900,font:DISP,align:'center',color:RED,glow:22});ctx.restore();}
   ctx.restore();
-  sub('Illustration · amounts as reported (PTI, Amar Ujala, 29 Dec 2026) · which account or mode paid the ₹1,200: not reported',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub('Illustration · amounts as reported · which account paid the ₹1,200, and how, not reported',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---------- 5: the one law card — the section in this case's e-FIR ----------
 const T_LAWC=0.1,T_R1=0.8;
@@ -618,7 +618,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
 
 // ---------- 6: CLOSE HOOK — the ₹1,200 was a petrol pump; its CCTV; the bike; 3 arrested; "So, can it be traced? Yes."
 //      then the one-minute check: find your 12-digit UPI Ref No. ----------
-const T_PAYEE=1.0,T_CCTV=2.6,T_PLATE=4.0,T_TRACED=5.2,T_ARREST=5.8,T_Q=7.0,T_YES=8.9,T_CHK=11.9;
+const T_PAYEE=1.1,T_CCTV=2.3,T_PLATE=3.7,T_TRACED=4.9,T_ARREST=5.5,T_Q=6.8,T_YES=8.5,T_CHK=11.6;
 function cctvFrame(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*24);
   ctx.save();rr(x,y,w,h,22);ctx.fillStyle='#16201b';ctx.fill();ctx.clip();
   // forecourt: canopy, lights, ground line
@@ -697,11 +697,11 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     ctx.restore();}
   // beat 5: the answer as a strip + the one-minute check, held into the outro (screenshot card)
   if(mvC>0){ctx.save();ctx.globalAlpha*=mvC;rr(80,470,920,96,48);ctx.fillStyle='rgba(53,242,154,0.10)';ctx.fill();stroke(GRN,3);ctx.stroke();
-    txt('Traced?',126,532,{size:38,weight:800,font:TITLE,color:WH});txt('OFTEN, YES',290,534,{size:42,weight:900,font:DISP,color:GRN,glow:14});
-    const s2='digital payments leave a record';txt(s2,965,530,{size:fit(s2,700,BODY,390,28),weight:700,color:DIM,align:'right'});ctx.restore();}
+    txt('Traced?',126,532,{size:38,weight:800,font:TITLE,color:WH});txt('OFTEN, YES',306,534,{size:42,weight:900,font:DISP,color:GRN,glow:14});
+    const s2='digital payments leave a record';txt(s2,965,530,{size:fit(s2,700,BODY,360,28),weight:700,color:DIM,align:'right'});ctx.restore();}
   checkScreen(80,600,920,560,lt,eOut(p(lt,T_CHK,0.35)));
   ctx.restore();
-  sub(lt<T_Q?'Illustration · no real footage · as reported: PTI, UNI, Amar Ujala, 29 Dec 2026':lt<T_CHK?'Police say this lead traced two men; the account holder was arrested later (PTI) · cash leaves no digital record':'Mock screen · generic app · invented amount · masked · menus vary',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub(lt<T_Q?'Illustration · no real footage · as reported: PTI, UNI, Amar Ujala, 29 Dec 2026':lt<T_CHK?'Police say this lead traced 2 men; the account holder was arrested later (PTI)':'Mock screen · generic app · invented amount · masked · menus vary',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---------- 7: outro — send line (spoken + caption + title), the check still on screen, disclaimer, laws cited, FOLLOW pill ----------
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -742,7 +742,7 @@ window.EPISODE={
      vo:'आपके पैसे चोरी — पीछा हो सकता है? आख़िर में: बारह सौ का सुराग।'},
     {id:'theft',fn:sTheft,dur:6.4,min:5.4,voLead:0.15,title:'The Fraud',key:'Fraud',
      cap:'Delhi, police say: a fake e-challan app took ₹1 lakh — into another person’s account, then out as ATM cash.',capKey:'fake|₹1|ATM',
-     stings:[0.02],pops:[[0.25,700,0.08],[1.5,620],[2.7,660],[3.7,700]],impacts:[[1.55,0.6,8],[3.75,0.6,8]],risers:[3.2],
+     stings:[0.02],pops:[[0.3,700,0.08],[1.6,620],[2.9,660],[3.9,700]],impacts:[[1.65,0.6,8],[3.95,0.6,8]],risers:[3.4],
      vo:'नकली e-challan app ने एक लाख उड़ाए — दूसरे account में, फिर ATM से cash।'},
     // RE-HOOK (10–15 s): the turn — the cash is out, but the trail isn't gone
     {id:'gone',fn:sGone,dur:4.8,min:4.4,voLead:0.15,title:'Cash Gone?',key:'Gone?',
@@ -751,16 +751,16 @@ window.EPISODE={
      vo:'Cash निकला — तो निशान ख़त्म? नहीं। Police ने लेन-देन खंगाले।'},
     {id:'trail',fn:sTrail,dur:5.4,min:4.6,voLead:0.15,title:'The Trail',key:'Trail',
      cap:'Every entry shows how much, when and where it went. And one small payment: ₹1,200.',capKey:'where|₹1,200.',
-     stings:[0.02],pops:[[0.1,560],[0.35,580],[0.85,640],[1.35,680],[1.8,720],[2.8,600],[3.8,880,0.1]],impacts:[[3.85,0.85,12]],risers:[3.2],
+     stings:[0.02],pops:[[0.1,560],[0.35,580],[0.85,640],[1.3,680],[1.7,720],[2.6,600],[3.6,880,0.1]],impacts:[[3.65,0.85,12]],risers:[3.0],
      vo:'हर entry: कितना, कब, कहाँ — और एक छोटी payment: बारह सौ।'},
     {id:'law',fn:sLaw,dur:4.8,min:3.6,voLead:0.15,title:'The Law',key:'Law',
      cap:'The e-FIR: BNS section 318(4) — cheating, up to 7 years in jail.',capKey:'318(4)|7',
      stings:[0.02],pops:[[0.1,560],[0.8,760,0.09]],impacts:[[0.85,0.7,10]],
      vo:'FIR: BNS धारा तीन सौ अठारह (चार) — ठगी, सात साल तक।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:15.2,min:14.6,voLead:0.1,title:'Stolen Money',key:'Money',
+    {id:'close',fn:sClose,dur:14.6,min:13.9,voLead:0.1,title:'Stolen Money',key:'Money',
      cap:'₹1,200 at a petrol pump. Its CCTV. 2 arrested. Can it be traced? Often, yes. Find your UPI Ref No.',capKey:'pump.|yes.|Ref',
-     stings:[0.02],pops:[[0.1,600],[1.0,820,0.1],[2.6,640],[4.0,700,0.09],[5.8,660],[7.0,560],[11.9,600],[12.5,640]],impacts:[[1.05,0.7,10],[5.25,0.85,14],[8.95,0.95,16]],risers:[4.6,8.2],chimes:[11.9],
+     stings:[0.02],pops:[[0.1,600],[1.1,820,0.1],[2.3,640],[3.7,700,0.09],[5.5,660],[6.8,560],[11.6,600],[12.2,640]],impacts:[[1.15,0.7,10],[4.95,0.85,14],[8.55,0.95,16]],risers:[4.3,7.9],chimes:[11.6],
      vo:'वो बारह सौ — petrol pump पर। CCTV में बिना number plate की bike — उसी से दो गिरफ़्तार। तो, पीछा हो सकता है? अक्सर हाँ — digital payment का record रहता है। UPI reference number देखिए।'},
     {id:'outro',fn:sOut,dur:2.6,min:2.2,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
