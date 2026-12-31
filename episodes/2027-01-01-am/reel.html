@@ -496,10 +496,10 @@ function apkIcon(cx,cy,s){iPhone(cx,cy,s,WH);ctx.save();rr(cx+s*0.05,cy-s*1.05,s
 // ---------- 1: OPEN HOOK — "Stolen Money · Your money, stolen. Can it be traced?" ----------
 const T_DEBIT=0.9,T_CARD=1.3,T_TEASE=3.0;
 function hookPhone(cx,cy,w,h,lt,o={}){const S=phoneFrame(cx,cy,w,h,{top:'#141b28',bottom:'#0b0f16',time:'7:42'});
-  txt('7:42',cx,S.y+108,{size:92,weight:800,font:DISP,align:'center',color:WH});
-  txt('Thursday',cx,S.y+150,{size:26,weight:600,color:DIM,align:'center'});
-  const sh=smsCard(S.x+14,S.y+180,S.w-28,{sender:'VM-XXXXXX',text:'Traffic e-challan ₹500 pending. Install the app to pay:',link:'echallan-pay•••.apk',time:'7:31 PM',size:30});
-  const k=o.debit??eOut(p(lt,T_DEBIT,0.35)),by=S.y+180+sh+20;
+  txt('7:42',cx,S.y+150,{size:104,weight:800,font:DISP,align:'center',color:WH});
+  txt('Thursday',cx,S.y+196,{size:28,weight:600,color:DIM,align:'center'});
+  const sh=smsCard(S.x+14,S.y+250,S.w-28,{sender:'VM-XXXXXX',text:'Traffic e-challan ₹500 pending. Install the app to pay:',link:'echallan-pay•••.apk',time:'7:31 PM',size:30});
+  const k=o.debit??eOut(p(lt,T_DEBIT,0.35)),by=S.y+250+sh+22;
   const bh=notificationBanner(S.x+14,by,S.w-28,{app:'Bank',title:'₹1,00,000 debited',body:'from A/c XXXX4821',time:'now',c:RED,glyph:'rupee',k,size:32});
   if(k>=1)ring(S.x+14,by,S.w-28,bh,22,RED,1,lt);
   return S;}
@@ -522,8 +522,8 @@ function sHook(lt,D){ctx.save();push(lt,D,0.04);hookPhone(310,905,470,830,lt);
 const NODES=[
   {y:610,t:0.25,kind:'apk',title:'Fake e-challan app',sub:'an APK file on his phone',amt:'',c:RED},
   {y:820,t:1.5,kind:'bank',title:'His account',sub:'the man who installed it',amt:'−₹1,00,000',c:CY},
-  {y:1030,t:2.9,kind:'acct',title:'Someone else’s account',sub:'address found fake · police say',amt:'+₹1,00,000',c:AMB},
-  {y:1240,t:4.1,kind:'atm',title:'ATM cash',sub:'several withdrawals',amt:'≈ ₹60,000',c:AMB}];
+  {y:1030,t:2.7,kind:'acct',title:'Someone else’s account',sub:'address found fake · police say',amt:'+₹1,00,000',c:AMB},
+  {y:1240,t:3.7,kind:'atm',title:'ATM cash',sub:'several withdrawals',amt:'≈ ₹60,000',c:AMB}];
 function flowNode(n,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const s=0.85+0.15*eBack(a);ctx.translate(540,n.y);ctx.scale(s,s);ctx.translate(-540,-n.y);
   rr(150,n.y-70,780,140,22);ctx.fillStyle='#17191e';ctx.fill();stroke(n.c,3);ctx.stroke();
   const ix=225,iy=n.y;if(n.kind==='apk')apkIcon(ix-6,iy+6,40);else if(n.kind==='bank')iBank(ix,iy,40,n.c);else if(n.kind==='atm')iATM(ix,iy,38,n.c);
@@ -541,7 +541,7 @@ function sTheft(lt,D){ctx.save();push(lt,D,0.02);
   sub('Reported: PTI (The Week), UNI, Amar Ujala · 29 Dec 2026 · e-FIR 20 Dec · no names',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---------- 3: RE-HOOK — "The cash is out. Trail gone? No — police went through every transaction." ----------
-const T_NO=2.05,T_ROWS=2.6;
+const T_NO=2.7,T_ROWS=3.3;
 function note(x,y,rot,a){ctx.save();ctx.globalAlpha*=a;ctx.translate(x,y);ctx.rotate(rot);rr(-46,-24,92,48,6);ctx.fillStyle='#2f6f4f';ctx.fill();stroke('#7fd1a6',2);ctx.stroke();
   txt('₹',0,10,{size:28,weight:900,align:'center',color:'#bff0d4'});ctx.restore();}
 function sGone(lt,D){ctx.save();push(lt,D,0.02);
@@ -566,7 +566,7 @@ function sGone(lt,D){ctx.save();push(lt,D,0.02);
   ctx.restore();}
 
 // ---------- 4: the trail — the receiving account's statement (masked illustration) ----------
-const T_C=[0.7,1.15,1.6],T_R3=2.9,T_RING=3.6;
+const T_C=[0.85,1.35,1.8],T_R3=2.8,T_RING=3.8;
 const ROWS=[['•• Dec','CREDIT · from his account','+₹1,00,000',AMB],['•• Dec','ATM CASH · several withdrawals','≈ −₹60,000',AMB],['•• Dec','PAYMENT · ? ? ? ? ?','−₹1,200',RED]];
 function statement(x,y,w,lt,o={}){const rh=96,h=160+ROWS.length*rh;panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:28});
   txt('STATEMENT · A/C XXXX XXXX 7316',x+36,y+56,{size:fit('STATEMENT · A/C XXXX XXXX 7316',700,MONO,w-300,28),weight:700,font:MONO,color:WH});
@@ -600,7 +600,7 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.02);
   sub('Illustration · masked · amounts as reported (PTI, Amar Ujala, 29 Dec 2026)',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---------- 5: the one law card — the section in this case's e-FIR ----------
-const T_LAWC=0.1,T_R1=1.6;
+const T_LAWC=0.1,T_R1=0.8;
 function lawRow(x,y,w,h,sec,what,pun,c,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*-30,0);
   rr(x,y,w,h,18);ctx.fillStyle=c+'14';ctx.fill();stroke(c,o.lw||2.5);ctx.stroke();
   txt(sec,x+32,y+64,{size:fit(sec,900,DISP,w-64,56),weight:900,font:DISP,color:c,glow:o.glow?14:0});
@@ -618,7 +618,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
 
 // ---------- 6: CLOSE HOOK — the ₹1,200 was a petrol pump; its CCTV; the bike; 3 arrested; "So, can it be traced? Yes."
 //      then the one-minute check: find your 12-digit UPI Ref No. ----------
-const T_PAYEE=0.6,T_CCTV=1.9,T_PLATE=2.9,T_TRACED=4.0,T_ARREST=4.5,T_Q=5.3,T_YES=6.4,T_CHK=8.6;
+const T_PAYEE=1.0,T_CCTV=2.6,T_PLATE=4.0,T_TRACED=5.2,T_ARREST=5.8,T_Q=7.0,T_YES=8.9,T_CHK=11.9;
 function cctvFrame(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*24);
   ctx.save();rr(x,y,w,h,22);ctx.fillStyle='#16201b';ctx.fill();ctx.clip();
   // forecourt: canopy, lights, ground line
@@ -646,6 +646,11 @@ function cctvFrame(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*
   ctx.restore();stroke('rgba(255,255,255,0.3)',2);rr(x,y,w,h,22);ctx.stroke();
   pill(x+24,y+h-30,'ILLUSTRATION · no real footage',DIM,{size:17,ls:2,align:'left',fillA:'44'});
   ctx.restore();}
+// the trail in one line: ₹1,200 → pump CCTV → no-plate bike → 3 arrested
+const RECAP=[['₹1,200',RED],['PUMP CCTV',AMB],['NO-PLATE BIKE',AMB],['3 ARRESTED',WH]];
+function recapChain(y,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.font=font(800,24);ctx.letterSpacing='2px';
+  const ws=RECAP.map(([l])=>ctx.measureText(l).width+24*1.2),gap=46,tot=ws.reduce((q,w)=>q+w,0)+gap*(RECAP.length-1);let x=540-tot/2;
+  RECAP.forEach(([l,c],i)=>{pill(x,y,l,c,{size:24,weight:800,ls:2,align:'left',fillA:'2a'});x+=ws[i];if(i<RECAP.length-1){arrowTo(x+8,y,x+gap-8,y,DIM,1,3);x+=gap;}});ctx.restore();}
 function yesCard(x,y,w,h,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.72+0.28*eBack(a);ctx.translate(x+w/2,y+h/2);ctx.scale(sc,sc);ctx.translate(-(x+w/2),-(y+h/2));
   panel(x,y,w,h,{edge:GRN,fill:'rgba(53,242,154,0.08)',lw:4});
   txt('CAN IT BE TRACED?',x+w/2,y+64,{size:fit('CAN IT BE TRACED?',900,BODY,w-60,30),weight:900,ls:3,align:'center',color:DIM});
@@ -677,7 +682,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     txt(payee,120,540,{size:fit(payee,800,BODY,560,34),weight:800,color:lt>=T_PAYEE?AMB:WH});
     txt('−₹1,200',960,542,{size:46,weight:900,font:DISP,align:'right',color:RED,glow:14});
     if(lt<T_PAYEE+0.8)ring(88,476,904,98,18,RED,1-eOut(p(lt,T_PAYEE+0.3,0.5)),lt);
-    hiddenClue(600,620,400,500,lt+3,1-eOut(p(lt,T_PAYEE,0.35)));
+    hiddenClue(600,620,400,500,lt+3,1-eOut(p(lt,T_CCTV-0.5,0.35)));
     arrowTo(540,590,540,636,AMB,eOut(p(lt,T_CCTV-0.4,0.3)),5);
     cctvFrame(110,650,860,560,lt,eOut(p(lt,T_CCTV,0.35)));
     stamp(760,800,'BIKE TRACED',AMB,p(lt,T_TRACED,0.35),-0.1,44);
@@ -686,8 +691,9 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   // beat 4: the question from frame 1, answered
   if(mvB>0&&mvC<1){ctx.save();ctx.globalAlpha*=mvB*(1-mvC);
     hookLine(1,'So, can it be traced?');
-    yesCard(110,560,860,560,eOut(p(lt,T_YES,0.3)));
-    if(lt<T_YES){const q=eOut(p(lt,T_Q,0.3));txt('?',540,980,{size:220,weight:900,font:DISP,align:'center',color:RED,alpha:q*(0.6+0.4*Math.sin(lt*5)),glow:30});}
+    yesCard(110,560,860,440,eOut(p(lt,T_YES,0.3)));
+    if(lt<T_YES){const q=eOut(p(lt,T_Q,0.3));txt('?',540,880,{size:220,weight:900,font:DISP,align:'center',color:RED,alpha:q*(0.6+0.4*Math.sin(lt*5)),glow:30});}
+    recapChain(1130,eOut(p(lt,T_Q+0.2,0.35)));
     ctx.restore();}
   // beat 5: the answer as a strip + the one-minute check, held into the outro (screenshot card)
   if(mvC>0){ctx.save();ctx.globalAlpha*=mvC;rr(80,470,920,96,48);ctx.fillStyle='rgba(53,242,154,0.10)';ctx.fill();stroke(GRN,3);ctx.stroke();
@@ -736,25 +742,25 @@ window.EPISODE={
      vo:'आपके पैसे चोरी — पीछा हो सकता है? आख़िर में: बारह सौ का सुराग।'},
     {id:'theft',fn:sTheft,dur:6.4,min:5.4,voLead:0.15,title:'The Theft',key:'Theft',
      cap:'Delhi: a fake e-challan app took ₹1 lakh — into someone else’s account, then out as ATM cash.',capKey:'fake|₹1|ATM',
-     stings:[0.02],pops:[[0.25,700,0.08],[1.5,620],[2.9,660],[4.1,700]],impacts:[[1.55,0.6,8],[4.15,0.6,8]],risers:[3.6],
+     stings:[0.02],pops:[[0.25,700,0.08],[1.5,620],[2.7,660],[3.7,700]],impacts:[[1.55,0.6,8],[3.75,0.6,8]],risers:[3.2],
      vo:'नकली e-challan app ने एक लाख उड़ाए — दूसरे account में, फिर ATM से cash।'},
     // RE-HOOK (10–15 s): the turn — the cash is out, but the trail isn't gone
     {id:'gone',fn:sGone,dur:4.8,min:4.4,voLead:0.15,title:'Cash Gone?',key:'Gone?',
      cap:'The cash is out. So the trail is gone? No — police went through every transaction.',capKey:'gone?|No|every',
-     stings:[0.02],impacts:[[0.1,0.9,16],[2.1,0.7,10]],risers:[0.0,2.3],pops:[[0.1,420,0.09],[2.05,820,0.1],[2.6,600]],
+     stings:[0.02],impacts:[[0.1,0.9,16],[2.75,0.7,10]],risers:[0.0,2.4],pops:[[0.1,420,0.09],[2.7,820,0.1],[3.3,600]],
      vo:'Cash निकला — तो निशान ख़त्म? नहीं। Police ने हर लेन-देन खंगाला।'},
     {id:'trail',fn:sTrail,dur:5.4,min:4.6,voLead:0.15,title:'The Trail',key:'Trail',
      cap:'Every entry shows how much, when and where it went. And one small payment: ₹1,200.',capKey:'where|₹1,200.',
-     stings:[0.02],pops:[[0.1,560],[0.35,580],[0.7,640],[1.15,680],[1.6,720],[2.9,600],[3.6,880,0.1]],impacts:[[3.65,0.85,12]],risers:[3.1],
+     stings:[0.02],pops:[[0.1,560],[0.35,580],[0.85,640],[1.35,680],[1.8,720],[2.8,600],[3.8,880,0.1]],impacts:[[3.85,0.85,12]],risers:[3.2],
      vo:'हर entry: कितना, कब, कहाँ गया — और एक छोटी payment: बारह सौ।'},
     {id:'law',fn:sLaw,dur:4.8,min:3.6,voLead:0.15,title:'The Law',key:'Law',
      cap:'The e-FIR: BNS section 318(4) — cheating, up to 7 years in jail.',capKey:'318(4)|7',
-     stings:[0.02],pops:[[0.1,560],[1.6,760,0.09]],impacts:[[1.65,0.7,10]],
+     stings:[0.02],pops:[[0.1,560],[0.8,760,0.09]],impacts:[[0.85,0.7,10]],
      vo:'FIR: BNS धारा तीन सौ अठारह — ठगी, सात साल तक।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:12.6,min:11.8,voLead:0.1,title:'Stolen Money',key:'Money',
+    {id:'close',fn:sClose,dur:15.2,min:14.6,voLead:0.1,title:'Stolen Money',key:'Money',
      cap:'₹1,200 at a petrol pump. Its CCTV. 3 arrested. Can it be traced? Yes. Find your UPI Ref No.',capKey:'pump.|Yes.|Ref',
-     stings:[0.02],pops:[[0.1,600],[0.6,820,0.1],[1.9,640],[2.9,700,0.09],[4.5,660],[5.3,560],[8.6,600],[9.2,640]],impacts:[[0.65,0.7,10],[4.05,0.85,14],[6.45,0.95,16]],risers:[3.4,5.6],chimes:[8.6],
+     stings:[0.02],pops:[[0.1,600],[1.0,820,0.1],[2.6,640],[4.0,700,0.09],[5.8,660],[7.0,560],[11.9,600],[12.5,640]],impacts:[[1.05,0.7,10],[5.25,0.85,14],[8.95,0.95,16]],risers:[4.6,8.2],chimes:[11.9],
      vo:'वो बारह सौ — petrol pump पर। CCTV में बिना number plate की bike — तीन गिरफ़्तार। तो, पीछा हो सकता है? हाँ — हर payment निशान छोड़ता है। UPI reference number देखिए।'},
     {id:'outro',fn:sOut,dur:2.8,min:2.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
