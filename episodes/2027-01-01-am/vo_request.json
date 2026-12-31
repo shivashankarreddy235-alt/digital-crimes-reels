@@ -12,19 +12,19 @@
   },
   {
    "scene": "gone",
-   "text": "Cash निकला — तो निशान ख़त्म? नहीं। Police ने हर लेन-देन खंगाला।"
+   "text": "Cash निकला — तो निशान ख़त्म? नहीं। Police ने लेन-देन खंगाले।"
   },
   {
    "scene": "trail",
-   "text": "हर entry: कितना, कब, कहाँ गया — और एक छोटी payment: बारह सौ।"
+   "text": "हर entry: कितना, कब, कहाँ — और एक छोटी payment: बारह सौ।"
   },
   {
    "scene": "law",
-   "text": "FIR: BNS धारा तीन सौ अठारह — ठगी, सात साल तक।"
+   "text": "FIR: BNS धारा तीन सौ अठारह (चार) — ठगी, सात साल तक।"
   },
   {
    "scene": "close",
-   "text": "वो बारह सौ — petrol pump पर। CCTV में बिना number plate की bike — तीन गिरफ़्तार। तो, पीछा हो सकता है? हाँ — हर payment निशान छोड़ता है। UPI reference number देखिए।"
+   "text": "वो बारह सौ — petrol pump पर। CCTV में बिना number plate की bike — उसी से दो गिरफ़्तार। तो, पीछा हो सकता है? अक्सर हाँ — digital payment का record रहता है। UPI reference number देखिए।"
   },
   {
    "scene": "outro",
