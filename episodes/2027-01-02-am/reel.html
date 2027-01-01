@@ -496,7 +496,7 @@ function iCard(cx,cy,s,c){ctx.save();stroke(c,s*0.1);rr(cx-s,cy-s*0.64,s*2,s*1.2
 // ---------- the card statement (frame 1, the close's echo, the loop and the cover) ----------
 // genuine charges (illustrative) + four fraud charges in the night
 const GEN=[['Grocery store','Mon · 6:40 PM',2340],['Fuel station','Tue · 9:05 AM',1500],['Mobile bill','Wed · auto-pay',4160]];
-const FRD=[['INTL ONLINE','night · 2:14 AM',24990],['INTL ONLINE','night · 2:17 AM',24990],['INTL ONLINE','night · 2:19 AM',24990],['INTL ONLINE','night · 2:23 AM',24990]];
+const FRD=[['ONLINE STORE','night · 2:14 AM',24990],['ONLINE STORE','night · 2:17 AM',24990],['ONLINE STORE','night · 2:19 AM',24990],['ONLINE STORE','night · 2:23 AM',24990]];
 const GEN_SUM=8000,FRD_SUM=99960;
 const SX=60,SY=490,SW=560,SH=830;
 // o={fr (0..1 fraud charges drop in), flag (0..1 NOT ME pills), rep (0..1 reported), rev (0..1 shadow reversal row), alpha}
@@ -582,7 +582,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
   const bt=eOut(p(lt,T_BIG,0.25))*(1-eOut(p(lt,T_DATA-0.25,0.3)));if(bt>0){ctx.save();ctx.globalAlpha*=bt;const sc=0.8+0.2*eBack(clamp(lt/0.35));ctx.translate(540,860);ctx.scale(sc,sc);ctx.translate(-540,-860);
     panel(120,640,840,440,{edge:RED,fill:'rgba(255,59,78,0.08)',lw:4});iCard(540,745,54,RED);
     txt('IT HAPPENS',540,900,{size:fit('IT HAPPENS',900,DISP,760,110),weight:900,font:DISP,align:'center',color:RED,glow:26});
-    txt('one credit card · one night',540,1004,{size:40,weight:700,align:'center',color:WH});ctx.restore();}
+    txt('one credit card · 23 minutes',540,1004,{size:40,weight:700,align:'center',color:WH});ctx.restore();}
   // the one data card (reported)
   dataCard(110,470,860,330,{value:'₹14.05 lakh',label:'49 charges on one credit card — he says he shared no OTP',source:'Reported: Deccan Chronicle, Siasat, 21 Dec 2026 · Secunderabad',c:RED,size:108,labelSize:32,alpha:eOut(p(lt,T_DATA,0.35))});
   const ck=eInOut(p(lt,T_CNT+0.2,1.5)),ca=eOut(p(lt,T_CNT,0.3));
@@ -591,7 +591,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
   const va=eOut(p(lt,T_VIA,0.3));if(va>0)txt('international transactions · as reported',540,1205,{size:fit('international transactions · as reported',700,BODY,900,30),weight:700,align:'center',color:WH,alpha:va});
   stamp(540,1282,'CASE REGISTERED',RED,p(lt,T_VIA,0.35),-0.05,34);
   ctx.restore();
-  sub(lt<T_CNT?'Reported case · police case registered · investigation on':'The man, his bank and the merchants are not named here · before the 1 Jan 2027 rule',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
+  sub(lt<T_CNT?'Reported case · police case registered':'The man, his bank and the merchants are not named here · before the 1 Jan 2027 rule',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 4: the dilemma — pay the whole bill, or the late fee and interest? ----
 const T_L=0.2,T_R=0.9,T_Q=1.6;
@@ -628,7 +628,7 @@ function lawCard76R(x,y,w,h,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.
   txt('5 calendar days',x+24,y+166,{size:fit('5 calendar days',800,BODY,w-48,26),weight:800,color:AMB});
   txt('from your report',x+24,y+198,{size:fit('from your report',700,BODY,w-48,24),weight:700,color:WH});ctx.restore();}
 // the one-minute check: on your own phone, the card app's transactions (mock list, invented merchants)
-const CHK=[['Grocery store','₹2,340',true],['Fuel station','₹1,500',true],['INTL ONLINE','₹24,990',false]];
+const CHK=[['Grocery store','₹2,340',true],['Fuel station','₹1,500',true],['ONLINE STORE','₹24,990',false]];
 function checkScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);
   panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:34});const c=o.compact;
   txt('THE ONE-MINUTE CHECK · YOUR PHONE',x+40,y+(c?48:56),{size:c?22:24,weight:900,ls:3,color:GRN});
@@ -637,8 +637,8 @@ function checkScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlph
   CHK.forEach(([nm,amt,mine],i)=>{const ry=r0+i*rh,k=o.still?1:eOut(p(lt,T_CHK+0.25+i*0.18,0.25));if(k<=0)return;ctx.save();ctx.globalAlpha*=k;
     rr(x+30,ry,w-60,rh-8,14);ctx.fillStyle=mine?'rgba(255,255,255,0.04)':'rgba(255,59,78,0.10)';ctx.fill();
     txt(nm,x+60,ry+(rh-8)/2+(c?9:11),{size:c?26:30,weight:700,color:mine?WH:RED});
-    txt(amt,x+w-330,ry+(rh-8)/2+(c?9:11),{size:c?24:28,weight:700,font:MONO,color:mine?WH:RED,align:'right'});
-    const lab=mine?'mine ✓':'not me › Report fraud';ctx.save();ctx.font=font(800,c?20:24);const bw=ctx.measureText(lab).width+30;ctx.restore();
+    txt(amt,x+w-360,ry+(rh-8)/2+(c?9:11),{size:c?24:28,weight:700,font:MONO,color:mine?WH:RED,align:'right'});
+    const lab=mine?'mine ✓':'not me › report';ctx.save();ctx.font=font(800,c?20:24);const bw=ctx.measureText(lab).width+30;ctx.restore();
     pill(x+w-50-bw/2,ry+(rh-8)/2,lab,mine?GRN:RED,{size:c?20:24,fillA:'22'});ctx.restore();});
   const y3=r0+CHK.length*rh+(c?30:44);
   const s1='Not yours? Report it to your bank the same day.';txt(s1,x+48,y3,{size:fit(s1,800,BODY,w-96,c?28:34),weight:800,color:WH});
@@ -659,7 +659,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     // the echo of the opening line, then the first step
     if(lt<T_REP+0.4)hookLine(1-eOut(p(lt,T_REP,0.35)));
     const wa=eOut(p(lt,T_REP,0.35))*(1-eOut(p(lt,T_ANS-0.2,0.3)));if(wa>0){const s='Report it the same day.';txt(s,540,455,{size:fit(s,800,TITLE,950,62),weight:800,font:TITLE,align:'center',color:RED,alpha:wa,glow:16});}
-    const an=eOut(p(lt,T_ANS,0.3));if(an>0){const s='That bill? The fraud amount goes back.';txt(s,540,455,{size:fit(s,800,TITLE,950,58),weight:800,font:TITLE,align:'center',color:GRN,alpha:an,glow:14});}
+    const an=eOut(p(lt,T_ANS,0.3));if(an>0){const s='That bill? Fraud amount back, while it’s checked.';txt(s,540,455,{size:fit(s,800,TITLE,950,58),weight:800,font:TITLE,align:'center',color:GRN,alpha:an,glow:14});}
     reversalCard(650,540,370,540,an);
     lawCard76R(640,1100,330,220,eOut(p(lt,T_LAW,0.35)));
     ctx.restore();}
@@ -669,7 +669,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     const s2='fraud amount back · 5 days from your report';txt(s2,965,530,{size:fit(s2,700,BODY,480,28),weight:700,color:WH,align:'right'});ctx.restore();}
   checkScreen(80,600,920,560,lt,eOut(p(lt,T_CHK,0.35)));
   ctx.restore();
-  sub(lt<T_CHK?(lt<T_LAW?'DRAMATISED · illustrative amounts':'RBI Directions 2026: para 76R · temporary credit, no extra interest or charges (para 4(25A))'):'Mock screen · invented merchants · card transactions from 1 Jan 2027',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
+  sub(lt<T_CHK?(lt<T_LAW?'DRAMATISED · illustrative amounts':'RBI Directions 2026, para 76R · para 4(25A): a temporary credit you can’t spend · no extra interest or charges'):'Mock screen · invented merchants · card transactions from 1 Jan 2027',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
 
 // ---- 6: outro — send line (spoken + caption + title), the check still on screen, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -700,7 +700,7 @@ window.EPISODE={
   coverSpec:{lines:[['FRAUD ON YOUR CARD.',COL.white],['DO YOU PAY THE BILL?',COL.red]],
     person:'people/black_suit_glasses.png',
     personShift:120,
-    visual:P=>{const ox=P?330:540,oy=1250,s=P?0.62:0.8;ctx.save();ctx.translate(ox,oy);ctx.scale(s,s);ctx.translate(-(SX+SW/2),-(SY+SH/2));statement(9,{fr:1,flag:1});ctx.restore();}},
+    visual:P=>{const ox=P?245:540,oy=1250,s=P?0.6:0.8;ctx.save();ctx.translate(ox,oy);ctx.scale(s,s);ctx.translate(-(SX+SW/2),-(SY+SH/2));statement(9,{fr:1,flag:1});ctx.restore();}},
   scenes:[
     // OPEN HOOK (+ the payoff promised inside the first 4 s: card at 1.1 s, pill at 3.3 s, and in the voice)
     {id:'hook',fn:sHook,dur:5.6,min:4.0,voLead:0.1,title:'Your Bill',key:'Bill',
@@ -722,7 +722,7 @@ window.EPISODE={
      vo:'तो पूरा bill भरें? या late fee और interest?'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:12.6,min:12.0,voLead:0.1,title:'Your Bill',key:'Bill',
-     cap:'That bill? In 5 days, the two words: shadow reversal — the amount back.',capKey:'shadow|reversal',
+     cap:'That bill? Report it the same day. In 5 days: shadow reversal — the amount back while the bank checks.',capKey:'shadow|reversal',
      stings:[0.02],pops:[[0.1,600],[1.0,700,0.09],[2.8,560],[3.7,600],[4.6,640],[5.5,680],[6.4,720],[6.9,880,0.1],[7.6,760,0.09],[9.0,700],[11.5,600],[11.75,620],[11.93,640],[12.11,660]],impacts:[[1.05,0.6,8],[6.95,0.95,16],[9.05,0.6,8]],risers:[0.4,5.9],chimes:[7.6,11.5],
      vo:'वो bill? उसी दिन report कीजिए। फिर पाँच दिन में bank को एक काम करना है — वो दो शब्द: shadow reversal। रकम card पर वापस — जाँच चलने तक, बिना extra interest।'},
     {id:'outro',fn:sOut,dur:3.6,min:3.0,voLead:0.1,title:'Send This',key:'Send',
