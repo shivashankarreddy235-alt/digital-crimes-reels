@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके vendor का login — उससे और कौन घुस सकता है? आख़िर में: वो एक switch।"
+  },
+  {
+   "scene": "how",
+   "text": "आपका vendor दिन-रात आपके system से जुड़ा है। Vendor hack हुआ, तो रास्ता आप तक।"
+  },
+  {
+   "scene": "twist",
+   "text": "और ये सच में हुआ: एक bank के vendor का system hack — सत्रह मिनट, साढ़े तीन करोड़ से ज़्यादा।"
+  },
+  {
+   "scene": "law",
+   "text": "RBI: outsourced system का security risk भी bank की ज़िम्मेदारी। काम बाहर, ज़िम्मेदारी नहीं।"
+  },
+  {
+   "scene": "close",
+   "text": "तो और कौन? जो vendor को hack करे। Transfers तब रुके, जब vendor ने system बंद किया। वो switch: vendor का access, जो आप ख़ुद काट सकें।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपनी IT team को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
