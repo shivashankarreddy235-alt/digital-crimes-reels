@@ -1,0 +1,11 @@
+Your vendor's login. Who else is using it?
+⚖️ For educational purposes only. Not legal advice.
+
+On 19 Dec 2026, a cyberattack on a vendor's system connected to a payments bank's network moved ₹3.63 crore in 111 IMPS transfers in about 17 minutes; they stopped when the vendor shut its system down (reported: Business Today, The Federal). RBI's Cybersecurity Directions 2026 for commercial banks, para 127: the bank stays accountable for security risks in outsourced and partner arrangements. Unauthorised access: IT Act s.43, s.66. Companies must report cyber incidents to CERT-In within 6 hours (CERT-In Directions 2022, IT Act s.70B(6)).
+
+List every vendor with access, give only what's needed, and keep a way to cut each off in minutes. Your phone: myaccount.google.com/linkedapps. Money gone? 1930.
+
+Save this and send it to someone who needs it.
+Voiceover: AI-generated.
+
+#CyberSecurity #InfoSec #CyberFraud #DataProtection #DigitalCrimes

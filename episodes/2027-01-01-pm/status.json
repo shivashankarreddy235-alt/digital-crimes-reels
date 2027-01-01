@@ -1,0 +1,20 @@
+{
+  "episode": 70,
+  "date": "2027-01-01",
+  "slot": "pm",
+  "topic": "Your vendor's login. Who else is using it? — Corporate Cyber Brief, open hook / close hook (dramatised diagram: VENDOR → LOGIN · 24×7 → YOUR COMPANY, 'someone else' plugs into the vendor; hidden card THE ONE SWITCH · at the end); re-hook at 11.8 s: a payments bank lost ₹3.63 crore in 111 IMPS transfers in about 17 minutes through a cyberattack on a vendor's system connected to its network (Business Today 28 Dec, The Federal 29 Dec 2026); law card RBI Cybersecurity Directions 2026 para 127 (banks stay accountable for security risks in outsourced and partner arrangements); close: 'Anyone who hacks the vendor' — the transfers stopped when the vendor shut its system down — THE ONE SWITCH (vendor access you can cut off yourself) at 31.8 s of 38.9 s; check: myaccount.google.com/linkedapps › Access to your Google Account › Remove access; send line: your IT team",
+  "series": "Corporate Cyber Brief",
+  "audience": "Owners, managers and IT and finance staff of companies that let outside vendors into their systems or bank accounts; second: bank and fintech staff, law students",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 38.9,
+  "cover": "A: YOUR VENDOR'S LOGIN. / WHO ELSE IS USING IT? (cover.jpg, = the open hook); B HACKED VIA A VENDOR. / ₹3.63 CRORE IN 17 MIN. and C YOUR VENDOR, HACKED? / THE ONE SWITCH. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_side",
+  "voice": "AI voice (owner's ElevenLabs voice), Hindi — request 09bf17357a5c8db1 ok"
+}

@@ -581,7 +581,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
   const ck=eInOut(p(lt,T_CNT+0.2,1.5)),ca=eOut(p(lt,T_CNT,0.3));
   counterBox(110,850,410,300,'TRANSFERS',String(Math.round(111*ck)),RED,ca);
   counterBox(560,850,410,300,'MINUTES',String(Math.round(17*ck)),AMB,ca);
-  const va=eOut(p(lt,T_VIA,0.3));if(va>0)txt('IMPS transfers to accounts at other banks · as reported',540,1205,{size:fit('IMPS transfers to accounts at other banks · as reported',700,BODY,900,30),weight:700,align:'center',color:WH,alpha:va});
+  const va=eOut(p(lt,T_VIA,0.3));if(va>0)txt('IMPS transfers to many accounts · as reported',540,1205,{size:fit('IMPS transfers to many accounts · as reported',700,BODY,900,30),weight:700,align:'center',color:WH,alpha:va});
   stamp(540,1282,'VIA THE VENDOR',RED,p(lt,T_VIA,0.35),-0.05,34);
   ctx.restore();
   sub(lt<T_CNT?'Reported case · Navi Mumbai cyber police FIR · investigation on':'111 transfers in 17 minutes: The Federal · "over 100": Business Today · bank and vendor not named here',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
@@ -591,7 +591,7 @@ const T_LAWC=0.1,T_ROW=1.0,T_Q=2.3,T_LESSON=3.7;
 function sLaw(lt,D){ctx.save();push(lt,D,0.02);
   const la=eOut(p(lt,T_LAWC,0.35));if(la>0){ctx.save();ctx.globalAlpha*=la;ctx.translate(0,(1-la)*24);
     panel(80,480,920,830,{edge:'rgba(255,255,255,0.22)',fill:'#121419',lw:2});
-    txt('THE LAW · RBI RULES FOR BANKS · 31 JUL 2026',120,546,{size:fit('THE LAW · RBI RULES FOR BANKS · 31 JUL 2026',900,BODY,840,26),weight:900,ls:3,color:DIM});
+    txt('THE LAW · RBI · COMMERCIAL BANKS · 31 JUL 2026',120,546,{size:fit('THE LAW · RBI · COMMERCIAL BANKS · 31 JUL 2026',900,BODY,840,26,3),weight:900,ls:3,color:DIM});
     txt('Outsourced? Still yours.',120,632,{size:fit('Outsourced? Still yours.',800,TITLE,840,62),weight:800,font:TITLE,color:WH});ctx.restore();}
   const ra=eOut(p(lt,T_ROW,0.3));if(ra>0){ctx.save();ctx.globalAlpha*=ra;ctx.translate((1-ra)*-30,0);rr(110,680,860,220,18);ctx.fillStyle=RED+'14';ctx.fill();stroke(RED,4);ctx.stroke();
     txt('RBI Directions 2026 · para 127',142,744,{size:fit('RBI Directions 2026 · para 127',900,DISP,800,50),weight:900,font:DISP,color:RED,glow:14});
@@ -602,7 +602,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
     para('“The bank shall be accountable for ensuring appropriate management and assurance on security risks in outsourced and partner arrangements.”',142,988,800,{size:30,weight:500,lh:40});
     txt('— RBI Cybersecurity Directions for commercial banks, para 127',142,1136,{size:fit('— RBI Cybersecurity Directions for commercial banks, para 127',600,BODY,800,22),weight:600,color:DIM});ctx.restore();}
   const le=eOut(p(lt,T_LESSON,0.3));if(le>0){ctx.save();ctx.globalAlpha*=le;ctx.translate(0,(1-le)*12);
-    txt('Outsource the work — not the responsibility.',540,1240,{size:fit('Outsource the work — not the responsibility.',800,BODY,860,38),weight:800,align:'center',color:GRN});ctx.restore();}
+    txt('Outsource the work — not the responsibility for its security.',540,1240,{size:fit('Outsource the work — not the responsibility for its security.',800,BODY,860,38),weight:800,align:'center',color:GRN});ctx.restore();}
   ctx.restore();
   sub('RBI Directions for commercial banks: cybersecurity and technology risk, 31 Jul 2026',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
 
@@ -638,7 +638,7 @@ function checkScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlph
     const lab=gone>0.5?'Removed':'Remove access';ctx.save();ctx.font=font(800,c?20:24);const bw=ctx.measureText(lab).width+30;ctx.restore();
     pill(x+w-50-bw/2,ry+(rh-8)/2,lab,gone>0.5?GRN:RED,{size:c?20:24,fillA:'22'});ctx.restore();});
   const y3=r0+APPS.length*rh+(c?30:44);
-  const s1='Don’t use it? See details › Remove access.';txt(s1,x+48,y3,{size:fit(s1,800,BODY,w-96,c?28:34),weight:800,color:WH});
+  const s1='Don’t use it? See details › Remove access › Confirm.';txt(s1,x+48,y3,{size:fit(s1,800,BODY,w-96,c?28:34),weight:800,color:WH});
   const s2='At work: the same for every vendor — cut what isn’t needed.';
   txt(s2,x+48,y3+(c?36:48),{size:fit(s2,600,BODY,w-96,c?22:28),weight:600,color:DIM});
   ctx.restore();}
@@ -663,7 +663,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     toggle(450,518,84,1);const s2='vendor access you can cut off';txt(s2,965,530,{size:fit(s2,700,BODY,440,28),weight:700,color:DIM,align:'right'});ctx.restore();}
   checkScreen(80,600,920,560,lt,eOut(p(lt,T_CHK,0.35)));
   ctx.restore();
-  sub(lt<T_CHK?(lt<T_STOP+0.3?'DRAMATISED · invented vendor':'Reported: Business Today, 28 Dec 2026 — stopped after the vendor shut the system down'):'Mock screen · invented apps · Google Account Help: linked apps › Remove access',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
+  sub(lt<T_CHK?(lt<T_STOP+0.3?'DRAMATISED · invented vendor':'Reported: Business Today, 28 Dec 2026 — stopped after the vendor shut the system down'):'Mock screen · invented apps · Google Account Help: linked apps › Remove access › Confirm',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
 
 // ---- 6: outro — send line (spoken + caption + title), the check still on screen, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
