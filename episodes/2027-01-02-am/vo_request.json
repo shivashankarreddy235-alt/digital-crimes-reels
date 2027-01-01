@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "आपके credit card पर fraud — तो क्या वो bill आप भरेंगे? आख़िर में: वो दो शब्द।"
+  },
+  {
+   "scene": "how",
+   "text": "आपने report किया। Bank जाँच करेगा — पैंतालीस दिन तक। पर bill पहले आ सकता है।"
+  },
+  {
+   "scene": "twist",
+   "text": "और ये सच में होता है: तेईस मिनट, उनचास charges — चौदह लाख रुपये, एक ही credit card पर।"
+  },
+  {
+   "scene": "pick",
+   "text": "तो पूरा bill भरें? या late fee और interest?"
+  },
+  {
+   "scene": "close",
+   "text": "वो bill? उसी दिन report कीजिए। फिर पाँच दिन में bank को एक काम करना है — वो दो शब्द: shadow reversal। रकम card पर वापस — जाँच चलने तक, बिना extra interest।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये उस दोस्त को भेजिए, जिसके पास credit card है।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
