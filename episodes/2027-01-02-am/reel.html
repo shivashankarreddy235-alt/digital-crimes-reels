@@ -522,8 +522,8 @@ function statement(lt,o={}){const a=o.alpha??1;if(a<=0)return;ctx.save();ctx.glo
   y=SY+SH-118;ctx.fillStyle='rgba(255,255,255,0.12)';ctx.fillRect(SX+30,y-14,SW-60,2);
   const due=GEN_SUM+FRD_SUM*clamp(fr)-FRD_SUM*eInOut(clamp((rev-0.25)/0.75));const hot=due>GEN_SUM+100;
   txt('TOTAL DUE',SX+44,y+34,{size:24,weight:900,ls:3,color:DIM});
-  txt('₹'+inr(due),SX+SW-44,y+74,{size:fit('₹'+inr(GEN_SUM+FRD_SUM),900,DISP,300,62),weight:900,font:DISP,align:'right',color:hot?RED:GRN,glow:hot?18:12});
-  txt('pay by the due date',SX+44,y+70,{size:20,weight:600,color:hot?AMB:DIM});
+  txt('₹'+inr(due),SX+SW-44,y+74,{size:fit('₹'+inr(GEN_SUM+FRD_SUM),900,DISP,250,62),weight:900,font:DISP,align:'right',color:hot?RED:GRN,glow:hot?18:12});
+  txt('pay by due date',SX+44,y+68,{size:19,weight:600,color:hot?AMB:DIM});
   ctx.restore();}
 // the hidden answer card (open loop): masked until the close
 function hiddenAnswer(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate((1-a)*30,0);
@@ -612,7 +612,7 @@ function sPick(lt,D){ctx.save();push(lt,D,0.03);
 
 // ---- 5: CLOSE HOOK — "That bill? Report it the same day. Then in 5 days the bank has one thing to do — the two words:
 //      shadow reversal. The amount back on your card while it checks, no extra interest." Then the one-minute check ----
-const T_REP=1.0,T_5D=2.8,T_ANS=7.2,T_REV=7.8,T_LAW=9.0,T_CHK=11.0;
+const T_REP=1.0,T_5D=2.8,T_ANS=6.9,T_REV=7.6,T_LAW=9.0,T_CHK=11.5;
 function reversalCard(x,y,w,h,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;const sc=0.72+0.28*eBack(a);ctx.translate(x+w/2,y+h/2);ctx.scale(sc,sc);ctx.translate(-(x+w/2),-(y+h/2));
   panel(x,y,w,h,{edge:GRN,fill:'rgba(53,242,154,0.07)',lw:4});
   txt('THE 2 WORDS',x+w/2,y+58,{size:fit('THE 2 WORDS',900,BODY,w-60,28),weight:900,ls:3,align:'center',color:DIM});
@@ -723,7 +723,7 @@ window.EPISODE={
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:12.6,min:12.0,voLead:0.1,title:'Your Bill',key:'Bill',
      cap:'That bill? In 5 days, the two words: shadow reversal — the amount back.',capKey:'shadow|reversal',
-     stings:[0.02],pops:[[0.1,600],[1.0,700,0.09],[2.8,560],[3.7,600],[4.6,640],[5.5,680],[6.4,720],[7.2,880,0.1],[7.8,760,0.09],[9.0,700],[11.0,600],[11.25,620],[11.43,640],[11.61,660]],impacts:[[1.05,0.6,8],[7.25,0.95,16],[9.05,0.6,8]],risers:[0.4,6.2],chimes:[7.8,11.0],
+     stings:[0.02],pops:[[0.1,600],[1.0,700,0.09],[2.8,560],[3.7,600],[4.6,640],[5.5,680],[6.4,720],[6.9,880,0.1],[7.6,760,0.09],[9.0,700],[11.5,600],[11.75,620],[11.93,640],[12.11,660]],impacts:[[1.05,0.6,8],[6.95,0.95,16],[9.05,0.6,8]],risers:[0.4,5.9],chimes:[7.6,11.5],
      vo:'वो bill? उसी दिन report कीजिए। फिर पाँच दिन में bank को एक काम करना है — वो दो शब्द: shadow reversal। रकम card पर वापस — जाँच चलने तक, बिना extra interest।'},
     {id:'outro',fn:sOut,dur:3.6,min:3.0,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to the friend with a credit card.',capKey:'friend',
