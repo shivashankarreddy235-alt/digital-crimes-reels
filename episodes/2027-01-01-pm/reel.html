@@ -512,8 +512,8 @@ function vendorLink(lt,o={}){const a=o.alpha??1;if(a<=0)return;ctx.save();ctx.gl
   const lc=hot>0.5?RED:'#cfd6e6';
   glowLine(VX,VY+112,VX,CYY-112,lc,1,lt,{alpha:1-0.7*shut,still:shut>0.5,speed:hot>0.5?1.9:0.8,dots:hot>0.5?3:1,dot:hot>0.5?'#ffd0d5':'#fff'});
   // the login badge on the link
-  ctx.save();ctx.globalAlpha*=(1-0.5*shut);rr(VX-140,862,280,76,38);ctx.fillStyle='#101114';ctx.fill();stroke(hot>0.5?RED:'rgba(255,255,255,0.5)',2.5);ctx.stroke();
-  iKey(VX-86,900,34,hot>0.5?RED:AMB);txt('LOGIN · 24×7',VX+22,911,{size:28,weight:900,ls:1,align:'center',color:WH});ctx.restore();
+  ctx.save();ctx.globalAlpha*=(1-0.5*shut);rr(VX-150,862,300,76,38);ctx.fillStyle='#101114';ctx.fill();stroke(hot>0.5?RED:'rgba(255,255,255,0.5)',2.5);ctx.stroke();
+  iKey(VX-104,900,30,hot>0.5?RED:AMB);txt('LOGIN · 24×7',VX+28,911,{size:28,weight:900,ls:1,align:'center',color:WH});ctx.restore();
   flowNode(VX,VY,300,220,hot>0.5?RED:CY,1,'VENDOR','payments · payroll · IT',(x,y)=>iServer(x,y,44,hot>0.5?RED:CY));
   flowNode(VX,CYY,300,220,hot>0.5&&intr>0.9?RED:CY,1,'YOUR COMPANY','systems · bank account',(x,y)=>iOffice(x,y,48,hot>0.5&&intr>0.9?RED:CY));
   // someone else, plugged into the vendor
@@ -523,7 +523,7 @@ function vendorLink(lt,o={}){const a=o.alpha??1;if(a<=0)return;ctx.save();ctx.gl
     const ar=eOut(p(intr,0.35,0.65));arrowTo(186,VY,226,VY,RED,ar*(1-shut),5,[8,7]);
     txt('someone else',120,VY+108,{size:24,weight:800,align:'center',color:RED,alpha:clamp(intr*1.4)*(1-0.55*shut)});}
   // the vendor's system switched off (close only)
-  if(shut>0){ctx.save();ctx.globalAlpha*=shut;rr(VX-150,VY-110,300,220,22);ctx.fillStyle='rgba(10,11,14,0.72)';ctx.fill();
+  if(shut>0){ctx.save();ctx.globalAlpha*=shut;rr(VX-152,VY-112,304,224,22);ctx.fillStyle='rgba(16,17,21,0.97)';ctx.fill();stroke('rgba(255,255,255,0.5)',3);ctx.stroke();
     iPower(VX,VY-22,46,WH);txt('SYSTEM SHUT DOWN',VX,VY+70,{size:fit('SYSTEM SHUT DOWN',900,BODY,270,28),weight:900,ls:1,align:'center',color:WH});ctx.restore();}
   ctx.restore();}
 // the hidden answer card (open loop): masked until the close
@@ -537,7 +537,7 @@ function hiddenAnswer(x,y,w,h,lt,a){if(a<=0)return;ctx.save();ctx.globalAlpha*=a
 function hookLine(a,y=455){if(a<=0)return;const s='Your vendor has one. Who else uses it?';const sz=fit(s,800,TITLE,950,62);txt(s,540,y,{size:sz,weight:800,font:TITLE,align:'center',color:WH,alpha:a});}
 
 // ---- the hook visual ----
-const T_INT=1.5,T_CARD=2.1,T_TEASE=3.3;
+const T_INT=1.5,T_CARD=1.1,T_TEASE=3.3;
 function hookVisual(lt,o={}){vendorLink(lt,{intr:o.intr??eOut(p(lt,T_INT,0.5))});
   hiddenAnswer(600,560,400,520,lt,o.card??eOut(p(lt,T_CARD,0.35)));}
 // ---- 1: OPEN HOOK — "Vendor Login · Your vendor has one. Who else uses it?" ----
@@ -553,14 +553,14 @@ const T_247=2.1,T_HACK=3.2,T_ROUTE=4.2;
 function sHow(lt,D){ctx.save();push(lt,D,0.03);
   const hk=eOut(p(lt,T_HACK,0.35));
   VENDORS.forEach((v,i)=>{const a=eOut(p(lt,v.d,0.35));if(a<=0)return;const hot=i===1&&hk>0.5;
-    const ex=v.x+(HUB.x-v.x)*0.36,ey=v.y+(HUB.y-v.y)*0.36,fx=HUB.x+(v.x-HUB.x)*0.5,fy=HUB.y+(v.y-HUB.y)*0.5;
+    const ex=v.x,ey=v.y,fx=HUB.x,fy=HUB.y;
     glowLine(ex,ey,fx,fy,hot?RED:'#cfd6e6',eOut(p(lt,v.d+0.15,0.4)),lt+i*0.3,{w:5,speed:hot?2.0:0.7,dots:hot?3:1,dot:hot?'#ffd0d5':'#fff'});
-    const kx=lerp(ex,fx,0.5),ky=lerp(ey,fy,0.5);ctx.save();ctx.globalAlpha*=eOut(p(lt,v.d+0.35,0.3));ctx.fillStyle='#101114';ctx.beginPath();ctx.arc(kx,ky,30,0,7);ctx.fill();stroke(hot?RED:AMB,2.5);ctx.stroke();iKey(kx,ky,26,hot?RED:AMB);ctx.restore();
+    const kx=lerp(ex,fx,0.52),ky=lerp(ey,fy,0.52);ctx.save();ctx.globalAlpha*=eOut(p(lt,v.d+0.35,0.3));ctx.fillStyle='#101114';ctx.beginPath();ctx.arc(kx,ky,30,0,7);ctx.fill();stroke(hot?RED:AMB,2.5);ctx.stroke();iKey(kx,ky,26,hot?RED:AMB);ctx.restore();
     flowNode(v.x,v.y,260,170,hot?RED:CY,a,v.t,v.l,(x,y)=>iServer(x,y,34,hot?RED:CY));});
   const hubHot=eOut(p(lt,T_ROUTE,0.3));
   flowNode(HUB.x,HUB.y,310,220,hubHot>0.5?RED:CY,eOut(p(lt,0.05,0.35)),'YOUR COMPANY','systems · bank account',(x,y)=>iOffice(x,y,48,hubHot>0.5?RED:CY));
   ring(HUB.x-165,HUB.y-120,330,240,26,RED,hubHot*(1-eOut(p(lt,T_ROUTE+1.4,0.4))),lt);
-  const z=eOut(p(lt,T_247,0.3));if(z>0)pill(540,1100,'CONNECTED · DAY AND NIGHT',AMB,{size:24,ls:3,fillA:'2a',alpha:z*(1-hk*0.0)});
+  const z=eOut(p(lt,T_247,0.3));if(z>0)pill(540,632,'ALWAYS CONNECTED',AMB,{size:21,ls:2,fillA:'2a',alpha:z});
   stamp(875,700,'HACKED',RED,p(lt,T_HACK,0.35),-0.1,40);
   ctx.restore();
   sub(lt<T_ROUTE?'DRAMATISED · invented vendors · each one logs in to your systems':'One hacked vendor = a way into your company',1372,eOut(p(lt,0.3,0.3)),{size:lt<T_ROUTE?20:28,maxW:960,color:lt<T_ROUTE?DIM:WH,weight:lt<T_ROUTE?600:800});}
@@ -582,7 +582,7 @@ function sTwist(lt,D){ctx.save();push(lt,D,0.02);
   counterBox(110,850,410,300,'TRANSFERS',String(Math.round(111*ck)),RED,ca);
   counterBox(560,850,410,300,'MINUTES',String(Math.round(17*ck)),AMB,ca);
   const va=eOut(p(lt,T_VIA,0.3));if(va>0)txt('IMPS transfers to accounts at other banks · as reported',540,1205,{size:fit('IMPS transfers to accounts at other banks · as reported',700,BODY,900,30),weight:700,align:'center',color:WH,alpha:va});
-  stamp(800,590,'VIA THE VENDOR',RED,p(lt,T_VIA,0.35),-0.08,36);
+  stamp(540,1282,'VIA THE VENDOR',RED,p(lt,T_VIA,0.35),-0.05,34);
   ctx.restore();
   sub(lt<T_CNT?'Reported case · Navi Mumbai cyber police FIR · investigation on':'111 transfers in 17 minutes: The Federal · "over 100": Business Today · bank and vendor not named here',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
@@ -604,7 +604,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);
   const le=eOut(p(lt,T_LESSON,0.3));if(le>0){ctx.save();ctx.globalAlpha*=le;ctx.translate(0,(1-le)*12);
     txt('Outsource the work — not the responsibility.',540,1240,{size:fit('Outsource the work — not the responsibility.',800,BODY,860,38),weight:800,align:'center',color:GRN});ctx.restore();}
   ctx.restore();
-  sub('RBI (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
+  sub('RBI Directions for commercial banks: cybersecurity and technology risk, 31 Jul 2026',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
 
 // ---- 5: CLOSE HOOK — "So who else? Anyone who hacks the vendor. The transfers stopped when the vendor shut its system
 //      down. The switch: vendor access you can cut off yourself." Then the one-minute check ----
@@ -616,8 +616,8 @@ function switchCard(x,y,w,h,a,lt,k){if(a<=0)return;ctx.save();ctx.globalAlpha*=a
   panel(x,y,w,h,{edge:GRN,fill:'rgba(53,242,154,0.07)',lw:4});
   txt('THE ONE SWITCH',x+w/2,y+62,{size:fit('THE ONE SWITCH',900,BODY,w-60,30),weight:900,ls:3,align:'center',color:DIM});
   toggle(x+w/2,y+150,200,k);
-  txt('VENDOR ACCESS',x+w/2-20,y+240,{size:26,weight:900,ls:2,align:'center',color:WH});
-  txt(k>0.5?'OFF':'ON',x+w/2+118,y+240,{size:26,weight:900,align:'center',color:k>0.5?RED:GRN});
+  txt(k>0.5?'OFF':'ON',k>0.5?x+w/2+50:x+w/2-50,y+161,{size:28,weight:900,align:'center',color:k>0.5?'#f3f6ff':'#062414'});
+  txt('VENDOR ACCESS',x+w/2,y+240,{size:26,weight:900,ls:2,align:'center',color:WH});
   ctx.fillStyle=GRN+'66';ctx.fillRect(x+40,y+272,w-80,2);
   para('= vendor access you can cut off yourself, in minutes',x+36,y+322,w-72,{size:30,weight:700,lh:40});
   txt('only what it needs',x+36,y+446,{size:fit('only what it needs',800,BODY,w-72,28),weight:800,color:AMB});
@@ -663,7 +663,7 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
     toggle(450,518,84,1);const s2='vendor access you can cut off';txt(s2,965,530,{size:fit(s2,700,BODY,440,28),weight:700,color:DIM,align:'right'});ctx.restore();}
   checkScreen(80,600,920,560,lt,eOut(p(lt,T_CHK,0.35)));
   ctx.restore();
-  sub(lt<T_CHK?(lt<T_STOP+0.3?'DRAMATISED · invented vendor':'As reported: "The unauthorised transfers stopped after the software company shut down the compromised system" · Business Today'):'Mock screen · invented apps · Google Account Help: linked apps › Remove access',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
+  sub(lt<T_CHK?(lt<T_STOP+0.3?'DRAMATISED · invented vendor':'Reported: Business Today, 28 Dec 2026 — stopped after the vendor shut the system down'):'Mock screen · invented apps · Google Account Help: linked apps › Remove access',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
 
 // ---- 6: outro — send line (spoken + caption + title), the check still on screen, disclaimer, laws cited, FOLLOW pill ----
 function sOut(lt,D){const a=eOut(p(lt,0,0.25));
@@ -674,7 +674,7 @@ function sOut(lt,D){const a=eOut(p(lt,0,0.25));
   logoMark(540,1056,40,a);
   const da=eOut(p(lt,0.1,0.3));
   txt('Legal awareness only · Not legal advice',540,1150,{size:34,weight:700,color:WH,align:'center',alpha:da});
-  const l='Laws cited: RBI Cybersecurity Directions 2026, para 127 · CERT-In Directions 2022 (IT Act s.70B(6))';
+  const l='Laws cited: RBI Cybersecurity Directions 2026, para 127 · IT Act s.70B(6)';
   txt(l,540,1196,{size:fit(l,500,BODY,940,28),weight:500,color:DIM,align:'center',alpha:da});
   const l2='Company hit? Report to CERT-In within 6 hours · money gone? Call 1930';
   txt(l2,540,1238,{size:fit(l2,600,BODY,940,26),weight:600,color:DIM,align:'center',alpha:da});
@@ -699,7 +699,7 @@ window.EPISODE={
     // OPEN HOOK (+ the payoff promised inside the first 4 s: card at 2.1 s, pill at 3.3 s, and in the voice)
     {id:'hook',fn:sHook,dur:5.4,min:3.8,voLead:0.1,title:'Vendor Login',key:'Login',
      cap:'Your vendor’s login. Who else can get in with it? At the end: the one switch.',capKey:'else|switch.',
-     pops:[[0.05,520,0.1],[1.5,620,0.08],[2.1,660,0.08],[3.3,560,0.07]],impacts:[[0.05,0.85,14],[1.55,0.6,8]],risers:[0.0,2.9],
+     pops:[[0.05,520,0.1],[1.1,660,0.08],[1.5,620,0.08],[3.3,560,0.07]],impacts:[[0.05,0.85,14],[1.55,0.6,8]],risers:[0.0,2.9],
      vo:'आपके vendor का login — उससे और कौन घुस सकता है? आख़िर में: वो एक switch।'},
     {id:'how',fn:sHow,dur:6.0,min:5.0,voLead:0.15,title:'The Vendor Door',key:'Door',
      cap:'Your vendor is connected to your systems, day and night. Vendor hacked? The road leads to you.',capKey:'night.|you.',
@@ -711,12 +711,12 @@ window.EPISODE={
      stings:[0.02],impacts:[[0.1,0.9,16],[4.65,0.8,12]],risers:[0.0,2.6],pops:[[0.1,420,0.09],[1.35,700,0.09],[2.9,600],[3.1,640],[4.6,820,0.09]],
      vo:'और ये सच में हुआ: एक bank के vendor का system hack — सत्रह मिनट, साढ़े तीन करोड़ से ज़्यादा।'},
     {id:'law',fn:sLaw,dur:5.2,min:4.4,voLead:0.15,title:'The Law',key:'Law',
-     cap:'RBI: an outsourced system’s security risk is still the bank’s responsibility. Outsource the work, not the responsibility.',capKey:'bank’s|not',
+     cap:'RBI: outsourced, yet the security risk is the bank’s. Outsource the work, not the responsibility.',capKey:'bank’s.|not',
      stings:[0.02],pops:[[0.1,560],[1.0,760,0.09],[2.3,640],[3.7,700]],impacts:[[1.05,0.7,10]],
      vo:'RBI: outsourced system का security risk भी bank की ज़िम्मेदारी। काम बाहर, ज़िम्मेदारी नहीं।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
     {id:'close',fn:sClose,dur:11.6,min:10.8,voLead:0.1,title:'Vendor Login',key:'Login',
-     cap:'So who else? Anyone who hacks the vendor. The transfers stopped when the vendor shut its system down. The one switch: vendor access you can cut off yourself.',capKey:'anyone|shut|switch:',
+     cap:'Who else? Whoever hacks the vendor. The switch: access you can cut off.',capKey:'whoever|switch:',
      stings:[0.02],pops:[[0.1,600],[1.3,700,0.09],[3.4,520,0.09],[3.7,600],[7.0,760,0.09],[7.8,880,0.1],[9.8,600],[10.05,620],[10.23,640],[10.41,660],[10.8,700]],impacts:[[1.35,0.7,10],[3.45,0.9,14],[7.85,0.95,16]],risers:[0.4,6.5],chimes:[9.8],
      vo:'तो और कौन? जो vendor को hack करे। Transfers तब रुके, जब vendor ने system बंद किया। वो switch: vendor का access, जो आप ख़ुद काट सकें।'},
     {id:'outro',fn:sOut,dur:3.0,min:2.4,voLead:0.1,title:'Send This',key:'Send',
