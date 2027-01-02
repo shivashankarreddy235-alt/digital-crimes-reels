@@ -12,10 +12,11 @@
   "media_id": null,
   "review_thread_id": "1a2d17e355842792",
   "review_message_ids": [
-    "1a2d17e355842792"
+    "1a2d17e355842792",
+    "1a2d3fc7572fd470"
   ],
   "handled_reply_ids": [],
-  "reminder_sent": false,
+  "reminder_sent": true,
   "length_s": 38.2,
   "cover": "A: FRAUD ON YOUR CARD. / DO YOU PAY THE BILL? (cover.jpg, = the open hook); B ₹14 LAKH IN 23 MIN. / ON ONE CREDIT CARD. and C CARD FRAUD? / ASK FOR 2 WORDS. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_glasses",
   "voice": "AI voice (owner's ElevenLabs voice), Hindi — request 25dc3e097a6ea6aa ok"
