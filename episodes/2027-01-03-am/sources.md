@@ -14,6 +14,11 @@ Every claim on screen, in the voice and in the caption, with the page opened and
   and checked against the verbatim text at https://taxguru.in/rbi/rbi-digital-payments-customer-protection-directions-2026.html
   (the part TaxGuru reproduces matches word for word). VERIFIED (primary text via a copy; noted in the review email).
   - **para 1.1:** "shall be effective immediately from the date of issuance." → "RBI rule, 24 Dec 2026 · in force now".
+  - **para 3.2 (definition):** a failed transaction is one "not fully completed due to any reason not attributable to the
+    customer such as failure in communication links, non-availability of cash in an ATM, time-out of sessions, etc." →
+    the rule card says "failed UPI transfer · not your fault" and the caption "(not your fault)". The rule is about failed
+    payments, not about money sent to a scammer (a completed payment); the reel's scenario is a payment that failed.
+    (Added after the independent fact-check.)
   - **Table 1, row 4(a) — UPI, "Account debited but the beneficiary account is not credited (transfer of funds)":** TAT
     "auto reversal (R) by the Beneficiary bank latest on T + 1 day"; compensation "₹100/- per day if delay is beyond
     T + 1 day." → the answer: "back by the next day (T+1) · late? ₹100 a day to you".
@@ -88,15 +93,18 @@ Every claim on screen, in the voice and in the caption, with the page opened and
 ## How it works — the PIN, the app, the one data card
 - **NPCI, UPI Safety Shield** — https://npci.org.in/what-we-do/upi/upi-safety-shield — VERIFIED (primary): "Enter UPI PIN
   ONLY to deduct money from your account. UPI PIN is NOT required for receiving money"; "Do not download any screen
-  sharing or SMS forwarding apps when asked upon by any unknown person". → "A UPI PIN only sends money. It never brings a
-  refund in." (NPCI, credited as the source; no NPCI logo.)
+  sharing or SMS forwarding apps when asked upon by any unknown person". → "A UPI PIN never brings money in. · Not needed to
+  receive money or a refund" (NPCI, credited as the source; no NPCI logo). Not "a PIN only sends money": the PIN is also
+  used to check a balance or approve a mandate (independent fact-check).
 - **Deccan Herald (PTI), 4 Oct 2024** —
   https://www.deccanherald.com/amp/story/india%2Fmaharashtra%2Ftrying-to-save-rs-5000-mumbai-woman-loses-rs-6-lakh-to-cyber-fraudsters-3219529
-  — VERIFIED: a 31-year-old Mumbai woman's ₹5,000 cardless withdrawal went wrong; she Googled the NPCI toll-free number;
+  — VERIFIED: a 31-year-old Mumbai woman's ₹5,000 cardless withdrawal went wrong (no cash; a message said it had gone to
+  a UPI ID — so the card says "went wrong", not "failed"); she Googled the NPCI toll-free number;
   the caller "asked her to download an app and give access to her mobile screen for assistance"; about ₹6 lakh lost
-  between 16 and 20 Sept; case against unidentified persons at Ghatkopar police station. → the one data card: "≈ ₹6 LAKH ·
-  Mumbai: after a failed withdrawal she searched a 'helpline' — it asked her to install an app and share her screen ·
-  Reported: PTI, Oct 2024". No name, age or police station on screen.
+  between 16 and 20 Sept (the article's own dates don't add up, so no dates from it are shown); case against unidentified
+  persons at Ghatkopar police station. → the one data card: "≈ ₹6 lakh · Mumbai: a ₹5,000 cardless withdrawal went wrong.
+  She searched a 'helpline'. It asked her to install an app and share her screen. · Reported: PTI via Deccan Herald,
+  4 Oct 2024" and the sub line "a 2024 case, before the Dec 2026 Directions". No name, age or police station on screen.
 - The dramatised call ("UPI Helpline · 24×7", masked number, "Install this app to fix your refund", "Enter your UPI PIN to
   receive the refund") is invented, built from the police and PTI patterns above. No real number, app, bank or person.
   Nothing on how fake numbers are placed in search results (explain, never enable).
@@ -120,3 +128,14 @@ Every claim on screen, in the voice and in the caption, with the page opened and
 - Never "working day": RBI defines T as the calendar date.
 - No bank, UPI app, search engine or agency logo; agencies named only as credited sources (RBI, NPCI, Nuh Police, PTI).
 - No claim that every top search result is fake: "can be a scammer's".
+
+## Independent fact-check (2 Jan 2027, evening, a separate agent that had not seen the build)
+All 11 claims CONFIRMED against pages it opened (RBI PDF copy + TaxGuru + Business Standard; UNI; Outlook/PTI; NPCI;
+Deccan Herald/PTI; SHERLOC; AdvocateKhoj for BNS s.319). Its cautions and what changed:
+- "No — back by the next day" is only for a failed transfer not caused by the customer (para 3.2); merchant payments
+  T+5 → rule card now reads "failed UPI transfer · not your fault"; the T+5 sub line stays; caption adds "(not your
+  fault)". The voice line is unchanged (it answers the reel's own failed-payment scenario).
+- "A UPI PIN only sends money" is slightly inaccurate (balance checks, mandates) → "A UPI PIN never brings money in" on
+  screen and in the caption line; the voice ("PIN पैसे भेजता है — लाता नहीं") already says that.
+- Mumbai case: "went wrong", not "failed"; no dates from the article on screen; not presented as a case under the 2026
+  rule → done.

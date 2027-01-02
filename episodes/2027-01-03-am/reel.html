@@ -538,10 +538,11 @@ function hiddenAnswer(lt,a,o={}){if(a<=0)return;const x=HX,y=HY,w=HW,h=HH;ctx.sa
 // the answer card (close): the rule
 function ruleCard(lt,a,late){if(a<=0)return;const x=HX,y=HY,w=HW,h=HH;ctx.save();ctx.globalAlpha*=a;const sc=0.72+0.28*eBack(clamp(a));ctx.translate(x+w/2,y+h/2);ctx.scale(sc,sc);ctx.translate(-(x+w/2),-(y+h/2));
   panel(x,y,w,h,{edge:GRN,fill:'rgba(53,242,154,0.07)',lw:4});
-  txt('THE RBI RULE · 24 DEC 2026',x+w/2,y+54,{size:fit('THE RBI RULE · 24 DEC 2026',900,BODY,w-50,22),weight:900,ls:2,align:'center',color:DIM});
-  txt('BACK BY',x+w/2,y+118,{size:40,weight:900,font:DISP,align:'center',color:WH});
-  txt('T+1',x+w/2,y+218,{size:110,weight:900,font:DISP,align:'center',color:GRN,glow:24});
-  txt('= the next day',x+w/2,y+262,{size:28,weight:700,align:'center',color:WH});
+  txt('THE RBI RULE · 24 DEC 2026',x+w/2,y+48,{size:fit('THE RBI RULE · 24 DEC 2026',900,BODY,w-50,22),weight:900,ls:2,align:'center',color:DIM});
+  txt('failed UPI transfer · not your fault',x+w/2,y+82,{size:fit('failed UPI transfer · not your fault',700,BODY,w-50,24),weight:700,align:'center',color:WH});
+  txt('BACK BY',x+w/2,y+132,{size:38,weight:900,font:DISP,align:'center',color:WH});
+  txt('T+1',x+w/2,y+226,{size:100,weight:900,font:DISP,align:'center',color:GRN,glow:24});
+  txt('= the next day',x+w/2,y+266,{size:28,weight:700,align:'center',color:WH});
   ctx.fillStyle=GRN+'66';ctx.fillRect(x+36,y+292,w-72,2);
   const la=eOut(clamp(late));ctx.save();ctx.globalAlpha*=la;ctx.translate(0,(1-la)*16);
   txt('LATE?',x+w/2,y+342,{size:28,weight:900,ls:3,align:'center',color:AMB});
@@ -638,14 +639,14 @@ function sHow(lt,D){ctx.save();push(lt,D,0.025);
   if(sw>0){ctx.save();ctx.globalAlpha*=sw;
     // NPCI's line
     panel(90,480,900,170,{edge:GRN,fill:'rgba(53,242,154,0.07)',lw:3});
-    segLine([['A UPI PIN only ',WH],['SENDS',GRN],[' money.',WH]],560,840,56,{glow:12});
-    txt('It never brings a refund in. · Source: NPCI, UPI Safety Shield',540,620,{size:fit('It never brings a refund in. · Source: NPCI, UPI Safety Shield',600,BODY,840,26),weight:600,align:'center',color:DIM});
+    segLine([['A UPI PIN ',WH],['never',GRN],[' brings money in.',WH]],560,840,56,{glow:12});
+    txt('Not needed to receive money or a refund · Source: NPCI, UPI Safety Shield',540,620,{size:fit('Not needed to receive money or a refund · Source: NPCI, UPI Safety Shield',600,BODY,840,26),weight:600,align:'center',color:DIM});
     // the one data card (reported)
-    dataCard(90,690,900,440,{value:'≈ ₹6 lakh',label:'Mumbai: after a failed withdrawal she searched a “helpline”. It asked her to install an app and share her screen.',source:'Reported: PTI via Deccan Herald, 4 Oct 2024 · case against unknown persons',c:RED,size:120,labelSize:32,alpha:eOut(p(lt,T_DATA,0.35))});
+    dataCard(90,690,900,440,{value:'≈ ₹6 lakh',label:'Mumbai: a ₹5,000 cardless withdrawal went wrong. She searched a “helpline”. It asked her to install an app and share her screen.',source:'Reported: PTI via Deccan Herald, 4 Oct 2024 · case against unknown persons',c:RED,size:120,labelSize:32,alpha:eOut(p(lt,T_DATA,0.35))});
     stamp(800,1210,'IT HAPPENED',RED,p(lt,T_DATA+0.5,0.35),-0.06,40);
     ctx.restore();}
   ctx.restore();
-  sub(lt<T_NPCI?'Dramatised call · built from police warnings (Kerala Police via PTI, Oct 2026)':'The woman is not named here · NPCI: "UPI PIN is NOT required for receiving money"',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
+  sub(lt<T_NPCI?'Dramatised call · built from police warnings (Kerala Police via PTI, Oct 2026)':'The woman is not named here · a 2024 case, before the Dec 2026 Directions',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:980});}
 
 // ---- 5: the one law card — IT Act s.66D ----
 function sLaw(lt,D){ctx.save();push(lt,D,0.02);const a=eOut(p(lt,0.05,0.35));if(a>0){ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*24);
@@ -757,7 +758,7 @@ window.EPISODE={
      vo:'पर twist: सबसे ऊपर वाला number, scammer का हो सकता है — police ने फिर चेताया।'},
     // how it works: the two asks, a PIN only sends money, the one data card
     {id:'how',fn:sHow,dur:7.0,min:6.3,voLead:0.15,title:'How It Works',key:'Works',
-     cap:'They’ll say: install this app, or enter your PIN for the refund. A PIN only sends money.',capKey:'PIN|sends',
+     cap:'They’ll say: install this app, or enter your PIN for the refund. A PIN never brings money in.',capKey:'PIN|never',
      stings:[0.02],pops:[[0.3,600],[1.5,660],[2.6,520],[2.75,540],[2.9,560],[3.05,580],[3.2,600],[4.3,760,0.09],[5.2,820,0.09]],impacts:[[3.65,0.8,12],[5.75,0.6,8]],risers:[3.1],
      vo:'वो कहेंगे: ये app डालो, या refund के लिए PIN डालो। पर PIN पैसे भेजता है — लाता नहीं।'},
     // the one law card
