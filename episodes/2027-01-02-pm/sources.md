@@ -38,3 +38,19 @@ described only as "10 arrested" and "police allege". No one has been convicted.
 - "The SMS stopped the fraud" — no source says so; the reel says it was the first clue.
 - Cash-withdrawal figures (₹51 crore in 13 states in one outlet; ₹40 crore by cheque in another) — figures differ.
 - Foreign-national / Telegram claims — police allegations reported by one outlet; not needed for the one idea.
+
+## Independent check (2 Jan 2027, 10:30 AM IST)
+A separate agent that had not seen this run's reasoning re-opened all 11 pages above and checked the seven core claims
+(dates and totals; the suspected method; the 10 arrests and allegations; the trail figures; the ₹4.5 lakh SMS alert;
+IT Act s.66 / s.43; RBI paras 76D, 76G(2), 3(2)). Result: every claim supported. Its notes, and what was done:
+- Arrests: PTI and FPJ say the six further arrests were **announced** on 30 Dec; the reel and caption say "10 arrested" /
+  "by 30 Dec", which stays accurate (trends.md wording corrected).
+- Trail figures differ by outlet and date (₹21 crore frozen and 71,390 accounts in Dataquest on 29 Dec; ₹9 crore and 10–15
+  layers in PSU Connect on 23 Dec): the reel uses PTI's 30 Dec police figures and credits them on screen ("PTI, 30 Dec 2026").
+- Method: PTI and FPJ also mention manipulation of the OTP mechanism; the reel shows only "the second approval" as
+  suspected, labelled preliminary, and does not present it as the whole story.
+- ₹92.54 crore is the value of the transfers, not money still lost (₹90.06 crore was restored to the two affected
+  accounts); the reel says "money out", never "lost".
+- RBI scope: commercial banks other than small finance, payments, regional rural and local area banks; up to ₹500 the SMS
+  is optional. The reel says "RBI:" and "every debit above ₹500", never "every bank" or "every payment".
+No change to the reel, the voice or the caption was needed.
