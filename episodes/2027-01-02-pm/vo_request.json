@@ -1,0 +1,34 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "Update: बानवे करोड़ का bank hack। आख़िर में: उसका पहला सुराग — जो आपके phone पर भी आता है।"
+  },
+  {
+   "scene": "how",
+   "text": "पुलिस को शक: किसी ने approval का दूसरा ताला हटाया — चार दिन, ग्यारह सौ transfers।"
+  },
+  {
+   "scene": "trail",
+   "text": "पर twist: पैसा पच्चीस layers में घूमा, कुछ crypto में भी। फिर भी पुलिस पहुँची — दस गिरफ़्तार।"
+  },
+  {
+   "scene": "law",
+   "text": "कानून: बेईमानी से system में घुसना — IT Act धारा छियासठ: तीन साल तक की सज़ा हो सकती है।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, पहला सुराग? एक company के phone पर — एक SMS: साढ़े चार लाख का अनजाना debit। ऐसा SMS आपको भी आता है: आख़िरी debit, आपका था?"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने मम्मी-पापा को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
