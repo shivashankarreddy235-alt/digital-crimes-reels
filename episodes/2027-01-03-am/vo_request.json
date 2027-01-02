@@ -1,0 +1,38 @@
+{
+ "model_id": "eleven_multilingual_v2",
+ "language": "hi",
+ "segments": [
+  {
+   "scene": "hook",
+   "text": "UPI fail हुआ, पर पैसे कट गए — तो क्या पैसा गया? आख़िर में: RBI का एक नियम।"
+  },
+  {
+   "scene": "myth",
+   "text": "सोच: helpline search करो, call करो — पैसा वापस।"
+  },
+  {
+   "scene": "twist",
+   "text": "पर twist: सबसे ऊपर वाला number, scammer का हो सकता है — police ने फिर चेताया।"
+  },
+  {
+   "scene": "how",
+   "text": "वो कहेंगे: ये app डालो, या refund के लिए PIN डालो। पर PIN पैसे भेजता है — लाता नहीं।"
+  },
+  {
+   "scene": "law",
+   "text": "नकली customer care बनकर ठगना — IT Act धारा 66D, तीन साल तक।"
+  },
+  {
+   "scene": "close",
+   "text": "तो, पैसा गया? नहीं — अगले दिन तक वापस; देर हुई, तो सौ रुपये रोज़। Helpline? आपके UPI app में।"
+  },
+  {
+   "scene": "outro",
+   "text": "ये अपने parents को भेजिए।"
+  },
+  {
+   "scene": "loop",
+   "text": ""
+  }
+ ]
+}
