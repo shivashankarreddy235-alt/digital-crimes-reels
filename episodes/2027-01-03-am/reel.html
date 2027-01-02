@@ -664,7 +664,7 @@ function sLaw(lt,D){ctx.save();push(lt,D,0.02);const a=eOut(p(lt,0.05,0.35));if(
   sub('Bare text: IT Act 2000, s.66D · a case is an allegation until a court decides',1372,eOut(p(lt,0.3,0.3)),{size:20,maxW:960});}
 
 // ---- 6: CLOSE HOOK — "Is it gone? No — back by the next day; late, ₹100 a day. The helpline? In your UPI app." + the check ----
-const T_ANS=1.35,T_LATE=3.0,T_CHK=5.0;
+const T_ANS=1.7,T_LATE=4.0,T_CHK=6.4;
 const HIST=[['Amit','₹2,000','FAILED',RED],['Grocery store','₹180','Paid',GRN],['Rent · landlord','₹12,000','Paid',GRN]];
 function checkScreen(x,y,w,h,lt,a,o={}){if(a<=0)return;ctx.save();ctx.globalAlpha*=a;ctx.translate(0,(1-a)*20);
   panel(x,y,w,h,{fill:'#111216',edge:'rgba(255,255,255,0.22)',lw:2,r:34});const c=o.compact;
@@ -690,10 +690,10 @@ function sClose(lt,D){ctx.save();push(lt,D,0.015);
   if(mv<1){ctx.save();ctx.globalAlpha*=(1-mv);
     // the same screen as frame 1; at the answer the debit strip turns to "back by T+1"
     failedScreen(lt,{ban:1,deb:1,back:eOut(p(lt,T_ANS,0.6))});
-    hiddenAnswer(lt+3,1-eOut(p(lt,T_ANS-0.15,0.3)));
+    hiddenAnswer(lt+3,1-eOut(p(lt,T_ANS-0.25,0.25)));
     ruleCard(lt,eOut(p(lt,T_ANS,0.35)),p(lt,T_LATE,0.4));
     // the echo of the opening line, then the answer
-    if(lt<T_ANS+0.3)hookLine(1-eOut(p(lt,T_ANS,0.3)));
+    if(lt<T_ANS)hookLine(1-eOut(p(lt,T_ANS-0.2,0.2)));
     const an=eOut(p(lt,T_ANS,0.3));if(an>0)segLine([['Is it gone? ',WH],['No. Back by the next day.',GRN]],455,960,58,{alpha:an});
     dram(810,1126,{label:'DRAMATISED',size:18,ls:2,alpha:1-an});
     // ₹100 coins dropping in for each late day
@@ -746,7 +746,7 @@ window.EPISODE={
      pops:[[0.05,520,0.1],[0.35,700,0.08],[0.9,760,0.09],[1.5,640,0.08],[3.2,560,0.07]],impacts:[[0.05,0.85,14],[0.95,0.6,8]],risers:[0.0,2.8],chimes:[0.35],
      vo:'UPI fail हुआ, पर पैसे कट गए — तो क्या पैसा गया? आख़िर में: RBI का एक नियम।'},
     // the myth
-    {id:'myth',fn:sMyth,dur:4.4,min:3.6,voLead:0.15,title:'The Myth',key:'Myth',
+    {id:'myth',fn:sMyth,dur:4.4,min:4.3,voLead:0.15,title:'The Myth',key:'Myth',
      cap:'The myth: search the helpline, call it, get the money back.',capKey:'myth:|search',
      stings:[0.02],typing:[[0.15,1.1]],pops:[[1.2,600],[1.35,620],[2.2,760,0.09]],impacts:[[2.75,0.8,12]],
      vo:'सोच: helpline search करो, call करो — पैसा वापस।'},
@@ -766,11 +766,11 @@ window.EPISODE={
      stings:[0.02],pops:[[0.05,560],[0.6,640],[1.5,760,0.09],[2.4,600]],impacts:[[1.55,0.7,10]],
      vo:'नकली customer care बनकर ठगना — IT Act धारा 66D, तीन साल तक।'},
     // CLOSE HOOK: the loop opened in frame 1 is paid off, straight into the one-minute check
-    {id:'close',fn:sClose,dur:8.0,min:7.2,voLead:0.1,title:'Payment Failed',key:'Failed',
+    {id:'close',fn:sClose,dur:9.0,min:8.0,voLead:0.1,title:'Payment Failed',key:'Failed',
      cap:'Is it gone? No — back by the next day. Late? ₹100 a day to you. Help is in your UPI app.',capKey:'No|₹100',
-     stings:[0.02],pops:[[0.1,600],[1.35,880,0.1],[3.25,700],[3.6,720],[3.95,740],[5.0,600],[5.25,620],[5.43,640],[5.61,660],[5.9,820,0.09]],impacts:[[1.4,0.95,16],[3.05,0.6,8]],risers:[0.2],chimes:[1.35,5.0],
+     stings:[0.02],pops:[[0.1,600],[1.7,880,0.1],[4.25,700],[4.6,720],[4.95,740],[6.4,600],[6.65,620],[6.83,640],[7.01,660],[7.3,820,0.09]],impacts:[[1.75,0.95,16],[4.05,0.6,8]],risers:[0.5],chimes:[1.7,6.4],
      vo:'तो, पैसा गया? नहीं — अगले दिन तक वापस; देर हुई, तो सौ रुपये रोज़। Helpline? आपके UPI app में।'},
-    {id:'outro',fn:sOut,dur:3.4,min:3.0,voLead:0.1,title:'Send This',key:'Send',
+    {id:'outro',fn:sOut,dur:2.6,min:2.4,voLead:0.1,title:'Send This',key:'Send',
      cap:'Send this to your parents.',capKey:'parents.',
      pops:[[0.05,880,0.1],[0.4,700,0.06]],impacts:[[0.1,0.5,6]],
      vo:'ये अपने parents को भेजिए।'},
