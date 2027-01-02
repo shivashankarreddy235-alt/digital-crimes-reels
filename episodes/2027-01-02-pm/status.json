@@ -1,0 +1,20 @@
+{
+  "episode": 72,
+  "date": "2027-01-02",
+  "slot": "pm",
+  "topic": "Update: ₹92 crore hacked. The first clue? On your phone too. — Real Case Breakdown, open hook / close hook, an update to EP58 (26 Dec): frame 1 a bank's server draining money (MONEY OUT → ₹92.54 cr, coins to 57 banks) beside YOUR PHONE with the hidden card THE FIRST CLUE · ? · at the end; how it happened: investigators suspect the second approval check was removed (preliminary), 1,113 transfers in 4 days (14–17 Dec 2026); re-hook at 13.33 s: the twist — a 25-layer trail, part into USDT; still, police followed it: 10 arrested (PTI, 30 Dec; ₹18.7 crore frozen, 1 lakh+ accounts traced); law card IT Act s.66 (with s.43); close (answer ≈ 29.8–30.0 s of 40.4 s): THE FIRST CLUE = ONE DEBIT SMS — a company's alert for a ₹4.5 lakh debit it never made; it told the bank that day (Dataquest 29 Dec, Brut 30 Dec, PSU Connect 23 Dec); check: Messages › your bank › last debit — was it you? Not you → bank at once, then 1930 (RBI paras 76D, 76G(2)); send line: your parents",
+  "series": "Real Case Breakdown",
+  "audience": "Every bank-account holder who ignores bank SMS — above all parents and older relatives, reached through their children; second: small-business owners with a current account, law students",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.4,
+  "cover": "A: ₹92 CRORE HACKED. / THE CLUE? ON YOUR PHONE. (cover.jpg, = the open hook); B UPDATE: ₹92 CR HACK. / ITS FIRST CLUE? YOUR PHONE. and C WHAT CAUGHT A ₹92 CR HACK? / IT'S ON YOUR PHONE TOO. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo grey_blazer",
+  "voice": "AI voice (owner's ElevenLabs voice), Hindi — request da31de3b208d2134 ok; mix 688a3cdc9d4d980a ok"
+}

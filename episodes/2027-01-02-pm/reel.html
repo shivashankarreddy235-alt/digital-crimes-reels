@@ -592,11 +592,11 @@ function sTrail(lt,D){ctx.save();push(lt,D,0.02);
     iATM(520,1210,32,'#ff7a5c');txt('out, or moved on',520,1290,{size:26,weight:800,align:'center',color:'#ff7a5c'});ctx.restore();}
   // the trace: an amber line back up through every layer
   if(tr>0){ctx.save();stroke(AMB,6);ctx.shadowColor=AMB;ctx.shadowBlur=22;ctx.beginPath();ctx.moveTo(390,1180);ctx.lineTo(390,lerp(1180,580,tr));ctx.stroke();ctx.restore();
-    txt('TRAIL TRACED',860,880,{size:fit('TRAIL TRACED',900,BODY,300,34),weight:900,ls:2,align:'center',color:AMB,alpha:tr});}
+    txt('TRAIL TRACED',847,880,{size:fit('TRAIL TRACED',900,BODY,300,34),weight:900,ls:2,align:'center',color:AMB,alpha:tr});}
   // the chips: PTI figures
   const fa=eOut(p(lt,T_ARR+0.2,0.35));if(fa>0){ctx.save();ctx.globalAlpha*=fa;
-    panel(740,930,280,120,{fill:'rgba(53,242,154,0.08)',edge:GRN,lw:3});txt('₹18.7 cr',880,992,{size:46,weight:900,font:DISP,align:'center',color:GRN});txt('FROZEN',880,1030,{size:22,weight:900,ls:3,align:'center',color:WH});
-    panel(740,1070,280,120,{fill:'rgba(255,255,255,0.04)',edge:'rgba(255,255,255,0.35)',lw:2});txt('1 lakh+',880,1132,{size:46,weight:900,font:DISP,align:'center',color:WH});txt('ACCOUNTS TRACED',880,1170,{size:20,weight:900,ls:2,align:'center',color:DIM});ctx.restore();}
+    panel(720,930,255,120,{fill:'rgba(53,242,154,0.08)',edge:GRN,lw:3});txt('₹18.7 cr',847,992,{size:46,weight:900,font:DISP,align:'center',color:GRN});txt('FROZEN',847,1030,{size:22,weight:900,ls:3,align:'center',color:WH});
+    panel(720,1070,255,120,{fill:'rgba(255,255,255,0.04)',edge:'rgba(255,255,255,0.35)',lw:2});txt('1 lakh+',847,1132,{size:46,weight:900,font:DISP,align:'center',color:WH});txt('ACCOUNTS TRACED',847,1170,{size:fit('ACCOUNTS TRACED',900,BODY,225,20),weight:900,ls:1,align:'center',color:DIM});ctx.restore();}
   stamp(390,870,'10 ARRESTED',RED,p(lt,T_ARR,0.35),-0.08,64);
   // the re-hook beat: a big word on the spoken "twist"
   const bt=eOut(p(lt,0.02,0.2))*(1-eOut(p(lt,1.2,0.3)));if(bt>0){ctx.save();ctx.globalAlpha*=bt;const sc=0.8+0.2*eBack(clamp(lt/0.3));ctx.translate(540,860);ctx.scale(sc,sc);ctx.translate(-540,-860);
