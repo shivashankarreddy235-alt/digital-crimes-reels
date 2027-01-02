@@ -1,0 +1,20 @@
+{
+  "episode": 73,
+  "date": "2027-01-03",
+  "slot": "am",
+  "topic": "UPI failed. Money debited. Is it gone? — Myth vs Fact, open hook / close hook: frame 1 a dramatised failed-payment screen (₹2,000 to an invented payee, bank SMS 'Rs 2,000 debited', hidden card THE RBI RULE · THAT DECIDES · IF IT COMES BACK · at the end); myth at 5.7 s: 'Search it. Call it. Money back.' (dramatised search page); re-hook at 10.0 s: the top result turns red, SCAMMER?, police warning 28 Dec 2026 (Nuh Police via UNI: fake customer-care numbers on search engines; Kerala Police via PTI: screen-sharing apps); how: 'install this app' / 'enter your PIN for the refund' — a UPI PIN only sends money (NPCI); data card ≈ ₹6 lakh (Mumbai, PTI via Deccan Herald, Oct 2024); law card IT Act s.66D; close (answer ≈ 30.15 s of 40.4 s): No — back by T+1 (the next day), late → ₹100 a day, automatically (RBI Digital Payments – Customer Protection Directions, 24 Dec 2026, Table 1 row 4(a), para 4.8); check: your UPI app › History › a payment › Help (para 5.5(b)); send line: your parents",
+  "series": "Myth vs Fact",
+  "audience": "Everyday UPI users and their parents (the people most likely to search a 'helpline' when a payment hangs); second: shopkeepers who take UPI, law students",
+  "language": "Hindi",
+  "status": "pending",
+  "approved_at": null,
+  "posted_at": null,
+  "media_id": null,
+  "review_thread_id": null,
+  "review_message_ids": [],
+  "handled_reply_ids": [],
+  "reminder_sent": false,
+  "length_s": 40.4,
+  "cover": "A: UPI FAILED. MONEY DEBITED. / IS IT GONE? (cover.jpg, = the open hook); B PAYMENT FAILED? / DON'T SEARCH A HELPLINE. and C REFUND LATE? / ₹100 A DAY TO YOU. rendered (cover_B.jpg, cover_C.jpg, cover_options.jpg); photo black_suit_front",
+  "voice": "AI voice (owner's ElevenLabs voice), Hindi — request ee2c9214bb73c775 ok; mix bf188c2813932252 ok"
+}
